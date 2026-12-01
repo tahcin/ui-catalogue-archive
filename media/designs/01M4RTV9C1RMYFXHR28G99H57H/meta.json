@@ -1,0 +1,42 @@
+{
+ "id": "01M4RTV9C1RMYFXHR28G99H57H",
+ "slug": "starlink-map",
+ "title": "Starlink Map",
+ "description": "An interactive WebGL dashboard featuring a 3D globe visualization of thousands of orbiting Starlink satellites alongside telemetry and launch metrics.",
+ "section": "Sites",
+ "category": "Deep Tech",
+ "type": "video",
+ "creator": {
+  "name": "Starlink Map",
+  "url": "https://www.starlinkmap.org/"
+ },
+ "source_url": "https://www.starlinkmap.org/",
+ "pixlpin_url": "https://pixlpin.com/d/starlink-map",
+ "tags": [
+  "3D render",
+  "Badges",
+  "Black",
+  "Dark mode",
+  "Dashboard",
+  "Hover effect",
+  "Interactive 3D",
+  "Kpi cards",
+  "Map",
+  "Monospace",
+  "Sidebar",
+  "Space",
+  "Stats",
+  "Telecom",
+  "Tooltip",
+  "Web",
+  "WebGL"
+ ],
+ "published": "2026-10-12",
+ "media": {
+  "file": "media/designs/01M4RTV9C1RMYFXHR28G99H57H/mp4-04d74f9f.mp4",
+  "poster": "media/designs/01M4RTV9C1RMYFXHR28G99H57H/postermd-7d1e4c34.webp",
+  "width": 2560,
+  "height": 1440,
+  "duration_s": 33.0
+ }
+}

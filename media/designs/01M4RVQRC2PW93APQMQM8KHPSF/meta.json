@@ -1,0 +1,43 @@
+{
+ "id": "01M4RVQRC2PW93APQMQM8KHPSF",
+ "slug": "stripe-dot-dev",
+ "title": "Stripe Dot Dev",
+ "description": "Stripe Dot Dev developer site featuring technical documentation, a blog feed, parametric line art, and an interactive command-line terminal with real-time themes.",
+ "section": "Sites",
+ "category": "Developer Tools and Docs",
+ "type": "video",
+ "creator": {
+  "name": "Stripe Dot Dev",
+  "url": "https://stripe.dev/"
+ },
+ "source_url": "https://stripe.dev/",
+ "pixlpin_url": "https://pixlpin.com/d/stripe-dot-dev",
+ "tags": [
+  "Changelog",
+  "Command menu",
+  "Dark light toggle",
+  "Developer tools",
+  "Docs page",
+  "Fintech",
+  "Footer",
+  "Gray",
+  "Hero",
+  "Interactive 3D",
+  "Kinetic type",
+  "Landing page",
+  "Light mode",
+  "Monospace",
+  "Navigation",
+  "Tables",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-12",
+ "media": {
+  "file": "media/designs/01M4RVQRC2PW93APQMQM8KHPSF/mp4-ed29d349.mp4",
+  "poster": "media/designs/01M4RVQRC2PW93APQMQM8KHPSF/postermd-d60325e9.webp",
+  "width": 2560,
+  "height": 1440,
+  "duration_s": 121.0
+ }
+}
