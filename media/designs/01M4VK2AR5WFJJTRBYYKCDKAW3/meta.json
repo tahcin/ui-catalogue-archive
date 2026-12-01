@@ -1,0 +1,42 @@
+{
+ "id": "01M4VK2AR5WFJJTRBYYKCDKAW3",
+ "slug": "genres-filter",
+ "title": "Genres filter",
+ "description": "An iOS event filtering modal in dark mode where tapping the genres row expands a 3D rotating cylindrical wheel picker to choose musical styles.",
+ "section": "UI Elements",
+ "category": "Dropdowns and Selects",
+ "type": "video",
+ "creator": {
+  "name": "@proskuaaa",
+  "url": null
+ },
+ "source_url": null,
+ "pixlpin_url": "https://pixlpin.com/d/genres-filter",
+ "tags": [
+  "3D motion",
+  "Black",
+  "Buttons",
+  "Cards",
+  "Dark mode",
+  "Dropdown",
+  "Event page",
+  "Events",
+  "Filters",
+  "Gesture",
+  "Icons",
+  "Micro interaction",
+  "Modal",
+  "Music",
+  "Search",
+  "White",
+  "iOS"
+ ],
+ "published": "2026-10-13",
+ "media": {
+  "file": "media/designs/01M4VK2AR5WFJJTRBYYKCDKAW3/mp4-0ce9d932.mp4",
+  "poster": "media/designs/01M4VK2AR5WFJJTRBYYKCDKAW3/postermd-97a6df79.webp",
+  "width": 1080,
+  "height": 1080,
+  "duration_s": 6.0
+ }
+}

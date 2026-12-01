@@ -1,0 +1,41 @@
+{
+ "id": "01M4X6ZEM18S0W43D684FZW6YV",
+ "slug": "interactive-flame-graph-profiler-component",
+ "title": "Interactive Flame Graph Profiler Component",
+ "description": "A smooth interactive flame graph component inside a floating card that visualizes call stacks, thread sampling, and execution time with click-to-zoom animations.",
+ "section": "UI Elements",
+ "category": "Charts and Graphs",
+ "type": "video",
+ "creator": {
+  "name": "Jeet",
+  "url": "https://x.com/jeetnirnejak"
+ },
+ "source_url": "https://x.com/jeetnirnejak/status/2091879718069137601",
+ "pixlpin_url": "https://pixlpin.com/d/interactive-flame-graph-profiler-component",
+ "tags": [
+  "Breadcrumbs",
+  "Buttons",
+  "Cards",
+  "Centered",
+  "Charts",
+  "Developer tools",
+  "Light mode",
+  "Micro interaction",
+  "Minimal",
+  "Monospace",
+  "Orange",
+  "Techy",
+  "Web",
+  "White",
+  "Widgets",
+  "Zoom transition"
+ ],
+ "published": "2026-10-14",
+ "media": {
+  "file": "media/designs/01M4X6ZEM18S0W43D684FZW6YV/mp4-4cc0a418.mp4",
+  "poster": "media/designs/01M4X6ZEM18S0W43D684FZW6YV/postermd-f0ebdf76.webp",
+  "width": 1924,
+  "height": 1518,
+  "duration_s": 25.0
+ }
+}

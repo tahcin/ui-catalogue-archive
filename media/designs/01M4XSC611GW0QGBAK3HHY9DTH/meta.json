@@ -1,0 +1,42 @@
+{
+ "id": "01M4XSC611GW0QGBAK3HHY9DTH",
+ "slug": "modal-backdrop-blur-css-optimization-tip",
+ "title": "Modal Backdrop Blur CSS Optimization Tip",
+ "description": "An animated technical comparison showing how separating a backdrop blur into a pseudo-element reduces browser paint and compositing overhead compared to styling the modal element directly.",
+ "section": "UI Elements",
+ "category": "Modals and Dialogs",
+ "type": "video",
+ "creator": {
+  "name": "Gabriel",
+  "url": "https://x.com/gabriell_lab"
+ },
+ "source_url": "https://x.com/gabriell_lab/status/2078471817715429591",
+ "pixlpin_url": "https://pixlpin.com/d/modal-backdrop-blur-css-optimization-tip",
+ "tags": [
+  "Blur effect",
+  "Card layout",
+  "Cards",
+  "Design system",
+  "Developer tools",
+  "Glassmorphism",
+  "Gray",
+  "Infographic",
+  "Light mode",
+  "Micro interaction",
+  "Modal",
+  "Monospace",
+  "Social post",
+  "Staggered animation",
+  "Two column",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-14",
+ "media": {
+  "file": "media/designs/01M4XSC611GW0QGBAK3HHY9DTH/mp4-003765f4.mp4",
+  "poster": "media/designs/01M4XSC611GW0QGBAK3HHY9DTH/postermd-1dc4d338.webp",
+  "width": 1440,
+  "height": 1080,
+  "duration_s": 4.0
+ }
+}

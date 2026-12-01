@@ -1,0 +1,41 @@
+{
+ "id": "01M4VJH52CGDENDMJ79MDTXQKX",
+ "slug": "sandbox-boot-sequence",
+ "title": "Sandbox Boot Sequence",
+ "description": "A clean light-mode progress card illustrating cold and warm boot sequences for a cloud sandbox, complete with execution timings and terminal logs.",
+ "section": "UI Elements",
+ "category": "Progress and Steps",
+ "type": "video",
+ "creator": {
+  "name": "@jeetnirnejak",
+  "url": null
+ },
+ "source_url": null,
+ "pixlpin_url": "https://pixlpin.com/d/sandbox-boot-sequence",
+ "tags": [
+  "Badges",
+  "Buttons",
+  "Card layout",
+  "Checklist",
+  "Developer tools",
+  "Gray",
+  "Light mode",
+  "Loading animation",
+  "Micro interaction",
+  "Minimal",
+  "Monospace",
+  "Progress",
+  "Saas",
+  "Single column",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-13",
+ "media": {
+  "file": "media/designs/01M4VJH52CGDENDMJ79MDTXQKX/mp4-59f7f213.mp4",
+  "poster": "media/designs/01M4VJH52CGDENDMJ79MDTXQKX/postermd-12835aee.webp",
+  "width": 1080,
+  "height": 852,
+  "duration_s": 13.0
+ }
+}

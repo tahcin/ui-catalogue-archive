@@ -1,0 +1,42 @@
+{
+ "id": "01M4Y05GK8CZ3KDG20PCR1F2CR",
+ "slug": "scroll-hover-state-interaction-demo",
+ "title": "Scroll Hover State Interaction Demo",
+ "description": "An interactive comparison demo between native browser hover lag and continuous cursor hover detection while rapidly scrolling a monospace music catalog.",
+ "section": "UI Elements",
+ "category": "Cursor and Hover Effects",
+ "type": "video",
+ "creator": {
+  "name": "daniel petho",
+  "url": "https://x.com/nonzeroexitcode"
+ },
+ "source_url": "https://x.com/nonzeroexitcode/status/2060458318619976190",
+ "pixlpin_url": "https://pixlpin.com/d/scroll-hover-state-interaction-demo",
+ "tags": [
+  "Developer tools",
+  "Gray",
+  "Hover effect",
+  "Light mode",
+  "List layout",
+  "Micro interaction",
+  "Minimal",
+  "Monospace",
+  "Music",
+  "Open source",
+  "Photography",
+  "Scroll animation",
+  "Single column",
+  "Tables",
+  "Toggle",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-14",
+ "media": {
+  "file": "media/designs/01M4Y05GK8CZ3KDG20PCR1F2CR/mp4-0eab54d8.mp4",
+  "poster": "media/designs/01M4Y05GK8CZ3KDG20PCR1F2CR/postermd-cedff839.webp",
+  "width": 1048,
+  "height": 720,
+  "duration_s": 22.0
+ }
+}

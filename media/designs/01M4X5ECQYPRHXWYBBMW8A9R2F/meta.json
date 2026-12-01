@@ -1,0 +1,41 @@
+{
+ "id": "01M4X5ECQYPRHXWYBBMW8A9R2F",
+ "slug": "sub-agent-fanout-workflow-ui-animation",
+ "title": "Sub-Agent Fanout Workflow UI Animation",
+ "description": "A clean light-mode card component animating a sub-agent fanout workflow, showing parallel tasks delegating, executing, and merging into a single lead node.",
+ "section": "UI Elements",
+ "category": "Cards",
+ "type": "video",
+ "creator": {
+  "name": "Jeet",
+  "url": "https://x.com/jeetnirnejak"
+ },
+ "source_url": "https://x.com/jeetnirnejak/status/2092611495448445101",
+ "pixlpin_url": "https://pixlpin.com/d/sub-agent-fanout-workflow-ui-animation",
+ "tags": [
+  "AI",
+  "Badges",
+  "Buttons",
+  "Card layout",
+  "Centered",
+  "Developer tools",
+  "Gray",
+  "Icons",
+  "Light mode",
+  "Loading animation",
+  "Micro interaction",
+  "Minimal",
+  "Progress",
+  "Tables",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-14",
+ "media": {
+  "file": "media/designs/01M4X5ECQYPRHXWYBBMW8A9R2F/mp4-4e83683e.mp4",
+  "poster": "media/designs/01M4X5ECQYPRHXWYBBMW8A9R2F/postermd-cb84d887.webp",
+  "width": 1924,
+  "height": 1518,
+  "duration_s": 20.0
+ }
+}

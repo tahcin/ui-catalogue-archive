@@ -1,0 +1,41 @@
+{
+ "id": "01M4VHSPN1DTYNPPMJ5P4ED8KV",
+ "slug": "agent-plan",
+ "title": "Agent Plan",
+ "description": "An animated card showing a human-in-the-loop AI agent plan where users review, approve, or skip sequential tasks before execution.",
+ "section": "UI Elements",
+ "category": "Progress and Steps",
+ "type": "video",
+ "creator": {
+  "name": "@jeetnirnejak",
+  "url": null
+ },
+ "source_url": null,
+ "pixlpin_url": "https://pixlpin.com/d/agent-plan",
+ "tags": [
+  "AI",
+  "Badges",
+  "Buttons",
+  "Card layout",
+  "Centered",
+  "Checklist",
+  "Gray",
+  "Icons",
+  "Light mode",
+  "Loading animation",
+  "Micro interaction",
+  "Minimal",
+  "Productivity",
+  "Progress",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-13",
+ "media": {
+  "file": "media/designs/01M4VHSPN1DTYNPPMJ5P4ED8KV/mp4-76f63877.mp4",
+  "poster": "media/designs/01M4VHSPN1DTYNPPMJ5P4ED8KV/postermd-afa395a0.webp",
+  "width": 1080,
+  "height": 882,
+  "duration_s": 18.0
+ }
+}

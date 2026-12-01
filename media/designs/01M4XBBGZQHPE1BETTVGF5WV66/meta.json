@@ -1,0 +1,42 @@
+{
+ "id": "01M4XBBGZQHPE1BETTVGF5WV66",
+ "slug": "sandbox-limits-resource-throttling-widget",
+ "title": "Sandbox Limits Resource Throttling Widget",
+ "description": "An interactive resource management card where draggable horizontal threshold sliders constrain CPU and memory usage with spring-like ceiling flex.",
+ "section": "UI Elements",
+ "category": "Sliders and Steppers",
+ "type": "video",
+ "creator": {
+  "name": "Jeet",
+  "url": "https://x.com/jeetnirnejak"
+ },
+ "source_url": "https://x.com/jeetnirnejak/status/2090063252571279840",
+ "pixlpin_url": "https://pixlpin.com/d/sandbox-limits-resource-throttling-widget",
+ "tags": [
+  "Badges",
+  "Buttons",
+  "Card layout",
+  "Cards",
+  "Centered",
+  "Developer tools",
+  "Drag interaction",
+  "Gray",
+  "Light mode",
+  "Micro interaction",
+  "Minimal",
+  "Monospace",
+  "Physics",
+  "Progress",
+  "Slider",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-14",
+ "media": {
+  "file": "media/designs/01M4XBBGZQHPE1BETTVGF5WV66/mp4-9f1bbcf4.mp4",
+  "poster": "media/designs/01M4XBBGZQHPE1BETTVGF5WV66/postermd-c2b7fd4b.webp",
+  "width": 1924,
+  "height": 1518,
+  "duration_s": 62.0
+ }
+}

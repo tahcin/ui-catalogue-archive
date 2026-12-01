@@ -1,0 +1,42 @@
+{
+ "id": "01M4VMRSGN06Y0KH62MDKAQMXV",
+ "slug": "otp",
+ "title": "OTP",
+ "description": "An iOS authentication concept showing a clean sign-in screen with a 3D welcome mat that smoothly morphs the phone number text field into a 6-digit OTP code input.",
+ "section": "UI Elements",
+ "category": "Text Fields and Forms",
+ "type": "video",
+ "creator": {
+  "name": "@bollmann0x",
+  "url": null
+ },
+ "source_url": null,
+ "pixlpin_url": "https://pixlpin.com/d/otp",
+ "tags": [
+  "3D illustration",
+  "3D render",
+  "Buttons",
+  "Centered",
+  "Forms",
+  "Friendly",
+  "Gray",
+  "Input fields",
+  "Light mode",
+  "Login",
+  "Micro interaction",
+  "Minimal",
+  "Morphing",
+  "Onboarding",
+  "Single column",
+  "White",
+  "iOS"
+ ],
+ "published": "2026-10-13",
+ "media": {
+  "file": "media/designs/01M4VMRSGN06Y0KH62MDKAQMXV/mp4-f365f0b9.mp4",
+  "poster": "media/designs/01M4VMRSGN06Y0KH62MDKAQMXV/postermd-659fbe53.webp",
+  "width": 1080,
+  "height": 1080,
+  "duration_s": 4.0
+ }
+}

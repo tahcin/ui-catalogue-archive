@@ -1,0 +1,40 @@
+{
+ "id": "01M4XVVNJF421334ZDG0Z12E7W",
+ "slug": "interactive-podcast-player-widget",
+ "title": "Interactive Podcast Player Widget",
+ "description": "An interactive podcast player widget featuring audio waveform scrubbing, episode chapter navigation, popup menus, and smooth morphing into a compact pill-sized mini player.",
+ "section": "UI Elements",
+ "category": "Widgets",
+ "type": "video",
+ "creator": {
+  "name": "Maxim Kuznetsov",
+  "url": null
+ },
+ "source_url": "https://x.com/disarto_max/status/2069829650142949824",
+ "pixlpin_url": "https://pixlpin.com/d/interactive-podcast-player-widget",
+ "tags": [
+  "Audio waveform",
+  "Cards",
+  "Centered",
+  "Icons",
+  "Light mode",
+  "Media",
+  "Micro interaction",
+  "Minimal",
+  "Morphing",
+  "Player",
+  "Podcast",
+  "Slider",
+  "Toast",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-14",
+ "media": {
+  "file": "media/designs/01M4XVVNJF421334ZDG0Z12E7W/mp4-0c338564.mp4",
+  "poster": "media/designs/01M4XVVNJF421334ZDG0Z12E7W/postermd-657b19c7.webp",
+  "width": 3022,
+  "height": 1896,
+  "duration_s": 45.0
+ }
+}

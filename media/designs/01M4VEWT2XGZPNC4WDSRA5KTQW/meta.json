@@ -1,0 +1,41 @@
+{
+ "id": "01M4VEWT2XGZPNC4WDSRA5KTQW",
+ "slug": "ai-scheduler",
+ "title": "AI scheduler",
+ "description": "An interactive modal interface that parses natural language meeting prompts to automatically check attendee availability, display a visual timeline grid, and select time slots.",
+ "section": "UI Elements",
+ "category": "Modals and Dialogs",
+ "type": "video",
+ "creator": {
+  "name": "@fayazara",
+  "url": null
+ },
+ "source_url": null,
+ "pixlpin_url": "https://pixlpin.com/d/ai-scheduler",
+ "tags": [
+  "Buttons",
+  "Calendar",
+  "Centered",
+  "Hover effect",
+  "Icons",
+  "Input fields",
+  "Light mode",
+  "Micro interaction",
+  "Minimal",
+  "Modal",
+  "Orange",
+  "Productivity",
+  "Saas",
+  "Timeline",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-13",
+ "media": {
+  "file": "media/designs/01M4VEWT2XGZPNC4WDSRA5KTQW/mp4-8cfff55e.mp4",
+  "poster": "media/designs/01M4VEWT2XGZPNC4WDSRA5KTQW/postermd-e8c3c7b5.webp",
+  "width": 1080,
+  "height": 698,
+  "duration_s": 28.0
+ }
+}

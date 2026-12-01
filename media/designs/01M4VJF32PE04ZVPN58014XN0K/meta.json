@@ -1,0 +1,40 @@
+{
+ "id": "01M4VJF32PE04ZVPN58014XN0K",
+ "slug": "rag-pipeline",
+ "title": "RAG Pipeline",
+ "description": "An interactive card component detailing the five stages of an AI RAG pipeline with sequential execution animations, latencies, and streaming output.",
+ "section": "UI Elements",
+ "category": "Progress and Steps",
+ "type": "video",
+ "creator": {
+  "name": "@jeetnirnejak",
+  "url": null
+ },
+ "source_url": null,
+ "pixlpin_url": "https://pixlpin.com/d/rag-pipeline",
+ "tags": [
+  "AI",
+  "Badges",
+  "Buttons",
+  "Desktop",
+  "Developer tools",
+  "Icons",
+  "Light mode",
+  "Loading animation",
+  "Micro interaction",
+  "Monospace",
+  "Progress",
+  "Staggered animation",
+  "Timeline",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-13",
+ "media": {
+  "file": "media/designs/01M4VJF32PE04ZVPN58014XN0K/mp4-42efd633.mp4",
+  "poster": "media/designs/01M4VJF32PE04ZVPN58014XN0K/postermd-33ea3b78.webp",
+  "width": 1080,
+  "height": 852,
+  "duration_s": 38.0
+ }
+}

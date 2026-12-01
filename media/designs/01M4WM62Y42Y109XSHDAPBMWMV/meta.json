@@ -1,0 +1,41 @@
+{
+ "id": "01M4WM62Y42Y109XSHDAPBMWMV",
+ "slug": "ai-context-window-manager-widget",
+ "title": "AI Context Window Manager Widget",
+ "description": "Floating popover card detailing LLM context window allocation, token breakdown, prompt caching metrics, and memory management controls.",
+ "section": "UI Elements",
+ "category": "Widgets",
+ "type": "video",
+ "creator": {
+  "name": "Maxim Kuznetsov",
+  "url": null
+ },
+ "source_url": "https://x.com/disarto_max/status/2107575107267052006",
+ "pixlpin_url": "https://pixlpin.com/d/ai-context-window-manager-widget",
+ "tags": [
+  "AI",
+  "Card layout",
+  "Charts",
+  "Desktop",
+  "Developer tools",
+  "Gray",
+  "Hover effect",
+  "Light mode",
+  "Micro interaction",
+  "Monospace",
+  "Rounded",
+  "Tabs",
+  "Toast",
+  "Tooltip",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-14",
+ "media": {
+  "file": "media/designs/01M4WM62Y42Y109XSHDAPBMWMV/mp4-c045f4eb.mp4",
+  "poster": "media/designs/01M4WM62Y42Y109XSHDAPBMWMV/postermd-14f39480.webp",
+  "width": 3024,
+  "height": 1896,
+  "duration_s": 20.0
+ }
+}

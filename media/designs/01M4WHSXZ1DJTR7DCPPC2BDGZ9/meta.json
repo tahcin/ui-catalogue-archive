@@ -1,0 +1,41 @@
+{
+ "id": "01M4WHSXZ1DJTR7DCPPC2BDGZ9",
+ "slug": "interactive-settings-card-state-machine-animation",
+ "title": "Interactive Settings Card State Machine Animation",
+ "description": "An interactive settings card component demonstrates dynamic UI transitions across multiple connection, data syncing, and permission states.",
+ "section": "UI Elements",
+ "category": "Cards",
+ "type": "video",
+ "creator": {
+  "name": "Jakub Krehel",
+  "url": "https://x.com/jakubkrehel"
+ },
+ "source_url": "https://x.com/jakubkrehel/status/2109306232859398295",
+ "pixlpin_url": "https://pixlpin.com/d/interactive-settings-card-state-machine-animation",
+ "tags": [
+  "Badges",
+  "Card layout",
+  "Design system",
+  "Developer tools",
+  "Gray",
+  "Light mode",
+  "Loading animation",
+  "Logo Mark",
+  "Micro interaction",
+  "Minimal",
+  "Saas",
+  "Settings",
+  "Skeleton loader",
+  "Toggle",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-14",
+ "media": {
+  "file": "media/designs/01M4WHSXZ1DJTR7DCPPC2BDGZ9/mp4-7b33b267.mp4",
+  "poster": "media/designs/01M4WHSXZ1DJTR7DCPPC2BDGZ9/postermd-5b229ca7.webp",
+  "width": 2624,
+  "height": 1640,
+  "duration_s": 6.0
+ }
+}

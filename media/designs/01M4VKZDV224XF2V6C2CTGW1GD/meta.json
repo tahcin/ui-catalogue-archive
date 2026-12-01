@@ -1,0 +1,41 @@
+{
+ "id": "01M4VKZDV224XF2V6C2CTGW1GD",
+ "slug": "print-receipt",
+ "title": "Print Receipt",
+ "description": "An interactive digital receipt card for a coffee order that animates a paper receipt printing out smoothly with payment breakdown and a UPI QR code upon clicking print.",
+ "section": "UI Elements",
+ "category": "Cards",
+ "type": "video",
+ "creator": {
+  "name": "@jeetnirnejak",
+  "url": null
+ },
+ "source_url": null,
+ "pixlpin_url": "https://pixlpin.com/d/print-receipt",
+ "tags": [
+  "Beverage",
+  "Buttons",
+  "Centered",
+  "Gray",
+  "Icons",
+  "Invoice",
+  "Light mode",
+  "Micro interaction",
+  "Minimal",
+  "Monospace",
+  "Order confirmation",
+  "Payments",
+  "QR code",
+  "Web",
+  "White",
+  "Widgets"
+ ],
+ "published": "2026-10-13",
+ "media": {
+  "file": "media/designs/01M4VKZDV224XF2V6C2CTGW1GD/mp4-3cb5f532.mp4",
+  "poster": "media/designs/01M4VKZDV224XF2V6C2CTGW1GD/postermd-87ec09ac.webp",
+  "width": 1080,
+  "height": 852,
+  "duration_s": 5.0
+ }
+}

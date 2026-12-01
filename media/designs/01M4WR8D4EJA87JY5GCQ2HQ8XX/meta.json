@@ -1,0 +1,42 @@
+{
+ "id": "01M4WR8D4EJA87JY5GCQ2HQ8XX",
+ "slug": "isometric-load-balancer-architecture-flow",
+ "title": "Isometric Load Balancer Architecture Flow",
+ "description": "An animated technical explainer widget demonstrating global traffic routing, server degradation, failover, recovery, and rebalancing across regions.",
+ "section": "Motion",
+ "category": "Data Visualization",
+ "type": "video",
+ "creator": {
+  "name": "Elia",
+  "url": "https://x.com/eliakuratli"
+ },
+ "source_url": "https://x.com/eliakuratli/status/2103255936500748496",
+ "pixlpin_url": "https://pixlpin.com/d/isometric-load-balancer-architecture-flow",
+ "tags": [
+  "Badges",
+  "Data viz motion",
+  "Developer tools",
+  "Docs page",
+  "Gray",
+  "Infographic",
+  "Landing page",
+  "Light mode",
+  "Micro interaction",
+  "Monospace",
+  "Motion graphics",
+  "Progress",
+  "Saas",
+  "Timeline",
+  "Web",
+  "White",
+  "Widgets"
+ ],
+ "published": "2026-10-14",
+ "media": {
+  "file": "media/designs/01M4WR8D4EJA87JY5GCQ2HQ8XX/mp4-c370707b.mp4",
+  "poster": "media/designs/01M4WR8D4EJA87JY5GCQ2HQ8XX/postermd-c5a784b1.webp",
+  "width": 1330,
+  "height": 720,
+  "duration_s": 20.0
+ }
+}
