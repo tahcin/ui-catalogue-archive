@@ -1,0 +1,41 @@
+{
+ "id": "01M49C3JPJQHT484MY84645K8E",
+ "slug": "paper-receipt",
+ "title": "Paper Receipt",
+ "description": "A mobile banking receipt screen where touching and dragging causes the paper receipt to crumple, fold, and bounce back using tactile physics simulation.",
+ "section": "UI Elements",
+ "category": "Cards",
+ "type": "video",
+ "creator": {
+  "name": "Kirill Migel",
+  "url": "https://x.com/kirillmigel1"
+ },
+ "source_url": "https://x.com/kirillmigel1/status/2102999763373129922",
+ "pixlpin_url": "https://pixlpin.com/d/paper-receipt",
+ "tags": [
+  "Banking",
+  "Black",
+  "Buttons",
+  "Centered",
+  "Dark mode",
+  "Drag interaction",
+  "Fintech",
+  "Gesture",
+  "Gray",
+  "Invoice",
+  "Logo Mark",
+  "Physics",
+  "Single column",
+  "Skeuomorphic",
+  "Transactions",
+  "iOS"
+ ],
+ "published": "2026-10-06",
+ "media": {
+  "file": "media/designs/01M49C3JPJQHT484MY84645K8E/mp4-2760cd09.mp4",
+  "poster": "media/designs/01M49C3JPJQHT484MY84645K8E/postersm-0124fc78.webp",
+  "width": 720,
+  "height": 1280,
+  "duration_s": 16.0
+ }
+}

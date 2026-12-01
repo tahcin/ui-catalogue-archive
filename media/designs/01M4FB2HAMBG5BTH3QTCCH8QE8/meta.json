@@ -1,0 +1,41 @@
+{
+ "id": "01M4FB2HAMBG5BTH3QTCCH8QE8",
+ "slug": "portfolio-lab",
+ "title": "Portfolio Lab",
+ "description": "A clean personal lab interface displaying interactive experiments, highlighting a 3D ticket card that tilts on hover, flips over, and transitions between pastel gradient textures.",
+ "section": "UI Elements",
+ "category": "Cards",
+ "type": "video",
+ "creator": {
+  "name": "anish.",
+  "url": "https://x.com/anishfn"
+ },
+ "source_url": "https://x.com/anishfn/status/2107893629775995329",
+ "pixlpin_url": "https://pixlpin.com/d/portfolio-lab",
+ "tags": [
+  "3D render",
+  "Abstract shapes",
+  "Buttons",
+  "Gallery page",
+  "Gray",
+  "Interactive 3D",
+  "Light mode",
+  "Micro interaction",
+  "Minimal",
+  "Monospace",
+  "Portfolio grid",
+  "Search bar",
+  "Tabs",
+  "Web",
+  "WebGL",
+  "White"
+ ],
+ "published": "2026-10-09",
+ "media": {
+  "file": "media/designs/01M4FB2HAMBG5BTH3QTCCH8QE8/mp4-05924b95.mp4",
+  "poster": "media/designs/01M4FB2HAMBG5BTH3QTCCH8QE8/postermd-3fea8c4b.webp",
+  "width": 1280,
+  "height": 720,
+  "duration_s": 25.0
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "01M4ATSFHZFT2FZFZ2S2KS3C1B",
+ "slug": "draft-discarding",
+ "title": "Draft Discarding",
+ "description": "A minimalist writing interface where deleting a draft triggers a 3D physical animation that crumples the lined page into a paper ball dropped onto a pile.",
+ "section": "UI Elements",
+ "category": "Page Transitions",
+ "type": "video",
+ "creator": {
+  "name": "Andy",
+  "url": "https://x.com/andyhsuco"
+ },
+ "source_url": "https://x.com/andyhsuco/status/2085804642416435445",
+ "pixlpin_url": "https://pixlpin.com/d/draft-discarding",
+ "tags": [
+  "3D elements",
+  "3D motion",
+  "3D render",
+  "Black",
+  "Buttons",
+  "Dark mode",
+  "Desktop",
+  "Editor",
+  "Gray",
+  "Icons",
+  "Input fields",
+  "Micro interaction",
+  "Physics",
+  "Rich text editor",
+  "Skeuomorphic",
+  "Web"
+ ],
+ "published": "2026-10-07",
+ "media": {
+  "file": "media/designs/01M4ATSFHZFT2FZFZ2S2KS3C1B/mp4-a5441e41.mp4",
+  "poster": "media/designs/01M4ATSFHZFT2FZFZ2S2KS3C1B/postermd-fa97f556.webp",
+  "width": 2830,
+  "height": 1616,
+  "duration_s": 13.0
+ }
+}

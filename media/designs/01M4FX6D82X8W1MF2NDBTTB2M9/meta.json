@@ -1,0 +1,41 @@
+{
+ "id": "01M4FX6D82X8W1MF2NDBTTB2M9",
+ "slug": "codex-code-review-ui",
+ "title": "Codex Code Review UI",
+ "description": "An interactive vertical tick-mark scrubber that reveals floating preview cards detailing code prompts, responses, and file badges on hover.",
+ "section": "UI Elements",
+ "category": "Tooltips and Popovers",
+ "type": "video",
+ "creator": {
+  "name": "OpenAI",
+  "url": "https://x.com/OpenAI"
+ },
+ "source_url": "https://x.com/OpenAI",
+ "pixlpin_url": "https://pixlpin.com/d/codex-code-review-ui",
+ "tags": [
+  "AI",
+  "Badges",
+  "Cards",
+  "Developer tools",
+  "Hover effect",
+  "Icons",
+  "Light mode",
+  "Micro interaction",
+  "Minimal",
+  "Monospace",
+  "Slider",
+  "Timeline",
+  "Tooltip",
+  "Video scrubbing",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-09",
+ "media": {
+  "file": "media/designs/01M4FX6D82X8W1MF2NDBTTB2M9/mp4-91315f7b.mp4",
+  "poster": "media/designs/01M4FX6D82X8W1MF2NDBTTB2M9/postermd-6581589b.webp",
+  "width": 928,
+  "height": 854,
+  "duration_s": 5.0
+ }
+}

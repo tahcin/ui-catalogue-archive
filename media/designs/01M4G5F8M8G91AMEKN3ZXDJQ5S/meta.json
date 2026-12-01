@@ -1,0 +1,44 @@
+{
+ "id": "01M4G5F8M8G91AMEKN3ZXDJQ5S",
+ "slug": "guillaume-portfolio",
+ "title": "Guillaume Portfolio",
+ "description": "A minimalist portfolio layout featuring a fixed bio column, an interactive vertical reel of project thumbnails, and a responsive media preview that transitions into a detailed project case study.",
+ "section": "Sites",
+ "category": "Portfolio",
+ "type": "video",
+ "creator": {
+  "name": "Guillaume",
+  "url": "https://x.com/guillaumebth"
+ },
+ "source_url": "https://x.com/guillaumebth/status/2037154025812918401",
+ "pixlpin_url": "https://pixlpin.com/d/guillaume-portfolio",
+ "tags": [
+  "Art culture",
+  "Black",
+  "Blue",
+  "Carousel",
+  "Case study",
+  "Dark mode",
+  "Gray",
+  "Homepage",
+  "Hover effect",
+  "Image gallery",
+  "Monospace",
+  "Navigation",
+  "Page transition",
+  "Personal",
+  "Portfolio grid",
+  "Scroll animation",
+  "Sidebar",
+  "Social links",
+  "Web"
+ ],
+ "published": "2026-10-09",
+ "media": {
+  "file": "media/designs/01M4G5F8M8G91AMEKN3ZXDJQ5S/mp4-88761fec.mp4",
+  "poster": "media/designs/01M4G5F8M8G91AMEKN3ZXDJQ5S/postermd-9b6d5fd2.webp",
+  "width": 960,
+  "height": 720,
+  "duration_s": 11.0
+ }
+}

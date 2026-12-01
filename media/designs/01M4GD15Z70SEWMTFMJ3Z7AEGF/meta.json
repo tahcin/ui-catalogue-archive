@@ -1,0 +1,41 @@
+{
+ "id": "01M4GD15Z70SEWMTFMJ3Z7AEGF",
+ "slug": "next-js-conf",
+ "title": "Next.js Conf",
+ "description": "An event registration landing page featuring an interactive 3D triangular prism that disperses white light into a vibrant rainbow spectrum.",
+ "section": "Sites",
+ "category": "Events and Conferences",
+ "type": "video",
+ "creator": {
+  "name": null,
+  "url": null
+ },
+ "source_url": "https://nextjs.org/conf",
+ "pixlpin_url": "https://pixlpin.com/d/next-js-conf",
+ "tags": [
+  "3D render",
+  "Black",
+  "CTA section",
+  "Centered",
+  "Dark mode",
+  "Developer tools",
+  "Event page",
+  "Glow effect",
+  "Hero",
+  "Input fields",
+  "Interactive 3D",
+  "Landing page",
+  "Minimal",
+  "Monospace",
+  "Web",
+  "WebGL"
+ ],
+ "published": "2026-10-09",
+ "media": {
+  "file": "media/designs/01M4GD15Z70SEWMTFMJ3Z7AEGF/mp4-5a80d60d.mp4",
+  "poster": "media/designs/01M4GD15Z70SEWMTFMJ3Z7AEGF/postermd-a213da9b.webp",
+  "width": 2880,
+  "height": 1800,
+  "duration_s": 13.0
+ }
+}

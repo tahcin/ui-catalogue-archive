@@ -1,0 +1,41 @@
+{
+ "id": "01M4GAAPJKTJZT7BTKABXDQMY8",
+ "slug": "nothing-to-watch",
+ "title": "Nothing to Watch",
+ "description": "A dark-themed movie discovery web application featuring an interactive 3D poster globe that spins and zooms to reveal random films, ratings, and synopses.",
+ "section": "Apps & Screenshots",
+ "category": "Video and Streaming",
+ "type": "video",
+ "creator": {
+  "name": null,
+  "url": null
+ },
+ "source_url": "https://nothing-to-watch.port80.ch/",
+ "pixlpin_url": "https://pixlpin.com/d/nothing-to-watch",
+ "tags": [
+  "3D elements",
+  "3D motion",
+  "Badges",
+  "Black",
+  "Buttons",
+  "Cards",
+  "Dark mode",
+  "Fullscreen",
+  "Gallery page",
+  "Interactive 3D",
+  "Media",
+  "Modal",
+  "Photography",
+  "Progress",
+  "Web",
+  "WebGL"
+ ],
+ "published": "2026-10-09",
+ "media": {
+  "file": "media/designs/01M4GAAPJKTJZT7BTKABXDQMY8/mp4-44a5ef10.mp4",
+  "poster": "media/designs/01M4GAAPJKTJZT7BTKABXDQMY8/postermd-c55e2c5e.webp",
+  "width": 2876,
+  "height": 1796,
+  "duration_s": 43.0
+ }
+}

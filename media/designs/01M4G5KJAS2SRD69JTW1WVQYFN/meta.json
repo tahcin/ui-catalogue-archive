@@ -1,0 +1,41 @@
+{
+ "id": "01M4G5KJAS2SRD69JTW1WVQYFN",
+ "slug": "3d-image-globe",
+ "title": "3D Image Globe",
+ "description": "An interactive WebGL image sphere rendered on a minimal light background, allowing users to orbit photos and zoom in on individual frames.",
+ "section": "UI Elements",
+ "category": "Carousels and Galleries",
+ "type": "video",
+ "creator": {
+  "name": "Gabriel",
+  "url": "https://x.com/gabriell_lab"
+ },
+ "source_url": "https://x.com/gabriell_lab/status/2067542058957406217",
+ "pixlpin_url": "https://pixlpin.com/d/3d-image-globe",
+ "tags": [
+  "3D render",
+  "Art culture",
+  "Buttons",
+  "Cards",
+  "Centered",
+  "Drag interaction",
+  "Gallery page",
+  "Gray",
+  "Image gallery",
+  "Interactive 3D",
+  "Light mode",
+  "Minimal",
+  "Photography",
+  "Web",
+  "WebGL",
+  "White"
+ ],
+ "published": "2026-10-09",
+ "media": {
+  "file": "media/designs/01M4G5KJAS2SRD69JTW1WVQYFN/mp4-f127f982.mp4",
+  "poster": "media/designs/01M4G5KJAS2SRD69JTW1WVQYFN/postermd-acd3ec2e.webp",
+  "width": 2534,
+  "height": 1440,
+  "duration_s": 21.0
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "01M4GANEX4EAPJGBN0SDZED8XY",
+ "slug": "astro-dither",
+ "title": "Astro Dither",
+ "description": "An interactive WebGL audiovisual experiment featuring a pixel-dithered 3D hand navigating a cosmic particle field with sound effects and speed controls.",
+ "section": "Sites",
+ "category": "Creative Experiments",
+ "type": "video",
+ "creator": {
+  "name": null,
+  "url": null
+ },
+ "source_url": "https://astrodither.robertborghesi.is/",
+ "pixlpin_url": "https://pixlpin.com/d/astro-dither",
+ "tags": [
+  "3D render",
+  "Abstract shapes",
+  "Art culture",
+  "Black",
+  "Buttons",
+  "Dark mode",
+  "Experimental",
+  "Hero",
+  "Homepage",
+  "Interactive 3D",
+  "Landing page",
+  "Monospace",
+  "Shader",
+  "Uppercase",
+  "Web",
+  "WebGL"
+ ],
+ "published": "2026-10-09",
+ "media": {
+  "file": "media/designs/01M4GANEX4EAPJGBN0SDZED8XY/mp4-c8c1fb5a.mp4",
+  "poster": "media/designs/01M4GANEX4EAPJGBN0SDZED8XY/postermd-8d6f4c14.webp",
+  "width": 2876,
+  "height": 1796,
+  "duration_s": 27.0
+ }
+}
