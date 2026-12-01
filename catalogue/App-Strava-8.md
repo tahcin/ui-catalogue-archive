@@ -1,0 +1,15 @@
+# Strava
+
+Screens 701–709 of 709.
+
+[Back to Apps](Apps.md) · Page [1](App-Strava.md) · [2](App-Strava-2.md) · [3](App-Strava-3.md) · [4](App-Strava-4.md) · [5](App-Strava-5.md) · [6](App-Strava-6.md) · [7](App-Strava-7.md) · **8**
+
+| | |
+|---|---|
+| <a href="../media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/ppk16sfz3x1p4f7jjv-sm-e0d0a27f.webp"><img src="../media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/ppk16sfz3x1p4f7jjv-sm-e0d0a27f.webp" width="360" alt=""></a><br><sub>Completed six-digit verification code entry screen with numeric keypad.</sub> | <a href="../media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/pp054xqr4za4qy0x31-sm-b840f084.webp"><img src="../media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/pp054xqr4za4qy0x31-sm-b840f084.webp" width="360" alt=""></a><br><sub>Activity feed showing workout recommendations, friend activity with route map, and navigation.</sub> |
+| <a href="../media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/pp91sk3p2vb02pvv7b-sm-0374f873.webp"><img src="../media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/pp91sk3p2vb02pvv7b-sm-0374f873.webp" width="360" alt=""></a><br><sub>Lock screen Live Activity widget displaying real-time metrics during an active run.</sub> | <a href="../media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/ppe4v499mj09dhj1nk-sm-7e70a3f5.webp"><img src="../media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/ppe4v499mj09dhj1nk-sm-7e70a3f5.webp" width="360" alt=""></a><br><sub>Lock screen Live Activity widget displaying a paused workout with elapsed time and pace stats.</sub> |
+| <a href="../media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/pp9r4hxa600xm11fwm-sm-35dc3d79.webp"><img src="../media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/pp9r4hxa600xm11fwm-sm-35dc3d79.webp" width="360" alt=""></a><br><sub>Compact Dynamic Island pill showing an active workout icon and timer.</sub> | <a href="../media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/pp4vjyxap154vm63yg-sm-2fedc339.webp"><img src="../media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/pp4vjyxap154vm63yg-sm-2fedc339.webp" width="360" alt=""></a><br><sub>Compact Dynamic Island pill showing a workout icon and a paused status indicator.</sub> |
+| <a href="../media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/pps63dz0n1h7710gbq-sm-d1fd5789.webp"><img src="../media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/pps63dz0n1h7710gbq-sm-d1fd5789.webp" width="360" alt=""></a><br><sub>Expanded Dynamic Island banner displaying active run time, split average pace, and distance.</sub> | <a href="../media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/ppx07k2p8aebsgnh89-sm-f20ad70a.webp"><img src="../media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/ppx07k2p8aebsgnh89-sm-f20ad70a.webp" width="360" alt=""></a><br><sub>Expanded Dynamic Island displaying stopped run statistics including time, average pace, and distance.</sub> |
+| <a href="../media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/ppnc5n6ya95430r866-sm-52ea0397.webp"><img src="../media/apps/01M5Z5J3CQN321QYJD7P0RFFG1/ppnc5n6ya95430r866-sm-52ea0397.webp" width="360" alt=""></a><br><sub>Collection of home screen widgets displaying workout streaks and weekly goal progress.</sub> | |
+
+Page [1](App-Strava.md) · [2](App-Strava-2.md) · [3](App-Strava-3.md) · [4](App-Strava-4.md) · [5](App-Strava-5.md) · [6](App-Strava-6.md) · [7](App-Strava-7.md) · **8**

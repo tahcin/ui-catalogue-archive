@@ -1,0 +1,9 @@
+# Motion › UI Elements
+
+3 designs, newest first. Click a preview for the full-size file. [Back to Motion](Motion.md)
+
+| Preview | Design | Creator | Links |
+|---|---|---|---|
+| <a href="../media/designs/01M8D87DBN0TPZKV6ZNV7QZWHA/mp4-fd4899ce.mp4"><img src="../media/designs/01M8D87DBN0TPZKV6ZNV7QZWHA/postermd-5df49950.webp" width="160" alt=""></a> | **Skeuomorphic Typewriter iOS Keyboard Concept** ▶︎ video<br><sub>An interactive concept for the iOS keyboard featuring tactile typewriter keycaps and animated mechanical typebar levers that depress as letters are typed.</sub> | [Soybean°](https://x.com/soybonjour) | [Original](https://x.com/soybonjour/status/2125285106591936993) · [File](../media/designs/01M8D87DBN0TPZKV6ZNV7QZWHA/mp4-fd4899ce.mp4) |
+| <a href="../media/designs/01M4WTPSF9SARNKDJTZN541ZEV/mp4-8c839ca2.mp4"><img src="../media/designs/01M4WTPSF9SARNKDJTZN541ZEV/postermd-7683e725.webp" width="160" alt=""></a> | **React Bits Micro-Interactions UI Kit Showcase** ▶︎ video<br><sub>Launch video presenting React Bits Micro, highlighting smooth UI micro-interactions including AI loaders, segmented tabs, swipe lists, and sliders.</sub> | [David Haz](https://x.com/davidhaz) | [Original](https://x.com/davidhaz/status/2100868487631475113) · [File](../media/designs/01M4WTPSF9SARNKDJTZN541ZEV/mp4-8c839ca2.mp4) |
+| <a href="../media/designs/01M4WXA6SDH2P08A7DAWZSBEJP/mp4-70c756ad.mp4"><img src="../media/designs/01M4WXA6SDH2P08A7DAWZSBEJP/postermd-ce2e55df.webp" width="160" alt=""></a> | **Coded UI Micro-Interactions and Component Prototypes** ▶︎ video<br><sub>A rapid showcase reel featuring interactive UI prototypes including appearance modals, draggable kanban boards, contextual menus, sidebars, and custom widgets.</sub> | [Sebastiano Guerriero](https://x.com/guerriero_se) | [Original](https://x.com/guerriero_se/status/2098416778447651158) · [File](../media/designs/01M4WXA6SDH2P08A7DAWZSBEJP/mp4-70c756ad.mp4) |

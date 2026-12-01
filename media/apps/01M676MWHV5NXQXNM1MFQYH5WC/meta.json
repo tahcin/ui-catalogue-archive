@@ -1,0 +1,2005 @@
+{
+ "id": "01M676MWHV5NXQXNM1MFQYH5WC",
+ "slug": "shopify-a5bh",
+ "name": "Shopify",
+ "platform": "mobile",
+ "screen_count": 398,
+ "screen_topics": [
+  "dashboard",
+  "account setup",
+  "order detail"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/shopify-a5bh",
+ "screens": [
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp1rgk08n3fs2m371v-lg-b921f980.webp",
+   "position": 1,
+   "caption": "Green shopping bag logo centered on a plain white launch background."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppyd64myq6pjezqy0a-lg-a578d9b7.webp",
+   "position": 2,
+   "caption": "Welcome page with a phone and shopping bag illustration, store benefits, and Get started and Log in buttons."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp4kv0z0rty8dyax11-lg-7410ce9f.webp",
+   "position": 3,
+   "caption": "Free trial signup form with an empty email field, Google and Apple sign-in, and a country selector."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppj9pwxmw04bt4s1yg-lg-27a9fac3.webp",
+   "position": 4,
+   "caption": "Free trial signup form with a filled email field, social sign-in buttons, and a country picker."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppdzxye8xb7ywp3980-lg-01cebb01.webp",
+   "position": 5,
+   "caption": "Password creation step with a strength bar, an 8-character hint, and a disabled Create account button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp9vzryp1xsq6fjr7k-lg-ebc522c7.webp",
+   "position": 6,
+   "caption": "Signup form with a strong password confirmation, an unchecked hCaptcha box, and a disabled create button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppewn70edke0b4hnp1-lg-ca5a6365.webp",
+   "position": 7,
+   "caption": "Completed signup form with a strong password, a checked hCaptcha box, and an active Create account button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp0xh5jx674kfpjst8-lg-076324c5.webp",
+   "position": 8,
+   "caption": "Black loading page with a spinner and the message Reach customers in 170+ countries."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp5gvk3m9xcnw44dy6-lg-4c2b36b3.webp",
+   "position": 9,
+   "caption": "Store home with a six-step setup checklist, completion counter and a subscribe banner showing trial days left."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp0p2qvh6vzpywred1-lg-9f10f38a.webp",
+   "position": 10,
+   "caption": "Empty search page with a dark search bar, category filter tabs and a no recent searches message."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp6secbkbfs552ebte-lg-d95e2e9d.webp",
+   "position": 11,
+   "caption": "Search results for \"cap\" mixing products, settings and orders, with category filter tabs and result counts."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppkkbwnbfv2nzzmqnj-lg-7c294851.webp",
+   "position": 12,
+   "caption": "Store home with a collapsible \"Get ready to sell\" setup guide listing six store setup tasks."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pprytmd3m06x4xrcan-lg-319d1c07.webp",
+   "position": 13,
+   "caption": "Store dashboard with conversion rate, sessions and sales stats, a line chart and an order to fulfill card."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppyjvnc8b74c961st3-lg-ebb6c5d2.webp",
+   "position": 14,
+   "caption": "Store analytics dashboard with a sessions line chart, sales and orders totals and a date range picker."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppcksww3h545x9kcga-lg-26702987.webp",
+   "position": 15,
+   "caption": "Plan selection with Basic and Grow cards showing discounted $1 monthly trial prices and feature lists."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pph76by2c0c9c92y6v-lg-95b01370.webp",
+   "position": 16,
+   "caption": "Subscription checkout with plan summary, yearly billing toggle, and credit card payment form."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppsnc14z07gf0yxfh1-lg-991126d9.webp",
+   "position": 17,
+   "caption": "Subscription checkout with expanded billing timeline summary above the card payment form."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppawg01f49v37w4rdz-lg-d29b6686.webp",
+   "position": 18,
+   "caption": "Empty card payment form with amount due, Subscribe button, and auto-renewal terms."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp7save123pynj7g0e-lg-79484ede.webp",
+   "position": 19,
+   "caption": "Card payment form filled with masked card details and ZIP code above the Subscribe button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp8n3feq0qbg9pep3w-lg-dc7dd53a.webp",
+   "position": 20,
+   "caption": "Subscription payment form scrolled to amount due, Subscribe button, and reasons to choose the platform."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp23v38gepyh4ms4wn-sm-ed33ca11.webp",
+   "position": 21,
+   "caption": "Store home with sales stats and a get-ready-to-sell setup checklist with completed steps."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp324wkyapz58hx12b-sm-9e8b5863.webp",
+   "position": 22,
+   "caption": "Empty new product form with draft status, media upload box, title, description, category, price and publishing."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppq6kzbkngn2zc1cy5-sm-f908b243.webp",
+   "position": 23,
+   "caption": "Product status sheet over a new product form offering Active, Draft and Unlisted options."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp0530jyenyky6e6y5-sm-704b351d.webp",
+   "position": 24,
+   "caption": "New product form with Active status badge and an add images box noting a plan is needed for more media."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pptea653smg93w3nk8-sm-31623bf4.webp",
+   "position": 25,
+   "caption": "New product form showing three uploaded baseball cap photos in a media row above the title field."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppqr8h1ys3qm16940v-sm-b61d8856.webp",
+   "position": 26,
+   "caption": "Product media row scrolled sideways to reveal an add-more tile after the cap photos."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppv9kpxwzafsv4m6xh-sm-3a929130.webp",
+   "position": 27,
+   "caption": "Product form with three cap photos and the title Classic baseball cap filled in."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp7847h0a4w0agg67c-sm-226a6246.webp",
+   "position": 28,
+   "caption": "Empty product description editor with a formatting toolbar and AI sparkle button above the keyboard."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppv7j9ktcp6jbwc45a-sm-df886f61.webp",
+   "position": 29,
+   "caption": "Product description editor with typed text about a cotton cap, formatting toolbar and Save button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppgs82y7xgwfwd4g35-sm-dd5a7d9c.webp",
+   "position": 30,
+   "caption": "New product form with three cap photos, title, description, category picker, price and publishing channels."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppym1j4tmfwgccydwa-sm-eb52631d.webp",
+   "position": 31,
+   "caption": "Product form with photos, title, description and selected Baseball Caps category before setting a price."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp70t76pet18zhsp5z-sm-3f95569e.webp",
+   "position": 32,
+   "caption": "Product form showing a sale price with a struck-through original price and a Changes saved toast."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppbqnj2h68tged8dnb-sm-2e82db62.webp",
+   "position": 33,
+   "caption": "Product form sections for publishing, variant options, inventory quantity stepper, metafields and shipping."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp58gmp5ybv6wa9eha-sm-f7b61342.webp",
+   "position": 34,
+   "caption": "Product form with Black, Beige and Blue color option chips, three variants and an Option created toast."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp93hfjc587exkg5c7-sm-0de45820.webp",
+   "position": 35,
+   "caption": "Lower product form with inventory, metafields, type, vendor, collections, tags and SEO rows."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp9qhd0fdqcjttmz8t-sm-e97cecdb.webp",
+   "position": 36,
+   "caption": "Inventory page listing three color variants, each with a zero quantity stepper and a search field."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppf01zmc6wsxxn2bb5-sm-9e0543ab.webp",
+   "position": 37,
+   "caption": "Inventory page with quantity steppers set to 100 for Black, Beige and Blue variants and a Save button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppg1ffgz0mnspxa7fd-sm-027c8c92.webp",
+   "position": 38,
+   "caption": "Product edit form scrolled to inventory, empty metafields, and rows for type, vendor, collections, tags and SEO."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppjm4gvkdb3fs2edax-sm-5690e8e5.webp",
+   "position": 39,
+   "caption": "Product edit form with filled metafields for size, fabric and headwear features above type and vendor rows."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppyfa140m4m8b3tbvy-sm-d061c90f.webp",
+   "position": 40,
+   "caption": "Product type sheet with an empty search field, a no types found message and the keyboard open."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppxdaahacgaskea6wf-sm-f62a491c.webp",
+   "position": 41,
+   "caption": "Product type search for \"Cap\" offering an add option above a no matching types message."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppg33jm8dahqf7r8kh-sm-c534f578.webp",
+   "position": 42,
+   "caption": "Product type sheet with the newly added \"Cap\" type selected and Cancel and Save buttons at the top."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppdagx2g304p5ppda7-sm-a4b8bb03.webp",
+   "position": 43,
+   "caption": "Saved product page with type set to Cap and a \"Changes saved\" toast near the bottom."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppf9we2qyc41kan5n9-sm-445dceb9.webp",
+   "position": 44,
+   "caption": "Search engine listing sheet with a search result preview and fields for page title, meta description and URL."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppkaqycrhy4q7h2ne8-sm-0768b0d0.webp",
+   "position": 45,
+   "caption": "Product edit form with filled metafields, type, vendor, collections, tags and SEO rows, plus Cancel and Save."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppjed1anj3dw6p6y61-sm-5227851b.webp",
+   "position": 46,
+   "caption": "Store home with a get-ready-to-sell checklist showing the first product step completed."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppy8nkm2xhw3gttawf-sm-db553cdd.webp",
+   "position": 47,
+   "caption": "Add media bottom sheet with product photo thumbnails, camera and files options over a file picker."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp99srkktrfv0gvxa8-sm-fd45954d.webp",
+   "position": 48,
+   "caption": "Bottom sheet with three selected cap photos checked and an add button over a file library."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pprd2qb995mq4hbq27-sm-9f740c62.webp",
+   "position": 49,
+   "caption": "Full list of product categories with a search field and chevrons for subcategories."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppgdwmvqeffh3an8f5-sm-79dc0a25.webp",
+   "position": 50,
+   "caption": "Apparel and accessories subcategory list with a radio option for the parent and search field."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppe6zkxf8efth7g76j-sm-4e936853.webp",
+   "position": 51,
+   "caption": "Hats category list with radio buttons for hat types like baseball caps, beanies and fedoras."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppzd6hwzsa01k8xq71-sm-827d27b7.webp",
+   "position": 52,
+   "caption": "Hats category list with baseball caps selected and cancel and save buttons at the top."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppka8yrk09zy1ckcr9-sm-c61f1ca7.webp",
+   "position": 53,
+   "caption": "Publishing channel list with toggles for Online Store, Shop and Point of Sale, all switched on."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppvhya087j9aaq97j3-sm-31ed1616.webp",
+   "position": 54,
+   "caption": "Publishing channel list with Point of Sale toggled off and a mixed state on the Sales Channels toggle."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppbqnj2h68tged8dnb-sm-2e82db62.webp",
+   "position": 55,
+   "caption": "Product edit form showing publishing channels, variant options, inventory stepper and metafields."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp1cw18g0tyjw14q8x-sm-33a391dc.webp",
+   "position": 56,
+   "caption": "Add option list of product metafields like color, size and fabric, with a create custom option link."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp0xmjje1pb00fcrrw-sm-c179b8d2.webp",
+   "position": 57,
+   "caption": "Variant option form with the name field set to Color, an empty value field and a keyboard open."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp058se0mf07h8zhjf-sm-31a0152d.webp",
+   "position": 58,
+   "caption": "Color option value entry with suggested color chips like Beige, Black and Blue above the keyboard."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppyrkrpa1bhs1xyvfc-sm-c9fb0c2a.webp",
+   "position": 59,
+   "caption": "Color option with three values, Black, Beige and Blue, each with a drag handle and delete icon."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppntnd4ecb19x8yenh-sm-86f538a8.webp",
+   "position": 60,
+   "caption": "Metafields list for a product with a filter field, add icons per field and an info note below."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppnwcggy06e9edext4-sm-b34fd816.webp",
+   "position": 61,
+   "caption": "Age group picker with a search-or-add field and an unchecked checkbox list of age ranges."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp3gyrkncejvdbz60t-sm-088b45c7.webp",
+   "position": 62,
+   "caption": "Age group list with three options checked and a dark floating bar showing count and View selected."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pprwk4nc8mr768z0wr-sm-d078b495.webp",
+   "position": 63,
+   "caption": "Empty product price form with price, compare-at price and cost fields plus tax and unit price checkboxes."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppgt49gh49pn92ksx3-sm-fd342876.webp",
+   "position": 64,
+   "caption": "Product price form filled with price, compare-at price and cost per item, with Cancel and Save."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppjcjfkr8gpdcprbst-sm-5974aa94.webp",
+   "position": 65,
+   "caption": "Price form with unit price enabled, showing total product measurement and base measurement unit fields."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp3fdx1kx7762gmt8n-sm-645a2c24.webp",
+   "position": 66,
+   "caption": "Price form with measurements entered and a calculated unit price of $249.90 per kg shown."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppbkp27v5xz2mqhcwc-sm-634f5a88.webp",
+   "position": 67,
+   "caption": "AI store theme generator with a storefront preview, an empty business description field and a Generate button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppnwp8mj3d6s5rbyry-sm-c08b577e.webp",
+   "position": 68,
+   "caption": "Theme generator with \"Minimalist fashion brand\" typed into the description field above a Generate themes button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppr8x0198ay88f0e6e-sm-853e52bc.webp",
+   "position": 69,
+   "caption": "Carousel of AI-generated storefront theme previews with page dots and an Install theme button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppqf29z80hhq220qh6-sm-404a9173.webp",
+   "position": 70,
+   "caption": "Third generated store theme preview, \"Effortless elegance\", selected in a swipeable carousel with an Install button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppad1dkvh6cp2f6jsa-sm-4dc0eb81.webp",
+   "position": 71,
+   "caption": "Online store overview with the installed theme's desktop and mobile previews, edit buttons and store options."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppwpmzzgsgy9s97294-sm-09480a71.webp",
+   "position": 72,
+   "caption": "Online store settings with edit theme buttons, password protection toggle and a theme preview to generate themes."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppghtv51k70390d4xm-sm-94c9a5fc.webp",
+   "position": 73,
+   "caption": "Store theme editor preview showing a home page hero photo and bold \"Effortless elegance\" heading."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppsr3jexb3wzt9ef8b-sm-78f53588.webp",
+   "position": 74,
+   "caption": "Theme editor preview scrolled to a featured product card with a leather jacket and sold out label."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp1j2sxrmea7g7c9kz-sm-357fb110.webp",
+   "position": 75,
+   "caption": "Theme preview showing a scrolling list of example products with prices and sold out labels."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp6s8ftf3rw6c0ksyx-sm-0f8a438f.webp",
+   "position": 76,
+   "caption": "Theme preview with full-width fashion photo banners, headlines and Shop now buttons."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppst07kx09myhwrg14-sm-057472c1.webp",
+   "position": 77,
+   "caption": "Theme editor with a selected Shop now button outlined and a bottom sheet of Button and Size options."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppdf8f83fkcrmb7qrk-sm-3f864f6e.webp",
+   "position": 78,
+   "caption": "Bottom sheet for editing a button's label, link and new tab toggle over the store theme preview."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppvcc2m32kp93b7fgf-sm-dc0ac780.webp",
+   "position": 79,
+   "caption": "Expanded button settings with label and link fields, new tab toggle and Primary, Secondary, Link style options."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp15sagcb4jrtkwy7q-sm-194bf5f6.webp",
+   "position": 80,
+   "caption": "Button block settings with label field, link dropdown, new-tab toggle and style segmented control."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp9y30x0vnbac49e6q-sm-0fed35ef.webp",
+   "position": 81,
+   "caption": "Link type picker with search field and list of collections, products, pages, blogs and policies."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppngn189k5swq1190r-sm-bd49fe6a.webp",
+   "position": 82,
+   "caption": "Collections list for choosing a link target, with search field and three collection options."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp3d28xes4gr76vn25-sm-dc386bf8.webp",
+   "position": 83,
+   "caption": "Button block settings updated to link to all collections, with label, toggle and style options."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppa77957rykxxe9qxa-sm-61a82391.webp",
+   "position": 84,
+   "caption": "Store page preview with selected button above a settings sheet and a “Changes saved” toast."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp5e77jyqrsbnstfjr-sm-1291b4e9.webp",
+   "position": 85,
+   "caption": "Online store page dimmed behind a small actions menu offering to unpin it from navigation."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp9eyj5m0p9hha4f11-sm-bd4ec4db.webp",
+   "position": 86,
+   "caption": "Online store page with theme preview and a toast confirming it was unpinned, with an Undo option."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp8c6s631v9xvqc1vs-sm-e1c824dd.webp",
+   "position": 87,
+   "caption": "Online store overview with theme preview, password protection switched on and a protected notice."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppb167mgsv8bnayan3-sm-ac0515d9.webp",
+   "position": 88,
+   "caption": "Store theme preview with a modal card warning the online store is password protected and offering removal."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppnajw0ebex6pmb6dv-sm-97ef0c9e.webp",
+   "position": 89,
+   "caption": "Domains page listing the connected myshopify subdomain with an option to change it."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppxvkjkgt9sqwqrmpd-sm-5e3895f4.webp",
+   "position": 90,
+   "caption": "Empty domain name field with a .myshopify.com suffix and a disabled add domain button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppyfvw8cjwz2ajp0g0-sm-eb397762.webp",
+   "position": 91,
+   "caption": "Filled domain name field showing availability and an enabled add domain button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppbrm35hktmq5atr2y-sm-dfd879b7.webp",
+   "position": 92,
+   "caption": "Domains list with the new primary domain connected and a domain created toast."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp773kjt7z7zgtg2tr-sm-f21ca473.webp",
+   "position": 93,
+   "caption": "Domains list with connected status tags and an open actions menu to preview or change domain type."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppjwq7s77k874jbnx1-sm-6f7b105a.webp",
+   "position": 94,
+   "caption": "Domain type options for primary, redirecting or alias, with the current type selected and a disabled button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp7yj3ae6dmhhn939z-sm-69e94646.webp",
+   "position": 95,
+   "caption": "Domain type choices with primary domain selected and an active change domain type button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppbkv42dr3ypfanvx7-sm-bb1962e1.webp",
+   "position": 96,
+   "caption": "Domains list with a dark toast confirming the domain type was updated."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp8s9hfrpz4dqhg9x0-sm-c847a610.webp",
+   "position": 97,
+   "caption": "Domain search page with a website name field and a search button on an otherwise empty page."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppqa03kqtp9vrs5jje-sm-82d82399.webp",
+   "position": 98,
+   "caption": "Domain search results showing an available name, suggested domains and other extensions with yearly prices."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppz02ns77tskafdme7-sm-dc3fc91a.webp",
+   "position": 99,
+   "caption": "List of other domain extensions with first-year and renewal prices, buy buttons and pagination arrows."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppeejsve71a1zprqm4-sm-a09c094d.webp",
+   "position": 100,
+   "caption": "Domain extension list with a dark toast saying page not found above the tab bar."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp11q9pph3vwgq1c4a-sm-4a03590f.webp",
+   "position": 101,
+   "caption": "Store contact details form with store name, store email and store phone fields."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppyynn04pet9fjcsgd-sm-eb2ec5a5.webp",
+   "position": 102,
+   "caption": "Store contact details form in edit mode with Cancel and Save buttons and an updated store name."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pppdeds450mawe6b4a-sm-f15af215.webp",
+   "position": 103,
+   "caption": "Store contact details form with a dark Settings saved toast above the bottom navigation."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppzgfqvd7asvkm8xpc-sm-781ed9f7.webp",
+   "position": 104,
+   "caption": "Payments overview showing provider fees, benefits checklist, accepted card logos and a complete setup button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppec27qka9g56csgdt-sm-52fb0052.webp",
+   "position": 105,
+   "caption": "Step one of four asking whether the store is run as an individual, registered business or non-profit."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppkfhb6c5abk75wqt5-sm-7a446897.webp",
+   "position": 106,
+   "caption": "Empty account representative form with name, alias, date of birth, citizenship and ID number fields."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pphca17ex9611mrd1c-sm-1c63b537.webp",
+   "position": 107,
+   "caption": "Account representative form with first and last name filled in and date of birth fields still empty."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp1rxarw1x6z8twwjv-sm-be6e08a6.webp",
+   "position": 108,
+   "caption": "Personal details form with ID, email, phone and a residential address field with a search entry."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp5k2zezhvzqrymezb-sm-e6a5efe8.webp",
+   "position": 109,
+   "caption": "Personal details form with date of birth, ID number, email and phone filled in above the address section."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp71fsn9kn35hfqzpy-sm-02392764.webp",
+   "position": 110,
+   "caption": "Residential address form with country, street address, apartment and postal code plus back and next buttons."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp54yt9zhfjgj34pgd-sm-586e301a.webp",
+   "position": 111,
+   "caption": "Step three of four asking for the phone number shown on customer bank statements."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pphnw7b2gfy6244sp3-sm-7d66060b.webp",
+   "position": 112,
+   "caption": "Final review step of payments setup with business type, store details and representative info cards."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pps5f3hsxykh97nz3e-sm-330a6196.webp",
+   "position": 113,
+   "caption": "Payment setup review with document upload rows, terms notice and a submit for verification button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppskmzpbtd18n2k7gp-sm-2f81c3a2.webp",
+   "position": 114,
+   "caption": "Verifying details loading state with a form illustration, checkmark and spinner on a full progress bar."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppatmfm2myqpad4425-sm-d712584e.webp",
+   "position": 115,
+   "caption": "Store switcher dropdown listing the current store and an Add account option over a dimmed sales dashboard."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp0zcta14tfbxw3ey3-sm-9263c6cf.webp",
+   "position": 116,
+   "caption": "Free trial signup page with an empty email field, continue button, and Google and Apple sign-in options."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppmma7bbq9dfwzqqd6-sm-c9c664e0.webp",
+   "position": 117,
+   "caption": "Free trial signup page with an email address entered, continue button, and social sign-in options."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp9ab0k5t2x6qmj28b-sm-759a7ba1.webp",
+   "position": 118,
+   "caption": "Log in card with the entered email, empty password field, forgot password link and log in button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppjkd3ar5n5fjgc2hg-sm-ea74006c.webp",
+   "position": 119,
+   "caption": "Log in card with a masked password entered, show password icon and log in button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppkkbwnbfv2nzzmqnj-lg-7c294851.webp",
+   "position": 120,
+   "caption": "Store home with a get ready to sell setup checklist of tasks like adding a product and designing the store."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp5dv6emnh9dn78gbx-sm-6157b792.webp",
+   "position": 121,
+   "caption": "Alerts page with no unread alerts and an all caught up message."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp2gwp17cnz7pxwcjk-sm-de1659ce.webp",
+   "position": 122,
+   "caption": "Alerts list with payment, point of sale trial and privacy settings notices, each with dates and unread dots."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp6v0f86b6ny1ft428-sm-a12dd3a3.webp",
+   "position": 123,
+   "caption": "Alerts list of payment, point of sale and settings notices with filter and mark-all-read buttons."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp9aqkjmyf3m8d561g-sm-1a4f8277.webp",
+   "position": 124,
+   "caption": "Account menu dropdown with manage account, log out and delete account options over a store setup guide."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppyd64myq6pjezqy0a-lg-a578d9b7.webp",
+   "position": 125,
+   "caption": "Welcome page with a shopping bag phone illustration, store benefits and get started and log in buttons."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp4njbvr3a9wz7qe6n-sm-6e2ee081.webp",
+   "position": 126,
+   "caption": "Delete account warning with alert icon, store card marked inactive and a red delete button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp0kjmw1hk3myb3rbx-sm-5cd20fe0.webp",
+   "position": 127,
+   "caption": "In-app browser login card with email field, passkey option and Google, Apple, Facebook, WhatsApp sign-in."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppy95k5a27q50ajd2b-sm-e8bc1c66.webp",
+   "position": 128,
+   "caption": "Empty orders page with a 3D phone, card and coins illustration and a set up quick sale button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppacbbbs4re9ndd3rb-sm-9eb1487a.webp",
+   "position": 129,
+   "caption": "Orders list with search, sort, filter and status chips showing two orders with fulfillment badges."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppch672tcbk3anqx26-sm-4d6ff058.webp",
+   "position": 130,
+   "caption": "Orders list filtered to unfulfilled showing one order and a filter count badge."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppj0qt1wvq6cbdjc4c-sm-c11f1471.webp",
+   "position": 131,
+   "caption": "Empty orders page with a 3D phone and card illustration and a menu offering Quick sale or Create order."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppck21qsn4c901s6dc-sm-06bbbd30.webp",
+   "position": 132,
+   "caption": "Blank order form with add customer, add products, payment summary at $0.00, notes and tags."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppfptbfg6ed004mk5r-sm-64269303.webp",
+   "position": 133,
+   "caption": "Order form with a selected customer showing contact info, shipping address, and a VIP note."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppf9p1t5jfwmyqh7bf-sm-009198cd.webp",
+   "position": 134,
+   "caption": "Order form scrolled to products, payment totals, notes, tags and a Singapore market setting."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppfh1q2r259srqww64-sm-588849d0.webp",
+   "position": 135,
+   "caption": "Order form listing two baseball cap variants with quantity steppers, prices and a Collect payment button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp6jssj70kxjaga7p8-sm-9de8adbc.webp",
+   "position": 136,
+   "caption": "Order payment summary with $49.98 total, a payment due later toggle and a Collect payment button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp80tqz6587fr6c0d4-sm-38bed61b.webp",
+   "position": 137,
+   "caption": "Mark as paid page explaining the $49.98 order will be created, with a Create order button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp92qykpcb9q4756f2-sm-1b1685b7.webp",
+   "position": 138,
+   "caption": "Order #1001 details with Unfulfilled and Paid badges, customer info, address and ordered caps."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp3v3hqvrzggrnpf6v-sm-20ac61f5.webp",
+   "position": 139,
+   "caption": "Order #1001 details with two unfulfilled baseball caps, a Mark as fulfilled button and a paid summary."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp02xpkpw3xzxttctj-sm-c1f3fdb6.webp",
+   "position": 140,
+   "caption": "Order timeline listing confirmation email, payment and creation events, with a comment field."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp39x598hcnr7yqarj-sm-0df5fc72.webp",
+   "position": 141,
+   "caption": "Empty customer picker with a portrait card illustration and a message saying there are no customers yet."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp32zwxse9ytanym4b-sm-fa249038.webp",
+   "position": 142,
+   "caption": "Blank new customer form with name, email, phone with country code, language and address fields."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppc0g5nvvj8r75720v-sm-7e790a8e.webp",
+   "position": 143,
+   "caption": "New customer form with first and last name filled in, plus Cancel and Save buttons at the top."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppt06c95xjt2s5nnep-sm-7bc5e8e8.webp",
+   "position": 144,
+   "caption": "New customer form with name, email and phone number filled in above the address section."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppm9nvxd2cbw0y7pmq-sm-74d7af6d.webp",
+   "position": 145,
+   "caption": "Customer address fields with postal code and phone, plus an add note row, collect tax toggle and tags."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp7h2yzehc12m1cnxq-sm-94f73675.webp",
+   "position": 146,
+   "caption": "Customer address form filled with a street address and postal code, with a collect tax toggle below."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppgq0b0q055tjxack6-sm-3214377d.webp",
+   "position": 147,
+   "caption": "Completed customer address with street, postal code and phone filled in, plus note, tax toggle and tags."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp11qhnt9q2v2p7zy5-sm-ea75c3d7.webp",
+   "position": 148,
+   "caption": "Empty note editor with a 0/5000 character counter and the keyboard open."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp5g6tvef7kbkk7605-sm-5595420c.webp",
+   "position": 149,
+   "caption": "Add note sheet with a plain text area reading \"VIP customer.\" and Cancel and Save buttons."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp166ethhzh6xp9ens-sm-6755d53c.webp",
+   "position": 150,
+   "caption": "New customer form with country, address, postal code and phone fields, a note and a collect tax toggle."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppytd3csqa833sz1qc-sm-6a2b892b.webp",
+   "position": 151,
+   "caption": "Order draft with a customer options menu to edit contact, shipping or billing details or remove the customer."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pps9vfjjr3f3bp6epd-sm-c5b1e595.webp",
+   "position": 152,
+   "caption": "Edit contact information sheet with an email field and a checked update customer profile box."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppe3vpjtnvxk10w8rz-sm-43b9a39b.webp",
+   "position": 153,
+   "caption": "Edit contact information form with an updated email field, profile update checkbox and Save button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppys7rxs62efhhskka-sm-f3c44f9f.webp",
+   "position": 154,
+   "caption": "Create order form showing customer contact, shipping address, notes, product buttons and payment section."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppr2k2hmr3vxmt4hqj-sm-a139a6b9.webp",
+   "position": 155,
+   "caption": "Product picker list with checkboxes, thumbnails, prices, stock status and a search field for a new order."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp7d9eda8s10kaahqc-sm-decf1cbe.webp",
+   "position": 156,
+   "caption": "Variant list for a baseball cap with unchecked boxes for black, beige and blue options and stock counts."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp4za4emyqnr5cwcaa-sm-d1cfb9da.webp",
+   "position": 157,
+   "caption": "Cap variant list with black and beige checked and a Save button to confirm the selection."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppr1k6t1ba3bgsh7gk-sm-dcaca053.webp",
+   "position": 158,
+   "caption": "Product list showing the cap partly selected with 2 of 3 variants chosen and a Save button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp3jyr6rs6y000ns30-sm-f284adb7.webp",
+   "position": 159,
+   "caption": "Mark as fulfilled form with shipping address, item quantity steppers and empty tracking number fields."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp69n7prgzntn2raha-sm-fa96b6d9.webp",
+   "position": 160,
+   "caption": "Fulfillment form with a tracking number and 4PX shipping carrier filled in for two cap items."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp369yvahtv306yxfn-sm-69f221ab.webp",
+   "position": 161,
+   "caption": "Tracking details form with a customer notification toggle off and Mark as fulfilled and Print buttons."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppnx1df1fjkaagrd2y-sm-ff62b7ac.webp",
+   "position": 162,
+   "caption": "Fulfillment form with the send notification to customer toggle switched on above the fulfil button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppavk617g6vsav7jph-sm-e33a58c2.webp",
+   "position": 163,
+   "caption": "Archived order page with customer info, private note and a fulfilled section with tracking number."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppjb99vpfzb4cmn168-sm-56cdb054.webp",
+   "position": 164,
+   "caption": "Order detail scrolled to fulfilled items with tracking link, paid summary totals and add tags option."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppxtj55fjc3wd3gvdn-sm-31adc02b.webp",
+   "position": 165,
+   "caption": "Customer profile with status tags, spend insights, contact buttons, default address and a private note."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppy30dqfqw5sw9asfj-sm-13bc5f79.webp",
+   "position": 166,
+   "caption": "Customer detail with tags and tax exemption rows, order history entry, store credit and a staff timeline."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppfgzr4xnfsq1pr0xy-sm-36ef76fa.webp",
+   "position": 167,
+   "caption": "Customer activity timeline listing sent order emails with times and resend links, plus a comment field."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppddjqkce1c5scsmph-sm-6c7aea0e.webp",
+   "position": 168,
+   "caption": "Scrolled customer timeline showing shipping, confirmation, order creation and customer creation events."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppv0hbp9rbd3d8f8d7-sm-066d3cce.webp",
+   "position": 169,
+   "caption": "Order details with customer info, address, fulfilled items and an \"Address copied\" toast."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp254epf5p6zaqhnwz-sm-9fc68c5f.webp",
+   "position": 170,
+   "caption": "Tax exemptions page for the European Union with an unchecked Reseller option."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppgw7rc1csy1khh36f-sm-11f49e25.webp",
+   "position": 171,
+   "caption": "European Union tax exemption with the Reseller option checked and Cancel and Save buttons."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp6xb6d4xa7vz1hdte-sm-98ff546c.webp",
+   "position": 172,
+   "caption": "Tax exemptions grouped by region, with one EU reseller exemption and Edit links for each region."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppyd57we4fvj3nz8mm-sm-9a911c50.webp",
+   "position": 173,
+   "caption": "Marketing consent sheet with toggles for marketing emails and SMS text messages, both off."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp2ng12d33g9hys9cz-sm-57f4ebbb.webp",
+   "position": 174,
+   "caption": "Marketing consent sheet with the email toggle on, plus Cancel and Save buttons."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp36qendxgj55mtbr0-sm-4da0e333.webp",
+   "position": 175,
+   "caption": "Customer profile with note, tags, marketing subscriptions, order history and a Changes saved toast."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp67pv76a26mhtx36j-sm-01df11d4.webp",
+   "position": 176,
+   "caption": "Customer timeline with an attached image file and a comment being typed on the keyboard."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppgttckdwtbvh99nd9-sm-9c666c72.webp",
+   "position": 177,
+   "caption": "Customer timeline showing a posted staff comment with an image attachment above email activity."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppq6288k2d85rpphv4-sm-c1f83633.webp",
+   "position": 178,
+   "caption": "Add media sheet with camera roll thumbnails and Camera and Files options over a customer timeline."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppbvzcvnsbc4j5k71r-sm-d6d09092.webp",
+   "position": 179,
+   "caption": "Customer activity timeline with a selected image attached above an empty comment field."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppx2tbr94mwh3ftm60-sm-0f2ceca5.webp",
+   "position": 180,
+   "caption": "Order actions list with edit, duplicate, refund, return and options to email or text the receipt."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppgmp9mfzx469cp9v2-sm-4085fc04.webp",
+   "position": 181,
+   "caption": "Edit order page with add product buttons, fulfilled cap items and a payment subtotal."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppt3bg533dzgkxwkhh-sm-7c3d99e2.webp",
+   "position": 182,
+   "caption": "Add products picker with search field, filter and checkbox list of product variants with stock and prices."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pph3gp4x9hhqn9rh7q-sm-2c6db356.webp",
+   "position": 183,
+   "caption": "Product picker with the blue cap variant checked, a partial parent checkbox and a save button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppzjamzcb7n8ccacad-sm-de5c287a.webp",
+   "position": 184,
+   "caption": "Edit order with a newly added cap marked Added, a quantity stepper and a review changes button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppsmk8xfh8k18tgqpt-sm-a8384574.webp",
+   "position": 185,
+   "caption": "Order edit summary with updated total, empty reason field, send invoice checkbox and update button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppxv9syemyh34jtnbm-sm-64538801.webp",
+   "position": 186,
+   "caption": "Order edit summary with a filled reason for edit, amount to collect and update order button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppavk617g6vsav7jph-sm-e33a58c2.webp",
+   "position": 187,
+   "caption": "Archived order #1001 with customer details, address, private note and fulfilled items with tracking."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppcfhcjjqeprawvch2-sm-5e8c012f.webp",
+   "position": 188,
+   "caption": "Draft order details with customer, shipping address, notes and a toast confirming the duplicate was created."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp8vgqarvz2qjnwwt5-sm-77a00696.webp",
+   "position": 189,
+   "caption": "Refund form listing ordered caps with quantity steppers and a reason for refund field."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp865d5w8082kh0ewp-sm-a2d18735.webp",
+   "position": 190,
+   "caption": "Refund form with one cap quantity selected, a restock item checkbox and a review changes button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp0zm04kv8159nyfv6-sm-751a4c87.webp",
+   "position": 191,
+   "caption": "Refund summary with total, refund method picker, manual amount field and notification checkbox."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp36s73e5ygtn7b15a-sm-cec55d9b.webp",
+   "position": 192,
+   "caption": "Refund form with a typed reason, refund summary, amount field and a refund button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppavk617g6vsav7jph-sm-e33a58c2.webp",
+   "position": 193,
+   "caption": "Archived order details with customer contact, address, private note and fulfilled items with tracking."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppf9ryzpce3ah90c2n-sm-c863f806.webp",
+   "position": 194,
+   "caption": "Orders list filtered by a search for fulfilled orders, with status tabs and one matching result."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp76e16r5psg7s6enw-sm-f537f731.webp",
+   "position": 195,
+   "caption": "Sort by sheet listing order fields such as date, customer and total, with date set to newest first."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp7tv1jwqs1pykf550-sm-bf41a41d.webp",
+   "position": 196,
+   "caption": "Orders list with search, sort and filter buttons, status tabs and order rows with status badges."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppq4eey206smq5nb2q-sm-077822ef.webp",
+   "position": 197,
+   "caption": "Filter by list of order attributes like payment, fulfillment and delivery status with a reset button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppt9zpmq3jvjbyckdz-sm-bf43d7b7.webp",
+   "position": 198,
+   "caption": "Fulfillment status filter with option search, Is and Is not toggle and unchecked status checkboxes."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppjd2y66as01kx9cjr-sm-94d09d63.webp",
+   "position": 199,
+   "caption": "Fulfillment status filter with Fulfilled checked and a reset button now available."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp8tgcdxmg1ykqqjyc-sm-41056c04.webp",
+   "position": 200,
+   "caption": "Orders list filtered to one fulfilled order, with a count badge on the filter button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp2qeh4c8hwprg9jb5-sm-909f3d12.webp",
+   "position": 201,
+   "caption": "Orders list dimmed behind a dropdown menu to switch between orders, draft orders and abandoned checkouts."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppfj119eks037e7qag-sm-5e4e606a.webp",
+   "position": 202,
+   "caption": "Draft orders list with search, sort and filter buttons, status chips and order totals."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppmdrfj8s4mbkwd7hn-sm-ec8c5d5a.webp",
+   "position": 203,
+   "caption": "Draft orders filtered to open and invoice sent, showing one order and a filter count badge."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppw8jarazn87jd6j7h-sm-a7156ff4.webp",
+   "position": 204,
+   "caption": "Product inventory list with thumbnails, stock counts, status badges and filter chips."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppb07qeh97hxbaxtex-sm-8bf59028.webp",
+   "position": 205,
+   "caption": "Product list filtered to active items, with green status badges and a filter count badge."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp374cyr8c5v4af45v-sm-4a4f7323.webp",
+   "position": 206,
+   "caption": "Dropdown menu over the product list with collections, inventory, transfers and gift cards options."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppz4p04fg5k894j96y-sm-d9f6821d.webp",
+   "position": 207,
+   "caption": "Collections list showing two product collections with placeholder images and product counts."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppct9bg9evw8rws72z-sm-3e63de76.webp",
+   "position": 208,
+   "caption": "Collection detail with an empty poster image placeholder, description row and one product item."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppz0zbatpttf2w2cpq-sm-e9654d75.webp",
+   "position": 209,
+   "caption": "Collection edit view with a baseball cap poster image added and Cancel and Save buttons."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppjx13v6zp673t61mj-sm-d1459e6b.webp",
+   "position": 210,
+   "caption": "Empty description editor sheet with Cancel and Save buttons at the top."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppkns6tastmzerf9gy-sm-21e15d51.webp",
+   "position": 211,
+   "caption": "Description editor with typed text, a rich text formatting toolbar and the keyboard open."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pprj376px1y3ygb6xy-sm-c686b86b.webp",
+   "position": 212,
+   "caption": "Collection edit view showing the cap poster image and the newly added description text."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppeb8epsd508wf04bh-sm-017b8994.webp",
+   "position": 213,
+   "caption": "Collection editor scrolled to add-to-collection options and settings like sales channels and template."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp27evb4p08kdac528-sm-f9e7736a.webp",
+   "position": 214,
+   "caption": "Collection editor with three product items and a new tag-based product condition added."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppv2f3c0zze4wsew5d-sm-ceda4c07.webp",
+   "position": 215,
+   "caption": "Collections list with search, sort and filter buttons showing two collections with product counts."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppmrxa8s79fqz9hbnc-sm-950e7884.webp",
+   "position": 216,
+   "caption": "Collection products editor with dashed Add condition and Choose products options and an Exclude toggle."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp1yhcacbbmf71p353-sm-26c1f981.webp",
+   "position": 217,
+   "caption": "Collection condition card with a tag field, matching criteria selector and a Select tag option."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp2qc597md2xq8r227-sm-6e745692.webp",
+   "position": 218,
+   "caption": "Tag picker with a search field, a checkbox list of tags and a dark selection bar showing none selected."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppzjs0g69368zpd3eh-sm-c5f257e1.webp",
+   "position": 219,
+   "caption": "Tag picker with the Cap tag checked, Cancel and Save buttons, and a bar showing one selected."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pparw8n9mh1dwd9s9d-sm-6cc521aa.webp",
+   "position": 220,
+   "caption": "Collection condition set to products tagged with Cap, with options to add conditions or choose products."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp1b8ky2ahqmzrvcrw-sm-b54a1eb6.webp",
+   "position": 221,
+   "caption": "Product picker with search, a list of products with thumbnails, prices and stock, and checkboxes."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppd98dv2twaxehr5mf-sm-ad842c40.webp",
+   "position": 222,
+   "caption": "Product picker with three products checked and a dark bar showing 3 selected with View selected."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppd8mvjqa4gwed2p8s-sm-8a868c99.webp",
+   "position": 223,
+   "caption": "Inventory list of products with stock counts, a search bar, sort and filter buttons and status filter chips."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppdr8qfsrpyw4yc7rb-sm-de24d924.webp",
+   "position": 224,
+   "caption": "Inventory list filtered to incoming stock, with products sorted by quantity and a sort indicator dot."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp27tz480jd1f6vwzq-sm-eb5aadc1.webp",
+   "position": 225,
+   "caption": "Empty gift cards page with a gift tag illustration, short explanation and a Create gift card button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pptdhc0tcv47zgjea6-sm-26a3b824.webp",
+   "position": 226,
+   "caption": "Create gift card form with code, initial value, expiry date button, customer search and notes."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppnvsvh8drn9wfwqx0-sm-dc05708c.webp",
+   "position": 227,
+   "caption": "Expiration date page with a no-expiration dropdown, date field and monthly calendar."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppbqb64whem45qgcyy-sm-d2d297ea.webp",
+   "position": 228,
+   "caption": "Expiration date calendar set to Custom with August 31, 2026 selected and a Save button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp4serrsckfbns6scx-sm-31c8684b.webp",
+   "position": 229,
+   "caption": "Gift card creation form now showing a 2026-08-31 expiry date, with customer search and notes below."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppjxkym2sppmjbw1w4-sm-28a21809.webp",
+   "position": 230,
+   "caption": "Customer search field with a dropdown of suggestions to create a new customer or pick Sam Lee, plus keyboard."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppcdnwpa0cddtcfhys-sm-935d2849.webp",
+   "position": 231,
+   "caption": "Gift card form with customer Sam Lee assigned and an unchecked Send gift card now option with email preview link."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp39ph32k9hw0hms00-sm-0e30d230.webp",
+   "position": 232,
+   "caption": "Gift card form with Send gift card now checked, customer Sam Lee selected and a Save button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppvfc79qsgpw96rztw-sm-3047d21b.webp",
+   "position": 233,
+   "caption": "Empty note entry sheet with a character counter and a close button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppqxpzcxznkytkgw17-sm-697d8e7b.webp",
+   "position": 234,
+   "caption": "Note field filled with a short gift message, with Cancel and Save buttons."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pphf2y84vc93dhy8b2-sm-5a1cbf7e.webp",
+   "position": 235,
+   "caption": "Gift card creation form with code, value, expiry date, send checkbox, customer and notes."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp9wqs6fwaqkt750yj-sm-f7909d3d.webp",
+   "position": 236,
+   "caption": "Gift card list with one card, status tags, and an Email sent toast above the tab bar."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp77v2ba6j09b7qjq0-sm-2b0a6034.webp",
+   "position": 237,
+   "caption": "Email preview of a $10 gift card with a gift illustration, code and Visit online store button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppyrf0b1cd1xz7eb7r-sm-a2d5e0b1.webp",
+   "position": 238,
+   "caption": "Inventory barcode scanner with a camera frame and an empty last scanned item panel."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp47qf2ngp060vddb9-sm-30ee3be5.webp",
+   "position": 239,
+   "caption": "Dialog asking to save an unknown barcode to a product over the inventory scanner."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp8avd16e6qhjxfakm-sm-22db1d24.webp",
+   "position": 240,
+   "caption": "Inventory scanner showing a scanned baseball cap with updated stock count and Review 1 scan button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppyrf0b1cd1xz7eb7r-sm-a2d5e0b1.webp",
+   "position": 241,
+   "caption": "Barcode scanner camera view with a framing guide and an empty last scanned item panel below."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppkawbqzys8nacprf7-sm-63e1fa09.webp",
+   "position": 242,
+   "caption": "Scanned items list showing a baseball cap with its updated stock count and an apply changes button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp2h3zhn85xb32bpx8-sm-99f4dd5a.webp",
+   "position": 243,
+   "caption": "Inventory list of products with stock counts, filter tabs and a changes saved toast at the bottom."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppqrejh3gpd8sjzmne-sm-b0f7d862.webp",
+   "position": 244,
+   "caption": "Dark navigation menu listing orders, products, inventory and customers sections with a quick sale button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppybc02jtcj0rk2ar5-sm-128f59fe.webp",
+   "position": 245,
+   "caption": "Customers list with a search bar and one customer entry showing location, spend and a subscribed badge."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp3q77zt3qeryqq25p-sm-a3084e95.webp",
+   "position": 246,
+   "caption": "Dropdown menu over the customers list offering customers, segments and companies views."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pphmg9nvfcym10mk3e-sm-79926467.webp",
+   "position": 247,
+   "caption": "Customer segments list with a filter field, sort button and segment names with last edited times."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppmta780b15pdx6hpd-sm-1acabf89.webp",
+   "position": 248,
+   "caption": "Customer segments list in selection mode with empty checkboxes and a delete bar showing zero selected."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppbrxdvftjbka21j81-sm-7cc1c523.webp",
+   "position": 249,
+   "caption": "Customer segments list with two segments checked and a delete bar showing a count of two."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppp9tmmcn3da5j9agy-sm-8c0c87fe.webp",
+   "position": 250,
+   "caption": "Delete entries dialog warning that two selected customer segments will be permanently deleted."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppt8x73p480696d06w-sm-ebbbda56.webp",
+   "position": 251,
+   "caption": "Updated segments list with three remaining items and a toast confirming two segments were deleted."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp3emt9v11tkm5trrx-sm-6b20de4c.webp",
+   "position": 252,
+   "caption": "Dark navigation menu with expandable sections for Growth, Content, Markets and Finance plus a quick sale button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp12xc0nmm2pwsn6bs-sm-f05554d7.webp",
+   "position": 253,
+   "caption": "Growth dashboard with sales attributed to marketing and a stacked bar of sessions by traffic type."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppq0e018je16zgv17c-sm-013559d2.webp",
+   "position": 254,
+   "caption": "Growth page showing traffic source sales, a campaign autopilot waitlist and a create campaign prompt."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp1ssvsqwtjpsmetw4-sm-ed4df8ab.webp",
+   "position": 255,
+   "caption": "Growth analytics page with a dropdown menu open listing Growth, Attribution and Campaigns sections."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppbzx9jw4m2h2ebdzw-sm-89ef69e4.webp",
+   "position": 256,
+   "caption": "Attribution report with date and model filters and a line chart of sessions by top channels over time."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppg97p9nyywppdqtcd-sm-7f3a407f.webp",
+   "position": 257,
+   "caption": "Channel attribution line chart above a table of channels with type, sessions and sales columns."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppf7mvde7tee16n99j-sm-e344c2a8.webp",
+   "position": 258,
+   "caption": "Attribution report with a dropdown open to switch between Channels and Campaign activities views."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp40vqq7femdakgm8t-sm-41354fe0.webp",
+   "position": 259,
+   "caption": "Campaign activities attribution table listing direct, unattributed and organic traffic by channel and type."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp9mdqv2bq0ehetvty-sm-98428ffe.webp",
+   "position": 260,
+   "caption": "Empty discounts page with a coupon and scissors illustration and a Create discount button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppr724jk2bmj3rr4fz-sm-5cb223b4.webp",
+   "position": 261,
+   "caption": "Discount type picker listing amount off products, amount off orders, buy X get Y and free shipping."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppy1p5kgkjzterw7cm-sm-6e8c5b21.webp",
+   "position": 262,
+   "caption": "Free shipping discount form with code or automatic method, country options and eligibility fields."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp5z23etjndzyph5ry-sm-3e4b4120.webp",
+   "position": 263,
+   "caption": "Free shipping discount form with a code entered and the Save button now enabled."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppwp2vqb8b6aytt42y-sm-77a66504.webp",
+   "position": 264,
+   "caption": "Discount form with Selected countries chosen and an Add countries button revealed below."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppcsx9f83sa7yfm982-sm-7683f713.webp",
+   "position": 265,
+   "caption": "Discount form listing selected countries with flags and remove buttons above shipping rate options."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp73aykfs7688cn3pj-sm-58c82fc5.webp",
+   "position": 266,
+   "caption": "Discount form with eligibility, minimum purchase options, usage limits, combinations and start date."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppgxctyf72k99a3sxz-sm-2fabed43.webp",
+   "position": 267,
+   "caption": "Discount form with minimum purchase amount selected and a dollar amount field shown."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pps0hff8hkz0fbmjjx-sm-ce32d4c1.webp",
+   "position": 268,
+   "caption": "Discount form with minimum purchase radio options, a $100 amount field, usage limit checkboxes and start date."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppbm8e1p9mrqbk7wz1-sm-98629646.webp",
+   "position": 269,
+   "caption": "Discount form with a popover of checkboxes to combine with product or order discounts."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp5xsedbpdb9vasa7t-sm-b1858778.webp",
+   "position": 270,
+   "caption": "Discount form showing a product discounts combination card, start date and time fields and end date checkbox."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp5wg9q8vmfc3jf1ky-sm-72769afb.webp",
+   "position": 271,
+   "caption": "Discount form with end date checked, revealing end date and end time fields below the start fields."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppy6njd8k9jrbg4xnp-sm-f58541b2.webp",
+   "position": 272,
+   "caption": "Discount active dates set from Aug 4 to Aug 31, with sales channel checkbox and discount type summary."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppwszqxhjsw03tbx6j-sm-1e73c21e.webp",
+   "position": 273,
+   "caption": "Discount summary listing type and details like minimum purchase and dates, with tags field and Save button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppjpz1ddp14x082s9g-sm-c68b68e8.webp",
+   "position": 274,
+   "caption": "Discounts list with search, status filter tabs and one active free shipping discount."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppxwmga4ccf4mcvb69-sm-e66dcf10.webp",
+   "position": 275,
+   "caption": "Add countries list with flags, empty checkboxes and a search field at the top."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp1xke1c85wr4fm1sz-sm-f125b1e1.webp",
+   "position": 276,
+   "caption": "Country list with several countries ticked and Cancel and Save buttons in the header."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppssr6q4knstqerbjp-sm-828d0493.webp",
+   "position": 277,
+   "caption": "Metaobject definitions list with entry counts, search, sort and filter buttons, and category chips."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppfx51wk4mp9mry2pg-sm-dbe84b64.webp",
+   "position": 278,
+   "caption": "Metaobjects list filtered to standard product attributes, with a badge on the filter button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppy3szkqqfyhrd3e8c-sm-c44735ce.webp",
+   "position": 279,
+   "caption": "Metaobject entry detail with label and base value fields, product references and a handle."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp297nm4zxca16t7e5-sm-0a6ec00c.webp",
+   "position": 280,
+   "caption": "Title dropdown menu listing Metaobjects, Files, Menus and Blog posts over a dimmed list."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppjz1q9fd9vqcb949c-sm-6f5bb6a3.webp",
+   "position": 281,
+   "caption": "Files library listing product images with thumbnails, size, date added and usage."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pptc2be9tae45t896t-sm-3c6c0daa.webp",
+   "position": 282,
+   "caption": "Store navigation menus list showing main, footer and customer account menus with their links."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppv9rhdcck5e7ybycd-sm-1a0399f1.webp",
+   "position": 283,
+   "caption": "Markets list with All and Regions tabs showing a single active Singapore market and a learn more link."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppg4k4ssexktyf52xw-sm-3fde144a.webp",
+   "position": 284,
+   "caption": "Singapore market detail with name and status fields, included countries and inherited currency and catalog settings."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppzrw4mftp0qg09egv-sm-9cf1d44f.webp",
+   "position": 285,
+   "caption": "Scrolled market settings listing taxes, returns, online store, checkout, parent market, shipping and privacy."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp3cm4b4xj0e1y0z4f-sm-56313545.webp",
+   "position": 286,
+   "caption": "Markets page dimmed behind a dropdown menu for switching between Markets and Catalogs."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppfzzwemjedxd62ymj-sm-2f87427b.webp",
+   "position": 287,
+   "caption": "Empty catalogs page with an illustration, a short explanation and a Create catalog button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppa7sfjspkj3kqp5vf-sm-a813a6fc.webp",
+   "position": 288,
+   "caption": "Blank new catalog form with title, status, markets, pricing adjustment, products and a toggle."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pppmzmszjrm6arctg6-sm-f493fa48.webp",
+   "position": 289,
+   "caption": "New catalog form with the title filled in as Cap and the Save button now enabled."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppwbxgsspa49fz5pab-sm-e3272bd1.webp",
+   "position": 290,
+   "caption": "Assign markets page with a search bar, Regions, B2B and Channels tabs, and a Singapore checkbox."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp389j1zqycmxsfpm6-sm-ab475f19.webp",
+   "position": 291,
+   "caption": "Assign markets page with Singapore checked, a Selected (1) count and a Save button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppez35psz317brmmz9-sm-764c6e02.webp",
+   "position": 292,
+   "caption": "New catalog form showing Singapore added as a removable market chip, plus pricing and product options."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppk3s0vj2h3dnh7kv4-sm-a685153f.webp",
+   "position": 293,
+   "caption": "New catalog form with a 5% price adjustment and compare-at prices set to Fixed."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp1q0an4gb40ntcwej-sm-00ce81b0.webp",
+   "position": 294,
+   "caption": "New catalog form with title, market chip, pricing adjustment stepper and a 'Catalog created' toast."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppsh75fa2nr377sfk2-sm-25b35b4b.webp",
+   "position": 295,
+   "caption": "Catalog detail with active status badge, market, pricing adjustment and product count fields."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp3efefd4ggt045gdw-sm-1d02954e.webp",
+   "position": 296,
+   "caption": "Catalogs list with status filter tabs and one active catalog showing market and price adjustment."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppmqycwqr5br3aya7a-sm-0279a4be.webp",
+   "position": 297,
+   "caption": "Dark expanded navigation menu with Finance, Analytics and Online Store sections and a Quick sale button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pphd85pzkvydsanhmv-sm-bbe2b8b5.webp",
+   "position": 298,
+   "caption": "Finance overview with two-step authentication prompt, payout balance, payments activated card and taxes."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppcmdh971czx7rh4zc-sm-339ce53b.webp",
+   "position": 299,
+   "caption": "Dropdown menu over the finance page listing Finance, Balance, Credit and Payouts sections."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppskv5560d0b3c0ne9-sm-7a602c00.webp",
+   "position": 300,
+   "caption": "Business credit card intro with cashback offer, card illustration and a region unavailable notice."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppztphhqqtn9tc0rgx-sm-d5f94ce6.webp",
+   "position": 301,
+   "caption": "Credit card page scrolled to an eligibility notice and footnote terms about payments and late fees."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pphhf5cvmdpxwv2d2n-sm-9f8ba861.webp",
+   "position": 302,
+   "caption": "Payouts page with a $0.00 payout balance and an empty-state illustration with Learn more and View transactions."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppaqaefnmcc14p0d2f-sm-126107eb.webp",
+   "position": 303,
+   "caption": "Analytics overview with metric cards for gross sales, returning customer rate and orders, plus a sales chart."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppfetr8cz3s6ffnjft-sm-dc5418da.webp",
+   "position": 304,
+   "caption": "Line chart of total sales over time comparing two days, above a total sales breakdown table."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppcd82cyv41z8m26pz-sm-d1dc4c16.webp",
+   "position": 305,
+   "caption": "Total sales breakdown listing gross sales, discounts, reversals and taxes, above a sessions chart."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppcaaz60jb647y4yh5-sm-880e0986.webp",
+   "position": 306,
+   "caption": "Sessions over time line chart and a donut chart of total sales by sales channel."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppme2fr7gnrhn6e90f-sm-d8600d0f.webp",
+   "position": 307,
+   "caption": "Bar chart of total sales by product and a donut chart of sessions by device type."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppsse7y4y9rab9d9vy-sm-600cc632.webp",
+   "position": 308,
+   "caption": "Device type donut chart and horizontal bar chart of sessions by location across countries."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp17akdc77pg7n1v1t-sm-4cb3a887.webp",
+   "position": 309,
+   "caption": "Analytics dashboard dimmed behind a dropdown menu with Analytics, Reports and Live View options."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppr29dgekgtf64kfbt-sm-d6727b74.webp",
+   "position": 310,
+   "caption": "Reports list with a search field, sort and filter buttons, and a pin icon beside each report."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppzvs9jgjgw48v5pjs-sm-36b4cecc.webp",
+   "position": 311,
+   "caption": "Scrolled list of behavior reports such as conversion rate and search queries, each with a pin icon."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppm8ajrt59s0mwjmya-sm-2e8fca70.webp",
+   "position": 312,
+   "caption": "Reports list with the first report's pin filled in and a Report pinned toast near the bottom."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppee4p0mfgagngxxpp-sm-7c9b8795.webp",
+   "position": 313,
+   "caption": "Live store view with a 3D globe of visitors and cards for visitors, sales, sessions and orders."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppd1h1tmdv44f7pe2z-sm-59cb5bbc.webp",
+   "position": 314,
+   "caption": "Live view cards showing customer behavior, sessions by location bars and a new vs returning chart."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppekcayr3sm1h6kfb5-sm-8d0030a0.webp",
+   "position": 315,
+   "caption": "Live view scrolled to location bars, a new vs returning customers chart and total sales by product."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppczsvhv3na6fef4z7-sm-dcf2976a.webp",
+   "position": 316,
+   "caption": "Store dashboard with sales metrics, an order to fulfill card and an AI assistant input bar at the bottom."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppybxc7kv0yha674tx-sm-455bd711.webp",
+   "position": 317,
+   "caption": "Store dashboard with a question about increasing sales typed into the assistant field and a send button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pprf7qcg6vcbz2jc0g-sm-3ed261b7.webp",
+   "position": 318,
+   "caption": "Store dashboard with the assistant bar showing a Thinking status and a stop button while it answers."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppnjwav1f9w2840ats-sm-437db6a0.webp",
+   "position": 319,
+   "caption": "AI assistant chat with the user's sales question, completed analysis steps and a store performance summary."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp3wr7zggdpstq43zb-sm-da56d103.webp",
+   "position": 320,
+   "caption": "AI assistant answer with a store performance snapshot and an expandable daily sales trend data table."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp8z5mk1dmw8r5ar49-sm-af84ca3f.webp",
+   "position": 321,
+   "caption": "Store dashboard with an active voice assistant call bar, mute and hang-up buttons and a soft gradient glow."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppxmmveha07en5hv67-sm-9fac1ba6.webp",
+   "position": 322,
+   "caption": "AI chat showing a voice call transcript reply about increasing store sales with thumbs up and down feedback."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppyxsh3yjes0jqydb2-sm-b25bbb2e.webp",
+   "position": 323,
+   "caption": "AI assistant voice call transcript about increasing store sales, with thumbs-up and add comment options."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppe3ge6axkyny4x1qv-sm-95fa4d1c.webp",
+   "position": 324,
+   "caption": "Empty feedback form asking where the AI assistant hit the mark, with a text box placeholder."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppzrgb0gvvkgv4xhfp-sm-33150516.webp",
+   "position": 325,
+   "caption": "Feedback form filled with \"Nice response!\" and Cancel and Submit buttons at the top."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppgz5mzm18n3s28tmy-sm-72a8cb91.webp",
+   "position": 326,
+   "caption": "AI assistant voice call transcript with a greyed-out \"Feedback submitted\" label under the reply."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppa46es336f7a71xpc-sm-e981b1a7.webp",
+   "position": 327,
+   "caption": "Settings list with a search bar, app settings and store settings sections, and a floating tab bar."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp9t7anh0e10w74405-sm-a024806f.webp",
+   "position": 328,
+   "caption": "Scrolled settings list with payments, checkout, shipping, taxes, domains and language options."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp8y3zaht8nyvrs68e-sm-24f2780b.webp",
+   "position": 329,
+   "caption": "Bottom of the settings list with policies, acknowledgements and the app version number."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp77srg50v0h2s8nhp-sm-e5068b13.webp",
+   "position": 330,
+   "caption": "Push notification settings with toggles for critical alerts, orders, setup tips and security updates."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppb89kgwsyhtq5nhg5-sm-b5187373.webp",
+   "position": 331,
+   "caption": "Push notification settings with the critical alerts toggle switched off and other alerts still on."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp9tb5f8dxsdcggaxe-sm-3db6c29f.webp",
+   "position": 332,
+   "caption": "Grid of alternate shopping bag app icons in seasonal colors, with the default icon checked."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppnr16tq37sp54178d-sm-b90b2bef.webp",
+   "position": 333,
+   "caption": "Scrolled grid of alternate app icons showing older seasonal designs down to Summer '22."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppnrt1wnsaeqwczbtf-sm-9f72c425.webp",
+   "position": 334,
+   "caption": "System alert confirming the app icon changed, over a grid with the Summer '22 icon selected."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppy1chk4y83gtw0zj6-sm-9822271b.webp",
+   "position": 335,
+   "caption": "Security settings with a single Unlock with Face ID toggle switched off."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp213eecb1ef099q2d-sm-cca7028e.webp",
+   "position": 336,
+   "caption": "Security settings with Face ID enabled, auto-lock timing options and a quick sale Face ID toggle."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp97crrcq0nddh8skg-sm-a4a3efed.webp",
+   "position": 337,
+   "caption": "General store settings with business entity details, store contact info and store address cards."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppfy219tt4n65twpdz-sm-ee623ed5.webp",
+   "position": 338,
+   "caption": "Store defaults settings with dropdown fields for region, unit system, weight unit and time zone."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppm37kas7f6r2v2ct8-sm-8261f87f.webp",
+   "position": 339,
+   "caption": "Order ID prefix and suffix fields above order processing options with radio buttons and a checkbox."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppbg5wa3y9new96n4q-sm-fdfa1aad.webp",
+   "position": 340,
+   "caption": "Lower part of general settings with store assets, resource links and store activity log rows."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppjk5rtxaekczyym3h-sm-5235b528.webp",
+   "position": 341,
+   "caption": "Brand settings intro with a wireframe illustration and a list of essential and additional brand assets."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppma6ff9d22yt5gam4-sm-e967bead.webp",
+   "position": 342,
+   "caption": "Brand page with empty default and square logo upload slots and a link to a logo maker."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppx6716q9afj101vvt-sm-7e563ced.webp",
+   "position": 343,
+   "caption": "Image picker sheet with file search, filter dropdowns, upload area and a grid of product photos."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppjshfgs2fv41r0j3f-sm-6bed59d7.webp",
+   "position": 344,
+   "caption": "Image picker with one jacket photo checked in the grid and a Save button at the top."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp1wvrhjqe2xr1kwja-sm-913a6140.webp",
+   "position": 345,
+   "caption": "Brand page showing an uploaded jacket image as the default logo with Change and Remove buttons."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp997rk8t8cmmchm2b-sm-c40c33db.webp",
+   "position": 346,
+   "caption": "Brand form with empty slots to add primary and secondary colors, a cover image and a slogan."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp4efkj375eb27nm0s-sm-a7130a43.webp",
+   "position": 347,
+   "caption": "Brand colors section with chosen primary and secondary color swatches, hex codes and contrasting colors."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppk6j00ahtnwhzv6q3-sm-db5a9eae.webp",
+   "position": 348,
+   "caption": "Brand form with a slogan text area and character counter, short description and social links dropdown."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppzsdhbzfqkswwwmew-sm-df212a43.webp",
+   "position": 349,
+   "caption": "Brand settings form with slogan and short description text areas, character counters and a social link dropdown."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp467w70hhsm2yvbp5-sm-3b56d69b.webp",
+   "position": 350,
+   "caption": "Brand overview with a store preview illustration, compatible sales channels and a checklist of brand assets."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppf388ba9xaw8v2w68-sm-c208163f.webp",
+   "position": 351,
+   "caption": "Store activity log listing admin access and product changes with timestamps and linked product names."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp7pmh5100qmn03g3z-sm-35d4d120.webp",
+   "position": 352,
+   "caption": "Plan details card with price, card rates and features, plus Change plan and Cancel plan buttons."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp6vkzdvjwkrexfjxn-sm-31b1cbb9.webp",
+   "position": 353,
+   "caption": "Cancel plan options listing cancel, switch to a cheaper pause plan or start a new store, with a credits notice."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp75e09enz7xdzph0q-sm-592ae0c9.webp",
+   "position": 354,
+   "caption": "Cancellation step asking for the main reason for closing the store via a select field, with Continue."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppwmen0dmjzrtfh677-sm-8b4cbfae.webp",
+   "position": 355,
+   "caption": "Open dropdown menu listing reasons for closing the store during plan cancellation."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppghdnmc5acmp6w93w-sm-63f5372e.webp",
+   "position": 356,
+   "caption": "Selected cancellation reason with assistant help suggestion chips and an optional comment field."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pprk5n4a8ecgxy3d78-sm-2e0a2f28.webp",
+   "position": 357,
+   "caption": "Final cancel step warning apps will be uninstalled, a save payment toggle and an unchecked confirm checkbox."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppm5k7e46vyjs0ze4f-sm-212bbe02.webp",
+   "position": 358,
+   "caption": "Cancel plan confirmation with the consent checkbox ticked and a red Cancel plan button enabled."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppnmdxkcn4y6d9mwq0-sm-373598b0.webp",
+   "position": 359,
+   "caption": "Plan page with a warning that the store deactivates on a date, a Reactivate plan button and greyed details."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pptw3ej9f62tz9v8sn-sm-d5351133.webp",
+   "position": 360,
+   "caption": "Billing page with a credits banner, upcoming bill amount, saved Visa card and a filterable list of past bills."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp15be3q6y2ysc6f47-sm-61d49df5.webp",
+   "position": 361,
+   "caption": "Store users list showing one staff member with an Active status badge and an add button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppk0939h5kpw5dv5w7-sm-11e07dad.webp",
+   "position": 362,
+   "caption": "Security settings with a user activity logs link and a collaborator access code with copy and regenerate buttons."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppkd9k555m4pkmcb6s-sm-e8b2bda9.webp",
+   "position": 363,
+   "caption": "Security settings with a \"PIN copied\" toast shown after copying the collaborator access code."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppfn8rpb665y4vmq0g-sm-de42e44e.webp",
+   "position": 364,
+   "caption": "Security settings after deleting the collaborator code, noting no code is required with a Require code button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppmcpjw81sksatx8dn-sm-d1602668.webp",
+   "position": 365,
+   "caption": "Checkout settings with checkout language, address collection and add-to-cart limit options, plus checkout rules."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppxm4qzw702e7mwjmz-sm-f6484a93.webp",
+   "position": 366,
+   "caption": "Address collection options with radio buttons for billing and shipping address rules and validation checkboxes."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppcq1mmqc8zsc4pkk5-sm-527318cf.webp",
+   "position": 367,
+   "caption": "Address collection panel with the matching shipping and billing address option selected and Done enabled."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp0c11p3v9jss99fxx-sm-7faefc03.webp",
+   "position": 368,
+   "caption": "Checkout settings with unsaved changes, showing Cancel and Save buttons in the top bar."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppeqfnh6ytf8v8r1yw-sm-112a01ed.webp",
+   "position": 369,
+   "caption": "Add-to-cart limit sheet with an on toggle, a quantity limit field set to 50 and Done and Cancel buttons."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp6vm1y87c6pzm06p3-sm-a3d4c25f.webp",
+   "position": 370,
+   "caption": "Add-to-cart limit sheet with the toggle switched off, the limit field hidden and Done enabled."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppmnz82cermy8ewdbm-sm-647574b6.webp",
+   "position": 371,
+   "caption": "Checkout settings showing the add-to-cart limit now off, with Cancel and Save buttons at the top."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp6t47bwdf0vjkm9hr-sm-1409fe8c.webp",
+   "position": 372,
+   "caption": "Customer accounts settings with authentication, returns and store credit toggles, and an account URL."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppb286rajtfhjdntbm-sm-26c90664.webp",
+   "position": 373,
+   "caption": "Shipping and delivery settings listing local delivery, store pickup, documents and delivery customizations."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppkfm0yn5pedmrn9z4-sm-c8314539.webp",
+   "position": 374,
+   "caption": "Store pickup locations list with an info banner and a shop location that doesn't offer pickup."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppxckvqyeem758tvyd-sm-71eda4ab.webp",
+   "position": 375,
+   "caption": "In-store pickup settings for a shop location with a location status toggle switched off."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pphmhtmxaasw3p0qc1-sm-a442e1e9.webp",
+   "position": 376,
+   "caption": "In-store pickup enabled with a pickup time dropdown, notification message field and Save button."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppsn2ry7mdtg023n2g-sm-8e8b5c79.webp",
+   "position": 377,
+   "caption": "Pickup notification message field and checkout preview showing a free store pickup option."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp3e10tf3x4wc8mm7e-sm-a9289105.webp",
+   "position": 378,
+   "caption": "Pickup settings with checkout preview and a toast confirming in-store pickup was updated."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppa4zfsvb31qqdg6qg-sm-ff3293bd.webp",
+   "position": 379,
+   "caption": "Sheet for customizing the sender name on shipping labels, with store name and custom name radio options."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppwn420693gycwj3xc-sm-5629bedd.webp",
+   "position": 380,
+   "caption": "Sender name sheet with the store name option selected and Cancel and Save buttons in the header."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pphf2e70m2dgq36f46-sm-4106293e.webp",
+   "position": 381,
+   "caption": "Shipping and delivery settings with delivery methods and documents, and a shipping labels updated toast."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppxykz7g47k9zx15yk-sm-ead31776.webp",
+   "position": 382,
+   "caption": "Shipping and delivery settings scrolled to documents, delivery customizations and custom order fulfillment."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppdxe44t8x9xds0h0n-sm-f73b7244.webp",
+   "position": 383,
+   "caption": "Add fulfillment service form with name and email fields, Save and Cancel buttons, and keyboard open."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppd223jjdsqfj1f2ys-sm-5c47f0ad.webp",
+   "position": 384,
+   "caption": "Bottom sheet for adding a fulfillment service with a filled name and email over shipping settings."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppq95ps2tcgp2cfjzm-sm-3dd0f02f.webp",
+   "position": 385,
+   "caption": "Shipping settings listing a new custom fulfillment service with a confirmation toast at the bottom."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppvvqtdpzb3fn7kahq-sm-61be6da8.webp",
+   "position": 386,
+   "caption": "Taxes and duties settings with an active tax service and a searchable list of country tax regions."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppp51phxtjmd2a5xcv-sm-f9a277fb.webp",
+   "position": 387,
+   "caption": "Store locations table with status filters, a Point of Sale subscription card and custom fulfillment locations."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppgsy149vfh07frzmb-sm-f6962ed3.webp",
+   "position": 388,
+   "caption": "Installed sales channels list showing Online Store, Point of Sale and Shop with more options."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppges9vqt16sqqz20w-sm-2434065c.webp",
+   "position": 389,
+   "caption": "Store languages table with English published as default and a translation app install card."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppmwdadeb9vcjnynqv-sm-55de4760.webp",
+   "position": 390,
+   "caption": "Default language form with a language selector and the store areas that will be translated."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppp6b03df9fw4zekg0-sm-5477c7c2.webp",
+   "position": 391,
+   "caption": "Language dropdown menu open with a scrolling list of languages and English checked."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp4vwefcj8gr3g4jyd-sm-72805a6c.webp",
+   "position": 392,
+   "caption": "Default language form with German selected and Cancel and Save buttons in the header."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppx19qjks4tp5wf1g5-sm-f9842164.webp",
+   "position": 393,
+   "caption": "Store languages table now showing German published as the default language."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp57eekxqagq6m7dcd-sm-e3a4a343.webp",
+   "position": 394,
+   "caption": "Customer privacy settings with automated privacy policy, cookie banner and data sharing status rows."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/pp5wh1xs8nwpc537w2-sm-988b82e1.webp",
+   "position": 395,
+   "caption": "Customer privacy page scrolled to marketing consent options and data storage hosting location."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppexefrs4he13xxkfr-sm-a900f4d9.webp",
+   "position": 396,
+   "caption": "Log in card with email field, passkey option and Google, Apple, Facebook and WhatsApp sign-in buttons."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppnhe8ztq82wahnmjc-sm-03b67ec1.webp",
+   "position": 397,
+   "caption": "Log in card asking for a password, with change email and forgot password links."
+  },
+  {
+   "file": "media/apps/01M676MWHV5NXQXNM1MFQYH5WC/ppaaaycfc4akd2zefr-sm-82e07f92.webp",
+   "position": 398,
+   "caption": "Log in card with a masked password entered and the log in button ready to submit."
+  }
+ ]
+}

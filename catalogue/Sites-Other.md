@@ -1,0 +1,9 @@
+# Sites › Other
+
+3 designs, newest first. Click a preview for the full-size file. [Back to Sites](Sites.md)
+
+| Preview | Design | Creator | Links |
+|---|---|---|---|
+| <a href="../media/designs/01M4ZKMDC3AMCR4FB95W7D4S8X/imagemd-d7fac4ca.webp"><img src="../media/designs/01M4ZKMDC3AMCR4FB95W7D4S8X/imagemd-d7fac4ca.webp" width="160" alt=""></a> | **Bold Yellow 404 Error Page**<br><sub>A dark-mode 404 error screen dominated by massive, cropped yellow numerals and friendly apology copy with a return button.</sub> | [Cedrik Stephen](https://x.com/cedrikstephen) | [Original](https://x.com/CedrikStephen/status/2005201554622824494) · [File](../media/designs/01M4ZKMDC3AMCR4FB95W7D4S8X/imagemd-d7fac4ca.webp) |
+| <a href="../media/designs/01M4ZYA5YDSSX39EXSSAW5TBFE/mp4-f716eb81.mp4"><img src="../media/designs/01M4ZYA5YDSSX39EXSSAW5TBFE/postermd-8adc0f5f.webp" width="160" alt=""></a> | **Monheim Tigers Basketball Club Website** ▶︎ video<br><sub>A dynamic dark-themed basketball club website showcasing oversized condensed type, scroll-triggered text reveals, team rosters, and animated marquees.</sub> | [Osmo](https://x.com/osmosupply) | [Original](https://x.com/osmosupply/status/1996583647416025302) · [File](../media/designs/01M4ZYA5YDSSX39EXSSAW5TBFE/mp4-f716eb81.mp4) |
+| <a href="../media/designs/01M507N0JT840KNXNGM7T2R1H3/imagemd-1a4a37c5.webp"><img src="../media/designs/01M507N0JT840KNXNGM7T2R1H3/imagemd-1a4a37c5.webp" width="160" alt=""></a> | **Minimal App Directory Website Template**<br><sub>Clean, monochrome website layout set displaying a hero section, changelog, sponsorship pricing plans, and a structured dark footer.</sub> | [Ali Çorak](https://x.com/aliicorak) | [Original](https://x.com/aliicorak/status/1998778817339404575) · [File](../media/designs/01M507N0JT840KNXNGM7T2R1H3/imagemd-1a4a37c5.webp) |

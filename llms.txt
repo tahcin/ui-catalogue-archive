@@ -1,0 +1,31 @@
+# UI Catalogue
+
+> Design reference library of 5,627 designs (sites, UI elements, motion, graphics, ads, app screens) and 192 apps with 66,846 captioned screens. Each entry has a title, description, tags, creator and original source link, and every image and video file is in the repo. Mirrored from pixlpin.com; all work belongs to its credited creators.
+
+Start with AGENTS.md for how to search. Prefer the JSONL files in data/ over the Markdown pages. Paths are relative to the repository root; raw files are served at https://raw.githubusercontent.com/Danil0v3s/ui-catalogue/main/<path>.
+
+## Guides
+
+- [AGENTS.md](https://raw.githubusercontent.com/Danil0v3s/ui-catalogue/main/AGENTS.md): layout, search recipes, attribution rules
+- [data/README.md](https://raw.githubusercontent.com/Danil0v3s/ui-catalogue/main/data/README.md): field definitions for every data file
+
+## Data
+
+- [data/stats.json](https://raw.githubusercontent.com/Danil0v3s/ui-catalogue/main/data/stats.json): totals per section
+- [data/taxonomy.json](https://raw.githubusercontent.com/Danil0v3s/ui-catalogue/main/data/taxonomy.json): 6 sections and 136 categories with counts
+- [data/designs.jsonl](https://raw.githubusercontent.com/Danil0v3s/ui-catalogue/main/data/designs.jsonl): one design per line (5.5 MB)
+- [data/apps.jsonl](https://raw.githubusercontent.com/Danil0v3s/ui-catalogue/main/data/apps.jsonl): one app per line with its screens
+- [data/screens.jsonl](https://raw.githubusercontent.com/Danil0v3s/ui-catalogue/main/data/screens.jsonl): one captioned app screen per line
+- [data/tags.json](https://raw.githubusercontent.com/Danil0v3s/ui-catalogue/main/data/tags.json): tag to design IDs
+- [data/creators.json](https://raw.githubusercontent.com/Danil0v3s/ui-catalogue/main/data/creators.json): creator to profile URL and design IDs
+
+## Browse
+
+- [catalogue/README.md](https://raw.githubusercontent.com/Danil0v3s/ui-catalogue/main/catalogue/README.md): sections and categories with previews
+- [tags/README.md](https://raw.githubusercontent.com/Danil0v3s/ui-catalogue/main/tags/README.md): 374 tags with design lists
+- [creators/README.md](https://raw.githubusercontent.com/Danil0v3s/ui-catalogue/main/creators/README.md): 2,919 creators A to Z
+
+## Optional
+
+- [output/](https://github.com/Danil0v3s/ui-catalogue/tree/main/output): raw crawl output (pages.jsonl, CSVs)
+- [scripts/README.md](https://raw.githubusercontent.com/Danil0v3s/ui-catalogue/main/scripts/README.md): how the data was collected and rebuilt

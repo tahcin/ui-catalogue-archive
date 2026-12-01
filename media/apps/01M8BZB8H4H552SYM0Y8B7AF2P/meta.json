@@ -1,0 +1,765 @@
+{
+ "id": "01M8BZB8H4H552SYM0Y8B7AF2P",
+ "slug": "plazo",
+ "name": "Plazo",
+ "platform": "mobile",
+ "screen_count": 150,
+ "screen_topics": [
+  "account setup",
+  "verification",
+  "payment method"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/plazo",
+ "screens": [
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp3bnp895sb56bhnqk-lg-8e6e50ee.webp",
+   "position": 1,
+   "caption": "App launch screen showing the centered brand logo on a solid light green background."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppd1ebt3kssnhc5wn2-lg-d8ec869e.webp",
+   "position": 2,
+   "caption": "Onboarding screen with an introductory photo, headline, feature description, and start buttons."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp40678fcp9ye2es71-lg-6bb1e45b.webp",
+   "position": 3,
+   "caption": "Security info onboarding slide featuring an illustration of a lock with a checkmark and action buttons."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppxg2y94e0sj9yct9q-lg-d9134c5e.webp",
+   "position": 4,
+   "caption": "Phone number entry step with a country flag selector, security notice, and a continue button."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppahg3c8mp4zg2kdby-lg-4be947d3.webp",
+   "position": 5,
+   "caption": "Phone number entry screen with a masked input field and an active on-screen numeric keypad."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp5jv5ne23xxnp67yn-lg-402538bf.webp",
+   "position": 6,
+   "caption": "SMS verification screen displaying code input slots, a security disclaimer, and a numeric keypad."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp4cm3qcx1fa2r5p3f-lg-413b66df.webp",
+   "position": 7,
+   "caption": "Notification permission prompt screen with a photo of a person on a phone and a continue button."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppn07945jwn428jws5-lg-d50e5b3c.webp",
+   "position": 8,
+   "caption": "Profile setup screen with name input fields, a legal agreement checkbox, and a continue button."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp7zn9exbf4cyfpscp-lg-e14b7b47.webp",
+   "position": 9,
+   "caption": "Name entry fields with a terms and conditions agreement checkbox during registration."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp4xr2b6c0qa5zva9h-lg-f3ef014f.webp",
+   "position": 10,
+   "caption": "Name entry form with terms accepted and an enabled continue button."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppegpnmham331etfxn-lg-ea1aa933.webp",
+   "position": 11,
+   "caption": "Email address input field with an optional promotional newsletter checkbox."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppewqnmddcn0kbrqac-lg-ba459e29.webp",
+   "position": 12,
+   "caption": "Email address entry field with an active on-screen keyboard."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppawh7xy3d85etfda6-lg-69e5e888.webp",
+   "position": 13,
+   "caption": "Date of birth entry step displaying a scrollable date picker wheel."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppnw0zevhsw58qkba3-lg-746e5ef6.webp",
+   "position": 14,
+   "caption": "Form for employment details and company information with dropdown selectors."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp36vdjk14gc45j8qj-lg-da39779f.webp",
+   "position": 15,
+   "caption": "Employment status selector showing an open dropdown menu of work situation options."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppajfwpyr3xmcgf2me-lg-a436e7dd.webp",
+   "position": 16,
+   "caption": "Completed employment questionnaire with selected job sector, tenure, and company size."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppxfargrp56835ezh5-lg-164b7707.webp",
+   "position": 17,
+   "caption": "SMS OTP verification entry screen for Social Security identity validation."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppkv9zmx26e96828b5-lg-856a86c5.webp",
+   "position": 18,
+   "caption": "Loading screen with a countdown timer verifying user information during onboarding."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppeycwyxamqse29jvs-lg-54c4d504.webp",
+   "position": 19,
+   "caption": "Bank selection sheet showing popular Spanish banks and search bar to link an account."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppbe2wcpfe0ht6616q-lg-fb903e0b.webp",
+   "position": 20,
+   "caption": "Personal details form with dropdown selectors for housing, marital status, and education."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pps8s1v7fj48m122yr-sm-417fee8e.webp",
+   "position": 21,
+   "caption": "Completed personal details form with housing, relationship status, and vehicle ownership."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp5kz0xvc8yv3845xj-sm-1c7a1011.webp",
+   "position": 22,
+   "caption": "Financial information form asking for monthly net income, loan payments, and extra income."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppa7bea3fwgakcr9ta-sm-998c088b.webp",
+   "position": 23,
+   "caption": "Financial details form with entered income and loan amounts awaiting extra income selection."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp5egk6ey2etryzv9z-sm-ce40fe88.webp",
+   "position": 24,
+   "caption": "Completed financial information form with active continue button."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppbcz9ez1q64y5jsct-sm-b1a102fc.webp",
+   "position": 25,
+   "caption": "SEPA direct debit mandate agreement with contract details and acceptance button."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppm3b4n0cphxjahers-sm-fdc1ca30.webp",
+   "position": 26,
+   "caption": "Identity verification instructions showing valid and invalid document photo examples."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppdds47mb9q14jk4nt-sm-8478812b.webp",
+   "position": 27,
+   "caption": "Card linking screen with an add card option and explanation of automatic backup charges."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppjkrz8a5xkvh1y2j7-sm-afdc56aa.webp",
+   "position": 28,
+   "caption": "Information screen explaining the creation and use of a secret security passcode."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppa849680xyzs9xpzs-sm-761331b7.webp",
+   "position": 29,
+   "caption": "Home dashboard displaying available credit, quick actions, and transaction history."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppt0zfwktrdazzf8zj-sm-eb09a499.webp",
+   "position": 30,
+   "caption": "Document capture camera viewfinder with a shutter button and guidance tooltip."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppfkt8z3c3nmmkjsxz-sm-4c5bfeea.webp",
+   "position": 31,
+   "caption": "Document photo preview asking to verify readability with repeat and continue options."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp04npevvwr0r83vmn-sm-d539d7d2.webp",
+   "position": 32,
+   "caption": "Document scanner viewfinder prompting to show the back of the document."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppvgw52hwz80wv32fw-sm-ec4fe8e3.webp",
+   "position": 33,
+   "caption": "Back document photo review with options to repeat or continue."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppmhnnywv2cw86v5kn-sm-828e1aa5.webp",
+   "position": 34,
+   "caption": "Instruction screen showing a line illustration of holding the phone vertically."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppf68af9hs1ga4j868-sm-f1e55e86.webp",
+   "position": 35,
+   "caption": "Verification processing status screen with a circular countdown and a referral card."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppva0ky7eqg24rrw9e-sm-aa3b9bc7.webp",
+   "position": 36,
+   "caption": "Debit card entry form in a modal sheet with cardholder name, card number, expiry, and CVC fields."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp91k5ebydg658frb5-sm-d028b532.webp",
+   "position": 37,
+   "caption": "Debit card entry form populated with cardholder details and an add button."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp4b235fp65symqb96-sm-28e815db.webp",
+   "position": 38,
+   "caption": "3DS authentication loading state with a circular spinner."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp9n8jq1fwvq02vsa3-sm-357d6b50.webp",
+   "position": 39,
+   "caption": "Wise 3DS card verification prompt requesting confirmation in the Wise app."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppyet1hwvh780m39r5-sm-dad49812.webp",
+   "position": 40,
+   "caption": "Success screen with a green checkmark icon confirming payment processing."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppn097q6aym4c7hb85-sm-260fbbe9.webp",
+   "position": 41,
+   "caption": "List of associated payment cards showing a linked Visa card and an option to add another."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppm7yy5k6j0qz8z4xb-sm-b4450cc2.webp",
+   "position": 42,
+   "caption": "Verification waiting screen showing a countdown circle with promotional card below."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppz40ky3f7tr1aqkww-sm-4d98ff3a.webp",
+   "position": 43,
+   "caption": "Virtual card ready confirmation with mockups and button to add to Apple Wallet."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp8z3tbaxwfy9h9c6s-sm-be6367ba.webp",
+   "position": 44,
+   "caption": "Minimal loading state with a centered circular dot progress indicator."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppqt62saxp6c86e2tv-sm-102c39c2.webp",
+   "position": 45,
+   "caption": "Form to configure a security PIN code with password criteria and one filled field."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppcq671gh33b3kdfyg-sm-2ed9f655.webp",
+   "position": 46,
+   "caption": "Password configuration screen with both passcode fields filled and an accept button."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppwfwc6tgtt5ry0knw-sm-64ab675b.webp",
+   "position": 47,
+   "caption": "Confirmation screen showing a credit card graphic confirming security code setup."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp0bdqdrk9sq0aehkb-sm-1295cfab.webp",
+   "position": 48,
+   "caption": "Debit account dashboard with zero balance, quick action buttons, and empty transactions."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppj07qpgy6x8rrenj7-sm-bb94bf92.webp",
+   "position": 49,
+   "caption": "Credit dashboard displaying available credit balance, quick actions, and recent transactions."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp0yxbnpw6zkwt3tzk-sm-a68f59f4.webp",
+   "position": 50,
+   "caption": "Credit line details screen displaying available credit, monthly payment dates, and payment methods."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pphfqxnk8tkzc2c78s-sm-bce7f373.webp",
+   "position": 51,
+   "caption": "Scrolled view of credit line details detailing monthly payment terms and linked payment methods."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppfe119y5jgrvc7vtn-sm-14c6c880.webp",
+   "position": 52,
+   "caption": "Explanation of monthly credit payments and a breakdown of current credit debt."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppptjrrq852ayeq6cv-sm-3cac0d53.webp",
+   "position": 53,
+   "caption": "Payment options and conditions for repaying the monthly credit balance."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp228a63z3avakrwq9-sm-27e47577.webp",
+   "position": 54,
+   "caption": "Payment card selection list with a saved card and an option to add a card."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppreqceyye96wqmsk4-sm-7cd03be0.webp",
+   "position": 55,
+   "caption": "Debit card entry form displayed in a bottom sheet overlay."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppj5r84mbebaexbe9p-sm-47f2ff7a.webp",
+   "position": 56,
+   "caption": "Credit payment screen with an amount input field and a list of selectable payment methods."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppt3461144dsh35d7q-sm-a97291cf.webp",
+   "position": 57,
+   "caption": "Amount entry step for credit repayment showing an active numeric keypad and an alert banner."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp9gr75v2a58bxxehj-sm-c17c2508.webp",
+   "position": 58,
+   "caption": "Numeric entry step with an entered amount and an active continue button above the number pad."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppg4x61gkq4n01bxzg-sm-7caeee05.webp",
+   "position": 59,
+   "caption": "Card selection screen showing a saved Visa card and an option to add a new card before paying."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppdv9qf00vz9f7aka0-sm-8278b80d.webp",
+   "position": 60,
+   "caption": "Payment authorization screen prompting 3D Secure verification via an external banking app."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp39jzp375p77bz9n0-sm-620982c1.webp",
+   "position": 61,
+   "caption": "Payment confirmation screen with a large checkmark icon and buttons to view details or finish."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp9v4wrw2jpwp8ssbn-sm-54fbe0e6.webp",
+   "position": 62,
+   "caption": "Credit limit increase form with an amount slider and checkboxes to specify the purpose of the request."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp1yhcqczj8a4aryha-sm-90a348be.webp",
+   "position": 63,
+   "caption": "Credit limit request with an amount slider adjusted to 4000 € above checkboxes for selecting reasons."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppmda36zjjdfzgex2x-sm-27f4f16d.webp",
+   "position": 64,
+   "caption": "Credit limit slider set to 4000 € with multiple reason checkboxes checked and an enabled continue button."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppnvgpn99cq4f5dt3w-sm-8d015260.webp",
+   "position": 65,
+   "caption": "Confirmation screen showing the selected credit limit, reasons, and tips to improve approval chances."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pptqr0d94hkzs5pb6c-sm-ab0ba75d.webp",
+   "position": 66,
+   "caption": "Credit limit summary card showing chosen amount and reasons, along with validation tips and action buttons."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppaf345rh27n87wpsg-sm-1b19a8b3.webp",
+   "position": 67,
+   "caption": "Amount input with a numeric keypad and quick selection chips to add money to card."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppvskwp6g0ts8wqps1-sm-df413fd2.webp",
+   "position": 68,
+   "caption": "Top-up form with entered amount and payment method selection with Apple Pay selected."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp5xhm8ydxf1a5zzh1-sm-d511d1f6.webp",
+   "position": 69,
+   "caption": "Top-up form with entered amount and Visa card selected as payment method."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppd9zmqybxpbqe95t7-sm-8b8e68be.webp",
+   "position": 70,
+   "caption": "Top-up confirmation screen displaying transfer amount and source payment card."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppe7zmap55y7yw5n3e-sm-d63de67a.webp",
+   "position": 71,
+   "caption": "Bank 3D Secure verification prompt asking to approve the card recharge in the Wise app."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppd812se5tf3fkf7q3-sm-3b7042b7.webp",
+   "position": 72,
+   "caption": "Send money options page showing bank transfer by IBAN and a promotional banner."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppwryttyg32dwd0c06-sm-cc92bb57.webp",
+   "position": 73,
+   "caption": "Transfer details form with amount, recipient IBAN, recipient name, and concept fields."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppk70tqasv121n44tf-sm-040d993e.webp",
+   "position": 74,
+   "caption": "Transfer details form displaying an invalid amount validation error message."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppsgvven5ksbgen7mm-sm-010099a7.webp",
+   "position": 75,
+   "caption": "Transfer confirmation screen displaying summary details, processing time notice, and continue button."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp437r0y1zd20b8e28-sm-0b4d4f17.webp",
+   "position": 76,
+   "caption": "SMS verification code input screen with placeholder dots and accept button."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp2yykcdpjt8b5eqt8-sm-ecd03f1e.webp",
+   "position": 77,
+   "caption": "SMS verification screen with six-digit one-time code filled in."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp7ga21acgamnbb2gz-sm-c9ac575d.webp",
+   "position": 78,
+   "caption": "Secret security code prompt with an empty masked input field."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp6na40v7bexjn3zfm-sm-9e474147.webp",
+   "position": 79,
+   "caption": "Secret security code prompt with masked password input entered."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp4pjcp540m5c1h6j7-sm-072aadf2.webp",
+   "position": 80,
+   "caption": "Transfer processing confirmation screen with amount sent and estimated arrival time."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp5bgpsp6gpcqp68as-sm-09f4ee98.webp",
+   "position": 81,
+   "caption": "Bank account details displaying account holder name, IBAN, and copy buttons."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppb2zhwhfjtgg26rzr-sm-3be67754.webp",
+   "position": 82,
+   "caption": "Account details screen with a copied notification banner at the top."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pprkpcedpzvg6rggct-sm-a2c22096.webp",
+   "position": 83,
+   "caption": "Empty state illustration and message in the transaction history section."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp4y29mva87nr5ryss-sm-546156a1.webp",
+   "position": 84,
+   "caption": "List of recent purchase transactions with merchant names, dates, and amounts."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppb80qt5ra68n6d0zx-sm-eef15ea4.webp",
+   "position": 85,
+   "caption": "Transaction detail view showing payment information, amount, date, and merchant map."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pprtv81awn4mq8e26y-sm-ca675323.webp",
+   "position": 86,
+   "caption": "Transaction filter bottom sheet with date picker fields over a transaction history list."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp60t9y0jk5pv5yh3z-sm-38bf1675.webp",
+   "position": 87,
+   "caption": "Calendar date picker popup overlaying the transaction filter bottom sheet."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppfvfr6abt0m04qs43-sm-cacf8c6d.webp",
+   "position": 88,
+   "caption": "Transaction filter bottom sheet with selected date range inputs."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp02nmc89vnhn7byxe-sm-13397871.webp",
+   "position": 89,
+   "caption": "Transaction history list filtered by date with an active filter chip at the top."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppn6zr7wpc3dnsp3t3-sm-de8cf99e.webp",
+   "position": 90,
+   "caption": "Perks dashboard featuring professional consultation tiles and accumulated rewards balance."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pps653zfes6ygsjkzy-sm-139cd7c9.webp",
+   "position": 91,
+   "caption": "Cashback partner store list with percentage badges for each brand."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppnkabd03fhdys4e25-sm-dd52028d.webp",
+   "position": 92,
+   "caption": "Partner stores cashback list ending with instructions on how to earn rewards."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppzsrksbmckzrdk4c0-sm-d8a6c003.webp",
+   "position": 93,
+   "caption": "List of available lawyers and legal advisers with availability status and specialties."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppmw9c52f1w9y0yv4j-sm-f1c34e9e.webp",
+   "position": 94,
+   "caption": "Empty chat conversation with a veterinarian showing an offline alert banner and text input field."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp4nhpjas2ny04ff7r-sm-25c87579.webp",
+   "position": 95,
+   "caption": "Chat view with message bubbles, active keyboard input, and an offline status banner."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppk67afmh4w6sc8tr2-sm-cbc9b3fd.webp",
+   "position": 96,
+   "caption": "Chat history screen with sequential message bubbles and a message compose input bar."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppxhd2sgd38jkm1yr0-sm-09daa77d.webp",
+   "position": 97,
+   "caption": "Chat thread displaying an action sheet menu with options to view profile or delete conversation."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppfhr33edak8dchnn6-sm-253c505a.webp",
+   "position": 98,
+   "caption": "Advisor profile showing avatar photo, weekly schedule table, and curriculum bio description."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp1y2snvtxdh4czar1-sm-c9bfb6ac.webp",
+   "position": 99,
+   "caption": "Directory list of medical specialists showing avatars, specialties, and next availability times."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppee1eh5zshy415ye0-sm-d881854e.webp",
+   "position": 100,
+   "caption": "Medical history menu listing sections for allergies, antecedents, treatments, BMI, and documents."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp24sdq7394kxxg4w2-sm-761bbe72.webp",
+   "position": 101,
+   "caption": "List of recorded allergies displaying gluten allergy details and an add button."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppd1fc0cgpcpnsmqc2-sm-62230c24.webp",
+   "position": 102,
+   "caption": "Form to register a new allergy with allergen name, severity slider, and details text area."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppc6t740zpkppcaysg-sm-f9d4d7c7.webp",
+   "position": 103,
+   "caption": "Allergy entry form with allergen name filled as pollen and severity slider adjusted."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp0m4rnrxdw59vyzc0-sm-63c8a986.webp",
+   "position": 104,
+   "caption": "Updated allergy list displaying entries for gluten and pollen with an add button."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppe7ezwhqhr63ewyqv-sm-d64fb578.webp",
+   "position": 105,
+   "caption": "Empty medical history page with a message and a floating action button to add entries."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppyjp5zhty0rbjnpkt-sm-c1196ddf.webp",
+   "position": 106,
+   "caption": "Form for adding a medical antecedent with condition name, dates, and details input fields."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppbhsfvtk93pjnb701-sm-fd084bd5.webp",
+   "position": 107,
+   "caption": "Date picker dialog displayed over the medical form to select a diagnosis date."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppt75fcr1whkh5ymyk-sm-b7222f6d.webp",
+   "position": 108,
+   "caption": "Date picker dialog overlay for selecting a resolution date for the recorded illness."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppb9wbqgsdgqgsm34d-sm-1d6d4e4b.webp",
+   "position": 109,
+   "caption": "Medical antecedent form filled in with illness name, dates, and details."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppe83qandb8dp6ch7z-sm-e78a49db.webp",
+   "position": 110,
+   "caption": "List of medical antecedents showing an added migraine condition entry and an add button."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppbkpds9z2n6qxqbj1-sm-2e198d16.webp",
+   "position": 111,
+   "caption": "Empty medical treatments screen with a prompt and a floating add button."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppa03yhay0qqyt15er-sm-9d0faac6.webp",
+   "position": 112,
+   "caption": "Form for adding a medical treatment with medication name, dosage, and detail fields."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppm9856x6qpg39sq0y-sm-d5f99aee.webp",
+   "position": 113,
+   "caption": "Completed treatment form showing entered medication name, dosage, and details."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp39ysr4730cmxxj68-sm-c0a9712e.webp",
+   "position": 114,
+   "caption": "List of medical treatments showing a saved entry for Ibuprofen and an add button."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp38v50j1byj77j56x-sm-644853af.webp",
+   "position": 115,
+   "caption": "Body mass index overview with an explanatory banner, empty state notice, and add button."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppe48xc343k0j5n5mv-sm-f6b1e251.webp",
+   "position": 116,
+   "caption": "Form with height and weight fields to calculate body mass index."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppwkc7tb4rweg6qykz-sm-080a547c.webp",
+   "position": 117,
+   "caption": "Completed BMI entry form with values entered for height and weight."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp2wjg7r85143ge0hv-sm-d6bf705b.webp",
+   "position": 118,
+   "caption": "Body mass index history screen displaying calculated BMI score and entry details."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppbkjg2ft003jkk8ye-sm-1a0f334b.webp",
+   "position": 119,
+   "caption": "Document folder list showing navigation options for electronic prescriptions and medical reports."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppvv6j3bkwcrnwr6bp-sm-648152bc.webp",
+   "position": 120,
+   "caption": "Empty state notification indicating that no electronic prescriptions are available yet."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppdz00h94asjhq2ygb-sm-a428b169.webp",
+   "position": 121,
+   "caption": "Supermarket reward detail screen explaining cashback terms and monthly maximums."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppzwmdnwty83d6q05r-sm-ca673e41.webp",
+   "position": 122,
+   "caption": "Brand offer page showing cashback percentage, expiration, purchase conditions, and an activate button."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp7xg776y5pdz508zt-sm-7b774d65.webp",
+   "position": 123,
+   "caption": "Expanded offer terms and numbered steps explaining how to activate and receive cashback."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppd5nja1a434qravf5-sm-42185f42.webp",
+   "position": 124,
+   "caption": "Numbered terms and legal conditions for a promotional cashback program."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pppsct9h5jskf0bw5s-sm-c18538da.webp",
+   "position": 125,
+   "caption": "Additional clauses and legal details outlining terms for cardholder reward eligibility."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pppkypss1t0tbjnwtg-sm-8cc2cf35.webp",
+   "position": 126,
+   "caption": "Cards dashboard displaying virtual and physical cards with security and management actions."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppkssd63gh4an7x1jn-sm-67cc7055.webp",
+   "position": 127,
+   "caption": "Virtual card management screen with quick actions, Apple Pay integration, and physical card order option."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppg8zxzgppkxkmmypf-sm-ce867a97.webp",
+   "position": 128,
+   "caption": "Virtual card screen displaying card actions and a prompt to order a physical card."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp7rjxba8gy9gqzmeb-sm-bad0047c.webp",
+   "position": 129,
+   "caption": "Delivery address confirmation screen for ordering a physical debit card."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp46djttv46qrfyfg5-sm-e4ede5f9.webp",
+   "position": 130,
+   "caption": "Confirmation screen showing that the physical card is on its way with an option to add money."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp7kqf3hw2ngaycpmt-sm-0acb9224.webp",
+   "position": 131,
+   "caption": "Card management screen showing an inactive physical card ready to be activated."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp66ce63r3r9ay4rm1-sm-32ba6132.webp",
+   "position": 132,
+   "caption": "Card details screen displaying masked card number, expiration date, CVC, and a countdown timer."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppw914c1hy5x2yr4z4-sm-15afef97.webp",
+   "position": 133,
+   "caption": "Card PIN reveal screen displaying the security PIN with an auto-hide countdown timer."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppnn5tqvg7mvybcbrr-sm-e531ecfa.webp",
+   "position": 134,
+   "caption": "Settings menu listing options for account, security, and profile."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp76n1vdvb44jq4z0x-sm-cd56a599.webp",
+   "position": 135,
+   "caption": "Profile settings menu with social links, legal documents, and log out option."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppww9vnxma49e6vjjr-sm-65c76bc5.webp",
+   "position": 136,
+   "caption": "Access methods screen featuring options to change passcode and toggle biometric access."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppma6sfsjwwa1srpyr-sm-a2167b99.webp",
+   "position": 137,
+   "caption": "Create access passcode screen with empty digit placeholders and security note."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppqg45dxgepvg01436-sm-0dde8911.webp",
+   "position": 138,
+   "caption": "Confirm passcode screen with entered pin dots, numeric keypad, and fraud warning."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp7tnfeek4040mq4pn-sm-2b0478fe.webp",
+   "position": 139,
+   "caption": "Access methods screen displaying the biometric toggle switch enabled."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp88yp084rczm3eyv0-sm-f0b5ebee.webp",
+   "position": 140,
+   "caption": "Contact support page with options for frequently asked questions or opening a live chat."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp85de75vebh9w104h-sm-1893fadb.webp",
+   "position": 141,
+   "caption": "Help center topic grid displaying support categories and an option to message support."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp1ahv757m88aace75-sm-259b43a8.webp",
+   "position": 142,
+   "caption": "List of frequently asked questions regarding a debit card with a bottom contact button."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp89qe8tf86w7rhr9m-sm-ee063b82.webp",
+   "position": 143,
+   "caption": "Virtual assistant chatbot conversation with interactive quick-reply topic buttons."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppzhkhk7zjv8vpkhev-sm-a9a2422c.webp",
+   "position": 144,
+   "caption": "Personal details settings screen listing email, mobile phone, and address."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp6xaz3hj28ne1kvp2-sm-5ab62ddc.webp",
+   "position": 145,
+   "caption": "Form to edit an email address with an input field and an update button."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppegvbqm2h2zk394fm-sm-5acaad53.webp",
+   "position": 146,
+   "caption": "Login screen showing a pre-filled phone number field with country code and a continue button."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppjq2xsc6v2d7554hm-sm-256b24be.webp",
+   "position": 147,
+   "caption": "SMS verification screen with input slots for a six-digit code and a numeric keypad."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppxrawmh696xb69sbz-sm-7a63b66e.webp",
+   "position": 148,
+   "caption": "SMS code verification screen with entered numbers and a loading spinner."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/ppqnqyka6dgwarn0sv-sm-368b5d8b.webp",
+   "position": 149,
+   "caption": "Passcode setup screen displaying empty digit indicators and a security warning card."
+  },
+  {
+   "file": "media/apps/01M8BZB8H4H552SYM0Y8B7AF2P/pp25rc16mznba2nab5-sm-83ac127e.webp",
+   "position": 150,
+   "caption": "Passcode entry screen with partially entered digits and an active numeric keyboard."
+  }
+ ]
+}

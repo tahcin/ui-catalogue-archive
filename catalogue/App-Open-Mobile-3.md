@@ -1,0 +1,15 @@
+# Open (Mobile)
+
+Screens 201–210 of 210.
+
+[Back to Apps](Apps.md) · Page [1](App-Open-Mobile.md) · [2](App-Open-Mobile-2.md) · **3**
+
+| | |
+|---|---|
+| <a href="../media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppjxx9w6sbd2dsae6w-sm-d74125a9.webp"><img src="../media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppjxx9w6sbd2dsae6w-sm-d74125a9.webp" width="360" alt=""></a><br><sub>Permissions list showing options to connect Apple Health, Strava, and Oura.</sub> | <a href="../media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppx7rqctvxfhk6e11x-sm-81959d29.webp"><img src="../media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppx7rqctvxfhk6e11x-sm-81959d29.webp" width="360" alt=""></a><br><sub>Integration promo screen featuring a photo background and a button to connect with Strava.</sub> |
+| <a href="../media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppmy7ywedazjhejry7-sm-1a2d42a8.webp"><img src="../media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppmy7ywedazjhejry7-sm-1a2d42a8.webp" width="360" alt=""></a><br><sub>Settings screen with a confirmation action sheet prompt to sign out.</sub> | <a href="../media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp3yjn5pfq8vss0ht1-sm-07c588d5.webp"><img src="../media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp3yjn5pfq8vss0ht1-sm-07c588d5.webp" width="360" alt=""></a><br><sub>Minimal email entry field with on-screen keyboard.</sub> |
+| <a href="../media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pppde3meqs0gs2q1va-sm-eadaff37.webp"><img src="../media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pppde3meqs0gs2q1va-sm-eadaff37.webp" width="360" alt=""></a><br><sub>Email address entered in the input field with active next button.</sub> | <a href="../media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp5j7q56m95aa0tbkr-sm-5a7172e6.webp"><img src="../media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp5j7q56m95aa0tbkr-sm-5a7172e6.webp" width="360" alt=""></a><br><sub>Password entry form with forgot password link.</sub> |
+| <a href="../media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pppj9hsp22x841fyjs-sm-640753dc.webp"><img src="../media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pppj9hsp22x841fyjs-sm-640753dc.webp" width="360" alt=""></a><br><sub>Password field filled with enabled submit arrow button.</sub> | <a href="../media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pppkmgs0kry02sqb7z-sm-5b8039dd.webp"><img src="../media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pppkmgs0kry02sqb7z-sm-5b8039dd.webp" width="360" alt=""></a><br><sub>Home screen showing daily meditation session and week tracker.</sub> |
+| <a href="../media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp8pbdc5he8k877nsr-sm-0b48c45c.webp"><img src="../media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp8pbdc5he8k877nsr-sm-0b48c45c.webp" width="360" alt=""></a><br><sub>Preview of home screen meditation widgets in medium and large sizes.</sub> | <a href="../media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppxc01h3t5jfpzq6pe-sm-f3b97114.webp"><img src="../media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppxc01h3t5jfpzq6pe-sm-f3b97114.webp" width="360" alt=""></a><br><sub>Quote widgets preview in small, medium, and large layouts.</sub> |
+
+Page [1](App-Open-Mobile.md) · [2](App-Open-Mobile-2.md) · **3**

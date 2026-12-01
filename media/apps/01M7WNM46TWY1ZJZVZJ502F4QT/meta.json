@@ -1,0 +1,615 @@
+{
+ "id": "01M7WNM46TWY1ZJZVZJ502F4QT",
+ "slug": "apple-web",
+ "name": "Apple",
+ "platform": "web",
+ "screen_count": 120,
+ "screen_topics": [
+  "checkout",
+  "product detail",
+  "event detail"
+ ],
+ "pixlpin_url": "https://pixlpin.com/apps/apple-web",
+ "screens": [
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppbg8zmc77w03m5c2c-lg-f1932502.webp",
+   "position": 1,
+   "caption": "Homepage hero section highlighting Apple Intelligence and a MacBook Pro announcement."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp3k5yev6nfv2msyhh-lg-d3595459.webp",
+   "position": 2,
+   "caption": "Expanded store navigation menu showing product categories and quick links."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppn71s5hhhf77caens-lg-00ffb07d.webp",
+   "position": 3,
+   "caption": "Apple Store landing page showing product category icons and the latest hardware releases."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppby7bsep42dqephfw-lg-4c89175b.webp",
+   "position": 4,
+   "caption": "The latest products showcase featuring MacBook Pro, iMac, and Mac mini pre-orders."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppy6dsnjf343k9zydz-lg-9437b150.webp",
+   "position": 5,
+   "caption": "Customer support and service options with cards for Apple Specialist and Today at Apple sessions."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppwpec5zagr0yk4naf-lg-d5e94045.webp",
+   "position": 6,
+   "caption": "Store benefits and financing perks followed by a showcase of featured accessories."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppn7552f0fwhc34v87-lg-92e8ebb2.webp",
+   "position": 7,
+   "caption": "Special savings and carrier promotions section with links to order status and shopping help."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppp9gwwfjzwqbmf97q-lg-745662fd.webp",
+   "position": 8,
+   "caption": "Store terms and conditions disclaimer text followed by the multi-column site footer."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppp3d3zd9mhbg30995-lg-43221a7d.webp",
+   "position": 9,
+   "caption": "Store locator landing page featuring a search bar and a carousel of retail store cards."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pph7bje4spgxabxbfj-lg-4a5169c2.webp",
+   "position": 10,
+   "caption": "Store feature section promoting in-store experiences, demo bookings, and pickup services."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp2j5rmjwzf6ben6qr-lg-1459868a.webp",
+   "position": 11,
+   "caption": "Promotional cards showcasing in-store sessions, kids camp, and retail exclusive offers."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppfqyr7zw0zb80fdag-lg-c1deaaf2.webp",
+   "position": 12,
+   "caption": "Store search input displaying a dropdown menu with location suggestions."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp1fr1chrgkk1ep6bm-lg-b75d9e58.webp",
+   "position": 13,
+   "caption": "Store search results displaying nearby Apple retail store cards and hours."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppnd9nztr2mw6yz0h7-lg-805a12bb.webp",
+   "position": 14,
+   "caption": "Map view showing the geographic area around Oakland for store searches."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pphp2nacs242ajj9x5-lg-f6cdadaa.webp",
+   "position": 15,
+   "caption": "Interactive map view with a store location popover marker for Apple Bay Street."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp03yhkq0bq272ycs1-lg-1ea81a89.webp",
+   "position": 16,
+   "caption": "Retail store page showing available services, opening status, and store facade."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp129081vzthd7arb8-lg-d8f0a33d.webp",
+   "position": 17,
+   "caption": "Store detail section with address, daily operating hours, and creative sessions."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp3jsr0j5jqksnzbmd-lg-a966fb72.webp",
+   "position": 18,
+   "caption": "Modal dialog displaying in-store and online services offered at a retail store location."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppse9zbg0nkm8xjp93-lg-6c6668c8.webp",
+   "position": 19,
+   "caption": "Scrolled view of the store services dialog detailing shopping, support, and online options."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pps6rmcyryf6hs48ay-lg-8a2e1f3b.webp",
+   "position": 20,
+   "caption": "Store services modal scrolled down to show online assistance and purchasing options."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp62d7q4w2pmg747w4-sm-4f977bce.webp",
+   "position": 21,
+   "caption": "Bottom section of the store services modal showing financing, virtual sessions, and support."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppxd9hvqe61t8fb809-sm-bc93a1d7.webp",
+   "position": 22,
+   "caption": "Mac category storefront showcasing various models with pricing and buy buttons."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp0xhpeysmyzq9c6v2-sm-c16d5ab1.webp",
+   "position": 23,
+   "caption": "Shopping guides and financing options cards for buying a Mac."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp8jr7cyvwny9z22bz-sm-0973a64c.webp",
+   "position": 24,
+   "caption": "Information cards highlighting customization and accessories for Mac."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppm1bcppxr0r9czdwm-sm-b4f68f97.webp",
+   "position": 25,
+   "caption": "MacBook Air modal detail popup with size selector and key specifications."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppg7fq3h305kre19hf-sm-c40cfad3.webp",
+   "position": 26,
+   "caption": "iMac product quick view modal with specs, color options, and preorder button."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppva6xtxz1pfd2z6he-sm-5bcbc2af.webp",
+   "position": 27,
+   "caption": "iMac modal detail showing the rear pink color preview and specs list."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppabcafzf7qntwgt2h-sm-cefaa94c.webp",
+   "position": 28,
+   "caption": "Smart speaker category overview featuring two speaker models with prices and buy options."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppd0bx0yqnrvc1c823-sm-d6da410d.webp",
+   "position": 29,
+   "caption": "Product configuration page for a smart speaker with color options and value propositions."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp5gfya91r49v4e2ws-sm-84267bc9.webp",
+   "position": 30,
+   "caption": "Product details with selected orange speaker, delivery estimate, warranty add-on, and Add to Bag button."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp0yztgmjv6jebfwze-sm-d045c67c.webp",
+   "position": 31,
+   "caption": "Feature highlights thumbnail gallery and model comparison section intro."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp7bdsfwtj7p8s0sfk-sm-3e6e1879.webp",
+   "position": 32,
+   "caption": "Side-by-side comparison between mini and standard smart speaker models with prices and sound highlights."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppa5n63ge88emv5kah-sm-a8a2b829.webp",
+   "position": 33,
+   "caption": "Side-by-side technical specification comparison table for audio, voice assistant, and smart home hub."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp4s1bj67nmr1f9tgk-sm-9ef08818.webp",
+   "position": 34,
+   "caption": "Music subscription promotion banner offering three free months with speaker purchase."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp0fvtrv507xbq9340-sm-a3272ca0.webp",
+   "position": 35,
+   "caption": "Modal dialog to check store pickup and delivery availability for a product."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp6ftj7dg7hq01kgym-sm-656cab4f.webp",
+   "position": 36,
+   "caption": "Modal dialog displaying store pickup availability results across nearby retail stores."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pprrhman0vtyym47em-sm-8630ece5.webp",
+   "position": 37,
+   "caption": "Delivery options modal with a postal code input field."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp12kcwrr22qfyvaf5-sm-2f7c3a61.webp",
+   "position": 38,
+   "caption": "Delivery options modal with a postal code entered in the input field."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppks95pqb4wjm7sf0m-sm-529b4b36.webp",
+   "position": 39,
+   "caption": "Delivery options modal listing standard shipping delivery times and rates."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp7n1zmfdnh05qpdj2-sm-1772015f.webp",
+   "position": 40,
+   "caption": "Product detail page with speaker photo, pickup details, pricing, and add to bag button."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppwn1bwz1vwn1hxaky-sm-58312944.webp",
+   "position": 41,
+   "caption": "Accessory recommendations page with a review bag button after adding an item."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppxqh7pzb7d9x9y6yv-sm-f2232d37.webp",
+   "position": 42,
+   "caption": "Grid of recommended smart home accessories with configurations and add to bag buttons."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp2r8f4se01gzpf13a-sm-ab17e752.webp",
+   "position": 43,
+   "caption": "Modal dialog with options to save a product to a new or existing list."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppw3k9w2c5kdg4cc0n-sm-f5039444.webp",
+   "position": 44,
+   "caption": "Modal dialog prompting to enter a name for a new saved items list."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppq3pe3pdqmjv8d2pe-sm-b0ead6e8.webp",
+   "position": 45,
+   "caption": "Modal dialog with a list name entered and an active confirm button."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp15jxbb78t1er7sj2-sm-c16fab3a.webp",
+   "position": 46,
+   "caption": "Product details page displaying a banner confirming the item was saved to a list."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppe72607e1at3w5tb2-sm-c6535c73.webp",
+   "position": 47,
+   "caption": "Fullscreen image viewer displaying an expanded top view of an orange speaker."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppetgfqjwmw58bt6kb-sm-189297c0.webp",
+   "position": 48,
+   "caption": "Shopping bag dropdown overlay showing items in the bag and account shortcuts."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp1s1y2ydngy6z4zs0-sm-ddb1d716.webp",
+   "position": 49,
+   "caption": "Shopping bag page displaying total price, checkout buttons, and item summary."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppzet8e9dywqnkzr8t-sm-0f65303d.webp",
+   "position": 50,
+   "caption": "Lower section of a shopping bag page showing subtotal, shipping, and checkout buttons."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppwz6ksfjfbnctw7vm-sm-3cc26051.webp",
+   "position": 51,
+   "caption": "Empty shopping bag notification banner with item removal confirmation and sign-in options."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppadb2kz3hbv1d1krm-sm-5176a3af.webp",
+   "position": 52,
+   "caption": "Empty shopping bag page with options to sign in, continue shopping, and view new arrivals."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppktksc9zmr5yhqdx5-sm-41638a07.webp",
+   "position": 53,
+   "caption": "Delivery method selection with options to deliver or pick up and standard shipping time slots."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp3y9nba6htftja50g-sm-84bbecfd.webp",
+   "position": 54,
+   "caption": "Checkout step showing delivery method time slots and a continue button."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppjp018y4m9rkz5g93-sm-63c9db6d.webp",
+   "position": 55,
+   "caption": "Overlay modal displaying delivery method options with shipping total banner."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp5cebtk0qrn9smsdg-sm-fba46ae4.webp",
+   "position": 56,
+   "caption": "Shipping address form with fields for recipient name, street address, and postal code."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppwatcybd91q29e5nh-sm-c5023b3d.webp",
+   "position": 57,
+   "caption": "Shipping address form showing a character limit error message on the street address field."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pptcmaqd8a7ekav9vy-sm-583ae0b3.webp",
+   "position": 58,
+   "caption": "Completed shipping address form with recipient name, address lines, and postal code."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppp4qa4hag0pf0jkaz-sm-88caf1ff.webp",
+   "position": 59,
+   "caption": "Contact information section during checkout with email and phone fields and business checkbox."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppreye9sy25hd0z0as-sm-c983ab1a.webp",
+   "position": 60,
+   "caption": "Filled contact details with email and mobile phone number and a continue to payment button."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppg5srbdfwp784yhz0-sm-690931d5.webp",
+   "position": 61,
+   "caption": "Payment method selection with options for credit or debit card and Apple Pay."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pptg3byamzk80452k0-sm-cce0cbd9.webp",
+   "position": 62,
+   "caption": "Payment details form with credit card input fields and billing address checkbox."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp7dtf0f70k59jnew9-sm-6b200bc9.webp",
+   "position": 63,
+   "caption": "Credit card payment form filled in with card details and billing address checked."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppws00hwweekdfyjcs-sm-d035e556.webp",
+   "position": 64,
+   "caption": "Checkout screen scrolled down showing the Review Your Order button and payment FAQ."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pphjwya2dr4v5zc2fg-sm-e9abccea.webp",
+   "position": 65,
+   "caption": "Order review page displaying estimated delivery, product details, and shipping info."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppwbdpp8wq8qhd9bg0-sm-b36d4d68.webp",
+   "position": 66,
+   "caption": "Checkout review section showing delivery address, payment method, and subtotal."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppethfhby9dtchefb0-sm-82be1f1e.webp",
+   "position": 67,
+   "caption": "Order summary with total amount, tax calculation, and Place Your Order button."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppeyjn8jatdjpy69y0-sm-85f477a4.webp",
+   "position": 68,
+   "caption": "Order confirmation screen displaying order number, delivery date, and product image."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppmrxqxppyt5dhhf8n-sm-3d1f0ada.webp",
+   "position": 69,
+   "caption": "Checkout delivery options with pickup store selection and retail locations list."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pptyy5wx912gkefgah-sm-7ac417f3.webp",
+   "position": 70,
+   "caption": "Store pickup selection showing store details, operating hours, and a map view."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppphw1wkqzrs0727zm-sm-0645ce3e.webp",
+   "position": 71,
+   "caption": "Shipping address selector and contact information entry form during checkout."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp0fygbdw670meqkjh-sm-b1f3ecc8.webp",
+   "position": 72,
+   "caption": "Modal dialog form for editing shipping address details and postal code."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp7x0dnrv58eg7sh8m-sm-45c4fb95.webp",
+   "position": 73,
+   "caption": "Address editing modal dialog with street address entered into the form."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppe4nm265acs006b7j-sm-4c61d946.webp",
+   "position": 74,
+   "caption": "Checkout delivery page showing the selected shipping address and contact fields."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp1a1xstza8ts9x7j2-sm-58c764c8.webp",
+   "position": 75,
+   "caption": "Empty shopping bag menu overlay with profile navigation links."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppkspramtfng2fbnf8-sm-14c43740.webp",
+   "position": 76,
+   "caption": "Account dashboard with upcoming delivery status card and signed-in devices overview."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppzjexgn2yme5n03e1-sm-2bbfc77d.webp",
+   "position": 77,
+   "caption": "Account dashboard displaying a delivered item status card and list of user devices."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppbmx2gshhfa5mncbh-sm-02680ca3.webp",
+   "position": 78,
+   "caption": "Devices section with product cards and quick links to orders and saved items."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp9epeatmgt4nzyphq-sm-b3197c4e.webp",
+   "position": 79,
+   "caption": "Account navigation cards for viewing order history and saved products."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppvfazd8gngjvhmm98-sm-dc601dc1.webp",
+   "position": 80,
+   "caption": "Account settings page with shipping address, billing contact, and payment details."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp4pyhzspnjxg1hw96-sm-0880bef9.webp",
+   "position": 81,
+   "caption": "Order history page displaying a card for an ordered item with delivery estimate."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp0sqav3536jfggdjn-sm-55dba895.webp",
+   "position": 82,
+   "caption": "Landing page for local workshop sessions with a hero banner and location selector."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppdga43d9cw91597s7-sm-2e35aa0d.webp",
+   "position": 83,
+   "caption": "Empty state prompt to choose a location for viewing scheduled sessions, with a date selector above."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppabr4v0b5hx2q6dkf-sm-6d1d330a.webp",
+   "position": 84,
+   "caption": "Modal dialog to find sessions near current location or select an Apple Store by country and store dropdown."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppvsmw89zpyswjd6q8-sm-f978be6f.webp",
+   "position": 85,
+   "caption": "Modal dialog to find sessions by using current location or selecting a store from dropdown menus."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp31mda72znh2mgsje-sm-18dbbf64.webp",
+   "position": 86,
+   "caption": "Session discovery page featuring an Apple Camp carousel slide and current store location link."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp3zz2kmhsspxs8snh-sm-4a56cfaf.webp",
+   "position": 87,
+   "caption": "Category banner for Live at the Apple Store sessions with navigation tabs and overhead crowd photo."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppc9218f103sb2enrx-sm-5c8c6e98.webp",
+   "position": 88,
+   "caption": "Daily Sessions category header with tab navigation and a background photo of people learning."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp6ctpj6q6yjsndsq2-sm-6699be6c.webp",
+   "position": 89,
+   "caption": "Grid of session cards showing Mac, iPad, and photo tour workshops with cover images."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp7nkby6g77t9wj3tb-sm-4bbe6672.webp",
+   "position": 90,
+   "caption": "List of upcoming session times and workshop titles grouped by day with details buttons."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppt2m950n5tp2wx4ht-sm-cb698f70.webp",
+   "position": 91,
+   "caption": "List of scheduled in-store sessions grouped by date with a button to view full calendar."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppht3xyvvw7y3kz3hb-sm-0143ca9d.webp",
+   "position": 92,
+   "caption": "Session calendar view with horizontal date bar, active date selected, and upcoming event preview."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp3kn5xagbvp8y32pp-sm-b98f9373.webp",
+   "position": 93,
+   "caption": "Calendar schedule listing available sessions for the selected day with imagery and detail links."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pppq5taaxd9gnkbymw-sm-9f8d895c.webp",
+   "position": 94,
+   "caption": "Scrollable list of multiple sessions scheduled for a selected calendar date."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppzv11j87szfbg64jc-sm-ab86e847.webp",
+   "position": 95,
+   "caption": "Calendar view with Sunday selected showing a workshop card and filter trigger."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp95a5y0nqe66ahr5g-sm-cce88b83.webp",
+   "position": 96,
+   "caption": "Filter modal overlay with selectable chips for session format, topics, and session types."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp5ty26pyz0wxg7z8v-sm-7d0c3158.webp",
+   "position": 97,
+   "caption": "Filter dialog showing Art & Design topic selected with updated results button."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppc8bav9fpz7zdktjf-sm-dda9ed57.webp",
+   "position": 98,
+   "caption": "Calendar view displaying filtered workshop results for Art & Design on the selected date."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppms2yn4me9ecgxqg9-sm-378c5e59.webp",
+   "position": 99,
+   "caption": "Event detail header showing a hero photo of drawing on an iPad with workshop title and location."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppxscqmgh0zkahpgk9-sm-99743e7f.webp",
+   "position": 100,
+   "caption": "Workshop event detail view with a date selector, sign-up button, description, and location."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppqe4gnrr31ffkvm8y-sm-754e3206.webp",
+   "position": 101,
+   "caption": "Open dropdown menu showing upcoming dates, times, and availability for a workshop."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppzax9srgzcsf6fvy5-sm-7c0b54be.webp",
+   "position": 102,
+   "caption": "Workshop details updated with a selected date and time, ready for sign-up."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp3zzvqggjyfev25by-sm-11b5491a.webp",
+   "position": 103,
+   "caption": "Workshop details page showing social sharing buttons to spread the word."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp8yttvmfpmzded5v3-sm-63974b91.webp",
+   "position": 104,
+   "caption": "Order lookup page with options to sign in or enter an order number and email address."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp10ywp9wf6ryp6tx9-sm-20a5ccd0.webp",
+   "position": 105,
+   "caption": "Order lookup form filled with an order number and email address."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppadypphavnadfy3vk-sm-52d0a351.webp",
+   "position": 106,
+   "caption": "Order lookup page displaying an error banner stating information does not match records."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppy0k98kd28k68m68e-sm-2a2512a7.webp",
+   "position": 107,
+   "caption": "Order lookup form with an inline validation error for a missing order number."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppycvpkzct9hne50xe-sm-f59336de.webp",
+   "position": 108,
+   "caption": "Order lookup form with corrected order number and email entered."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppvmf7sd4fqv76c9jx-sm-29407dc8.webp",
+   "position": 109,
+   "caption": "Order summary page showing item status, delivery timeline progress, and product image."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppk9dz5atj1bgmybj1-sm-aa9cca6a.webp",
+   "position": 110,
+   "caption": "Order status view scrolled down to reveal delivery address and payment summary."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppzhpan6d1da9h76pr-sm-c9212074.webp",
+   "position": 111,
+   "caption": "Completed order details view showing delivered status, invoice link, and shipment tracker."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp5q7esz6xb9h3mkcy-sm-843e48a9.webp",
+   "position": 112,
+   "caption": "Saved items overview page introducing saves and showing preview cards of saved products."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppadw0fcqp8a7wvayz-sm-36c0b180.webp",
+   "position": 113,
+   "caption": "Saved collections list displaying folders for all saved products and specific lists like Home Office."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppkrhzd88z7efwjwsk-sm-ea8f9676.webp",
+   "position": 114,
+   "caption": "Saved list details view showing saved HomePod mini with price, purchase button, and share list option."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppa536ms0dagx91z0q-sm-174baf40.webp",
+   "position": 115,
+   "caption": "Saved list details view with social share options including copy link and email icons."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppgftmncfgc2esqwzq-sm-64f85c91.webp",
+   "position": 116,
+   "caption": "Certified Refurbished storefront landing page with category icons and warranty promotion banner."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppxx3q8eq3qjvpknwy-sm-bbd9b3d3.webp",
+   "position": 117,
+   "caption": "Grid of featured refurbished Apple products showing images, device specifications, and prices."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppxf5s3je2d882msvs-sm-61093ce5.webp",
+   "position": 118,
+   "caption": "Promotional section detailing Apple Trade In program and service guarantees for refurbished purchases."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/pp4b1r3ztbnqbt3bq9-sm-0a1a66a0.webp",
+   "position": 119,
+   "caption": "Apple Certified Refurbished overview page explaining the refurbishment promise with an iMac photo."
+  },
+  {
+   "file": "media/apps/01M7WNM46TWY1ZJZVZJ502F4QT/ppchbxf08zb49nzdje-sm-81ab05fe.webp",
+   "position": 120,
+   "caption": "Information section for AppleCare support, free delivery, and financing options for refurbished products."
+  }
+ ]
+}

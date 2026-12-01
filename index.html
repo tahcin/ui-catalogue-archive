@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pixlpin Archive</title>
+<style>
+:root {
+  --bg: #f6f5f2; --surface: #ffffff; --ink: #1b1b1a; --muted: #6d6b66; --line: #e3e1dc;
+  --accent: #2f5bd3; --chip: #ecebe7; --chip-on: #1b1b1a; --chip-on-ink: #fff; --shade: rgba(20,20,18,.72);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #121211; --surface: #1c1c1b; --ink: #ecebe8; --muted: #9a9892; --line: #2c2c2a;
+    --accent: #7c9cff; --chip: #252524; --chip-on: #ecebe8; --chip-on-ink: #121211; --shade: rgba(0,0,0,.82); }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Inter", system-ui, sans-serif; }
+header { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.bar { max-width: 1600px; margin: 0 auto; padding: 14px 20px; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+h1 { font-size: 16px; margin: 0 8px 0 0; font-weight: 650; letter-spacing: -.01em; }
+.tabs { display: flex; gap: 2px; background: var(--chip); padding: 3px; border-radius: 9px; }
+.tabs button { border: 0; background: none; color: var(--muted); padding: 6px 12px; border-radius: 7px; font: inherit; cursor: pointer; }
+.tabs button.on { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+input[type=search], select { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; }
+input[type=search] { flex: 1; min-width: 180px; max-width: 420px; }
+.count { color: var(--muted); margin-left: auto; font-variant-numeric: tabular-nums; }
+.chips { max-width: 1600px; margin: 0 auto; padding: 0 20px 12px; display: flex; gap: 6px; flex-wrap: wrap; }
+.chip { border: 0; background: var(--chip); color: var(--ink); padding: 5px 11px; border-radius: 999px; font: inherit; font-size: 13px; cursor: pointer; }
+.chip.on { background: var(--chip-on); color: var(--chip-on-ink); }
+.chip small { color: inherit; opacity: .6; margin-left: 4px; }
+label.tog { display: flex; align-items: center; gap: 6px; color: var(--muted); cursor: pointer; }
+main { max-width: 1600px; margin: 0 auto; padding: 20px; }
+.grid { columns: 4 260px; column-gap: 16px; }
+.card { break-inside: avoid; margin: 0 0 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; cursor: pointer; transition: transform .15s ease, box-shadow .15s ease; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,.08); }
+.card .thumb { position: relative; background: var(--chip); }
+.card img, .card video { display: block; width: 100%; height: auto; min-height: 80px; }
+.card .badge { position: absolute; top: 8px; right: 8px; background: var(--shade); color: #fff; font-size: 11px; padding: 2px 7px; border-radius: 5px; }
+.card .meta { padding: 9px 11px 11px; }
+.card .t { font-weight: 560; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card .s { color: var(--muted); font-size: 12.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.apps { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+.app .strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; background: var(--line); aspect-ratio: 16/9; overflow: hidden; }
+.app .strip img { width: 100%; height: 100%; object-fit: cover; object-position: top; min-height: 0; }
+.empty { color: var(--muted); text-align: center; padding: 60px 0; }
+#sentinel { height: 1px; }
+dialog { border: 0; padding: 0; background: transparent; max-width: none; max-height: none; width: 100vw; height: 100vh; }
+dialog::backdrop { background: var(--shade); }
+.modal { display: grid; grid-template-columns: 1fr 340px; height: 100%; }
+.stage { display: flex; align-items: center; justify-content: center; padding: 24px; overflow: auto; position: relative; }
+.stage img, .stage video { max-width: 100%; max-height: calc(100vh - 48px); border-radius: 8px; box-shadow: 0 10px 40px rgba(0,0,0,.4); }
+.side { background: var(--surface); color: var(--ink); padding: 22px; overflow-y: auto; border-left: 1px solid var(--line); }
+.side h2 { font-size: 18px; margin: 0 0 6px; letter-spacing: -.01em; }
+.side p { margin: 0 0 14px; color: var(--muted); }
+.side dl { display: grid; grid-template-columns: 84px 1fr; gap: 6px 10px; margin: 0 0 16px; font-size: 13px; }
+.side dt { color: var(--muted); } .side dd { margin: 0; word-break: break-word; }
+.side a { color: var(--accent); text-decoration: none; } .side a:hover { text-decoration: underline; }
+.kw { display: flex; flex-wrap: wrap; gap: 4px; } .kw span { background: var(--chip); padding: 2px 8px; border-radius: 999px; font-size: 12px; }
+.x, .nav { position: absolute; border: 0; background: var(--shade); color: #fff; width: 38px; height: 38px; border-radius: 50%; font-size: 18px; cursor: pointer; }
+.x { top: 16px; left: 16px; } .nav.prev { left: 16px; top: 50%; } .nav.next { right: 16px; top: 50%; }
+.screens { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; width: 100%; align-self: start; }
+.screens figure { margin: 0; background: var(--surface); border-radius: 8px; overflow: hidden; }
+.screens img { width: 100%; display: block; max-height: none; box-shadow: none; border-radius: 0; cursor: zoom-in; }
+.screens figcaption { padding: 8px 10px; font-size: 12px; color: var(--muted); }
+@media (max-width: 800px) {
+  .bar { padding: 12px 16px; } .chips, main { padding-left: 16px; padding-right: 16px; }
+  .modal { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+  .stage { padding: 56px 12px 12px; } .stage img, .stage video { max-height: 60vh; }
+  .side { border-left: 0; border-top: 1px solid var(--line); }
+  .count { width: 100%; margin: 0; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <h1>Pixlpin Archive</h1>
+    <div class="tabs"><button data-tab="designs" class="on">Designs</button><button data-tab="apps">Apps</button></div>
+    <input type="search" id="q" placeholder="Search titles, creators, keywords…">
+    <select id="cat"><option value="">All categories</option></select>
+    <label class="tog"><input type="checkbox" id="vid"> Video only</label>
+    <span class="count" id="count"></span>
+  </div>
+  <div class="chips" id="chips"></div>
+</header>
+<main><div id="out"></div><div id="sentinel"></div></main>
+<dialog id="dlg"></dialog>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => (s || "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const safeUrl = u => /^https?:\/\//.test(u || "") ? u : "";
+let D = [], A = [], tab = "designs", sec = "", list = [], shown = 0, cur = -1;
+const PAGE = 60;
+
+fetch("gallery/data.json").then(r => r.json()).then(j => {
+  D = j.designs; A = j.apps;
+  D.forEach(d => d._q = [d.t, d.d, d.cr, d.k, d.c, d.s].join(" ").toLowerCase());
+  A.forEach(a => a._q = [a.n, a.d].join(" ").toLowerCase());
+  const p = new URLSearchParams(location.hash.slice(1));
+  if (p.get("tab")) tab = p.get("tab");
+  sec = p.get("s") || ""; $("#q").value = p.get("q") || ""; $("#vid").checked = p.get("v") === "1";
+  syncTabs(); buildChips(); buildCats(p.get("c") || ""); render();
+});
+
+function syncTabs() {
+  document.querySelectorAll(".tabs button").forEach(b => b.classList.toggle("on", b.dataset.tab === tab));
+  const d = tab === "designs";
+  $("#cat").style.display = d ? "" : "none"; $(".tog").style.display = d ? "" : "none"; $("#chips").style.display = d ? "" : "none";
+}
+function countBy(arr, f) { const m = new Map(); arr.forEach(x => m.set(f(x), (m.get(f(x)) || 0) + 1)); return [...m].sort((a, b) => b[1] - a[1]); }
+function buildChips() {
+  $("#chips").innerHTML = `<button class="chip ${sec ? "" : "on"}" data-s="">All<small>${D.length}</small></button>` +
+    countBy(D, d => d.s).map(([s, n]) => `<button class="chip ${s === sec ? "on" : ""}" data-s="${esc(s)}">${esc(s)}<small>${n}</small></button>`).join("");
+}
+function buildCats(keep) {
+  const pool = sec ? D.filter(d => d.s === sec) : D;
+  $("#cat").innerHTML = `<option value="">All categories</option>` +
+    countBy(pool.filter(d => d.c), d => d.c).map(([c, n]) => `<option value="${esc(c)}">${esc(c)} (${n})</option>`).join("");
+  $("#cat").value = keep || "";
+}
+function saveHash() {
+  const p = new URLSearchParams();
+  if (tab !== "designs") p.set("tab", tab); if (sec) p.set("s", sec);
+  if ($("#q").value) p.set("q", $("#q").value); if ($("#cat").value) p.set("c", $("#cat").value); if ($("#vid").checked) p.set("v", "1");
+  history.replaceState(null, "", "#" + p);
+}
+function render() {
+  const q = $("#q").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const match = x => q.every(w => x._q.includes(w));
+  if (tab === "designs") {
+    const c = $("#cat").value, v = $("#vid").checked;
+    list = D.filter(d => (!sec || d.s === sec) && (!c || d.c === c) && (!v || d.v) && match(d));
+    $("#out").className = "grid";
+  } else {
+    list = A.filter(match); $("#out").className = "apps";
+  }
+  $("#count").textContent = `${list.length.toLocaleString()} ${tab === "designs" ? "designs" : "apps"}`;
+  $("#out").innerHTML = list.length ? "" : `<div class="empty">Nothing matches.</div>`;
+  shown = 0; more(); saveHash(); window.scrollTo(0, 0);
+}
+function more() {
+  const frag = document.createDocumentFragment();
+  list.slice(shown, shown + PAGE).forEach((x, i) => {
+    const el = document.createElement("div"), idx = shown + i;
+    if (tab === "designs") {
+      el.className = "card";
+      const img = x.th || (x.v ? null : x.m);
+      const media = img ? `<img loading="lazy" src="${esc(img)}" alt="">` : `<video muted loop playsinline preload="metadata" src="${esc(x.m)}"></video>`;
+      el.innerHTML = `<div class="thumb">${media}${x.v ? '<span class="badge">▶ Video</span>' : ""}</div>
+        <div class="meta"><div class="t">${esc(x.t)}</div><div class="s">${esc(x.cr || x.c || x.s)}</div></div>`;
+      if (x.v) {
+        el.addEventListener("mouseenter", () => { const t = el.querySelector(".thumb"); if (!t.querySelector("video")) { const vd = document.createElement("video"); Object.assign(vd, { muted: true, loop: true, playsInline: true, src: x.m }); vd.style.cssText = "position:absolute;inset:0;width:100%;height:100%;object-fit:cover"; t.appendChild(vd); } t.querySelector("video").play().catch(() => {}); });
+        el.addEventListener("mouseleave", () => { const vd = el.querySelector(".thumb video"); if (vd && x.th) vd.pause(); });
+      }
+    } else {
+      el.className = "card app";
+      el.innerHTML = `<div class="strip">${x.sc.slice(0, 3).map(s => `<img loading="lazy" src="${esc(s.m)}" alt="">`).join("")}</div>
+        <div class="meta"><div class="t">${esc(x.n)}</div><div class="s">${x.sc.length} screens saved</div></div>`;
+    }
+    el.onclick = () => open(idx);
+    frag.appendChild(el);
+  });
+  $("#out").appendChild(frag); shown += PAGE;
+}
+new IntersectionObserver(e => { if (e[0].isIntersecting && shown < list.length) more(); }, { rootMargin: "1200px" }).observe($("#sentinel"));
+
+function open(i) {
+  cur = i; const x = list[i], dlg = $("#dlg");
+  let stage, side;
+  if (tab === "designs") {
+    stage = x.v ? `<video src="${esc(x.m)}" ${x.th ? `poster="${esc(x.th)}"` : ""} controls autoplay loop muted playsinline></video>` : `<img src="${esc(x.m || x.th)}" alt="">`;
+    const kw = [...new Set((x.k || "").split(",").map(s => s.trim()).filter(Boolean))];
+    side = `<h2>${esc(x.t)}</h2><p>${esc(x.d)}</p><dl>
+      <dt>Section</dt><dd>${esc(x.s)}</dd>${x.c ? `<dt>Category</dt><dd>${esc(x.c)}</dd>` : ""}
+      ${x.cr ? `<dt>Creator</dt><dd>${safeUrl(x.cu) ? `<a href="${esc(x.cu)}" target="_blank" rel="noopener">${esc(x.cr)}</a>` : esc(x.cr)}</dd>` : ""}
+      ${x.dt ? `<dt>Published</dt><dd>${esc(x.dt)}</dd>` : ""}
+      ${safeUrl(x.src) ? `<dt>Source</dt><dd><a href="${esc(x.src)}" target="_blank" rel="noopener">Original post ↗</a></dd>` : ""}
+      <dt>Pixlpin</dt><dd><a href="${esc(x.u)}" target="_blank" rel="noopener">View on site ↗</a></dd>
+      <dt>File</dt><dd><a href="${esc(x.m || x.th)}" target="_blank">${esc((x.m || x.th).split("/").pop())}</a></dd></dl>
+      ${kw.length ? `<div class="kw">${kw.map(k => `<span>${esc(k)}</span>`).join("")}</div>` : ""}`;
+  } else {
+    stage = `<div class="screens">${x.sc.map(s => `<figure><a href="${esc(s.m)}" target="_blank"><img loading="lazy" src="${esc(s.m)}" alt=""></a><figcaption>${esc(s.c)}</figcaption></figure>`).join("")}</div>`;
+    side = `<h2>${esc(x.n)}</h2><p>${esc(x.d)}</p><dl><dt>Saved</dt><dd>${x.sc.length} screens</dd>
+      <dt>Pixlpin</dt><dd><a href="${esc(x.u)}" target="_blank" rel="noopener">All screens on site ↗</a></dd></dl>`;
+  }
+  dlg.innerHTML = `<div class="modal"><div class="stage">${stage}
+    <button class="x" aria-label="Close">✕</button>
+    ${tab === "designs" ? `<button class="nav prev" aria-label="Previous">‹</button><button class="nav next" aria-label="Next">›</button>` : ""}</div>
+    <aside class="side">${side}</aside></div>`;
+  dlg.querySelector(".x").onclick = () => dlg.close();
+  dlg.querySelector(".prev")?.addEventListener("click", () => step(-1));
+  dlg.querySelector(".next")?.addEventListener("click", () => step(1));
+  if (!dlg.open) dlg.showModal();
+}
+function step(d) { const n = cur + d; if (n >= 0 && n < list.length) open(n); }
+$("#dlg").addEventListener("click", e => { if (e.target.classList.contains("stage")) $("#dlg").close(); });
+$("#dlg").addEventListener("close", () => { $("#dlg").innerHTML = ""; });
+document.addEventListener("keydown", e => { if (!$("#dlg").open || tab !== "designs") return; if (e.key === "ArrowRight") step(1); if (e.key === "ArrowLeft") step(-1); });
+
+document.querySelectorAll(".tabs button").forEach(b => b.onclick = () => { tab = b.dataset.tab; syncTabs(); render(); });
+$("#chips").onclick = e => { const b = e.target.closest(".chip"); if (!b) return; sec = b.dataset.s; buildChips(); buildCats(""); render(); };
+let tmr; $("#q").oninput = () => { clearTimeout(tmr); tmr = setTimeout(render, 180); };
+$("#cat").onchange = render; $("#vid").onchange = render;
+</script>
+</body>
+</html>
