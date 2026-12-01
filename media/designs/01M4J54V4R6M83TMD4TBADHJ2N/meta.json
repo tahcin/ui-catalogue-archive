@@ -1,0 +1,41 @@
+{
+ "id": "01M4J54V4R6M83TMD4TBADHJ2N",
+ "slug": "firecrawl",
+ "title": "Firecrawl",
+ "description": "A recorded web app walkthrough of Firecrawl detailing the landing page hero, account registration, email confirmation, onboarding survey modal, and main developer API dashboard.",
+ "section": "Apps & Screenshots",
+ "category": "Developer Tools",
+ "type": "video",
+ "creator": {
+  "name": "Firecrawl",
+  "url": "https://www.firecrawl.dev/"
+ },
+ "source_url": "https://www.firecrawl.dev/",
+ "pixlpin_url": "https://pixlpin.com/d/firecrawl",
+ "tags": [
+  "AI",
+  "Cards",
+  "Dashboard",
+  "Forms",
+  "Gray",
+  "Icons",
+  "Light mode",
+  "Micro interaction",
+  "Minimal",
+  "Modal",
+  "Onboarding",
+  "Progress",
+  "Sidebar",
+  "Signup",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-10",
+ "media": {
+  "file": "media/designs/01M4J54V4R6M83TMD4TBADHJ2N/mp4-47b873c5.mp4",
+  "poster": "media/designs/01M4J54V4R6M83TMD4TBADHJ2N/postermd-15ec0449.webp",
+  "width": 1200,
+  "height": 750,
+  "duration_s": 50.0
+ }
+}

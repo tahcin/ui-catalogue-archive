@@ -1,0 +1,43 @@
+{
+ "id": "01M4KFZBJJZZM5DAT2157E8S30",
+ "slug": "threads",
+ "title": "Threads",
+ "description": "A recorded walkthrough of Threads on the web, showing the Instagram login modal, privacy configuration, splash transitions, skeleton loading, and the main feed.",
+ "section": "Apps & Screenshots",
+ "category": "Social and Dating",
+ "type": "video",
+ "creator": {
+  "name": "Threads",
+  "url": null
+ },
+ "source_url": null,
+ "pixlpin_url": "https://pixlpin.com/d/threads",
+ "tags": [
+  "Buttons",
+  "Cards",
+  "Dark mode",
+  "Desktop",
+  "Feed",
+  "Gray",
+  "Loading animation",
+  "Login",
+  "Media",
+  "Micro interaction",
+  "Modal",
+  "Onboarding",
+  "Photography",
+  "Sidebar",
+  "Skeleton loader",
+  "Social",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-10",
+ "media": {
+  "file": "media/designs/01M4KFZBJJZZM5DAT2157E8S30/mp4-5100fb4c.mp4",
+  "poster": "media/designs/01M4KFZBJJZZM5DAT2157E8S30/postermd-ec8a54c2.webp",
+  "width": 1200,
+  "height": 752,
+  "duration_s": 16.0
+ }
+}

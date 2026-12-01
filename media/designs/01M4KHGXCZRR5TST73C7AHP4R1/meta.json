@@ -1,0 +1,40 @@
+{
+ "id": "01M4KHGXCZRR5TST73C7AHP4R1",
+ "slug": "frame",
+ "title": "Frame",
+ "description": "A recorded web application flow starting at the Frame homepage and moving seamlessly through account creation into initial workspace onboarding.",
+ "section": "Apps & Screenshots",
+ "category": "Productivity",
+ "type": "video",
+ "creator": {
+  "name": "Frame",
+  "url": null
+ },
+ "source_url": null,
+ "pixlpin_url": "https://pixlpin.com/d/frame",
+ "tags": [
+  "Buttons",
+  "Dropdown",
+  "Forms",
+  "Hero",
+  "Icons",
+  "Input fields",
+  "Landing page",
+  "Light mode",
+  "Micro interaction",
+  "Onboarding",
+  "Page transition",
+  "Saas",
+  "Signup",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-10",
+ "media": {
+  "file": "media/designs/01M4KHGXCZRR5TST73C7AHP4R1/mp4-43d1904b.mp4",
+  "poster": "media/designs/01M4KHGXCZRR5TST73C7AHP4R1/postermd-485df8a3.webp",
+  "width": 1200,
+  "height": 750,
+  "duration_s": 26.0
+ }
+}
