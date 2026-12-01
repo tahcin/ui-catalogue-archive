@@ -1,0 +1,40 @@
+{
+ "id": "01M4ZAT374JC5MQT1Q8M14VDVC",
+ "slug": "text-shimmer-loading-state-in-activity-timeline",
+ "title": "Text Shimmer Loading State in Activity Timeline",
+ "description": "An issue timeline component showcasing an animated spinner and sequential shimmer effect across the status text 'Analyzing stack trace...'.",
+ "section": "UI Elements",
+ "category": "Text Effects",
+ "type": "video",
+ "creator": {
+  "name": "Jakub Krehel",
+  "url": "https://x.com/jakubkrehel"
+ },
+ "source_url": "https://x.com/jakubkrehel/status/2013291346346258852",
+ "pixlpin_url": "https://pixlpin.com/d/text-shimmer-loading-state-in-activity-timeline",
+ "tags": [
+  "Avatar",
+  "Calm",
+  "Cards",
+  "Comments",
+  "Developer tools",
+  "Gray",
+  "Light mode",
+  "Loading animation",
+  "Micro interaction",
+  "Minimal",
+  "Productivity",
+  "Single column",
+  "Timeline",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-15",
+ "media": {
+  "file": "media/designs/01M4ZAT374JC5MQT1Q8M14VDVC/mp4-3784f9ad.mp4",
+  "poster": "media/designs/01M4ZAT374JC5MQT1Q8M14VDVC/postermd-b5b31542.webp",
+  "width": 1776,
+  "height": 1116,
+  "duration_s": 5.0
+ }
+}

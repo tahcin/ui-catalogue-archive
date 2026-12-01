@@ -1,0 +1,40 @@
+{
+ "id": "01M4Y8SYPHZNZ4AYQPH85NMVJE",
+ "slug": "interactive-expandable-timeline-component",
+ "title": "Interactive Expandable Timeline Component",
+ "description": "An interactive vertical timeline component for developer documentation and audit logs, featuring smooth accordion expand and collapse animations for nested events.",
+ "section": "UI Elements",
+ "category": "Lists and Tables",
+ "type": "video",
+ "creator": {
+  "name": "Josh Pensky",
+  "url": "https://x.com/joshpensky"
+ },
+ "source_url": "https://x.com/joshpensky/status/2049827756842611067",
+ "pixlpin_url": "https://pixlpin.com/d/interactive-expandable-timeline-component",
+ "tags": [
+  "Accordion",
+  "Cards",
+  "Developer tools",
+  "Docs page",
+  "Hover effect",
+  "Icons",
+  "Light mode",
+  "Micro interaction",
+  "Minimal",
+  "Monospace",
+  "Saas",
+  "Timeline",
+  "Tooltip",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-14",
+ "media": {
+  "file": "media/designs/01M4Y8SYPHZNZ4AYQPH85NMVJE/mp4-ece56776.mp4",
+  "poster": "media/designs/01M4Y8SYPHZNZ4AYQPH85NMVJE/postermd-81ef8010.webp",
+  "width": 1052,
+  "height": 720,
+  "duration_s": 12.0
+ }
+}

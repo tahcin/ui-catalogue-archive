@@ -1,0 +1,41 @@
+{
+ "id": "01M5NYYDTZK2YZXV3FSTBE3X7A",
+ "slug": "ai-agent-trace-waterfall-timeline-widget",
+ "title": "AI Agent Trace Waterfall Timeline Widget",
+ "description": "A dark-themed waterfall timeline component displaying multi-agent LLM execution steps, tool calls, costs, and token consumption with interactive scrub and inspect capabilities.",
+ "section": "UI Elements",
+ "category": "Charts and Graphs",
+ "type": "video",
+ "creator": {
+  "name": "Harsh Singh",
+  "url": "https://x.com/haaarshsingh"
+ },
+ "source_url": "https://x.com/haaarshsingh/status/2113295780450587049",
+ "pixlpin_url": "https://pixlpin.com/d/ai-agent-trace-waterfall-timeline-widget",
+ "tags": [
+  "AI",
+  "Black",
+  "Dark mode",
+  "Data viz motion",
+  "Gantt",
+  "Gray",
+  "Hover effect",
+  "Icons",
+  "Kpi cards",
+  "Micro interaction",
+  "Minimal",
+  "Monospace",
+  "Search bar",
+  "Timeline",
+  "Tooltip",
+  "Web"
+ ],
+ "published": "2026-10-24",
+ "media": {
+  "file": "media/designs/01M5NYYDTZK2YZXV3FSTBE3X7A/mp4-713354db.mp4",
+  "poster": "media/designs/01M5NYYDTZK2YZXV3FSTBE3X7A/postermd-a49062ed.webp",
+  "width": 3122,
+  "height": 2160,
+  "duration_s": 22.0
+ }
+}

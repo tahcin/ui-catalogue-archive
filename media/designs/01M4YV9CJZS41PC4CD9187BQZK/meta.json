@@ -1,0 +1,41 @@
+{
+ "id": "01M4YV9CJZS41PC4CD9187BQZK",
+ "slug": "interactive-data-sync-toast-alert-states",
+ "title": "Interactive Data Sync Toast Alert States",
+ "description": "A dark floating notification toast displaying a 'Data missing' alert smoothly transitions through loading and success states before expanding into a transaction list modal.",
+ "section": "UI Elements",
+ "category": "Toasts and Notifications",
+ "type": "video",
+ "creator": {
+  "name": "Kevin",
+  "url": "https://x.com/keviduk"
+ },
+ "source_url": "https://x.com/keviduk/status/2025935863650422847",
+ "pixlpin_url": "https://pixlpin.com/d/interactive-data-sync-toast-alert-states",
+ "tags": [
+  "Banking",
+  "Buttons",
+  "Cards",
+  "Dark mode",
+  "Fintech",
+  "Gray",
+  "Icons",
+  "Loading animation",
+  "Micro interaction",
+  "Modal",
+  "Morphing",
+  "Notifications",
+  "Toast",
+  "Transactions",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-15",
+ "media": {
+  "file": "media/designs/01M4YV9CJZS41PC4CD9187BQZK/mp4-ebdf4f15.mp4",
+  "poster": "media/designs/01M4YV9CJZS41PC4CD9187BQZK/postermd-acdd4bce.webp",
+  "width": 2880,
+  "height": 2160,
+  "duration_s": 15.0
+ }
+}

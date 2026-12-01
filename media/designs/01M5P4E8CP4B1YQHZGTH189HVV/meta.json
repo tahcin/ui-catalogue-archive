@@ -1,0 +1,42 @@
+{
+ "id": "01M5P4E8CP4B1YQHZGTH189HVV",
+ "slug": "remix-gallery",
+ "title": "Remix gallery",
+ "description": "An iOS mobile app flow showing template selection, media slot assignment in a bottom sheet, generative progress feedback, and finished clips landing in a gallery grid.",
+ "section": "Apps & Screenshots",
+ "category": "Photo and Video",
+ "type": "video",
+ "creator": {
+  "name": "Ash",
+  "url": "https://x.com/ashdesignin"
+ },
+ "source_url": "https://x.com/ashdesignin/status/2111894236148977869",
+ "pixlpin_url": "https://pixlpin.com/d/remix-gallery",
+ "tags": [
+  "Black",
+  "Buttons",
+  "Dark mode",
+  "Drawer",
+  "Feed",
+  "Gallery page",
+  "Gray",
+  "Loading animation",
+  "Media",
+  "Micro interaction",
+  "Progress",
+  "Rounded",
+  "Social",
+  "Tabs",
+  "Toast",
+  "Video footage",
+  "iOS"
+ ],
+ "published": "2026-10-24",
+ "media": {
+  "file": "media/designs/01M5P4E8CP4B1YQHZGTH189HVV/mp4-f31d5165.mp4",
+  "poster": "media/designs/01M5P4E8CP4B1YQHZGTH189HVV/postermd-ba630e13.webp",
+  "width": 960,
+  "height": 720,
+  "duration_s": 29.0
+ }
+}

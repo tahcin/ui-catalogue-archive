@@ -1,0 +1,42 @@
+{
+ "id": "01M4YT8R9CH0HTE3S7KSR7WCKQ",
+ "slug": "motion-gpu-landing-page",
+ "title": "Motion GPU Landing Page",
+ "description": "Clean, light-mode landing page featuring an interactive WebGPU shader demo, technical feature cards, process pipeline steps, and an FAQ accordion.",
+ "section": "Sites",
+ "category": "Developer Tools and Docs",
+ "type": "video",
+ "creator": {
+  "name": "Marek Jóźwiak",
+  "url": "https://x.com/madebyhex"
+ },
+ "source_url": "https://x.com/madebyhex/status/2030611938535706979",
+ "pixlpin_url": "https://pixlpin.com/d/motion-gpu-landing-page",
+ "tags": [
+  "Abstract shapes",
+  "Accordion",
+  "CTA section",
+  "Cards",
+  "Developer tools",
+  "Gray",
+  "Hero",
+  "Homepage",
+  "Landing page",
+  "Light mode",
+  "Logo Mark",
+  "Navigation",
+  "Shader",
+  "Smooth scroll",
+  "Web",
+  "WebGL",
+  "White"
+ ],
+ "published": "2026-10-15",
+ "media": {
+  "file": "media/designs/01M4YT8R9CH0HTE3S7KSR7WCKQ/mp4-12b1a210.mp4",
+  "poster": "media/designs/01M4YT8R9CH0HTE3S7KSR7WCKQ/postermd-3d9687fb.webp",
+  "width": 1230,
+  "height": 720,
+  "duration_s": 16.0
+ }
+}

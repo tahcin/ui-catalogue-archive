@@ -1,0 +1,42 @@
+{
+ "id": "01M4YSE5CN1XA8H47FN11VY4H1",
+ "slug": "data-table-hover-preview-and-selection-interaction",
+ "title": "Data Table Hover Preview and Selection Interaction",
+ "description": "An interactive data table component displaying media asset rows. Hovering over a file thumbnail triggers an expanded preview card, followed by multi-row checkbox selections.",
+ "section": "UI Elements",
+ "category": "Lists and Tables",
+ "type": "video",
+ "creator": {
+  "name": "Tiago Alexandrino",
+  "url": "https://x.com/tfalexandrino"
+ },
+ "source_url": "https://x.com/tfalexandrino/status/2031046263819379041",
+ "pixlpin_url": "https://pixlpin.com/d/data-table-hover-preview-and-selection-interaction",
+ "tags": [
+  "Abstract shapes",
+  "Card layout",
+  "Cards",
+  "Checkbox",
+  "Design system",
+  "Developer tools",
+  "Gray",
+  "Hover effect",
+  "Light mode",
+  "List layout",
+  "Micro interaction",
+  "Minimal",
+  "Saas",
+  "Tables",
+  "Tooltip",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-15",
+ "media": {
+  "file": "media/designs/01M4YSE5CN1XA8H47FN11VY4H1/mp4-8687743a.mp4",
+  "poster": "media/designs/01M4YSE5CN1XA8H47FN11VY4H1/postermd-7ec0f1cb.webp",
+  "width": 3024,
+  "height": 2160,
+  "duration_s": 24.0
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "01M4Z5H3G8YZK9M8PVXS2CW20X",
+ "slug": "in-app-ui-inspector-with-ai-agent-workflow",
+ "title": "In-App UI Inspector with AI Agent Workflow",
+ "description": "A developer workflow demo showing a floating UI editor modifying padding, radius, and color on live components, copying the parameters, and executing prompt updates via Claude Code in the terminal.",
+ "section": "Apps & Screenshots",
+ "category": "Developer Tools",
+ "type": "video",
+ "creator": {
+  "name": "joshpuckett",
+  "url": "https://x.com/joshpuckett"
+ },
+ "source_url": "https://x.com/joshpuckett/status/2017966334815109587",
+ "pixlpin_url": "https://pixlpin.com/d/in-app-ui-inspector-with-ai-agent-workflow",
+ "tags": [
+  "AI feature",
+  "Buttons",
+  "Cards",
+  "Dark mode",
+  "Desktop",
+  "Editor",
+  "Icons",
+  "Micro interaction",
+  "Monospace",
+  "Orange",
+  "Slider",
+  "Tabs",
+  "Web",
+  "White",
+  "Widgets"
+ ],
+ "published": "2026-10-15",
+ "media": {
+  "file": "media/designs/01M4Z5H3G8YZK9M8PVXS2CW20X/mp4-4767e525.mp4",
+  "poster": "media/designs/01M4Z5H3G8YZK9M8PVXS2CW20X/postermd-42927d23.webp",
+  "width": 1088,
+  "height": 1080,
+  "duration_s": 28.0
+ }
+}

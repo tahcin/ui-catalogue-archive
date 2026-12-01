@@ -1,0 +1,40 @@
+{
+ "id": "01M7W97XGT4J6NZ64ZZE49HKQN",
+ "slug": "interactive-shader-theme-transition",
+ "title": "Interactive Shader Theme Transition",
+ "description": "An interactive WebGL shader demo showcasing a fluid, iridescent chromatic distortion wave transitioning between light and dark modes, complete with a parameter inspector panel.",
+ "section": "UI Elements",
+ "category": "Backgrounds and Shaders",
+ "type": "video",
+ "creator": {
+  "name": "saint",
+  "url": "https://x.com/saintdsgn"
+ },
+ "source_url": "https://x.com/saintdsgn/status/2122389933327524262",
+ "pixlpin_url": "https://pixlpin.com/d/interactive-shader-theme-transition",
+ "tags": [
+  "Aurora",
+  "Buttons",
+  "Dark mode",
+  "Design tools",
+  "Developer tools",
+  "Drawer",
+  "Gradient",
+  "Gray",
+  "Light mode",
+  "Page transition",
+  "Shader",
+  "Slider",
+  "Toggle",
+  "Web",
+  "WebGL"
+ ],
+ "published": "2026-11-20",
+ "media": {
+  "file": "media/designs/01M7W97XGT4J6NZ64ZZE49HKQN/mp4-bd9dafaf.mp4",
+  "poster": "media/designs/01M7W97XGT4J6NZ64ZZE49HKQN/postermd-2b53d5ab.webp",
+  "width": 1920,
+  "height": 884,
+  "duration_s": 15.0
+ }
+}

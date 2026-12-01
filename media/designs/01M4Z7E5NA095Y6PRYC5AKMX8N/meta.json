@@ -1,0 +1,40 @@
+{
+ "id": "01M4Z7E5NA095Y6PRYC5AKMX8N",
+ "slug": "tailwind-css-hover-vs-group-hover-visualizer",
+ "title": "Tailwind CSS Hover vs Group Hover Visualizer",
+ "description": "An educational UI demonstration comparing standard CSS hover and Tailwind group-hover on translated cards, showing how parent wrappers prevent hover flicker.",
+ "section": "UI Elements",
+ "category": "Cursor and Hover Effects",
+ "type": "video",
+ "creator": {
+  "name": "Soren",
+  "url": "https://x.com/sorenblank"
+ },
+ "source_url": "https://x.com/sorenblank/status/2016573967054889064",
+ "pixlpin_url": "https://pixlpin.com/d/tailwind-css-hover-vs-group-hover-visualizer",
+ "tags": [
+  "Blue",
+  "Cards",
+  "Centered",
+  "Checkbox",
+  "Developer tools",
+  "Documentation",
+  "Hover effect",
+  "Light mode",
+  "Micro interaction",
+  "Minimal",
+  "Monospace",
+  "Techy",
+  "Two column",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-15",
+ "media": {
+  "file": "media/designs/01M4Z7E5NA095Y6PRYC5AKMX8N/mp4-dbb06141.mp4",
+  "poster": "media/designs/01M4Z7E5NA095Y6PRYC5AKMX8N/postermd-0043406b.webp",
+  "width": 2880,
+  "height": 2160,
+  "duration_s": 13.0
+ }
+}

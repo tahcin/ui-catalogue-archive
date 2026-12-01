@@ -1,0 +1,43 @@
+{
+ "id": "01M50BVEDNBHET509GZZ1KMP9J",
+ "slug": "interactive-audio-blog-with-synchronized-narration",
+ "title": "Interactive Audio Blog with Synchronized Narration",
+ "description": "A clean editorial blog article includes an embedded audio visualizer that syncs spoken narration with highlighted text, docking into a floating bottom bar on scroll.",
+ "section": "Sites",
+ "category": "Media and Editorial",
+ "type": "video",
+ "creator": {
+  "name": "Raphael Salaja",
+  "url": "https://x.com/raphaelsalaja"
+ },
+ "source_url": "https://x.com/raphaelsalaja/status/1996931003240403022",
+ "pixlpin_url": "https://pixlpin.com/d/interactive-audio-blog-with-synchronized-narration",
+ "tags": [
+  "Abstract shapes",
+  "Badges",
+  "Blog post",
+  "Blue",
+  "Buttons",
+  "Gray",
+  "Light mode",
+  "Media",
+  "Micro interaction",
+  "Minimal",
+  "Progress",
+  "Scroll animation",
+  "Single column",
+  "Split text",
+  "Sticky CTA",
+  "Video embed",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-15",
+ "media": {
+  "file": "media/designs/01M50BVEDNBHET509GZZ1KMP9J/mp4-d53e3a37.mp4",
+  "poster": "media/designs/01M50BVEDNBHET509GZZ1KMP9J/postermd-52436def.webp",
+  "width": 1080,
+  "height": 1080,
+  "duration_s": 26.0
+ }
+}
