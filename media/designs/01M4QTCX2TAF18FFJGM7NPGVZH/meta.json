@@ -1,0 +1,41 @@
+{
+ "id": "01M4QTCX2TAF18FFJGM7NPGVZH",
+ "slug": "bike-map",
+ "title": "Bike Map",
+ "description": "An interactive map application tracking Citi Bike trips in real time through an animated dark-mode geographic visualization.",
+ "section": "Apps & Screenshots",
+ "category": "Maps and Mobility",
+ "type": "video",
+ "creator": {
+  "name": "Bike Map",
+  "url": "https://bikemap.nyc/"
+ },
+ "source_url": "https://bikemap.nyc/",
+ "pixlpin_url": "https://pixlpin.com/d/bike-map",
+ "tags": [
+  "Black",
+  "Command menu",
+  "Dark mode",
+  "Dashboard",
+  "Data art",
+  "Data viz motion",
+  "Gray",
+  "Kpi cards",
+  "Map",
+  "Maps navigation",
+  "Minimal",
+  "Mobility",
+  "Modal",
+  "Monospace",
+  "Web",
+  "WebGL"
+ ],
+ "published": "2026-10-12",
+ "media": {
+  "file": "media/designs/01M4QTCX2TAF18FFJGM7NPGVZH/mp4-77d05298.mp4",
+  "poster": "media/designs/01M4QTCX2TAF18FFJGM7NPGVZH/postermd-31ed51d3.webp",
+  "width": 2560,
+  "height": 1440,
+  "duration_s": 37.0
+ }
+}

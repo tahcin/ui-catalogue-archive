@@ -1,0 +1,42 @@
+{
+ "id": "01M4QN4TF11R6DRGF3JWB6NV0G",
+ "slug": "accessgrid",
+ "title": "AccessGrid",
+ "description": "Website walkthrough for AccessGrid, an API platform for NFC access passes in Apple and Google Wallet, featuring an interactive pricing calculator, guides, and tools.",
+ "section": "Sites",
+ "category": "Developer Tools and Docs",
+ "type": "video",
+ "creator": {
+  "name": "AccessGrid",
+  "url": "https://accessgrid.com/"
+ },
+ "source_url": "https://accessgrid.com/",
+ "pixlpin_url": "https://pixlpin.com/d/accessgrid",
+ "tags": [
+  "Accordion",
+  "Cards",
+  "Developer tools",
+  "Docs page",
+  "Gray",
+  "Hover effect",
+  "Icons",
+  "Input fields",
+  "Landing page",
+  "Light mode",
+  "Mega menu",
+  "Micro interaction",
+  "Pricing",
+  "Pricing page",
+  "Saas",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-12",
+ "media": {
+  "file": "media/designs/01M4QN4TF11R6DRGF3JWB6NV0G/mp4-f79f773b.mp4",
+  "poster": "media/designs/01M4QN4TF11R6DRGF3JWB6NV0G/postermd-e2ef99ab.webp",
+  "width": 2560,
+  "height": 1440,
+  "duration_s": 85.0
+ }
+}

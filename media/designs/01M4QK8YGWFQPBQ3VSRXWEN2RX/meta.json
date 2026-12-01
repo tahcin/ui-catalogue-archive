@@ -1,0 +1,41 @@
+{
+ "id": "01M4QK8YGWFQPBQ3VSRXWEN2RX",
+ "slug": "collapsing-stack",
+ "title": "Collapsing stack",
+ "description": "An animated UI concept showing a collapsible stack of announcement cards pinned to a sidebar, folding down and cycling through states upon hover and dismiss.",
+ "section": "UI Elements",
+ "category": "Toasts and Notifications",
+ "type": "video",
+ "creator": {
+  "name": "rauno",
+  "url": "https://x.com/raunofreiberg"
+ },
+ "source_url": "https://x.com/raunofreiberg/status/2098476550635085917",
+ "pixlpin_url": "https://pixlpin.com/d/collapsing-stack",
+ "tags": [
+  "Buttons",
+  "Card layout",
+  "Card stack",
+  "Dashboard",
+  "Developer tools",
+  "Gray",
+  "Hover effect",
+  "Light mode",
+  "Micro interaction",
+  "Minimal",
+  "Morphing",
+  "Saas",
+  "Sidebar",
+  "Toast",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-12",
+ "media": {
+  "file": "media/designs/01M4QK8YGWFQPBQ3VSRXWEN2RX/mp4-89548897.mp4",
+  "poster": "media/designs/01M4QK8YGWFQPBQ3VSRXWEN2RX/postermd-c76421c0.webp",
+  "width": 974,
+  "height": 720,
+  "duration_s": 11.0
+ }
+}

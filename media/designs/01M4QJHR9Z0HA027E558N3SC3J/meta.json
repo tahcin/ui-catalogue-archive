@@ -1,0 +1,42 @@
+{
+ "id": "01M4QJHR9Z0HA027E558N3SC3J",
+ "slug": "photos-that-travel",
+ "title": "Photos that travel",
+ "description": "An interactive gallery component where switching between Mosaic, Feature, and Row tabs smoothly morphs image positions and aspect ratios, with a fluid zoom-to-fullscreen modal expansion.",
+ "section": "UI Elements",
+ "category": "Carousels and Galleries",
+ "type": "video",
+ "creator": {
+  "name": "Armond Schneider",
+  "url": "https://x.com/armondme"
+ },
+ "source_url": "https://x.com/armondme/status/2100016405576061016",
+ "pixlpin_url": "https://pixlpin.com/d/photos-that-travel",
+ "tags": [
+  "Card layout",
+  "Cards",
+  "Gallery page",
+  "Gray",
+  "Image gallery",
+  "Light mode",
+  "Micro interaction",
+  "Minimal",
+  "Modal",
+  "Morphing",
+  "Orange",
+  "Photography",
+  "Social",
+  "Tabs",
+  "Web",
+  "White",
+  "Zoom transition"
+ ],
+ "published": "2026-10-12",
+ "media": {
+  "file": "media/designs/01M4QJHR9Z0HA027E558N3SC3J/mp4-d0879426.mp4",
+  "poster": "media/designs/01M4QJHR9Z0HA027E558N3SC3J/postermd-b6732171.webp",
+  "width": 1020,
+  "height": 720,
+  "duration_s": 14.0
+ }
+}

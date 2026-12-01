@@ -1,0 +1,37 @@
+{
+ "id": "01M4QGE2A8Q1ZRR8EJESSPC5NQ",
+ "slug": "music-video-widget",
+ "title": "Music video widget",
+ "description": "A compact media player widget featuring a video screen, integrated speaker grille, and three chunky physical-style buttons for media playback controls.",
+ "section": "UI Elements",
+ "category": "Widgets",
+ "type": "video",
+ "creator": {
+  "name": "Adi",
+  "url": "https://x.com/adityasur11"
+ },
+ "source_url": "https://x.com/AdityaSur11/status/2103326122716934319",
+ "pixlpin_url": "https://pixlpin.com/d/music-video-widget",
+ "tags": [
+  "Buttons",
+  "Centered",
+  "Dark mode",
+  "Gray",
+  "Media",
+  "Micro interaction",
+  "Music",
+  "Player",
+  "Progress",
+  "Skeuomorphic",
+  "Slider",
+  "Video footage"
+ ],
+ "published": "2026-10-12",
+ "media": {
+  "file": "media/designs/01M4QGE2A8Q1ZRR8EJESSPC5NQ/mp4-24fc5644.mp4",
+  "poster": "media/designs/01M4QGE2A8Q1ZRR8EJESSPC5NQ/postermd-78bb4b3b.webp",
+  "width": 920,
+  "height": 720,
+  "duration_s": 30.0
+ }
+}

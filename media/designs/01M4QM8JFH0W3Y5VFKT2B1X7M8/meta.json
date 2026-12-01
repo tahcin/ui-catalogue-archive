@@ -1,0 +1,44 @@
+{
+ "id": "01M4QM8JFH0W3Y5VFKT2B1X7M8",
+ "slug": "agent-status-pill",
+ "title": "Agent status pill",
+ "description": "An animated black status pill anchored to the top edge narrating background code-agent tasks with a shifting pixelated activity icon.",
+ "section": "UI Elements",
+ "category": "Toasts and Notifications",
+ "type": "video",
+ "creator": {
+  "name": "Kevin Grajeda",
+  "url": "https://x.com/k_grajeda"
+ },
+ "source_url": "https://x.com/k_grajeda/status/2008640405886382541",
+ "pixlpin_url": "https://pixlpin.com/d/agent-status-pill",
+ "tags": [
+  "AI",
+  "Abstract shapes",
+  "Black",
+  "Centered",
+  "Developer tools",
+  "Gray",
+  "Icons",
+  "Light mode",
+  "Loading animation",
+  "Micro interaction",
+  "Minimal",
+  "Monospace",
+  "Notification badge",
+  "Orange",
+  "Pixel transition",
+  "Progress",
+  "Rounded",
+  "Toast",
+  "Web"
+ ],
+ "published": "2026-10-12",
+ "media": {
+  "file": "media/designs/01M4QM8JFH0W3Y5VFKT2B1X7M8/mp4-4d212294.mp4",
+  "poster": "media/designs/01M4QM8JFH0W3Y5VFKT2B1X7M8/postermd-bf4f2509.webp",
+  "width": 884,
+  "height": 720,
+  "duration_s": 28.0
+ }
+}

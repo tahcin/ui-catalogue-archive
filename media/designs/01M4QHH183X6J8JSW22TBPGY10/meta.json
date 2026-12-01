@@ -1,0 +1,40 @@
+{
+ "id": "01M4QHH183X6J8JSW22TBPGY10",
+ "slug": "events-fan-out",
+ "title": "Events fan out",
+ "description": "A fluid calendar micro-interaction where multiple overlapping event cards in a single time slot fan out dynamically when dragged by the cursor.",
+ "section": "UI Elements",
+ "category": "Date and Time Pickers",
+ "type": "video",
+ "creator": {
+  "name": "sam",
+  "url": "https://x.com/artntek"
+ },
+ "source_url": "https://x.com/artntek/status/2100247096993485129",
+ "pixlpin_url": "https://pixlpin.com/d/events-fan-out",
+ "tags": [
+  "Badges",
+  "Calendar",
+  "Card stack",
+  "Desktop",
+  "Drag interaction",
+  "Glassmorphism",
+  "Gray",
+  "Green",
+  "Icons",
+  "Light mode",
+  "Micro interaction",
+  "Physics",
+  "Tooltip",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-12",
+ "media": {
+  "file": "media/designs/01M4QHH183X6J8JSW22TBPGY10/mp4-a8431f20.mp4",
+  "poster": "media/designs/01M4QHH183X6J8JSW22TBPGY10/postermd-525a9b7d.webp",
+  "width": 960,
+  "height": 720,
+  "duration_s": 15.0
+ }
+}

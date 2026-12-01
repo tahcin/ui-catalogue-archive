@@ -1,0 +1,43 @@
+{
+ "id": "01M4QDV33MK2BF22R0TSZV04CR",
+ "slug": "code-that-verifies",
+ "title": "Code that verifies",
+ "description": "An interactive OTP code component that smoothly accepts digits, shows an error shake state, and morphs into a loading spinner before confirming with a green verified badge.",
+ "section": "UI Elements",
+ "category": "Text Fields and Forms",
+ "type": "video",
+ "creator": {
+  "name": "sucodee",
+  "url": "https://x.com/sucodeee"
+ },
+ "source_url": "https://x.com/sucodeee/status/2107420636113191248",
+ "pixlpin_url": "https://pixlpin.com/d/code-that-verifies",
+ "tags": [
+  "Badges",
+  "Buttons",
+  "Fintech",
+  "Forms",
+  "Gray",
+  "Input fields",
+  "Light mode",
+  "Loading animation",
+  "Login",
+  "Micro interaction",
+  "Minimal",
+  "Morphing",
+  "Orange",
+  "Progress",
+  "Security",
+  "Signup",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-12",
+ "media": {
+  "file": "media/designs/01M4QDV33MK2BF22R0TSZV04CR/mp4-ca645a5c.mp4",
+  "poster": "media/designs/01M4QDV33MK2BF22R0TSZV04CR/postermd-ca298796.webp",
+  "width": 1056,
+  "height": 720,
+  "duration_s": 9.0
+ }
+}

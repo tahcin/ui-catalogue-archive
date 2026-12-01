@@ -1,0 +1,40 @@
+{
+ "id": "01M4QGJ9STJ0WJZTJM9YYK91CR",
+ "slug": "the-number-runs-under-your-finger",
+ "title": "The number runs under your finger",
+ "description": "A compact dark-mode input control where dragging scrubs a pixel radius value while a floating badge displays the relative difference from the starting position.",
+ "section": "UI Elements",
+ "category": "Text Fields and Forms",
+ "type": "video",
+ "creator": {
+  "name": "David Haz",
+  "url": "https://x.com/davidhaz"
+ },
+ "source_url": "https://x.com/davidhaz",
+ "pixlpin_url": "https://pixlpin.com/d/the-number-runs-under-your-finger",
+ "tags": [
+  "Badges",
+  "Black",
+  "Centered",
+  "Dark mode",
+  "Design system",
+  "Design tools",
+  "Desktop",
+  "Drag interaction",
+  "Input fields",
+  "Micro interaction",
+  "Minimal",
+  "Quantity stepper",
+  "Slider",
+  "Techy",
+  "Tooltip"
+ ],
+ "published": "2026-10-12",
+ "media": {
+  "file": "media/designs/01M4QGJ9STJ0WJZTJM9YYK91CR/mp4-1dce0221.mp4",
+  "poster": "media/designs/01M4QGJ9STJ0WJZTJM9YYK91CR/postermd-149a484e.webp",
+  "width": 1294,
+  "height": 750,
+  "duration_s": 8.0
+ }
+}

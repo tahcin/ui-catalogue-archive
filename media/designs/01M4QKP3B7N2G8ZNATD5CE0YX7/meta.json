@@ -1,0 +1,41 @@
+{
+ "id": "01M4QKP3B7N2G8ZNATD5CE0YX7",
+ "slug": "inline-issue-rows",
+ "title": "Inline issue rows",
+ "description": "An interactive list component where clicking an add button smoothly drops an editable row directly below existing items, supporting inline naming, status cycling, and context menu deletion.",
+ "section": "UI Elements",
+ "category": "Lists and Tables",
+ "type": "video",
+ "creator": {
+  "name": "CJ",
+  "url": "https://x.com/CJfromJBW"
+ },
+ "source_url": "https://x.com/CJfromJBW/status/2087514678721147373",
+ "pixlpin_url": "https://pixlpin.com/d/inline-issue-rows",
+ "tags": [
+  "Badges",
+  "Buttons",
+  "Centered",
+  "Desktop",
+  "Developer tools",
+  "Dropdown",
+  "Icons",
+  "Input fields",
+  "Light mode",
+  "Micro interaction",
+  "Minimal",
+  "Productivity",
+  "Single column",
+  "Tables",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-12",
+ "media": {
+  "file": "media/designs/01M4QKP3B7N2G8ZNATD5CE0YX7/mp4-8d86c49d.mp4",
+  "poster": "media/designs/01M4QKP3B7N2G8ZNATD5CE0YX7/postermd-38465549.webp",
+  "width": 960,
+  "height": 720,
+  "duration_s": 25.0
+ }
+}
