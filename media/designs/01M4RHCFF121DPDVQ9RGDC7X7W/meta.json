@@ -1,0 +1,40 @@
+{
+ "id": "01M4RHCFF121DPDVQ9RGDC7X7W",
+ "slug": "orchestra",
+ "title": "Orchestra",
+ "description": "A clean, light-mode developer landing page featuring an interactive node-and-orbit physics diagram that illustrates AI task pipeline flow.",
+ "section": "Sites",
+ "category": "AI",
+ "type": "video",
+ "creator": {
+  "name": "Orchestra",
+  "url": "https://orchestra.org/"
+ },
+ "source_url": "https://orchestra.org/",
+ "pixlpin_url": "https://pixlpin.com/d/orchestra",
+ "tags": [
+  "Abstract shapes",
+  "Buttons",
+  "Developer tools",
+  "Drag interaction",
+  "Gray",
+  "Hero",
+  "Homepage",
+  "Landing page",
+  "Light mode",
+  "Line illustration",
+  "Micro interaction",
+  "Monospace",
+  "Navigation",
+  "Physics",
+  "Web"
+ ],
+ "published": "2026-10-12",
+ "media": {
+  "file": "media/designs/01M4RHCFF121DPDVQ9RGDC7X7W/mp4-d3ada7c2.mp4",
+  "poster": "media/designs/01M4RHCFF121DPDVQ9RGDC7X7W/postermd-dd250f9d.webp",
+  "width": 2560,
+  "height": 1440,
+  "duration_s": 34.0
+ }
+}

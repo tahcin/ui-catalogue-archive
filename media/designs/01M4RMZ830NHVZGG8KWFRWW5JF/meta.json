@@ -1,0 +1,43 @@
+{
+ "id": "01M4RMZ830NHVZGG8KWFRWW5JF",
+ "slug": "posthog",
+ "title": "PostHog",
+ "description": "Walkthrough of the PostHog marketing homepage featuring interactive product previews, quirky hedgehog mascot illustrations, code snippets, and a public roadmap calendar.",
+ "section": "Sites",
+ "category": "Developer Tools and Docs",
+ "type": "video",
+ "creator": {
+  "name": "PostHog",
+  "url": "https://posthog.com/"
+ },
+ "source_url": "https://posthog.com/",
+ "pixlpin_url": "https://pixlpin.com/d/posthog",
+ "tags": [
+  "Analytics",
+  "Cards",
+  "Character design",
+  "Command menu",
+  "Cookie banner",
+  "Developer tools",
+  "Gray",
+  "Hero",
+  "Homepage",
+  "Hover effect",
+  "Illustration",
+  "Landing page",
+  "Light mode",
+  "Monospace",
+  "Scroll animation",
+  "Tabs",
+  "Web",
+  "White"
+ ],
+ "published": "2026-10-12",
+ "media": {
+  "file": "media/designs/01M4RMZ830NHVZGG8KWFRWW5JF/mp4-b726863c.mp4",
+  "poster": "media/designs/01M4RMZ830NHVZGG8KWFRWW5JF/postermd-455a817a.webp",
+  "width": 1920,
+  "height": 1080,
+  "duration_s": 60.0
+ }
+}

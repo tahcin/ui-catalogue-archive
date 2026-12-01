@@ -1,0 +1,41 @@
+{
+ "id": "01M4RF58CY07T9M2RHR7XV6F4R",
+ "slug": "next-js-conf-2024",
+ "title": "Next.js Conf 2024",
+ "description": "Landing page for Next.js Conf 2024 featuring an interactive 3D isometric block hero that spells out NEXT, multiplayer cursor interactions, and technical conference details.",
+ "section": "Sites",
+ "category": "Events and Conferences",
+ "type": "video",
+ "creator": {
+  "name": "Next.js Conf 2024",
+  "url": "https://nextjs.org/"
+ },
+ "source_url": "https://nextjs.org/",
+ "pixlpin_url": "https://pixlpin.com/d/next-js-conf-2024",
+ "tags": [
+  "Accordion",
+  "Buttons",
+  "Developer tools",
+  "Event page",
+  "FAQ page",
+  "Hero",
+  "Interactive 3D",
+  "Landing page",
+  "Light mode",
+  "Logos strip",
+  "Monospace",
+  "Navigation",
+  "Real time collab",
+  "Web",
+  "WebGL",
+  "White"
+ ],
+ "published": "2026-10-12",
+ "media": {
+  "file": "media/designs/01M4RF58CY07T9M2RHR7XV6F4R/mp4-81f4695a.mp4",
+  "poster": "media/designs/01M4RF58CY07T9M2RHR7XV6F4R/postermd-13b013eb.webp",
+  "width": 2560,
+  "height": 1440,
+  "duration_s": 39.0
+ }
+}
