@@ -1,0 +1,2842 @@
+{
+ "slug": "open-6wnf",
+ "name": "Open",
+ "platform": "mobile",
+ "pixlpin_url": "https://pixlpin.com/apps/open-6wnf",
+ "screen_count": 210,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFCR",
+   "position": 1,
+   "caption": "App welcome screen with logo title, Create account button, and Sign in link on a solid black background.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppz9mgsxmvwsyk8d0m-sm-2fcb1132.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSE1"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFCS",
+   "position": 2,
+   "caption": "Welcome screen displaying the app logo over a peaceful background video or image with login buttons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppt6cdsa42m9da6d7t-sm-3ad9708e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFCT",
+   "position": 3,
+   "caption": "Signup options screen with buttons to create an account via Apple or Email over a background portrait.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppxftfjy4trakbw94q-sm-66a9568d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFCV",
+   "position": 4,
+   "caption": "Email address input field with an open software keyboard.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppjc27qr4pqtaqt8g0-sm-09944c7f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFCW",
+   "position": 5,
+   "caption": "Email input step with an email address filled in and a next arrow button active.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppvjs40jfgjy0aryc7-sm-5d5750a0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFCX",
+   "position": 6,
+   "caption": "Password creation screen with input line, minimum character requirement, and show password toggle.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppafy1t40909qhmcj8-sm-d177417e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFCY",
+   "position": 7,
+   "caption": "Password creation screen with password entered, checkmark validation, and next step button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pprmb90cr22f8x3pmb-sm-bb287a56.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFCZ",
+   "position": 8,
+   "caption": "Name entry screen with fields for first name and last name above an active keyboard.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppa0m0ypeyt51cr5cd-sm-b94eb77e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFD0",
+   "position": 9,
+   "caption": "First and last name input fields with an on-screen keyboard during onboarding.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppaee6hk1amcbs5ke9-sm-84955764.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFD1",
+   "position": 10,
+   "caption": "Username input field with keyboard open during onboarding setup.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppfdaz3nmf303ta4qr-sm-81e0a732.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFD2",
+   "position": 11,
+   "caption": "Username field filled with a checkmark and an active continue button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppr1spccgppfjjz5xm-sm-f8f070d3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFD3",
+   "position": 12,
+   "caption": "Location entry text field asking where the user lives.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp833dwmqr391zxvwd-sm-a3ece78b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFD4",
+   "position": 13,
+   "caption": "Profile photo upload screen with circular avatar placeholder and user name.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppk3wmscq8dt1deg2h-sm-e04013b4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFD5",
+   "position": 14,
+   "caption": "Date of birth picker screen with empty month, day, and year slots.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppg1v5m76a7j8j1m5s-sm-770649bc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFD6",
+   "position": 15,
+   "caption": "Date of birth selection wheel with January 1, 2000 selected.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp734rz5mh90363s0t-sm-d0222d14.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFD7",
+   "position": 16,
+   "caption": "Notification permission prompt showing a lock screen notification preview.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppg0ktg0ca75kfjrya-sm-47231975.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFD8",
+   "position": 17,
+   "caption": "Permission screen prompting to connect Apple Health for personal insights.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp7g4qr11vfphw6srj-sm-1e42d756.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFD9",
+   "position": 18,
+   "caption": "Paywall offering a 7-day free trial with list of features and start button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp9vn6bjhj1atnyf2t-sm-ae3222f2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFDA",
+   "position": 19,
+   "caption": "Survey asking how the user heard about the app with pill-shaped options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppr1ek7v42b83280cm-sm-e44fa0cc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFDB",
+   "position": 20,
+   "caption": "Survey question with the Ads option selected and an enabled next button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppgm70pajbg5vrj48q-sm-759dcdf8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFDC",
+   "position": 21,
+   "caption": "Minimal screen showing the app name with a begin button at the bottom.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppdq04f5a7n77crr7w-sm-8de6258d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSE1"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFDD",
+   "position": 22,
+   "caption": "Text statement centered on a plain black background.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppc2g4secss7386ywg-sm-feb84bbf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFDE",
+   "position": 23,
+   "caption": "Introduction card for your first week with a thumbnail and a start button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppz2b0jvznxx0j8mg7-sm-bceef474.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFDF",
+   "position": 24,
+   "caption": "Today home tab featuring daily meditation session with play button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppqhe0jx67p6he97zt-sm-4a8fda0b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSDF",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFDG",
+   "position": 25,
+   "caption": "Subscription paywall with an annual plan selected and an option to start a free trial.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppehn8wr9c1en69gd9-sm-d09ab831.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFDH",
+   "position": 26,
+   "caption": "Subscription paywall showing annual and monthly plans with pricing options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pptsdapa7vr7yph9pc-sm-9712563b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFDJ",
+   "position": 27,
+   "caption": "Payment options screen offering a free trial before billing credit or debit card.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppe14dp0cgz1tt63xd-sm-25c7b82b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSH5"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFDK",
+   "position": 28,
+   "caption": "Subscription terms, policy links, and instructions for how to cancel.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp33kem1s822p5nqn9-sm-aaaa0757.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSH3",
+    "01M4YAQY86RV15AGB8FWMYRSH5"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFDM",
+   "position": 29,
+   "caption": "Card payment form with fields for card number, expiration date, and CVC.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pptt837h9de9nh6c4h-sm-7e498f47.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFDN",
+   "position": 30,
+   "caption": "Card entry form ready to submit for starting a free trial.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppg69cd5wnsz22x4bt-sm-86e2e71b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFDP",
+   "position": 31,
+   "caption": "Card submission form showing a loading state inside the action button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppza8warewy45qyrja-sm-81d345e2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFDQ",
+   "position": 32,
+   "caption": "Confirmation screen welcoming the user and preparing their experience.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp9mjh5zg3ndfeg8ee-sm-48c8c119.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFDR",
+   "position": 33,
+   "caption": "Mindfulness home tab displaying daily breathwork session details with play button and category selector.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppqnse5vwe7mgv8gyb-sm-30bb8434.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFDS",
+   "position": 34,
+   "caption": "Daily movement preview showing a slow flow session thumbnail with instructor name, duration, and play button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppmf2rwas89nvkcbj0-sm-eb253bb1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFDT",
+   "position": 35,
+   "caption": "Daily sound session selection screen with play control button and practice category navigation.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppex3re96n0jtv1xhg-sm-dcbda09b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFDV",
+   "position": 36,
+   "caption": "Daily inspiration quote with quick access tiles for user practice and featured program cards.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppn0abms7wpsn8b135-sm-227aa7f8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFDW",
+   "position": 37,
+   "caption": "Daily feed displaying motivational quote, practice shortcuts for life score and offline mode, and programs.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pptcd9s1jnwjvt5td6-sm-85202af2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFDX",
+   "position": 38,
+   "caption": "Featured program details card with attendee count and breathwork geometric illustration at the bottom.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp2yrskkjdvreqnvgy-sm-d171436a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFDY",
+   "position": 39,
+   "caption": "Horizontal swipe showing In Sync cycle syncing program card with community participant avatars.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppmfeskery42nrzp9n-sm-bde7b6e4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFDZ",
+   "position": 40,
+   "caption": "Self-guided breathwork section with a sacred geometry illustration and a Set timer button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppj8rwyb8c1kgdrqjd-sm-2f9fe80a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFE0",
+   "position": 41,
+   "caption": "Mindfulness preparation screen displaying breathing guidance text over a soft glowing gradient circle.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppem40zcewzzqsscp0-sm-5f5275aa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFE1",
+   "position": 42,
+   "caption": "Breathing preparation screen with text prompt above a circular arrangement of glowing dots.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppshsh6bpfgqezrvbw-sm-6d75138c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFE2",
+   "position": 43,
+   "caption": "Audio player screen showing class title, instructor name, progress bar, and playback controls.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppmtx824g67yyx92a3-sm-bb9a7b32.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFE3",
+   "position": 44,
+   "caption": "Minimal full-screen view with soft glowing ambient colors during a meditation session.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp38ex2ympvmq2a4ga-sm-91b15dea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFE4",
+   "position": 45,
+   "caption": "Session completion screen congratulating the user with class count and action buttons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppdkzjeqzm6jvy2r20-sm-643eafb5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFE5",
+   "position": 46,
+   "caption": "Summary stats screen showing day streak, classes taken, best streak, and minutes practiced.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppradd36zw7wcze1d7-sm-cb766e1c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFE6",
+   "position": 47,
+   "caption": "Daily home screen featuring a daily meditation card, weekly streak tracker, and bottom navigation bar.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppcqzk998h9fg6d66c-sm-0e965419.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFE7",
+   "position": 48,
+   "caption": "Bottom sheet modal for selecting an audio output device such as AirPlay or Cast.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppcd1dcw5sv2qxet0d-sm-acb10942.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFE8",
+   "position": 49,
+   "caption": "Audio player for a meditation session with playback controls and progress bar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppkmn5zhgfnb71aak1-sm-877ceaec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFD",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFE9",
+   "position": 50,
+   "caption": "Class overview sheet displaying session description, tags, and teacher info.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppxgmq5xr6hwwkz4vp-sm-e55471bc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFEA",
+   "position": 51,
+   "caption": "Class detail bottom sheet with horizontal tags and teacher biography info.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppkqa3rwghrd2xvzzp-sm-746ea69f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFEB",
+   "position": 52,
+   "caption": "Class detail sheet showing an active loading spinner for offline download.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppnddy01n9e6eabs8j-sm-e4d5bcd6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFEC",
+   "position": 53,
+   "caption": "Class details bottom sheet showing a completed green download indicator.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp5tk0exnyb7tevtan-sm-501ecd91.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFED",
+   "position": 54,
+   "caption": "Weekly stats overlay displaying streaks, active days calendar, and practice time.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppmyx0s55nbc36gbt2-sm-c8b77211.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFEE",
+   "position": 55,
+   "caption": "Previous week activity overview with streak counters and daily calendar tracker.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppb5sxyvsry5mgkkm5-sm-948e3167.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFEF",
+   "position": 56,
+   "caption": "Notifications screen showing a single weekly recommendation item.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pptk05rm07fcs4x3tn-sm-806ba078.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFEG",
+   "position": 57,
+   "caption": "Notifications feed listing practice logs, class completions, and milestones.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp7vd0f7973qew5rtm-sm-5b04e472.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFEH",
+   "position": 58,
+   "caption": "Breathwork session screen for Perfect Breath with geometric graphic, duration, and sound controls.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppy0gkbsntvc57vej7-sm-f6a049af.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFEJ",
+   "position": 59,
+   "caption": "Breathwork screen for Box Breath featuring an outlined square visual and player controls.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppt3cdcykv27v5wqxk-sm-af024cf8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFEK",
+   "position": 60,
+   "caption": "Breathwork screen for Circular Breath with an hourglass shape graphic and exercise settings.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppxgqpsjg70tq8jf4t-sm-e9ed3a0f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFEM",
+   "position": 61,
+   "caption": "Bottom sheet list of breathwork techniques with category tags and a Save button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppgg9paf6ebe4t1r33-sm-c7b2f28a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFEN",
+   "position": 62,
+   "caption": "Technique selection sheet scrolled up showing Rest techniques like Physiological Sigh and 4:7:8.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppvdm90f2mvdjs72dz-sm-504f359a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFEP",
+   "position": 63,
+   "caption": "Technique selection modal with 4:8 Rest breath selected with a checkmark.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp8697txq2a760pqrv-sm-b7203fb5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCS",
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFEQ",
+   "position": 64,
+   "caption": "Breathwork player screen for 4:8 Rest exercise with geometric animation and session controls.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppp3j8xznjagy89g2a-sm-6913c993.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFER",
+   "position": 65,
+   "caption": "Bottom sheet showing a list of sound options with In Situ selected and a Save button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pphcbfyq5nje01ns5c-sm-655e5378.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFES",
+   "position": 66,
+   "caption": "Sound selection sheet with ambient audio options and a save button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp8x9e8zm1s0tjsayz-sm-15512945.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFET",
+   "position": 67,
+   "caption": "Breathwork setup screen with technique details, duration and sound chips, and a play button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppnszfcd1a741desdp-sm-f8714411.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFEV",
+   "position": 68,
+   "caption": "Information screen explaining the Perfect Breath technique with a balance tag.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp2fnsy6xbn7akqnsa-sm-330b3ba9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFEW",
+   "position": 69,
+   "caption": "Safety disclaimer modal for breathwork practice with an acknowledgment button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppr43h3efrn3171ky9-sm-e8da0485.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSH5"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFEX",
+   "position": 70,
+   "caption": "Full screen audio breathwork session player with progress bar and playback controls.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppdsh4839cf897x5mp-sm-471754b7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFEY",
+   "position": 71,
+   "caption": "Post-session completion screen showing an inspirational quote, streak counter, and share button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppt4zrngj14jkkpkyh-sm-ecbb73d0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFEZ",
+   "position": 72,
+   "caption": "Meditation timer selector showing duration picker with sound and interval options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppgmz4bypmwr5e4g7j-sm-e7297660.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFF0",
+   "position": 73,
+   "caption": "Duration selector set to three minutes with sound and interval controls.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppkf4291hye8en1axn-sm-293c7658.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFF1",
+   "position": 74,
+   "caption": "Bottom sheet modal for selecting bell intervals during meditation.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppr1tsspk4y66e0m7d-sm-fce13d74.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFF2",
+   "position": 75,
+   "caption": "Interval sheet showing None option selected for bells.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp23efk69jhhanq2xp-sm-30d92fa4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFF3",
+   "position": 76,
+   "caption": "Meditation timer screen configured for 3 minutes with no interval bells.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppwhhgmrf6n6hvp9m4-sm-2064722d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSG3",
+    "01M4YAQY86RV15AGB8FWMYRSJF"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFF4",
+   "position": 77,
+   "caption": "Active countdown timer displaying remaining meditation time with pause control.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp9smzkvz8x5kps3r8-sm-228ecb58.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFF5",
+   "position": 78,
+   "caption": "Finished meditation countdown screen showing zero minutes and zero seconds.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp4afwn74espne2typ-sm-e6d6f3e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFF6",
+   "position": 79,
+   "caption": "Community feed showing monthly challenge card and member practice activity list.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppw3y6w3dw42qvwk4r-sm-bd2bd4f4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHD",
+    "01M4YAQY86RV15AGB8FWMYRSHG"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFF7",
+   "position": 80,
+   "caption": "Scrollable community feed listing mindfulness sessions completed by other users.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppr1dzs91hz5k0bq7w-sm-16659668.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHD",
+    "01M4YAQY86RV15AGB8FWMYRSHG"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFF8",
+   "position": 81,
+   "caption": "Daily practice challenge details with progress counter, description, and participant counts.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppxxcynypdan2j5kj2-sm-9304c64c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHJ"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFF9",
+   "position": 82,
+   "caption": "Challenge overview section displaying classes taken and explore categories.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppgvfqw1damdevw1ez-sm-feae4cb2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSHJ"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFFA",
+   "position": 83,
+   "caption": "Challenge view scrolled down with category navigation and option to leave challenge.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp0cyp8b4hzyek5s87-sm-068bce69.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSHJ"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFFB",
+   "position": 84,
+   "caption": "List of completed classes taken as part of the daily practice challenge.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp415qfxzdq82yepxx-sm-e3742b61.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFFC",
+   "position": 85,
+   "caption": "Confirmation prompt asking the user if they are sure about leaving the challenge.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppnxqfyty43pjgk6zr-sm-808fa0ee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFFD",
+   "position": 86,
+   "caption": "Community feed refreshed with live participant activity and challenge status.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppq40b49skfe7q96k8-sm-6c777b6d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHD",
+    "01M4YAQY86RV15AGB8FWMYRSHG"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFFE",
+   "position": 87,
+   "caption": "Friends tab empty state with daily practice progress card and a button to search the community.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppd9mw453xvw9112xf-sm-398adeba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSHD"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFFF",
+   "position": 88,
+   "caption": "Search screen showing recommended users to follow with quick add buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppq2t7bzfxh43x85nw-sm-52be727b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFFG",
+   "position": 89,
+   "caption": "Search input filled with matching user profiles shown in a list.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppkwh5w7tja1ec7785-sm-0fcd4bd6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFFH",
+   "position": 90,
+   "caption": "User profile with follower counts, follow button, practice stats, and streaks.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pprqhc2xsd64ecre7e-sm-b537bc28.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSEW",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFFJ",
+   "position": 91,
+   "caption": "User profile scrolled down showing accomplishments, completed challenges, and total classes.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp4b8w54hwkbk0ade6-sm-a2985ec7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFFK",
+   "position": 92,
+   "caption": "Search results showing a user followed with a checkmark indicator.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppcq9grz4x9fydvrk7-sm-3947991d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFFM",
+   "position": 93,
+   "caption": "Mindfulness discovery page with quick links, recommendation banner, and horizontal class carousel.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppvbrv472nahggdczf-sm-ef94efb2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFFN",
+   "position": 94,
+   "caption": "Discover feed scrolled horizontally to show a featured breathwork class card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppm1v4s3wztjxf2vdh-sm-539e2ea7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFFP",
+   "position": 95,
+   "caption": "Feed showing calm sessions carousel and a trending now list of audio tracks.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pph25vncz1bj7g6ath-sm-99011ce8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFFQ",
+   "position": 96,
+   "caption": "Breathe category grid with category photo tiles like Sleep, Energy, and Focus.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp9wsz1hszwv77x06k-sm-8d24900e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFFR",
+   "position": 97,
+   "caption": "Breathe section showing quick navigation buttons and a featured class player card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pprq37zhpgzzq34z4s-sm-e5eac47f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFFS",
+   "position": 98,
+   "caption": "Breathwork timer widget with geometric icon and button to set timer.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppw192nee23fvgt5h3-sm-653f2661.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFFT",
+   "position": 99,
+   "caption": "Breathe hub showing performance carousels and breathe mixtape audio series.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppa4y98pe7kfdf12wv-sm-869b71d0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M50HYH0M7N01HK1SYDSPCFFV",
+   "position": 100,
+   "caption": "Mindfulness collection detail screen displaying class playlist with a header image and description.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppn13309h80yrrfxjv-sm-a4363857.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSJ1"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0PC",
+   "position": 101,
+   "caption": "Scrolled view of a meditation class playlist with a collapsed header bar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppv3p243y2ev0206fb-sm-f143a54a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSJ1"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0PD",
+   "position": 102,
+   "caption": "Sort options menu listing sorting criteria with a go back button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppdxfq3r808pmc00c2-sm-a19fb995.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0PE",
+   "position": 103,
+   "caption": "Sorted class playlist showing an active popularity sort chip at the top.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppcp9f544zzkkwh3ty-sm-59112a56.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJ1"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0PF",
+   "position": 104,
+   "caption": "Action options sheet showing buttons to share, favorite, and download offline.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp0aatkvyg3ws9xpjb-sm-ecacc24e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0PG",
+   "position": 105,
+   "caption": "Action options sheet showing the collection marked as favorited.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppet94hbp7yg4xdcas-sm-84bd56dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFD"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0PH",
+   "position": 106,
+   "caption": "Action options sheet highlighting the offline download status.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pppt61x1gkt32rnj5t-sm-edf95b61.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0PJ",
+   "position": 107,
+   "caption": "Confirmation screen to remove or keep a downloaded mindfulness class.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppks5gr7t4kenmzyq2-sm-7fff403b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA",
+    "01M4YAQY86RV15AGB8FWMYRSJ0"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0PK",
+   "position": 108,
+   "caption": "Category grid for movement workouts with top navigation tabs.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pps4j9vab17kxbgppj-sm-282107a8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0PM",
+   "position": 109,
+   "caption": "Featured class card and horizontal scroll list of wake up workout sessions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pphyvg4hms5h10tf26-sm-3499b044.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0PN",
+   "position": 110,
+   "caption": "Carousels of yoga and pilates flows with session durations.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pptdkw4hn5x77bb87c-sm-7204450e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0PP",
+   "position": 111,
+   "caption": "Video player playing a workout class with playback controls.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp42cf3ctkzq7gfzjm-sm-f89f1c9e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0PQ",
+   "position": 112,
+   "caption": "Grid of meditation topics such as sleep, emotions, focus, and anxiety.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp5hkmsge2grvbn618-sm-b9889405.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0PR",
+   "position": 113,
+   "caption": "Breathwork section featuring a geometric graphic and a set timer button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppj7npevq27c6nsj6z-sm-c3cbda65.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0PS",
+   "position": 114,
+   "caption": "Lists of daily meditation tracks and calm audio sessions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pprpgsstfw25fvzq5b-sm-12d0a691.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0PT",
+   "position": 115,
+   "caption": "Category tabs and expandable filter options on a dark filter screen with a results button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppv08q8yatp376zz59-sm-fdabcf5f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0PV",
+   "position": 116,
+   "caption": "Filter panel with duration options expanded as pill buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppc4stjp8b5n8db8k5-sm-b2849164.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0PW",
+   "position": 117,
+   "caption": "Filter panel with one duration option selected and a dynamic result count button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppp95r24ck28dfs0ek-sm-083cb8c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0PX",
+   "position": 118,
+   "caption": "Filter screen showing expanded outcome categories alongside duration filters.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppmdh2kn1kw3fpgyem-sm-b8eb941d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0PY",
+   "position": 119,
+   "caption": "Filter options showing multiple selected outcomes and duration filters.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp3fmczz07jnr7gnj1-sm-a7482b8f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0PZ",
+   "position": 120,
+   "caption": "Expanded teacher list with instructors' profile avatars and names to filter by.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppr91av8ydjhtvdrzc-sm-09470536.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0Q0",
+   "position": 121,
+   "caption": "Teacher filter selected showing an updated filtered results count on the bottom button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppetw2xqc03pgrt3a9-sm-11fc9eba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0Q1",
+   "position": 122,
+   "caption": "Search results list displaying filtered breathing sessions with filter chips at the top.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp13ts9t3260as9s47-sm-73b5d02e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0Q2",
+   "position": 123,
+   "caption": "Search screen with a top search input, filter chips, and a list of meditation and breathwork classes.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp77ry7smgp06wb1he-sm-433e59a8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0Q3",
+   "position": 124,
+   "caption": "Search results list for stress with filter chips for singles, programs, and collections.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pph6kaxsrt6nra2t4r-sm-85aa86e7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0Q4",
+   "position": 125,
+   "caption": "Search results filtered by programs showing guided meditation and breath series.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppt8fc4v74kk1kecz7-sm-106b1656.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0Q5",
+   "position": 126,
+   "caption": "Mindfulness class detail page with cover artwork, tags, description, and a start button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp4fnhy22txq6f1gm5-sm-41e5be5c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0Q6",
+   "position": 127,
+   "caption": "Class overview showing instructor information, required equipment, and safety guidelines.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppjr6ygbz2cm01gj32-sm-ed1ab6f4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0Q7",
+   "position": 128,
+   "caption": "Bottom section of class detail displaying related sessions from the same instructor.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp3fdsgbm8aftb5va8-sm-eb206abe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0Q8",
+   "position": 129,
+   "caption": "Teacher profile showing bio, follower count, follow button, and a list of led sessions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp63p6j2ek6tfaycfq-sm-806c0e47.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEW"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0Q9",
+   "position": 130,
+   "caption": "Instructor profile displaying following status, bio, follower count, and sessions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppxkadfe3ennk7mg1g-sm-342bcd78.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEW",
+    "01M4YAQY86RV15AGB8FWMYRSHT"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0QA",
+   "position": 131,
+   "caption": "Mindfulness program detail overview with hero image, description, and start button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppcxhcb45ef2q3bb6j-sm-285372bd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0QB",
+   "position": 132,
+   "caption": "List of practice sessions within a mindfulness program with titles and durations.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppx2d7xdk4qg3w523f-sm-0b7aa751.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0QC",
+   "position": 133,
+   "caption": "Studio location landing page with interior photo, address, and schedule action.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp4qtskm5hyhhswksg-sm-29fa7f16.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0QD",
+   "position": 134,
+   "caption": "Studio experience offerings with photography and descriptions for breath and flow classes.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppy4x84rhwqgw8tyve-sm-14b0167b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0QE",
+   "position": 135,
+   "caption": "Studio class categories showcasing tone and align workout sessions with photos.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp13kevxs6f43j253k-sm-35a207a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0QF",
+   "position": 136,
+   "caption": "Class schedule calendar view with instructor photos, times, and dates.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppdyshstyqxzgkdt88-sm-60bf6a02.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSHJ"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0QG",
+   "position": 137,
+   "caption": "Studio timetable showing upcoming sessions for a selected date with instructor details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppjh10hhwx9hwarxfn-sm-cde71be9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSHJ"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0QH",
+   "position": 138,
+   "caption": "Filter overlay showing options to filter classes by booked status, class type, and teacher.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp182trhyhhxbjc71s-sm-93644140.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0QJ",
+   "position": 139,
+   "caption": "Filter sheet scrolled sideways showing more class categories and a list of teachers.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppfvyaha71qm7v36jb-sm-e452f644.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0QK",
+   "position": 140,
+   "caption": "Filter modal with Restore class type selected and a Clear all option visible.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppdgq0vs02wp9p712d-sm-34eb5f0a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0QM",
+   "position": 141,
+   "caption": "Filter overlay showing selected Breath + Sound class and highlighted teachers.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppczgsbxygfd0d44a3-sm-c5c16aad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0QN",
+   "position": 142,
+   "caption": "Schedule feed displaying filtered in-person classes sorted by date and time.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp6rq2547feaw1z8z9-sm-2610b966.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFV"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0QP",
+   "position": 143,
+   "caption": "User credits balance showing zero credits and a Buy button in the header.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppwvwpkkmqv34xy4ay-sm-b15e4429.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0QQ",
+   "position": 144,
+   "caption": "Bottom sheet credit store displaying unlimited membership and credit packs.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppk0h9tkznatjmrb43-sm-20964db9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEP"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0QR",
+   "position": 145,
+   "caption": "Credit store sheet scrolled to show credit packs and membership options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppq64yfrc7e1d7wfng-sm-b6f597e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEP"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0QS",
+   "position": 146,
+   "caption": "Credit product details view with price, terms, and Add to Cart button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp1zhyheny84mgxv0f-sm-83408187.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0QT",
+   "position": 147,
+   "caption": "Credit detail sheet scrolled down to show guest allowance and Add to Cart button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppda6t3dytcn6bvh3p-sm-4a7b46ee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0QV",
+   "position": 148,
+   "caption": "Cart sheet displaying added class credit, quantity stepper, total, and checkout button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppvs4dnctj6z5fadga-sm-12de824f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSH6",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0QW",
+   "position": 149,
+   "caption": "Empty bottom sheet sliding up over the dark balance screen.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppk4bp4j38dnx78tjy-sm-377d9b21.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0QX",
+   "position": 150,
+   "caption": "Checkout sheet with order breakdown, selected payment method, and Confirm button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppdf7zkgvmfyqe4qed-sm-ccc8d154.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEM"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0QY",
+   "position": 151,
+   "caption": "Cart sheet with class credit pricing, quantity selector, and checkout button over account credits view.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppac076qr6m6yf4gqe-sm-7fd1b3bb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSH6",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0QZ",
+   "position": 152,
+   "caption": "Credits screen listing single class balance details and purchase history entries.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppae0z9s7gm2czgq5y-sm-b12bca28.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0R0",
+   "position": 153,
+   "caption": "Studio schedule calendar view displaying dates and a feed of daily classes with instructors.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp6er6hpjfaabdwh4x-sm-1b8462a8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFV"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0R1",
+   "position": 154,
+   "caption": "In-person class detail page with hero image, title, schedule time, teacher profile, and book button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppk6df32bt8ajqght0-sm-4b4e8500.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCS",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSHJ",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0R2",
+   "position": 155,
+   "caption": "Class info page showing studio location map snippet, cancellation rules, and waitlist policy.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pphynswxtd54v0n308-sm-7caab3d0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0R3",
+   "position": 156,
+   "caption": "Expanded class description accordion showing session details, location map, and cancellation rules.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppadq41s8fqwek7yma-sm-28c10b5d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0R4",
+   "position": 157,
+   "caption": "Studio policy details and breathwork safety guidelines card with sticky book button at bottom.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppf9t2y8mscdzg2npw-sm-1eaa409a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSH5"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0R5",
+   "position": 158,
+   "caption": "Phone number entry form with check-in info and studio waiver agreements.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppjydxs2azbh2nmq8k-sm-11f767a7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0R6",
+   "position": 159,
+   "caption": "Phone number input field with numeric keypad displayed.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppqp2vshjggq32ye9a-sm-bb850960.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0R7",
+   "position": 160,
+   "caption": "Completed phone number form with checked studio waiver and enabled next button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp34pgwvnpjvgcfk7a-sm-0f6b2ae7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0R8",
+   "position": 161,
+   "caption": "Class checkout step showing attendee name, class details, credit quantity stepper, and checkout button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppcswmxyr96k9dcvdc-sm-218691a1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0R9",
+   "position": 162,
+   "caption": "Booking confirmation bottom sheet showing cancellation policy and credit confirmation button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppjt7sv4wqz166eyap-sm-e28f6d98.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0RA",
+   "position": 163,
+   "caption": "Booking processing state showing a spinner loading indicator on the confirmation button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppxtkaazjqrc0w6dk0-sm-d4a46854.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0RB",
+   "position": 164,
+   "caption": "Booking confirmation screen with teacher photo, session schedule, location, and done button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppjazhsy1awqcdr3zs-sm-118bdbf9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSH7"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0RC",
+   "position": 165,
+   "caption": "Confirmed class detail page with banner image, action buttons, teacher section, and booking button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp3gxcpr5bncmn9r46-sm-15a1284f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0RD",
+   "position": 166,
+   "caption": "Class reservation details showing attendee name and a remove button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppvphxwkmc1rt93wj8-sm-37965aaa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF9",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0RE",
+   "position": 167,
+   "caption": "Confirmation bottom sheet to cancel an in-person class reservation.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppdcme4e0kxwgp45g4-sm-f65db13f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0RF",
+   "position": 168,
+   "caption": "Class overview screen displaying a banner confirming spot cancellation.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppadj0c7p65755yz50-sm-3e918f2d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0RG",
+   "position": 169,
+   "caption": "Credit balance and details screen showing available credits and expiration.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp0xtc5eammkyh32je-sm-02bba78e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0RH",
+   "position": 170,
+   "caption": "User profile with follower stats, shortcuts, and a card prompting to connect Oura ring biometrics.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppjbx9zgzsm5mmmv7x-sm-77c0ed78.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0RJ",
+   "position": 171,
+   "caption": "Profile page with quick-access cards scrolled horizontally showing Life Score and Offline Mode.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp7my1gefddmndspyx-sm-5391da27.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSE4"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0RK",
+   "position": 172,
+   "caption": "Profile biometrics section scrolled to display an option to connect to Apple Health.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp31t6jarbafv40chg-sm-24385ec8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0RM",
+   "position": 173,
+   "caption": "Practice statistics and upcoming in-person class schedule cards on the profile view.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pphaaek2gkf5mpvbdr-sm-46d9cb04.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0RN",
+   "position": 174,
+   "caption": "Accomplishments section displaying challenge badges, completed class totals, and streak milestones.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp8s1p7qnmh12f0dsq-sm-c09aefc1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0RP",
+   "position": 175,
+   "caption": "Bottom of profile showing streak achievements and membership join date.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp0xb99fdzexwpp70w-sm-fb85b721.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0RQ",
+   "position": 176,
+   "caption": "User profile with an open action sheet to take a photo or select from library.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppy9npaw8hsehgwwae-sm-11e62a07.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJK"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0RR",
+   "position": 177,
+   "caption": "Circular crop preview tool for adjusting and saving a new profile picture.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pppw0q04cz68jqkrry-sm-9983d0c1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0RS",
+   "position": 178,
+   "caption": "User profile showing the updated photo, follower counts, and biometric integrations.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pphwetw8esda1m2rak-sm-63b76297.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSE4"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0RT",
+   "position": 179,
+   "caption": "Following tab showing a search bar and a list of followed accounts.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppvzap3kbgryefnkgd-sm-51cefbbf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSHC"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0RV",
+   "position": 180,
+   "caption": "Empty state of the followers tab with a search input.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pppf99zfeggma2q6fn-sm-108b59b4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSHC"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0RW",
+   "position": 181,
+   "caption": "Introductory explanation screen about favoriting classes and series.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppd2y5v0zd5vqrw07s-sm-253db7a2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0RX",
+   "position": 182,
+   "caption": "List of favorited classes with a sorting chip and like icons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp6w2a81j5rck0atea-sm-7876dfcb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0RY",
+   "position": 183,
+   "caption": "Reversed sort order list of favorited classes showing practice sessions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppfqxjr9rp3svmr7vk-sm-915254a2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0RZ",
+   "position": 184,
+   "caption": "Introductory screen for a Life Score quiz featuring a radar chart diagram and a call-to-action button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pphcdhw1gem4bmwvd0-sm-e3a4329c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0S0",
+   "position": 185,
+   "caption": "Question screen with a rating scale from 1 to 5 and a progress indicator at the top.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp3qy6j4307svdvsbd-sm-9bd518df.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0S1",
+   "position": 186,
+   "caption": "Question screen with option 4 selected on a 1-to-5 scale and an enabled next button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppac363y1p2pdnhx0n-sm-b9593d77.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSF6",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0S2",
+   "position": 187,
+   "caption": "Second question screen on career fulfillment with an unselected 1-to-5 rating scale.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp6zsvxtfqpptmh45h-sm-4c766b84.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0S3",
+   "position": 188,
+   "caption": "Question screen showing option 4 selected and an active next button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp9d9kn0x8ctnj51yx-sm-57778237.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0S4",
+   "position": 189,
+   "caption": "Life Score results screen displaying a spider radar chart with seven wellbeing dimensions.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppa3bjgfcy3wvy281v-sm-328cb39a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0S5",
+   "position": 190,
+   "caption": "Life Score summary page showing a radar chart, dimension breakdown text, and lock countdown.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pprggz72xngf1jn71w-sm-0b032921.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0S6",
+   "position": 191,
+   "caption": "Settings menu showing navigation options for account, membership, preferences, notifications, and support.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp7k98gq0sbefhavyh-sm-39fb4ec3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0S7",
+   "position": 192,
+   "caption": "Bottom section of settings with support links, app version, and a sign out button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppkxqqka0wah1z8tss-sm-f28c6b7b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0S8",
+   "position": 193,
+   "caption": "Account info list detailing user profile attributes and a delete account button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppzy1keqye7vjgvwma-sm-400d3fbe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0S9",
+   "position": 194,
+   "caption": "Account info settings showing username, contact, and profile details with a delete account button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp9gr3an74x1eqzaqs-sm-fbf4cee0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0SA",
+   "position": 195,
+   "caption": "Input field for editing place location with an on-screen keyboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppr95vn4gmvj2t0sp9-sm-1c6d098f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0SB",
+   "position": 196,
+   "caption": "Text input field with updated place value and active Save button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp93vqecvmstr34xp3-sm-e6a5ef52.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0SC",
+   "position": 197,
+   "caption": "Account info overview displaying updated location information.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp7a9qhqm69hgdnx1r-sm-c1197b35.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0SD",
+   "position": 198,
+   "caption": "Membership status screen with trial end date, payment card, and cancellation button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pprctb4b14bvp3bnmf-sm-29004058.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0SE",
+   "position": 199,
+   "caption": "Preferences menu with toggle switches for showing BPM during practice and private account.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppe4trt17ds0ep6ymv-sm-b73778d9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M50J3GA8TT3V0P02CS52P0SF",
+   "position": 200,
+   "caption": "Preferences menu with heart rate toggle activated.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppaz75sp7t6a3cwd5x-sm-9d8bd032.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M50J403YTWSKXCGNWV5PN16S",
+   "position": 201,
+   "caption": "Permissions list showing options to connect Apple Health, Strava, and Oura.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppjxx9w6sbd2dsae6w-sm-d74125a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M50J403YTWSKXCGNWV5PN16T",
+   "position": 202,
+   "caption": "Integration promo screen featuring a photo background and a button to connect with Strava.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppx7rqctvxfhk6e11x-sm-81959d29.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M50J403YTWSKXCGNWV5PN16V",
+   "position": 203,
+   "caption": "Settings screen with a confirmation action sheet prompt to sign out.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppmy7ywedazjhejry7-sm-1a2d42a8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSJK"
+   ]
+  },
+  {
+   "id": "01M50J403YTWSKXCGNWV5PN16W",
+   "position": 204,
+   "caption": "Minimal email entry field with on-screen keyboard.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp3yjn5pfq8vss0ht1-sm-07c588d5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M50J403YTWSKXCGNWV5PN16X",
+   "position": 205,
+   "caption": "Email address entered in the input field with active next button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pppde3meqs0gs2q1va-sm-eadaff37.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M50J403YTWSKXCGNWV5PN16Y",
+   "position": 206,
+   "caption": "Password entry form with forgot password link.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp5j7q56m95aa0tbkr-sm-5a7172e6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M50J403YTWSKXCGNWV5PN16Z",
+   "position": 207,
+   "caption": "Password field filled with enabled submit arrow button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pppj9hsp22x841fyjs-sm-640753dc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M50J403YTWSKXCGNWV5PN170",
+   "position": 208,
+   "caption": "Home screen showing daily meditation session and week tracker.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pppkmgs0kry02sqb7z-sm-5b8039dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M50J403YTWSKXCGNWV5PN171",
+   "position": 209,
+   "caption": "Preview of home screen meditation widgets in medium and large sizes.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/pp8pbdc5he8k877nsr-sm-0b48c45c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  },
+  {
+   "id": "01M50J403YTWSKXCGNWV5PN172",
+   "position": 210,
+   "caption": "Quote widgets preview in small, medium, and large layouts.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYF4VXCQEJHQK2F53SYYD3/ppxc01h3t5jfpzq6pe-sm-f3b97114.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  }
+ ]
+}

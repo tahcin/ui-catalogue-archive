@@ -1,0 +1,5584 @@
+{
+ "slug": "withings-health-mate",
+ "name": "Withings Health Mate",
+ "platform": "mobile",
+ "pixlpin_url": "https://pixlpin.com/apps/withings-health-mate",
+ "screen_count": 404,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHKV",
+   "position": 1,
+   "caption": "Welcome screen showcasing smart health devices with a get started button and page indicator.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp9b2662902ehxw41m-sm-29598eb1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHKW",
+   "position": 2,
+   "caption": "Feature overview highlighting guided health missions and daily coaching with sample app views.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp72wzcwepj6qz4pq0-sm-9f293d49.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHKX",
+   "position": 3,
+   "caption": "Information screen highlighting data control and sharing capabilities with a get started button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppzjh724etf525rc5b-sm-0cd1c251.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHKY",
+   "position": 4,
+   "caption": "Bottom sheet displaying email input and social sign-in options for Apple and Google.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp4466ta0pt58d78e5-sm-e05c063b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHKZ",
+   "position": 5,
+   "caption": "Email entry field displayed in a bottom sheet with the mobile keyboard active.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppq6m18b5dk21c8ve8-sm-36b1f802.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHM0",
+   "position": 6,
+   "caption": "Email verification screen with an input field for a temporary identification code.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp99cgd9p9qe9qw95q-sm-18f7a449.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHM1",
+   "position": 7,
+   "caption": "Identification code entry screen with numeric keypad open and code entered.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppe7eb9ctcansvh8x2-sm-38ac6d1e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHM2",
+   "position": 8,
+   "caption": "Privacy policy and terms consent screen featuring agreement checkboxes and a shield illustration.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppy98xr0awae0vt4xj-sm-9cab6b08.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSH3",
+    "01M4YAQY86RV15AGB8FWMYRSH5"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHM3",
+   "position": 9,
+   "caption": "Privacy policy consent screen with a heart shield illustration and an agreement checkbox.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp383wjvjf6e074ct0-sm-eff9080f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSH3",
+    "01M4YAQY86RV15AGB8FWMYRSH5"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHM4",
+   "position": 10,
+   "caption": "Terms of use and communication consent checklist with unchecked agreement boxes.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppbws8cxq3ka93x12m-sm-59e8d77b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSH3",
+    "01M4YAQY86RV15AGB8FWMYRSH5"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHM5",
+   "position": 11,
+   "caption": "Consent checklist with terms of use and marketing checkboxes ticked, enabling the Next button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp7et5atshs4rm3a96-sm-f41977de.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSH3",
+    "01M4YAQY86RV15AGB8FWMYRSH5"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHM6",
+   "position": 12,
+   "caption": "Name entry form during profile setup with empty first and last name text fields.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppw0rrgdprxc6k96tx-sm-96bdb416.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHM7",
+   "position": 13,
+   "caption": "Name entry form during profile setup with first and last name filled in.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppk9rmznz8wvrcatfv-sm-8c8570a3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHM8",
+   "position": 14,
+   "caption": "Profile detail form requesting date of birth, sex, height, and weight.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppm77be8jweqbhwa29-sm-6da2ee21.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHM9",
+   "position": 15,
+   "caption": "Date of birth selection using a bottom sheet scroll wheel date picker.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppg0xdp166f4sy8vqw-sm-86f68999.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHMA",
+   "position": 16,
+   "caption": "Profile details form showing a selected date of birth alongside remaining fields.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp3q5wf07gxcwsbcrv-sm-e923c5e5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHMB",
+   "position": 17,
+   "caption": "Profile setup form with an opened bottom sheet to select assigned sex.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp8b1860n5xmrsqwy8-sm-bcc44f8b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHMC",
+   "position": 18,
+   "caption": "Bottom sheet selector with male option selected via radio button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppcsa81kzabejtdn49-sm-cdcb13b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHMD",
+   "position": 19,
+   "caption": "Personal details form showing date of birth, sex, and blank height and weight inputs.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pprtg669pmgnhs4rn7-sm-2595ae65.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHME",
+   "position": 20,
+   "caption": "Completed physical details form showing birth date, sex, height, and weight.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppfwgr648v3zzpwmxc-sm-dfd14adc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHMF",
+   "position": 21,
+   "caption": "Multi-factor authentication intro screen featuring an illustration of a user with a phone.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppdxqc6jm5qd1nhyhg-sm-999deaab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHMG",
+   "position": 22,
+   "caption": "Screen displaying a setup key to enter into an authenticator app.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppggm8773bbe33htqt-sm-1fc96931.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHMH",
+   "position": 23,
+   "caption": "Screen showing a QR code to scan with an authenticator app for MFA setup.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pppax7xeq8r5bet57a-sm-89db2559.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHMJ",
+   "position": 24,
+   "caption": "Confirmation code input screen to verify the authenticator app code.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppp6z1jtzd3f82zt94-sm-3074beb9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHMK",
+   "position": 25,
+   "caption": "Confirmation code entry screen with an authentication app prompt and numeric input field.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppva92ta3fj8te0q3t-sm-61ddd0b7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHMM",
+   "position": 26,
+   "caption": "Success screen celebrating profile completion with an illustration of three figures.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppd2p44hp42gstxzj5-sm-34b6e8fa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHMN",
+   "position": 27,
+   "caption": "Apple Health integration screen explaining data synchronization benefits.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppcjmn31ze50ttmaz3-sm-c703e1a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHMP",
+   "position": 28,
+   "caption": "Instruction screen guiding how to enable all Apple Health permission categories.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppy0s48wrtz8mvasdy-sm-0090b537.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHMQ",
+   "position": 29,
+   "caption": "Apple Health modal with category toggles in an unselected state.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp5ba2cfr7yxze1nbp-sm-234be772.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHMR",
+   "position": 30,
+   "caption": "Apple Health modal with category switches toggled on.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppd0v82611h0ea2td2-sm-1508fbff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHMS",
+   "position": 31,
+   "caption": "Synchronization confirmation screen with a Done button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp4r3sywa91a51t164-sm-b6508267.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHMT",
+   "position": 32,
+   "caption": "Loading screen showing a rotating circle progress graphic and percentage counter.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppb7vt2p4cn3v5gz2q-sm-2aa7682a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YKVVYY90TWSRWF1MZYC5YC"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHMV",
+   "position": 33,
+   "caption": "Product category selection list with device options like scales and watches to set up.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppbhx74554xvrjzaqa-sm-9ad875f9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHMW",
+   "position": 34,
+   "caption": "List of smart scale models to select for setup.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pphz7k171ewkdax4bw-sm-f72f32ba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHMX",
+   "position": 35,
+   "caption": "Overview of the smart scale with install and learn more buttons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppvqbp0bws00k566fs-sm-a63fe21e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHMY",
+   "position": 36,
+   "caption": "Notification that the scale has been detected with a next button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppspsx2c1zwqm627x7-sm-912a60a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHMZ",
+   "position": 37,
+   "caption": "Prompt to pair the smart scale to the phone with a pair button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppk122vk7w11x2bjbe-sm-cc0c6873.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFH"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHN0",
+   "position": 38,
+   "caption": "Bluetooth pairing request dialog prompting to enter a pairing code.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pppevcehd8z3wkx89e-sm-a8035eef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHN1",
+   "position": 39,
+   "caption": "Pairing in progress screen showing loading dots on the pair button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp3wrxzqe86s3q3d1r-sm-20b20cf5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHN2",
+   "position": 40,
+   "caption": "Successful pairing confirmation showing a checkmark on the scale image.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppna5shew4v3spxgwh-sm-e78961a2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHN3",
+   "position": 41,
+   "caption": "Scale update screen displaying a completion percentage and circular progress bar.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppche4bne9hmvtb32r-sm-0d0a349b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHN4",
+   "position": 42,
+   "caption": "Wi-Fi network selection screen for connecting a smart scale with a network scan spinner.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppjfyg42z7wdwvcs53-sm-8fd03d14.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHN5",
+   "position": 43,
+   "caption": "Setup completion screen displaying the paired smart scale with a green checkmark and Done button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppgemgt4mxcarxyk8a-sm-e18fa0a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHN6",
+   "position": 44,
+   "caption": "Device feature setup screen with tutorial cards and mode settings for a newly paired smart scale.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pprmn5v8vn5n863ze8-sm-3b8d1c12.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YKVVYY90TWSRWF1MZYC5YD"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHN7",
+   "position": 45,
+   "caption": "Instructions on how to use a smart scale with a photo guide and usage tips.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pph7esrzwdx2t9ngaj-sm-ea3bae17.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHN8",
+   "position": 46,
+   "caption": "Usage instructions for a smart scale including a note on carpeted surfaces.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp23g3vbc60ecsgwxg-sm-0cdf1611.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHN9",
+   "position": 47,
+   "caption": "Setup checklist for configuring smart scale features and modes.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp0bkanxpfjxsgt48r-sm-5712b2b7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHNA",
+   "position": 48,
+   "caption": "Weight goal selection step with an illustration and radio button options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp9m05e7ptwg2t6dk1-sm-d62b9318.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHNB",
+   "position": 49,
+   "caption": "Body composition and weight goal options displayed in a radio button list.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppj4pc5fm1c6thn8mv-sm-fc9db172.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHNC",
+   "position": 50,
+   "caption": "Weight goal screen with the muscle mass option selected and Next enabled.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pph8kr3rwt9av96krt-sm-2d858108.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHND",
+   "position": 51,
+   "caption": "Target weight picker with an interactive draggable bubble on a blue background.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppae5v7dtnrf5qw8n5-sm-49fb3ede.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHNE",
+   "position": 52,
+   "caption": "Vertical interactive scale for adjusting target weight against BMI ranges.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppac6jbzepqpg4y53s-sm-0ff927e1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHNF",
+   "position": 53,
+   "caption": "Target weight selector with a draggable bubble over BMI zones and status indicator.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp1vwacrmngbqhf5vr-sm-c864df3f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHNG",
+   "position": 54,
+   "caption": "Weekly weight pace selector with instructions to drag the bubble to pick a rate.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppdk1w37snftn0hsjg-sm-d136883a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHNH",
+   "position": 55,
+   "caption": "Target pace selector displaying estimated completion timelines according to chosen weekly rate.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppv5v6qsz3grvcvf5h-sm-7d0f62a8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHNJ",
+   "position": 56,
+   "caption": "Setup checklist for smart scale features showing completed items and one pending item.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp0dkjq201kpfp93z4-sm-f276c7a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDX"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHNK",
+   "position": 57,
+   "caption": "Scale user selection tutorial bottom sheet explaining how to balance weight between profiles.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppkfd8wx13jzdt5ta6-sm-4967d411.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHNM",
+   "position": 58,
+   "caption": "Sharing sheet options to invite friends and family or add a child profile to the scale.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp2jjht3anb7v51n9k-sm-bcdbf143.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHNN",
+   "position": 59,
+   "caption": "Device setup screen with all scale features marked as completed and a primary Done button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp8173yf93xby390w1-sm-b72a1807.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDX"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHNP",
+   "position": 60,
+   "caption": "Scale mode and utility preferences list including athlete, pregnancy, and screen customize options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppzg1jckb1wr0sj016-sm-c1450fb8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHNQ",
+   "position": 61,
+   "caption": "Athlete Mode overview with an illustration of a runner and an action button to enable it.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppj0pqf985tgp5d05h-sm-30c88625.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHNR",
+   "position": 62,
+   "caption": "Athlete Mode criteria list with workout and heart rate requirements above action buttons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppcnrfwnabh6cbvn6n-sm-f6721526.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHNS",
+   "position": 63,
+   "caption": "Scale device settings with mode toggles for athlete, pregnancy, and display utility options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppzk7zkyy04hty1snv-sm-5c08e1bc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHNT",
+   "position": 64,
+   "caption": "Welcome screen greeting the user with an illustration and a prompt to explore health data.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppz5gkyttqfg2k3tnb-sm-df196e11.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHNV",
+   "position": 65,
+   "caption": "Home feed with a greeting, step milestone highlight card, and daily mission suggestions.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp73fthds2aee71q79-sm-7ca20fa4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDE",
+    "01M4YAQY86RV15AGB8FWMYRSDF",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHNW",
+   "position": 66,
+   "caption": "Daily missions list featuring scale onboarding guide cards above recent weight measurement.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppqeqt35qfzjdtfhke-sm-0b0b471a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHNX",
+   "position": 67,
+   "caption": "Measurements summary showing weight, height, daily step count, and walking workout duration.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp5tt0p76y55yhzpbx-sm-571e45b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHNY",
+   "position": 68,
+   "caption": "Health dashboard section displaying active programs, leaderboard, and weekly workout trends.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp7wec9ta7n339f7hx-sm-8708c6f0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHNZ",
+   "position": 69,
+   "caption": "Notifications screen featuring a milestone highlight card and a read message list item.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pptxm5ed9gwr2v12hg-sm-a23a00cb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHP0",
+   "position": 70,
+   "caption": "Step milestone detail screen featuring an illustration, floating confetti, and a share button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp6ta2nwsrephtfhzv-sm-bcb80a89.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSG4",
+    "01M4YAQY86RV15AGB8FWMYRSHA",
+    "01M4YKVVYY90TWSRWF1MZYC5YC"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHP1",
+   "position": 71,
+   "caption": "Notifications screen displaying a read announcement item with a dimmed background.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppb5tw8th333d8ws8d-sm-216b76fc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHP2",
+   "position": 72,
+   "caption": "Home screen showing daily greeting, notification alert, missions cards, and latest measurements.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp30ay4hbw6sn42rah-sm-efaeb386.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHP3",
+   "position": 73,
+   "caption": "Notification feed featuring cards with updates and a feedback invitation.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppgrdyzzehaz3s5x1d-sm-78b19b75.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHP4",
+   "position": 74,
+   "caption": "Research program consent screen with privacy details and radio button choices.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp747pm71h4xwb0y2p-sm-9562aff2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSH5"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHP5",
+   "position": 75,
+   "caption": "Survey question asking where the user bought their device with multiple radio options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pphfn783g0rc9k8fdh-sm-cb1d0850.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHP6",
+   "position": 76,
+   "caption": "Survey question with one radio option selected and an enabled next button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppt008ys04nsr84z4x-sm-2aa6cbd9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHP7",
+   "position": 77,
+   "caption": "Multiple choice survey question with a list of checkboxes for research steps taken.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppbrt5z2r49kpva63x-sm-737a9d9a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHP8",
+   "position": 78,
+   "caption": "Single-choice survey question asking about the primary reason for purchasing the device.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppa3t5cc2bc4zj5hp8-sm-3f0119b2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHP9",
+   "position": 79,
+   "caption": "Open-ended survey question with a single text input field.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp5tvbtssnmf0rnbw1-sm-789a4bfc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHPA",
+   "position": 80,
+   "caption": "Open-ended survey question with text entered and an enabled next button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp4dyrgj37sdpsengz-sm-c828987c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHPB",
+   "position": 81,
+   "caption": "Thank you confirmation page after submitting a product feedback survey.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppynws335e20cv78yj-sm-ea2f7852.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHPC",
+   "position": 82,
+   "caption": "Notifications feed with a highlights illustration card and recommended reading list.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pprhp937zb5hv7et2m-sm-3cdaa195.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHPD",
+   "position": 83,
+   "caption": "Home dashboard displaying daily missions, reading tasks, and latest measurements.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppp503cxhcg35q3wa9-sm-b4a70a09.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHPE",
+   "position": 84,
+   "caption": "Health article screen featuring a cover photo, listen button, bookmark option, and text.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp3wfq7cpd4nsjy6nm-sm-d1aedb84.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHPF",
+   "position": 85,
+   "caption": "Scrolled article body with internal links, author attribution, and audio play button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppyzw82xw2vf9vp74g-sm-0a71dcd0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHPG",
+   "position": 86,
+   "caption": "Article screen during audio playback with rewind, pause buttons, and progress bar.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppwagx0f1n8ggwyw04-sm-9f8237c5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHPH",
+   "position": 87,
+   "caption": "Header view of an article with active audio playback controls and full cover photo.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppm9yxjm4fxd7px0e8-sm-d140247e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHPJ",
+   "position": 88,
+   "caption": "Article screen showing a confirmation toast after saving it to favorites.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp55ces3xgnbb828jb-sm-538d7f22.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSFD",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHPK",
+   "position": 89,
+   "caption": "Article screen with a header photo, audio play button, description, and Done button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp7b6sm5v6yxzj38kx-sm-c2eb46b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHPM",
+   "position": 90,
+   "caption": "Article screen with an alert dialog asking to confirm removing content from the library.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppe7vvtcc6w282p6mv-sm-56b1f213.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHPN",
+   "position": 91,
+   "caption": "Article screen displaying a top toast notification confirming removal from favorites.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppkmsx9v49te38j8mf-sm-31550d56.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHPP",
+   "position": 92,
+   "caption": "Home dashboard displaying today's missions, notifications, and latest weight measurement.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pppn45acq22ejzjgrk-sm-7ef74ed7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHPQ",
+   "position": 93,
+   "caption": "Article screen with a header photo, duration info, guide text, and a done button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppe2443f0psf6jdrex-sm-844f0be8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHPR",
+   "position": 94,
+   "caption": "Mission completion screen featuring a celebratory illustration and a star rating prompt.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp2bw5km1xa7e598n8-sm-4c4b8751.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHPS",
+   "position": 95,
+   "caption": "Mission rating screen showing selected stars and an option to save the mission to favorites.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppfj7djc0pafpbb32k-sm-3d86d4b9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHPT",
+   "position": 96,
+   "caption": "Completion screen with a selected rating and confirmed saved status for favorites.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppaktya962d82w4nq6-sm-ad457b5c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFD",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHPV",
+   "position": 97,
+   "caption": "Celebration screen congratulating the user for finishing all daily missions.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp9m7tz1sqdd7xr9cj-sm-75ee619d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHPW",
+   "position": 98,
+   "caption": "Home screen showing completed missions checked off and recent measurement data.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp74p21fn4m5edrb18-sm-2968325e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHPX",
+   "position": 99,
+   "caption": "Health dashboard displaying latest measurements including weight, body composition, and heart rate.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppknat13zryyphvygr-sm-ff4e348d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBCGWP0C458YET5ZQBAHPY",
+   "position": 100,
+   "caption": "Monthly weight trend graph with trend statistics and body mass index breakdown.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp7egdka8qnxy83hky-sm-5b696fa9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K3J",
+   "position": 101,
+   "caption": "Quarterly weight trend graph displaying stable weight metrics and a timeline plot.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp7abmj31gjxchbejv-sm-c5ae2f47.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K3K",
+   "position": 102,
+   "caption": "Yearly weight overview chart showing data points across 2024 with BMI breakdown below.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp9kswjkr5sct3ggdh-sm-ba308a14.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K3M",
+   "position": 103,
+   "caption": "Weekly weight trend line chart indicating weight loss and healthy BMI status.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp27ee6mnqdzzbrp3a-sm-d77d4a66.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K3N",
+   "position": 104,
+   "caption": "Weekly weight chart with an active tooltip displaying the average weight and date for a selected point.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppk38fkt9hvecb6g8t-sm-8bda8c12.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K3P",
+   "position": 105,
+   "caption": "Weight breakdown view showing body mass index graph and basal metabolic rate summary.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppp5p0gzztxnr9h7yc-sm-a6d78850.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K3Q",
+   "position": 106,
+   "caption": "Metabolic age card with a character illustration alongside age comparison details.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppa2pwy7fvr7kamxmv-sm-40d35494.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K3R",
+   "position": 107,
+   "caption": "Weight overview options with educational cards, range toggle, and manual measurement link.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppy71sjgkh0pkcxz6r-sm-ad4f8457.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K3S",
+   "position": 108,
+   "caption": "Manual weight entry screen with a scrollable weight wheel picker set to 69.9 kg.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppk076rsc48k8ysmn7-sm-96f54021.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K3T",
+   "position": 109,
+   "caption": "Manual weight entry screen adjusting the picker wheel to 69.5 kg.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp6dfa26ct1mwf4p04-sm-19b067c1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K3V",
+   "position": 110,
+   "caption": "Calendar popover overlay for selecting a date on the manual weight entry screen.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp9ys4rtvq36q1zmmz-sm-e6d4cc9b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K3W",
+   "position": 111,
+   "caption": "Calendar popover with February 14 selected on the manual measurement form.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp6zqmcm6wjxxn7v4x-sm-e57380f1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K3X",
+   "position": 112,
+   "caption": "Time picker wheel popover overlay displaying 5:28 PM on the weight entry form.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppdsk61a29gftmcp78-sm-2e8c65e0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJF"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K3Y",
+   "position": 113,
+   "caption": "Time picker popover adjusted to 7:28 PM on the weight entry form.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppsa8vjxs0x38rjdhc-sm-f8218160.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJF"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K3Z",
+   "position": 114,
+   "caption": "Manual weight entry form showing 69.5 kg with selected date and time ready to save.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp92w7ptq6yn5qbhnp-sm-9395f523.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K40",
+   "position": 115,
+   "caption": "Time frame selection sheet with preset options and an illustration for a health report.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp56f7dp8rpa68za1c-sm-a93148bb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K41",
+   "position": 116,
+   "caption": "Time frame selection sheet displaying custom date range inputs.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppawhm1jy4z76xt15z-sm-69d4c07c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K42",
+   "position": 117,
+   "caption": "Monthly calendar picker sheet for choosing a start date.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp6daaytyb0pcvyzqp-sm-c82557fe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K43",
+   "position": 118,
+   "caption": "Calendar view with February 1 selected as the start date.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppqtszk0khcwrcje4b-sm-577b51b2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K44",
+   "position": 119,
+   "caption": "Custom date range form displaying the chosen start date.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppy01m9wzdk4k46dhw-sm-a1e01572.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K45",
+   "position": 120,
+   "caption": "Monthly calendar picker sheet for choosing an end date.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppc9fpvvqec3f2n49z-sm-9a6fdc65.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K46",
+   "position": 121,
+   "caption": "Calendar view with February 15 selected as the end date.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppy0wfgdjxz6zg90ng-sm-50d3af5e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K47",
+   "position": 122,
+   "caption": "Custom date range form with completed dates and an active Next button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pps5zvsj3ztrma6ftc-sm-9054c610.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K48",
+   "position": 123,
+   "caption": "Report preview screen displaying a progress spinner and buttons to close or share.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppeabfm7zkfdjvfk0q-sm-e612263d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K49",
+   "position": 124,
+   "caption": "Health report preview document with options to tap to zoom, close, or share.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppcz67wr1vpy41qekq-sm-b469425c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K4A",
+   "position": 125,
+   "caption": "Native share sheet displayed over a medical report preview with app and contact options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppp3y6fxwc6t0k495w-sm-24280d0c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K4B",
+   "position": 126,
+   "caption": "Monthly body composition line graph tracking muscle, fat, and bone percentages over time.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppf6dz8d5f6dhspc98-sm-8707104f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K4C",
+   "position": 127,
+   "caption": "Yearly body composition trend graph showing changes in muscle and fat metrics.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppqhp4wkqtt2tcgp8m-sm-76bd85ea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K4D",
+   "position": 128,
+   "caption": "Quarterly body composition line graph with breakdown stats for muscle and fat mass.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppv15gg7v183rhr9xz-sm-6686741d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K4E",
+   "position": 129,
+   "caption": "Weekly body composition graph displaying muscle, fat, and bone metrics across daily records.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppqx5bazayj4ve13gg-sm-6abbc467.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K4F",
+   "position": 130,
+   "caption": "Weekly chart inspection with an active tooltip displaying exact muscle, fat, and bone percentages.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp34w8bb4g1pkddet9-sm-a17db911.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K4G",
+   "position": 131,
+   "caption": "Body composition breakdown showing visceral fat index and water mass metrics.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppsh47gwahardtz79m-sm-31a36ba8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K4H",
+   "position": 132,
+   "caption": "Body composition breakdown cards featuring a lean mass trend graph and status indicators.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppgvzv4nq65pg56vev-sm-8790b48e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K4J",
+   "position": 133,
+   "caption": "Water mass tracking chart accompanied by educational cards about body composition.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppr45d8j27xspc9sm6-sm-568dd531.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K4K",
+   "position": 134,
+   "caption": "Options and learning resources for body composition tracking with toggle switches and cards.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppfy0v3vmt52pt93p5-sm-182ae101.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K4M",
+   "position": 135,
+   "caption": "Dashboard showing latest health measurements including weight, body composition, heart rate, and workouts.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp0ey8fzt774xds0h8-sm-2a2da7f3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K4N",
+   "position": 136,
+   "caption": "Workout summary showing walking stats including duration, distance, pace, calories, and photo attachment area.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppd0dggkt2rc9rzx3b-sm-45fbb0c1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K4P",
+   "position": 137,
+   "caption": "Workout detail section with weekly walking goal notification and a text box to attach notes.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp11h269n30191gmww-sm-ae47805f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHK"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K4Q",
+   "position": 138,
+   "caption": "Action sheet dialog presenting options to take a picture or choose from the camera roll.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppy8g1dz1j7e0zz8ex-sm-4cde1934.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJK"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K4R",
+   "position": 139,
+   "caption": "Camera viewfinder interface with shutter button and zoom controls.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppgpcdxqraq0vtkw7n-sm-a99b413a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K4S",
+   "position": 140,
+   "caption": "Photo review screen with options to retake the shot or use the captured photo.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppkpfxw0ay5yv2c9tk-sm-745dc2b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K4T",
+   "position": 141,
+   "caption": "Workout details showing an uploaded photo thumbnail alongside goal progress and notes.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp0nxj7vm0ze7xrvnh-sm-c5ce18d5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHK"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K4V",
+   "position": 142,
+   "caption": "Goal setting interface to select the number of workout days per week.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppxcfewmjzxfagbbnv-sm-d8b9a856.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K4W",
+   "position": 143,
+   "caption": "Workout details with notification banner and a notes card prompting to attach comments.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppgp43fj7ty8a8nm6r-sm-00562ba9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K4X",
+   "position": 144,
+   "caption": "Text entry screen with an empty note area and virtual keyboard open.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp9dn9ssjy27s8dd5s-sm-3567ce7f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K4Y",
+   "position": 145,
+   "caption": "Text entry screen with a written workout comment and keyboard displayed.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppzj7tjv2qptwmnt1s-sm-f96c8108.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K4Z",
+   "position": 146,
+   "caption": "Workout details showing the attached note displayed in the notes card.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp9yqt4qvtkr540bq2-sm-cb4e4b0d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K50",
+   "position": 147,
+   "caption": "Health overview dashboard displaying metric cards for heart rate, walking, height, and daily steps.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppmp52043r2mjaab5b-sm-e2f83dd2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K51",
+   "position": 148,
+   "caption": "Daily activity view with an hourly step bar chart, circular goal progress, and distance metrics.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppwcg1gxjvspv7qtft-sm-1be7cc14.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K52",
+   "position": 149,
+   "caption": "Monthly activity overview displaying a calendar grid with completed days and total monthly step stats.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp6fwr2spqss5n3skr-sm-22a6f75e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFV"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K53",
+   "position": 150,
+   "caption": "Weekly activity chart showing daily step bars and total weekly walking summary.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppgkcny0w719p2bw9g-sm-ccbd66ee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K54",
+   "position": 151,
+   "caption": "Weekly bar chart with an active tooltip displaying step count details for a specific day.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppzf7masptkffwbkbj-sm-ce018649.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K55",
+   "position": 152,
+   "caption": "Previous week's bar chart with a tooltip showing historical daily step count.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp20jfxqn01z9eehw1-sm-7919c35f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K56",
+   "position": 153,
+   "caption": "Weekly activity summary list showing average steps, distance, active calories, and total calories.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppe8vstpwbxya54my4-sm-c87a0715.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K57",
+   "position": 154,
+   "caption": "Activity details page with an empty leaderboard challenge card and a health report preview.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppj4wega535192paev-sm-5e7158bb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSHE"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K58",
+   "position": 155,
+   "caption": "Weekly steps view showing an empty state, a challenge prompt, and an option to share a health report.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp6885qchsnfmzcw83-sm-d5e6f9b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K59",
+   "position": 156,
+   "caption": "List of health and fitness metrics to record manually.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppsxehbvqma50374db-sm-2940ba6e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K5A",
+   "position": 157,
+   "caption": "List of workout types to select from for logging.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp2kxwz5ycmwneew0z-sm-dfabe9d2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K5B",
+   "position": 158,
+   "caption": "Alphabetical list of workout and sports options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppa6w6drex9ybfmeb9-sm-8d264bb0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K5C",
+   "position": 159,
+   "caption": "Action sheet prompt to record workout in real-time or log a completed activity.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppfcmfca33gtb57py1-sm-30df2d2e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJK"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K5D",
+   "position": 160,
+   "caption": "Form to log a completed activity with an intensity slider and time details.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppf8xhqwf77h15zj9w-sm-a0722b7c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K5E",
+   "position": 161,
+   "caption": "Activity details form with adjusted intensity slider position.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppy46ts12em9m64364-sm-25e5e0eb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K5F",
+   "position": 162,
+   "caption": "Activity log form with open date and time wheel picker.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp5qm0y132mpzt4wqa-sm-7366d1cf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJF"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K5G",
+   "position": 163,
+   "caption": "Activity log form with modified start time selected in the time picker.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppwv3ce5k5arykfgbd-sm-b1168ac1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJF"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K5H",
+   "position": 164,
+   "caption": "Manual activity logging screen with an intensity slider and a duration picker.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppn3cher8r84m785cs-sm-9c390966.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJF"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K5J",
+   "position": 165,
+   "caption": "Manual workout logging screen adjusting distance with a wheel picker and showing calories.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppdv54xf9cnetqey0t-sm-d0c126e5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K5K",
+   "position": 166,
+   "caption": "Home dashboard displaying latest measurements including walking, weight trends, and muscle stats.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppw2d674pjqes225xt-sm-8a4bf34d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K5M",
+   "position": 167,
+   "caption": "Live tracking screen showing workout duration timer, distance, pace, and control buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppe8j16p78fzb0j2ah-sm-4d62d2cb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K5N",
+   "position": 168,
+   "caption": "Live walking tracking screen displaying active duration, distance covered, and current pace.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppeqnamp94gw810nm4-sm-551bac85.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFH",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K5P",
+   "position": 169,
+   "caption": "Paused walking workout screen showing elapsed time, distance, and resume and stop buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pprzmmnvsp5ttz0hgq-sm-5d13c7e0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K5Q",
+   "position": 170,
+   "caption": "Live workout screen with a progress ring filling around the stop button to end tracking.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp254rnzgj90fxj37w-sm-2deae15f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K5R",
+   "position": 171,
+   "caption": "Workout summary screen showing GPS route map, duration, distance, pace, and burned calories.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppay8fdd0yyfmmz0qz-sm-3ae01fcd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K5S",
+   "position": 172,
+   "caption": "Workout summary details displaying photo thumbnails and a weekly walking goal notification.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppcn7bhgpt1c4wsm1a-sm-246144a4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K5T",
+   "position": 173,
+   "caption": "Workout recap screen with a selected cover photo tag and a weekly walking goal card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppye45ex8exsn2n1dq-sm-eb239183.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K5V",
+   "position": 174,
+   "caption": "Workout recap screen showing weekly goal status and a notes field to attach comments.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppds7wd47ye3tnfhxj-sm-e4cdbb9e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHK"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K5W",
+   "position": 175,
+   "caption": "Camera viewfinder instructing to place finger in front of the phone camera.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp3se76m8cvxsdmysf-sm-1a5406d7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K5X",
+   "position": 176,
+   "caption": "Pulse detection screen with a live pulse line graph on a red background.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppbm0nhkd1kwp0sg5q-sm-fa415c0a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K5Y",
+   "position": 177,
+   "caption": "Live heart rate reading displaying beats per minute and pulse waveform.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppfaagghw933bd553n-sm-d40c0b02.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K5Z",
+   "position": 178,
+   "caption": "Measurement result card showing recorded bpm, range status, and a notes field.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppae9ymqh7ptx7j976-sm-4dfd7f62.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHK"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K60",
+   "position": 179,
+   "caption": "Introduction to cycle tracking with preview mockups, feature explanation, and a get started button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppc0qytw7zsnjb6shk-sm-6788fdbe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K61",
+   "position": 180,
+   "caption": "Cycle tracking feature overview with disclaimer notes and start buttons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppj0wx0bad6fnmpntk-sm-689225c0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K62",
+   "position": 181,
+   "caption": "Question asking if menstrual cycles are regular with unselected radio button options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp7ggvm45924jrs2qv-sm-625eb095.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K63",
+   "position": 182,
+   "caption": "Cycle regularity question with 'I don't know' radio button selected and active next button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppv80s5jzfmdw80yrc-sm-0cf13388.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K64",
+   "position": 183,
+   "caption": "Form asking for the average length of menstrual cycle with an empty text input field.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppa5d6r9793dkf4prq-sm-da42bbf3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K65",
+   "position": 184,
+   "caption": "Number pad active for typing average cycle length in days into a text input field.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppc40f9esztq24fn8b-sm-77bba7f6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K66",
+   "position": 185,
+   "caption": "Cycle length form with numeric value entered and enabled next button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp26z0d14ybetzxxzc-sm-be002a84.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K67",
+   "position": 186,
+   "caption": "Step asking when the last period started with a date selector field.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp005b3m6zrnk85nvf-sm-f3a79373.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K68",
+   "position": 187,
+   "caption": "Bottom sheet with a date picker wheel for selecting the last period start date.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp0m68bht0yq4b9q2f-sm-fd98cd20.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K69",
+   "position": 188,
+   "caption": "Date picker wheel in a bottom sheet scrolled to select the first day of the month.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp6vqasfghsgpmgsbh-sm-b39ad4d3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K6A",
+   "position": 189,
+   "caption": "Cycle tracking setup step showing the selected period start date in a form field.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppf1yt3w2kr6z1zcfc-sm-82418528.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K6B",
+   "position": 190,
+   "caption": "Form input asking for the average length of period days with an empty input field.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppdv2s4d5ebnt0bz80-sm-fd2c24fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K6C",
+   "position": 191,
+   "caption": "Form screen with thirty-two entered as average period length and an active Done button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppjbd0xm50n7656pn6-sm-41ae8b84.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K6D",
+   "position": 192,
+   "caption": "Error banner at the top warning that menstruation duration must be less than 44 days.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppjcc3jshx4845x41a-sm-caf74c0b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K6E",
+   "position": 193,
+   "caption": "Corrected period length input showing 5 days entered with a Done button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pptyvm1m3egky7av1p-sm-5bbe73b3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K6F",
+   "position": 194,
+   "caption": "Confirmation screen with a predicted period card and information on logging symptoms.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppzvw0hs5b32vd6ec2-sm-824692a5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K6G",
+   "position": 195,
+   "caption": "Health measurements dashboard featuring category summary tiles and a cycle tracking card.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppt2npd6rjeqch4jjh-sm-02b460a0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K6H",
+   "position": 196,
+   "caption": "Health metrics dashboard with cards for cycle tracking, heart rate, walking, and daily steps.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppkrja149gnyjxc7c7-sm-752e2b94.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K6J",
+   "position": 197,
+   "caption": "Cycle tracking category list showing mood, discharge, period, and symptoms options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppjpe0zhnk7qdzrtj3-sm-920b0faa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K6K",
+   "position": 198,
+   "caption": "Mood rating screen prompting how the user feels with five emoticon face options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppk768zkw2ee70hcf2-sm-3bb7d9be.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K6M",
+   "position": 199,
+   "caption": "Mood selection interface showing good mood chosen with description and save button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppee35416rcbad1v3t-sm-7898d9c5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZBHN10FJGN1PPNB8MZ2K6N",
+   "position": 200,
+   "caption": "Cycle tracking list displaying the recorded mood tag alongside other category rows.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp20drmf27aj807nnv-sm-814acc60.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WCP",
+   "position": 201,
+   "caption": "Period tracking screen with an empty checkbox row for logging flow.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppdfctz9p220mdx2pq-sm-e5b14d07.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WCQ",
+   "position": 202,
+   "caption": "Period tracking screen showing marked checkbox for flow and a bottom save button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pptgmwvjd1mats410k-sm-c312629d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WCR",
+   "position": 203,
+   "caption": "Cycle logs screen showing recorded mood and period chips in the category list.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp3jzadz9c1f20b02q-sm-1fd9fe18.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WCS",
+   "position": 204,
+   "caption": "Form for logging sexual activity, libido, and contraception with radio buttons and checkboxes.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pptzk4hyjqd5hyp1k3-sm-a6d9f969.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WCT",
+   "position": 205,
+   "caption": "Sexual activity logging form with selections made and a Save button at the bottom.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppvzm8dfc19a2amqe2-sm-acc89aba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WCV",
+   "position": 206,
+   "caption": "Summary list of cycle logs for a date with tagged items and add buttons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppk28898b610egn61e-sm-b774db13.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WCW",
+   "position": 207,
+   "caption": "Symptoms selection list with category chips at top and checkboxes next to each item.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppg9x9cpvj4tnwpn94-sm-b810ba6f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WCX",
+   "position": 208,
+   "caption": "Symptoms checklist with multiple symptoms selected and a Save button at the bottom.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppwczcnm60ppjykrhs-sm-8bb28cbe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WCY",
+   "position": 209,
+   "caption": "Cycle log overview displaying logged period, sexual activity, and symptoms chips.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppqm4h6fvv4p4hbwbt-sm-b7eb22fb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WCZ",
+   "position": 210,
+   "caption": "Vaginal discharge logging screen with radio button options for discharge consistency.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppmype0t0bb880hgme-sm-c4b6017e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WD0",
+   "position": 211,
+   "caption": "Cycle log screen updated with discharge, period, sexual activity, and symptoms entries.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppwmzy3rss92x47fr5-sm-8f8c1ef2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WD1",
+   "position": 212,
+   "caption": "Health measurement dashboard displaying cycle tracking details, heart rate, and walking activity cards.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp3231ypyksvg0fmkm-sm-2e3d80d6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WD2",
+   "position": 213,
+   "caption": "Cycle tracking view showing today's cycle day, logged symptoms as chips, and cycle predictions.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppz823y1m941qbh6sy-sm-982002f9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WD3",
+   "position": 214,
+   "caption": "Day view of cycle tracking displaying cycle day 3, a date carousel, and cycle predictions.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp4ekp746enfebg3f7-sm-c351bf33.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFV"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WD4",
+   "position": 215,
+   "caption": "Monthly calendar view of cycle tracking showing logged period days and upcoming predictions.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp22rx6mers8e9hemr-sm-51e1814a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFV"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WD5",
+   "position": 216,
+   "caption": "Cycle predictions card with an add period button alongside in-depth cycle analysis metrics.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppv361hdw3emvrn3g2-sm-f676bb80.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WD6",
+   "position": 217,
+   "caption": "Cycle analysis card showing average cycle and period lengths above education articles.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppsfqxs80ez0zpx413-sm-1e3e6c65.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WD7",
+   "position": 218,
+   "caption": "Most frequent logs section with an add logs prompt alongside educational articles.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppn2qjbtrwbn1s05yd-sm-22aac5e5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WD8",
+   "position": 219,
+   "caption": "Cycle history card displaying past cycle lengths with dot timelines above educational cards.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pps61h3qt1mkxvfhz6-sm-14ec3a2c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WD9",
+   "position": 220,
+   "caption": "Cycle tracking options section featuring export options and a pin toggle alongside educational cards.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppw6byj2fqdj8wm4pe-sm-1dab00bf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WDA",
+   "position": 221,
+   "caption": "Cycle tracking dashboard with educational articles, health report export, and display preferences.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp3r7yzg0ag23h3tpb-sm-cf534275.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WDB",
+   "position": 222,
+   "caption": "Leaderboard prompt inviting users to challenge friends to a weekly steps walking competition.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppc48axnbrmwkxkcha-sm-ef93a14e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSHE"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WDC",
+   "position": 223,
+   "caption": "Leaderboard invite screen displaying the system share sheet overlay with sharing options and contacts.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppbfktp6eqtwrxsrmq-sm-4dfcf833.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WDD",
+   "position": 224,
+   "caption": "Home dashboard with an activity greeting card and latest measurements summary.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppsw0j4rv0zckqhyth-sm-6e642a48.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WDE",
+   "position": 225,
+   "caption": "Introductory screen explaining the Withings+ measure tab feature.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp7sb33rn05mq2st33-sm-adfc2139.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WDF",
+   "position": 226,
+   "caption": "Explanation screen introducing the Health Improvement Score metric.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp65mprkj3bs3kgnhz-sm-dd0f7d57.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WDG",
+   "position": 227,
+   "caption": "Explanation screen detailing health categories and sub-scores.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pppbb7a5mypa4k53xf-sm-09e538f1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WDH",
+   "position": 228,
+   "caption": "Measure screen showing circular health score and health category tiles.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp4cdx12fj0y5adx0m-sm-e8692bfd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WDJ",
+   "position": 229,
+   "caption": "Health measurements list showing cycle tracking and height logs.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppgq2gprtzw3q0wmm4-sm-9395b598.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WDK",
+   "position": 230,
+   "caption": "Health data list displaying cards for walking, daily steps, weight, and body composition.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp4drret1pwcqxxyck-sm-73ff6331.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WDM",
+   "position": 231,
+   "caption": "Health data metrics displaying daily steps, weight, body composition, and heart rate.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppneqg30kej7jqas35-sm-86f8b81d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WDN",
+   "position": 232,
+   "caption": "Nutrition measurement screen with a prompt card to start logging food intake.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp9atytmne81r2hbrt-sm-9b7d6e62.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WDP",
+   "position": 233,
+   "caption": "Integration announcement screen with a call to action to download a partner food tracking app.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppd3q0kz2m8skvwj0v-sm-8ba18096.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WDQ",
+   "position": 234,
+   "caption": "Activity score overview featuring a cyclist illustration and a health improvement score card.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pppd6896qx7mdxgfc4-sm-ad382d19.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WDR",
+   "position": 235,
+   "caption": "Activity metrics list displaying walking stats, daily steps progress, and a discovery card.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppkv0h9xss9j378gf4-sm-f77078a0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WDS",
+   "position": 236,
+   "caption": "Body score overview featuring a character illustration and a perfect body score of 100.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp1fpy8z4rer4xqqg7-sm-1b6dd435.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WDT",
+   "position": 237,
+   "caption": "Body measurement records displaying height, weight trends, and muscle composition stats.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppx4eeyr9drze6c3js-sm-607d4c17.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WDV",
+   "position": 238,
+   "caption": "Body tracking view with weight cards and an electrodermal assessment discovery card.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppm9fqvjgvc505dgk1-sm-beefb5c9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WDW",
+   "position": 239,
+   "caption": "Body measurements view featuring weight history and a body temperature discovery card.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppy2xnm4exytfz5df8-sm-f4ebff71.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WDX",
+   "position": 240,
+   "caption": "Heart score overview with an illustration of a woman relaxing and pending measurement cards.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pphyfxvxc2wmddjxdj-sm-197ecab2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WDY",
+   "position": 241,
+   "caption": "Menstrual health overview featuring a reading woman illustration, score notice, and cycle log.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp308k98qaqzgt7x4z-sm-7944b17f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WDZ",
+   "position": 242,
+   "caption": "Menstrual health overview with an illustration, latest period measurements card, and logged symptoms.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp7nnbq6mqrb7xkqvv-sm-fc8e5156.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WE0",
+   "position": 243,
+   "caption": "Sleep health score screen with a bedroom illustration, score placeholder card, and discovery section.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppe9hhyws6719en948-sm-04040601.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WE1",
+   "position": 244,
+   "caption": "Measure dashboard with health categories, weight summary, and a promo banner to unlock premium features.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppfb5vv4gvt8pj81cn-sm-ffc9a629.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WE2",
+   "position": 245,
+   "caption": "Feature presentation highlighting premium membership benefits alongside phone mockups.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp00606dq4bavspptt-sm-b2fb2a01.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WE3",
+   "position": 246,
+   "caption": "Information screen explaining exclusive content access with an illustrative graphic.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp0wmt2z7qwvr3r18s-sm-9ce30704.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WE4",
+   "position": 247,
+   "caption": "Feature comparison table contrasting free versus premium tier capabilities.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp9cn5wzx1fpda6dg6-sm-ff21f7ca.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WE5",
+   "position": 248,
+   "caption": "Subscription paywall with plan benefits and annual or monthly tier selection.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppcwjvc8axdvkqvdcq-sm-4c3ca4ee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WE6",
+   "position": 249,
+   "caption": "Subscription plan selection with monthly billing option selected.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp3d7ayg303e8atst4-sm-57d3f8b3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WE7",
+   "position": 250,
+   "caption": "Subscription screen displaying a loading indicator inside the primary action button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pphzm7me3ya2dczwcy-sm-7733746c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WE8",
+   "position": 251,
+   "caption": "In-app purchase bottom sheet confirming a monthly subscription with a free trial.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppdwb899ayea9nd622-sm-bd29936d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WE9",
+   "position": 252,
+   "caption": "Subscription purchase success dialog overlaid on a premium plan selection screen.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppzwkzwa9tbvhzba8y-sm-0e65bfbf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WEA",
+   "position": 253,
+   "caption": "Health measurement dashboard displaying category cards, score prompt, and recent health data.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppj6wq8rngezqgexfk-sm-cb23753c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WEB",
+   "position": 254,
+   "caption": "Home screen with a health check prompt card and today's missions list.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppfe0ezvf6j80s8vk0-sm-d7e4cfe7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WEC",
+   "position": 255,
+   "caption": "Achieve tab showing a muscle mass goal, current program progress, and explore section.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppkmrzzjtpvjn8sfm0-sm-8eba7f0d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WED",
+   "position": 256,
+   "caption": "Explore carousel card highlighting a High Energy, Big Results activity program.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppk9nabkp58h92vcfz-sm-013954cf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WEE",
+   "position": 257,
+   "caption": "Explore program card featuring a 10K Daily Steps challenge with a walking illustration.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppx65qyq23r6wkmq53-sm-597c65e6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WEF",
+   "position": 258,
+   "caption": "Explore card for an Energize with Food body wellness program.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppg1xankm3a956jhwf-sm-7e9f51a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WEG",
+   "position": 259,
+   "caption": "Device guide card titled Master your Body Scan with a picture of the smart scale.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp0rn3swpjfdvqxbwr-sm-96f3a909.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WEH",
+   "position": 260,
+   "caption": "Device tutorial card for mastering the Body+ scale.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp26bnqqd6bpmkw79s-sm-1fbf52ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WEJ",
+   "position": 261,
+   "caption": "Explore card under Sleep category titled Build Better Sleep Habits.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp4c4792k1975tp1pj-sm-41bc8a26.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WEK",
+   "position": 262,
+   "caption": "Fitness goal summary card with segmented control and shortcuts to favorite content categories.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppdzmyv4jzkq23k1xg-sm-2cb53c52.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WEM",
+   "position": 263,
+   "caption": "Discovery feed with recommended health articles and category tiles for recipes and workouts.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppm29gxsrkct0xq9th-sm-a143d11d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WEN",
+   "position": 264,
+   "caption": "Recipe recommendations feed with cards for meals and quick access to workouts and recipes.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppsxn25a90xf97tqap-sm-d0259d8f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WEP",
+   "position": 265,
+   "caption": "Explore section with large visual category tiles for recipes, workouts, and articles.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppmtsbhknqb23q0pwb-sm-0e25179d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WEQ",
+   "position": 266,
+   "caption": "Daily health challenge task schedule listing articles and scale measurements under a week selector.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp0y0a9cpgn78m99nn-sm-f5e90d53.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WER",
+   "position": 267,
+   "caption": "Program overview header displaying smart scale hardware photo, challenge tags, and summary text.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppt3e7pj5h489bhze1-sm-bb1ccc8c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WES",
+   "position": 268,
+   "caption": "Expanded program description with detailed copy explaining the multi-week habit routine.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pppbk47gn6dfv03vw1-sm-a5c6899a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WET",
+   "position": 269,
+   "caption": "Program timeline showing Day 1 completed activities with checkmark status badges.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppe9nd1182ckb6sbvg-sm-2ea0ce36.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WEV",
+   "position": 270,
+   "caption": "Daily challenge timeline showing upcoming scheduled tasks for days 6 and 7 of the first week.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp6a6va136gxtk7ew5-sm-2e491db0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WEW",
+   "position": 271,
+   "caption": "Week 2 tab showing upcoming schedule cards for Friday and Saturday activities and weigh-ins.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppxt1tqbhfeep1npq4-sm-84fe697a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WEX",
+   "position": 272,
+   "caption": "Article screen with hero photo, audio play button, duration chip, and goal setting guidance.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppgwvm2fnkrsa9atgc-sm-414e364e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WEY",
+   "position": 273,
+   "caption": "Favorites list showing saved articles and recipes with category filter chips and a search bar.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp9fjz4ssjh87g87rw-sm-18c97767.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WEZ",
+   "position": 274,
+   "caption": "Scrolled favorites page displaying saved articles, recipes, and workout cards under category chips.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppjxgq1tdtax14v60n-sm-eec41649.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WF0",
+   "position": 275,
+   "caption": "Favorites screen filtered to articles, displaying saved health advice cards and a search input.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppg3fswjwsp8c3t65y-sm-c916f9c2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WF1",
+   "position": 276,
+   "caption": "Achieve tab showing featured articles and explore categories for recipes, workouts, and articles.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp8h1ddhaed2yqeazc-sm-70d813c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WF2",
+   "position": 277,
+   "caption": "Recipe list with meal category filters and cards showing preparation times.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppvjh5zt6qssp5rq71-sm-0ffbd237.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WF3",
+   "position": 278,
+   "caption": "Filtered list of snack recipes with preview photos, titles, and preparation times.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppa8gb472enynp8g61-sm-87962b43.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WF4",
+   "position": 279,
+   "caption": "Recipe detail view showing smoothie photo, prep time, tags, and macronutrient information.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppecrww4x7rv4wfzvy-sm-1188dbe4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSHN"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WF5",
+   "position": 280,
+   "caption": "Recipe details displaying nutrition values, ingredient measurements, swaps, and step directions.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppsfxt679k98jwcryh-sm-7a6d8ca7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHN"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WF6",
+   "position": 281,
+   "caption": "Bottom of recipe details page showing ingredients, preparation steps, and a photo disclaimer.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppf4n9krratnpbbp6f-sm-76edf221.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHN"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WF7",
+   "position": 282,
+   "caption": "List of workout sessions displayed in cards with category filter chips at the top.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp642nr75zwsxj7d51-sm-d0b819e6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WF8",
+   "position": 283,
+   "caption": "Strength workout list filtered by category, showing session cards with duration.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppwyfpceyghep6486v-sm-6c21c379.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WF9",
+   "position": 284,
+   "caption": "Workout details with video header, duration and category tags, description, and required equipment.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp39pe6vkz3gr5txgq-sm-36b7080d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YKVVYY90TWSRWF1MZYC5YC"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WFA",
+   "position": 285,
+   "caption": "Workout detail section featuring recommended compatible smartwatch devices.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppjm2k18gdyd2aknxg-sm-cde0810e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WFB",
+   "position": 286,
+   "caption": "Recommended devices section on a workout details page displaying smartwatch options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppjf1jz25nehpcmx5k-sm-88a51007.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WFC",
+   "position": 287,
+   "caption": "Video intro screen with abstract pastel shapes and a fitness logo on a dark background.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppvzfcsgvfxcmsx7gp-sm-dc872dbe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WFD",
+   "position": 288,
+   "caption": "Active workout video player displaying on-screen playback, pause, and seek controls.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppkyd2a72k0s1mc471-sm-28e70c8b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WFE",
+   "position": 289,
+   "caption": "Paused workout video player showing a center play button, time elapsed, and scrub controls.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp8twkgtvmgzf66tkx-sm-26a359a3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WFF",
+   "position": 290,
+   "caption": "Workout video player in full playback mode with a progress scrubber along the bottom edge.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp5rj7g0q1q22zhy60-sm-cb9a973a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WFG",
+   "position": 291,
+   "caption": "Paused core exercise video with center playback controls, AirPlay icon, and timeline.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppm3eth64qmwhy4778-sm-28b3cd1f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WFH",
+   "position": 292,
+   "caption": "Paused workout video player showing a muted speaker icon and navigation overlays.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppp80ky3ry9hem7y01-sm-786c2bf2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WFJ",
+   "position": 293,
+   "caption": "Picture-in-picture notification screen with an illustrative graphic and floating video window.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppcehjcxhewa4vjh5p-sm-0fa49462.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WFK",
+   "position": 294,
+   "caption": "Fitness program overview with hero illustration, duration and category tags, and a Join button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppd6nw06g795z3v86r-sm-f858d582.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WFM",
+   "position": 295,
+   "caption": "Program overview page scrolled down to show summary tags and the What's included section.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppcqm54td35b9yzff7-sm-0a8901a5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WFN",
+   "position": 296,
+   "caption": "Program detail screen with expanded text describing daily exercises, recovery, and nutrition.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pps20czbyknserhzam-sm-2c94f6a5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WFP",
+   "position": 297,
+   "caption": "Feature spotlight card with an illustration explaining daily habit missions in the program.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pptq0s77g79qpdrmse-sm-ea00382c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WFQ",
+   "position": 298,
+   "caption": "Illustrated card highlighting badge rewards and health data achievements during the program.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppaafwmk1d5q26ycx6-sm-cf50176e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WFR",
+   "position": 299,
+   "caption": "Recommended devices section displaying smart scale hardware cards compatible with the program.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppaq6xjdn2p1nk3r2m-sm-45f1cc8e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M5ZBPH1869ZYBMJ2A27E4WFS",
+   "position": 300,
+   "caption": "Scrolled hardware recommendations showing Body Comp and Body Scan smart scale options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppyf268c0vjr794q0f-sm-703b843b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGHX",
+   "position": 301,
+   "caption": "Bottom sheet prompt to select a program start date with radio buttons and a Confirm button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp9019a0vkb1rgczkp-sm-d943009f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGHY",
+   "position": 302,
+   "caption": "Calendar view for selecting a custom program start date.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppz56kx2zhtkw00gpr-sm-5ea115d1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGHZ",
+   "position": 303,
+   "caption": "Bottom sheet with radio options to choose when to start a program.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppbtyavn3haw0q5jy2-sm-1e80414b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJ0",
+   "position": 304,
+   "caption": "Confirmation dialog warning about leaving an existing program to start a new one.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppkm34vwd6e68ev85d-sm-f170c3c3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJ1",
+   "position": 305,
+   "caption": "Fitness program overview with an athletic illustration and weekly plan details.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppfw7thsxhdq8gjqrm-sm-68f1bc0b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJ2",
+   "position": 306,
+   "caption": "Confirmation sheet asking to exit a program with a warning about lost progress.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppsenek0dszsb6as5r-sm-093adcaf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJ3",
+   "position": 307,
+   "caption": "Loading state on the leave program confirmation sheet with animated dots on the action button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp95ab6f0jnenw4xet-sm-cc9b737c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJ4",
+   "position": 308,
+   "caption": "Exit survey screen asking reasons for leaving the program with checkbox options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppsff5qfvxvv2wz3gn-sm-164bf32f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJ5",
+   "position": 309,
+   "caption": "Exit survey questionnaire with multiple reasons selected and an enabled submit button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppys41day7zgvrwqt4-sm-47820bf3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJ6",
+   "position": 310,
+   "caption": "Thank-you screen acknowledging survey completion after leaving a program.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppd6v1fgm71wy9bjj5-sm-18bf3a05.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJ7",
+   "position": 311,
+   "caption": "Programs feed under the Achieve tab displaying featured fitness challenge cards.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp8t4h91gk40p3pnpp-sm-7dca8da3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJ8",
+   "position": 312,
+   "caption": "Health tracking dashboard with measurement metric cards and bottom tab bar navigation.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppt25w1pgf0aqy6yv7-sm-aedc0dfd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJ9",
+   "position": 313,
+   "caption": "User profile overview displaying personal info, health report export card, and health goal.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppyhe00hh6wty3jq57-sm-bd36015a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJA",
+   "position": 314,
+   "caption": "Profile page section showing health goal, badge achievements row, and step statistics.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppst8ph6rmx7c55sc2-sm-3f7797ce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJB",
+   "position": 315,
+   "caption": "Profile details displaying health goals, a reminder toggle, and connected app integrations.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppettkb00j0hk4smv1-sm-2a20e1d2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJC",
+   "position": 316,
+   "caption": "Profile bottom view showing reminders toggle, connected apps, and a family members section.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp695ndavjz28ghkvq-sm-292d4ab0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJD",
+   "position": 317,
+   "caption": "Grid of locked distance milestone badges with progress count and category filters.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pphgc4p02n9bj9awqg-sm-42f7e99f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJE",
+   "position": 318,
+   "caption": "Steps badges gallery showing one unlocked award and several locked milestone tiles.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppzpw0a0r0r932m5y9-sm-6ebf159e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJF",
+   "position": 319,
+   "caption": "Weight category badges showing unlocked weigh-in milestones illustrated with feet on a scale.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppd334gzjtw9g7h5ht-sm-d66eb20f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSHA",
+    "01M4YKVVYY90TWSRWF1MZYC5YD"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJG",
+   "position": 320,
+   "caption": "Earned badge celebration screen for Weigh-in Enthusiast with confetti and a share button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp6zc3fw3fds5ct5px-sm-b58ab831.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSG4",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJH",
+   "position": 321,
+   "caption": "Profile view showing goals, a reminders banner, and connected apps.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppm56y08ejf8wv7rxb-sm-ef50f291.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJJ",
+   "position": 322,
+   "caption": "List of health reminder ideas displayed in image cards.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp7d5t4yvt0p8xggbr-sm-096dd556.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJK",
+   "position": 323,
+   "caption": "Scrollable catalog of habit recommendations with photo cards.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp9aam8zyabvba6m59-sm-6c27d1cd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJM",
+   "position": 324,
+   "caption": "List of habit reminder options highlighting bedtime tea and ECG routines.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pph33casp92jw7447t-sm-8991ac0a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJN",
+   "position": 325,
+   "caption": "Reminder configuration page with explanation, repeat days, and scheduled time.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp8kcs1qwmxwfx16xz-sm-d446a552.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJP",
+   "position": 326,
+   "caption": "Reminder scheduling form showing selected active days of the week.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppyrq41rqbn1ng91qd-sm-ea9b1f58.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJQ",
+   "position": 327,
+   "caption": "Vertical ruler timeline for picking an exact reminder time.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppwgy4bstar5qfb6e6-sm-e05b4095.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJF"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJR",
+   "position": 328,
+   "caption": "Interactive time picker ruler set to 1:57 PM with save button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppg263wxahe2m2tfaj-sm-5fe1c281.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJF"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJS",
+   "position": 329,
+   "caption": "Bedtime tea reminder setup showing descriptive text, day repeat selectors, and a time picker.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppd6bfhcnqph6zjh1k-sm-49fa27e8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJT",
+   "position": 330,
+   "caption": "Reminder setup view with repeat day selectors, time display, and a bottom Add action button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppdc8a9ek3z7bqtzwc-sm-a710c34e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJA",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJV",
+   "position": 331,
+   "caption": "Profile page with cards for health goals, a list of active reminders with toggles, and connected apps.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppp9x9hermj64x8ht6-sm-aeb7fcb5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJW",
+   "position": 332,
+   "caption": "Profile overview showing reminders, connected apps, and a family member section.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp72avh494q8sx7g3d-sm-fac398e5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJX",
+   "position": 333,
+   "caption": "Form to enter a new family member's personal details including name, email, and sex.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppbhtgfjv07ezrh2ss-sm-f2ab132e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJY",
+   "position": 334,
+   "caption": "Personal details form filled with name and email, with the keyboard open.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppyc96w2we8z1hmd4n-sm-9bad7a28.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGJZ",
+   "position": 335,
+   "caption": "Completed profile details form with female gender selected and next button ready.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp0jqa5319ezfj01ej-sm-2d9da1ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGK0",
+   "position": 336,
+   "caption": "User consent dialog overlay asking for confirmation to accept terms for a secondary user.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppqdgc5prk2be2vrzv-sm-26636038.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSH5"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGK1",
+   "position": 337,
+   "caption": "Form to configure height and weight measurements for a new profile.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppjezeyd6dppjwwhhk-sm-f392cedb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGK2",
+   "position": 338,
+   "caption": "Height selection step with an inline scroll picker set to 160 cm.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppzszgw1g1h26tt4sa-sm-b754fb7a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGK3",
+   "position": 339,
+   "caption": "Weight selection step displaying an inline number picker for kilograms and grams.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppxrtbwgpbz78za76a-sm-375de031.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGK4",
+   "position": 340,
+   "caption": "User profile screen displaying activity metrics, reminders, connected health apps, and family members.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppqyqmm1bm6hr0tzsg-sm-8fc6154c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGK5",
+   "position": 341,
+   "caption": "User profile edit form with avatar initials, name fields, birth date, and sex selection.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppb99tfq9w7v58dwr8-sm-6f023d24.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGK6",
+   "position": 342,
+   "caption": "Action sheet prompting to take a photo or select from camera roll over the profile form.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppc4dh8adfhnq9spq1-sm-9053d2dc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJK"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGK7",
+   "position": 343,
+   "caption": "Device photo picker with tabs for photos and albums and a search bar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp18eymem6zd2zgnmm-sm-2f8ed79a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGK8",
+   "position": 344,
+   "caption": "Circular crop preview and rotation controls for a selected profile picture.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppsbn86fd5vyb9kepb-sm-80876498.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGK9",
+   "position": 345,
+   "caption": "Profile form displaying the newly uploaded photo alongside editable personal information.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppbmaqqh61qret3be5-sm-842a3840.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGKA",
+   "position": 346,
+   "caption": "Lower section of profile form with height entry and a red delete account button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp5mnf4myr3qe4swth-sm-c39b52e4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGKB",
+   "position": 347,
+   "caption": "Height input field active with an on-screen numeric keypad.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp4xwye0nt2zbnw1k7-sm-ac9bdf2a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGKC",
+   "position": 348,
+   "caption": "User profile screen showing summary details, health report sharing card, and goal tracker card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pph2dmhym9fqeq960k-sm-92e09017.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE4"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGKD",
+   "position": 349,
+   "caption": "Profile details form with a confirmation alert dialog asking whether to delete all data permanently.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp8hja4086sdz948hv-sm-9087643d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGKE",
+   "position": 350,
+   "caption": "Confirmation bottom sheet prompting to delete main account and warning of permanent data loss.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppq1c92h6x87343zs5-sm-29ee220a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGKF",
+   "position": 351,
+   "caption": "App settings menu listing profile, security, notifications, units, and export options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppjkz7n30d53xmr1c7-sm-bf3f4aee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGKG",
+   "position": 352,
+   "caption": "Bottom of settings screen showing app options, version info, and a prominent log out button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp4xprwpwc6x4m26de-sm-0f819213.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGKH",
+   "position": 353,
+   "caption": "Account & security settings menu with options for email, password, and multi-factor authentication.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppdxtga97zam6y8ryv-sm-2d00964c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGKJ",
+   "position": 354,
+   "caption": "Multi-factor authentication options with one-time password toggle, phone verification, and recovery codes.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppceqs4z0h7y65bmde-sm-668fe7d3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGKK",
+   "position": 355,
+   "caption": "Phone number input screen for multi-factor authentication with a country code selector.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp33qpsgzzjjdydx8d-sm-473998ab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGKM",
+   "position": 356,
+   "caption": "Phone number input screen with an entered number and Next and Back buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp14ym9sb616mcc1jf-sm-2a444214.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGKN",
+   "position": 357,
+   "caption": "Verification method selection bottom sheet with WhatsApp, SMS, and phone call options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppe2ytyqh31apzz5f5-sm-28cd9539.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGKP",
+   "position": 358,
+   "caption": "Verification method sheet displaying a Something went wrong error banner at the top.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppjemamcv8z1rvz6rs-sm-9cbc2593.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGKQ",
+   "position": 359,
+   "caption": "Passcode creation screen prompting to enter a 4-digit code using a numeric keypad.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp73ea6k3y5xf4jrhz-sm-2ce569e2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGKR",
+   "position": 360,
+   "caption": "Entering a 4-digit passcode with three digits filled in on a numeric keypad.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp9fyvamhbxw6ecmq3-sm-0d0305d3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGKS",
+   "position": 361,
+   "caption": "Passcode confirmation screen prompting to re-enter the code with three digits filled.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp33q0y0jmpvmhfszc-sm-b285521e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGKT",
+   "position": 362,
+   "caption": "Account and security settings with options to manage credentials and an active passcode toggle.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppjxc41m4nm3br2bs9-sm-49c0c4e2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGKV",
+   "position": 363,
+   "caption": "Create a permanent password form with input fields and requirement criteria.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppcp8b63900zrysabd-sm-4e082ea7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGKW",
+   "position": 364,
+   "caption": "Password setup form displaying unmet criteria and a red progress indicator segment.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp3rjt1xtqx7rpx13g-sm-a43e7927.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGKX",
+   "position": 365,
+   "caption": "Password creation form with all requirements satisfied and a green strength indicator.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pph0zdbq30q1c8ercx-sm-1bbb0bea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGKY",
+   "position": 366,
+   "caption": "Account security settings screen displaying a floating toast confirming password creation.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppdq9dep4v458mtw3a-sm-8986ab1d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGKZ",
+   "position": 367,
+   "caption": "Units settings with options for weight, height, body composition percentage, distance, and temperature.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppeyqfejswzeywh837-sm-a66c83cb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGM0",
+   "position": 368,
+   "caption": "Units preference screen showing pounds selected and body composition toggle switched off.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppy93c4gzy745czd0v-sm-98f37edb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGM1",
+   "position": 369,
+   "caption": "Notification settings menu with options for push notifications and email notifications.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp8gak1nn7esz5p13b-sm-8578972f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGM2",
+   "position": 370,
+   "caption": "Push notification preferences with toggle switches grouped under different categories.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppm3kxwjhr0nhr1z4w-sm-04cfb709.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGM3",
+   "position": 371,
+   "caption": "Push notification settings displaying an active success banner at the top after enabling alerts.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pprzzf6gfqkm30we0t-sm-7cf361bf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGM4",
+   "position": 372,
+   "caption": "Privacy and legal terms list with navigation links to privacy, disclaimers, and terms.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp9ch1dnmf8s2yg4vd-sm-7f50f146.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSH2"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGM5",
+   "position": 373,
+   "caption": "Privacy policy document detailing data handling and health data security.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pphhfjrh75d3nddc6t-sm-8f283a10.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSH3"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGM6",
+   "position": 374,
+   "caption": "General terms and conditions of use document showing contents and access to services.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pparzv753rp4brwrzc-sm-1b40faa1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSH5"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGM7",
+   "position": 375,
+   "caption": "Settings menu with an action sheet asking for logout confirmation.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp0apxzapjkck6c9p3-sm-91fc061b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSJK"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGM8",
+   "position": 376,
+   "caption": "Loading screen displaying a circular spinner while logging out.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppkxfsgfhy33rmcfts-sm-2c4cd5eb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGM9",
+   "position": 377,
+   "caption": "Connected device details card showing a smart scale, battery level, and device settings.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppqwesk3yh7620fcse-sm-0b7ccecd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGMA",
+   "position": 378,
+   "caption": "My devices list scrolled down with buttons to install or discover new devices.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp1jrv47p8fnnfzfse-sm-fc231537.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGMB",
+   "position": 379,
+   "caption": "List of unassigned body weight measurements with radio buttons to select.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppr4cdj9pwrz4tbff6-sm-7fc6b4a0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGMC",
+   "position": 380,
+   "caption": "Selected measurement with user profile avatars to assign it to.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppjfrekrrw7qxysn86-sm-9292c71c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFH",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGMD",
+   "position": 381,
+   "caption": "Confirmation dialog prompt to assign the selected measurement to a specific user.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp3t1nvzv2n5qzca8p-sm-95345a23.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGME",
+   "position": 382,
+   "caption": "Device management screen showing updated configuration after assigning measurements.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppq0798ab4h2msfs3j-sm-222c3380.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGMF",
+   "position": 383,
+   "caption": "User selection screen displaying profile names and avatars to assign the scale device.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppnvzkvfzaw27cha8z-sm-46a1a1d0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGMG",
+   "position": 384,
+   "caption": "Scale personalization menu with radio options for recommended or custom screen sequences.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp02z90ytt14kpvba9-sm-92daf2b2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGMH",
+   "position": 385,
+   "caption": "Custom scale configuration list showing included measurements with remove indicators.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pptztpmgp2187h2n02-sm-8f86bb91.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGMJ",
+   "position": 386,
+   "caption": "Configuration list displaying additional measurement screens available to add to the scale.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppj0cz70wb8vnqsw7r-sm-36225533.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGMK",
+   "position": 387,
+   "caption": "Customization screen scrolled to bottom options with an active black Save button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppq4kcmp8fywgk69sf-sm-47933911.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGMM",
+   "position": 388,
+   "caption": "Device management screen overlayed with a success dialog after saving scale customizations.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppq3z937sethwn8qnm-sm-d1e0860f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGMN",
+   "position": 389,
+   "caption": "User selection screen displaying profile options with avatars.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppfs5ns77wcn301jpb-sm-91d0024d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGMP",
+   "position": 390,
+   "caption": "List of device operating modes with active and inactive statuses.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp1pbtbhqk7c2j81ae-sm-0944b1b6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGMQ",
+   "position": 391,
+   "caption": "Information screen explaining Eyes-Closed Mode with an illustration and enable action.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppfqsbcbhqfpzzkmrh-sm-b0ebf601.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGMR",
+   "position": 392,
+   "caption": "Modes list displaying an alert toast indicating only one mode can be active.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppm6s2xsfpz3hr7qdh-sm-39b623ee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGMS",
+   "position": 393,
+   "caption": "Device settings list displaying general, advanced, and about configurations.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp8jb67k99x8bbaywj-sm-f8dffc5c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGMT",
+   "position": 394,
+   "caption": "Device settings view showing dissociate button and help center card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp9xf5t0483emre4cc-sm-3ce027b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGMV",
+   "position": 395,
+   "caption": "Confirmation action sheet prompting options to remove the scale from accounts.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppc6d7krgf5t4sxztn-sm-b95c2d82.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSJK"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGMW",
+   "position": 396,
+   "caption": "Success dialog confirming successful device dissociation.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp1dwent3w5tfc8qen-sm-aa602bed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGMX",
+   "position": 397,
+   "caption": "Device setting screen displaying weather forecast details and a location option.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppjnnczyp08kwj402y-sm-af353cc5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGMY",
+   "position": 398,
+   "caption": "Half-sheet modal opened over device settings to search for a location.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp08q6v5pd5xr846hq-sm-269d2b39.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGMZ",
+   "position": 399,
+   "caption": "Location search overlay with an active on-screen keyboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppwkwra6bh0dtys61a-sm-1b24881a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M5ZBVJCEE9BKV57NTPX9TGN0",
+   "position": 400,
+   "caption": "Location search input with typed city name and matching autocomplete suggestions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppar528ca2qqa4jc0y-sm-c41602e8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M5ZBVTXXMR1BCF1KEF3FMKGG",
+   "position": 401,
+   "caption": "Device settings screen displaying the selected city for weather and air quality.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp0prmvzh3g6y5tvpz-sm-9beacf01.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M5ZBVTXXMR1BCF1KEF3FMKGH",
+   "position": 402,
+   "caption": "Two-factor authentication code entry screen with a number pad.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/ppwpfx3jn4gx4qggdm-sm-cad483a5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M5ZBVTXXMR1BCF1KEF3FMKGJ",
+   "position": 403,
+   "caption": "Profile picker screen asking Who are you with a list of user accounts.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp7yhq77n8dddt3w44-sm-40a47fb0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZBVTXXMR1BCF1KEF3FMKGK",
+   "position": 404,
+   "caption": "Data refresh screen showing a circular progress ring and percentage.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z4G9C73JGJG7GHE5MJAAPE/pp6tk5gwxrmevdskd7-sm-c45e2bd9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+# Tag: Automotive
+
+26 designs, newest first. [All tags](README.md)
+
+| Design | Section › Category | Type | Creator | Files |
+|---|---|---|---|---|
+| **Porsche Animated Childhood Dream Brand Film** | Ads › Brand Film | video | [Porsche USA](https://www.instagram.com/porscheusa/) | [video](../media/designs/01M5QXQEDVJ24KE7FPH7B488KY/mp4-0d2f981c.mp4) · [meta](../media/designs/01M5QXQEDVJ24KE7FPH7B488KY/meta.json) |
+| **Formula 1 Athlete Interactive Portfolio Website** | Sites › Portfolio | video | [Osmo](https://x.com/osmosupply) | [video](../media/designs/01M50YVATY0Z2A99TZDMC83TF9/mp4-1347db0f.mp4) · [meta](../media/designs/01M50YVATY0Z2A99TZDMC83TF9/meta.json) |
+| **Lando Norris Interactive Athlete Website** | Sites › Portfolio | video | [Axel \| Flawless.Design](https://x.com/axeldesigns) | [video](../media/designs/01M50SEN7AD70X8JB4C3X8P9P6/mp4-78288d3f.mp4) · [meta](../media/designs/01M50SEN7AD70X8JB4C3X8P9P6/meta.json) |
+| **Interactive Driver Lesson Selector Animation** | Apps & Screenshots › Education | video | [Adrian](https://x.com/adrianinmotion) | [video](../media/designs/01M50QTB3MG6FBM9BQJXMR58MF/mp4-5b67dd10.mp4) · [meta](../media/designs/01M50QTB3MG6FBM9BQJXMR58MF/meta.json) |
+| **Automotive In-Car Navigation and Status Bento Cards** | UI Elements › Widgets | image | [Alim Joldaspayev](https://x.com/alimdesigner_) | [image](../media/designs/01M50JR848BA3AX3KXXN708BVX/imagemd-2b775b4e.webp) · [meta](../media/designs/01M50JR848BA3AX3KXXN708BVX/meta.json) |
+| **Formula 1 Driver UI Tag Chips** | UI Elements › Badges and Chips | image | [Anzor](https://x.com/anzoryo) | [image](../media/designs/01M50CTQRRBPBQHQWTBR4GGYDP/imagemd-b4bc4ee6.webp) · [meta](../media/designs/01M50CTQRRBPBQHQWTBR4GGYDP/meta.json) |
+| **Fugitive Motorsport Brand Identity Presentation** | Graphic › Brand Identity | image | [Drapz](https://x.com/DrapzDZN) | [image](../media/designs/01M50A6WKWW5Z22CW3WKAD32RM/imagemd-1f2a934b.webp) · [meta](../media/designs/01M50A6WKWW5Z22CW3WKAD32RM/meta.json) |
+| **Automotive Linear Icon Set with Construction Grid** | Graphic › Icon Sets | image | [Ab studio \| Brand Designer](https://x.com/Abstudiobrand) | [image](../media/designs/01M507KH1C1G4ZMS94BYWNRF9P/imagemd-77b409ee.webp) · [meta](../media/designs/01M507KH1C1G4ZMS94BYWNRF9P/meta.json) |
+| **EV Electricity Usage Analytics Cards** | UI Elements › Charts and Graphs | image | [Rahul Luthra](https://x.com/rahulluthra22) | [image](../media/designs/01M4YBM87EP3MDAZPKGHTR2PK3/imagemd-d2ee24bb.webp) · [meta](../media/designs/01M4YBM87EP3MDAZPKGHTR2PK3/meta.json) |
+| **Scroll Fade Range Slider Widget** | UI Elements › Sliders and Steppers | video | [conway](https://x.com/ConwayAnderson) | [video](../media/designs/01M4Y1RT0TT7G27H0HA0TC1PTG/mp4-f9ad2f60.mp4) · [meta](../media/designs/01M4Y1RT0TT7G27H0HA0TC1PTG/meta.json) |
+| **Wooden Toy Delivery Truck Loop** | Motion › 3D Motion | video | [Reijo](https://x.com/reijowrites) | [video](../media/designs/01M4X7TGWNYXD7H1CCPMW11HN5/mp4-629761cf.mp4) · [meta](../media/designs/01M4X7TGWNYXD7H1CCPMW11HN5/meta.json) |
+| **Slate Auto** | Sites › Cars and Mobility | video | [Slate Auto](https://www.slate.auto/) | [video](../media/designs/01M4RSQGMRMD7MW8AWP2CCAT61/mp4-7ac21559.mp4) · [meta](../media/designs/01M4RSQGMRMD7MW8AWP2CCAT61/meta.json) |
+| **Olto** | Sites › Cars and Mobility | video | [Olto](https://www.infinitemachine.com/) | [video](../media/designs/01M4RGB9GCYY5X3QAK1GP59ESH/mp4-5b58ed4f.mp4) · [meta](../media/designs/01M4RGB9GCYY5X3QAK1GP59ESH/meta.json) |
+| **Lightship** | Sites › Cars and Mobility | video | [Lightship](https://lightshiprv.com/) | [video](../media/designs/01M4RA91N0XQ0JVCZPG34NF9WH/mp4-883d91ec.mp4) · [meta](../media/designs/01M4RA91N0XQ0JVCZPG34NF9WH/meta.json) |
+| **Infinite Machine** | Sites › Cars and Mobility | video | [Infinite Machine](https://www.infinitemachine.com/) | [video](../media/designs/01M4R7BK3S8PFJ9WBGQJAZPG25/mp4-ee21fd56.mp4) · [meta](../media/designs/01M4R7BK3S8PFJ9WBGQJAZPG25/meta.json) |
+| **Infinite Machine** | Sites › Cars and Mobility | video | [Infinite Machine](https://infinitemachine.co/) | [video](../media/designs/01M4R7B576GSVZC5KZKDG10HR8/mp4-b85d6904.mp4) · [meta](../media/designs/01M4R7B576GSVZC5KZKDG10HR8/meta.json) |
+| **Dust Moto** | Sites › Cars and Mobility | video | [Dust Moto](https://www.dustmoto.com/) | [video](../media/designs/01M4R1BYQ39YB6RCAXCSCEF7TD/mp4-4813d530.mp4) · [meta](../media/designs/01M4R1BYQ39YB6RCAXCSCEF7TD/meta.json) |
+| **Aurora** | Sites › Cars and Mobility | video | [Aurora](https://aurora.tech/) | [video](../media/designs/01M4KTK01WMZ66JF94VSH4471T/mp4-52cf6554.mp4) · [meta](../media/designs/01M4KTK01WMZ66JF94VSH4471T/meta.json) |
+| **Rivian** | Sites › Cars and Mobility | video | [Rivian](https://rivian.com/) | [video](../media/designs/01M4KS6H937DKRYNYRGFXJ7V59/mp4-66294968.mp4) · [meta](../media/designs/01M4KS6H937DKRYNYRGFXJ7V59/meta.json) |
+| **Lightship** | Sites › Cars and Mobility | video | [Lightship](https://lightshiprv.com/) | [video](../media/designs/01M4KQSSNK0BMDP8YC9117SCDM/mp4-e05e3013.mp4) · [meta](../media/designs/01M4KQSSNK0BMDP8YC9117SCDM/meta.json) |
+| **Zoox** | Sites › Cars and Mobility | video | [Zoox](https://zoox.com/) | [video](../media/designs/01M4HGN59BSQ7PYWF4AVHNNK0A/mp4-6b623a31.mp4) · [meta](../media/designs/01M4HGN59BSQ7PYWF4AVHNNK0A/meta.json) |
+| **Infinite Machine** | Graphic › Social Media Graphics | image | — | [image](../media/designs/01M4GJFSXHRQ5A1E6QQAEM3YDS/imagemd-dd61d6db.webp) · [meta](../media/designs/01M4GJFSXHRQ5A1E6QQAEM3YDS/meta.json) |
+| **Trestle Inc.** | Motion › 3D Motion | video | [Reijo](https://x.com/reijowrites) | [video](../media/designs/01M4G3T63TAGH8AF83DWVW74FA/mp4-e078119e.mp4) · [meta](../media/designs/01M4G3T63TAGH8AF83DWVW74FA/meta.json) |
+| **Rosso Corsa Poster Duo** | Motion › Animated Posters | video | [Sha](https://x.com/its_sslvr) | [video](../media/designs/01M4ASDDE9FGKNQZ06TV6B9F4W/mp4-f2f3829c.mp4) · [meta](../media/designs/01M4ASDDE9FGKNQZ06TV6B9F4W/meta.json) |
+| **Tachometer Component** | UI Elements › Charts and Graphs | video | [Jeet](https://x.com/jeetnirnejak) | [video](../media/designs/01M4AS5BMHGS17XK3ASXCP1WF2/mp4-bd7c2a52.mp4) · [meta](../media/designs/01M4AS5BMHGS17XK3ASXCP1WF2/meta.json) |
+| **Receipt Car Collage** | Motion › Stop Motion | video | [Requiescat](https://www.instagram.com/requiescat_rqsct/) | [video](../media/designs/01M4ARXJAVNWZXVBDBN0AVHEQE/mp4-aebf2519.mp4) · [meta](../media/designs/01M4ARXJAVNWZXVBDBN0AVHEQE/meta.json) |

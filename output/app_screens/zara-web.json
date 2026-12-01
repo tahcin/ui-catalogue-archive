@@ -1,0 +1,1850 @@
+{
+ "slug": "zara-web",
+ "name": "ZARA",
+ "platform": "web",
+ "pixlpin_url": "https://pixlpin.com/apps/zara-web",
+ "screen_count": 132,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQQT",
+   "position": 1,
+   "caption": "Store homepage showing a full-bleed sale campaign editorial photograph and navigation links.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppv6ts5vy1e9d2ne39-sm-1af340a8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQQV",
+   "position": 2,
+   "caption": "Login and registration page with an email input field and alternative social sign-in options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp4rw4xb7hrsb1tcwa-sm-a852aad6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQQW",
+   "position": 3,
+   "caption": "Login and registration screen with an active cursor in the email address input field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppbc9mrzwtfr1py19d-sm-e3a01eda.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQQX",
+   "position": 4,
+   "caption": "Sign-in screen displaying a completed email address in the text field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppyprcckcphr80myfx-sm-23987512.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQQY",
+   "position": 5,
+   "caption": "Registration form prompting for full name and surname to complete account creation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppjj0x9s7x2jyvky0e-sm-78376258.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQQZ",
+   "position": 6,
+   "caption": "Registration form filled out with name and surname ready to submit.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppee9awprt1p31b1k0-sm-89b4504f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQR0",
+   "position": 7,
+   "caption": "Verification code entry screen with six dash slots and a newsletter opt-in checkbox.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppefzpn08r8jtt5c9k-sm-53779af8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQR1",
+   "position": 8,
+   "caption": "Verification screen showing a six-digit security code entered with resend countdown timer.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppb7xhdj7z9q3jggpt-sm-d14c1f33.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQR2",
+   "position": 9,
+   "caption": "User account dashboard showing order history navigation with an empty purchases state and footer links.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppnw2k7avbkw2sxwc1-sm-05ab6a51.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQR3",
+   "position": 10,
+   "caption": "Category navigation menu overlay with multi-column department links and thumbnail previews.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp8k93h102n9245z2y-sm-efc32bc7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M6B04309G4BRAMZKSNX27AH6"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQR4",
+   "position": 11,
+   "caption": "Full-bleed editorial banner promoting seasonal sale with bold typography over a model photo.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppc2t8pmk77vw3fhd8-sm-cc072123.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQR5",
+   "position": 12,
+   "caption": "Fashion feature page showcasing a printed asymmetric dress with large title lettering.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp92p8s9x87fm5hvhp-sm-0db1c93c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQR6",
+   "position": 13,
+   "caption": "Curated item spotlight with an editorial headline, descriptive caption, and product photo.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppzk83kq79sre43fx8-sm-4dd17a18.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQR7",
+   "position": 14,
+   "caption": "Minimalist transition page with centered heading, scroll prompt, and footer navigation links.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pptprr6r3qqh9gegx6-sm-aac22a49.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQR8",
+   "position": 15,
+   "caption": "Collection launch campaign featuring photography collage and custom display typography.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppxb0kyvs2rv776cwb-sm-b8434ca0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQR9",
+   "position": 16,
+   "caption": "Benito Antonio collaboration campaign header with bold typography over full-width media.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp05e6verrnbdrdcg1-sm-fd793877.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQRA",
+   "position": 17,
+   "caption": "Catalog grid showing green collection clothing items with category filters and prices.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppgb8fmrgs9xrv639w-sm-d93ad2a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQRB",
+   "position": 18,
+   "caption": "Lookbook gallery presenting models wearing outfits from the collaboration.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppqsmgtpvj300gsnn0-sm-5067167d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQRC",
+   "position": 19,
+   "caption": "Store locator with a vertical list of countries alongside an interactive regional map.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pptj2m5kvn9n96509g-sm-80e161cc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQRD",
+   "position": 20,
+   "caption": "Pop-up showroom showcase featuring a retail interior photograph and event information.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppcnnf3sr1qhab7gtb-sm-0ea8f9cc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSHJ"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQRE",
+   "position": 21,
+   "caption": "Editorial landing page with clothing category text overlay and a male model in casual streetwear.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp0j199tbxqmjbvv0q-sm-a185e98f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQRF",
+   "position": 22,
+   "caption": "Lookbook feed featuring three outfits with models and item descriptions.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp71mgmdrrj82v7cer-sm-7c0f18f4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQRG",
+   "position": 23,
+   "caption": "Editorial moodboard layout featuring photography, models, and Puerto Rico cultural storytelling text.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pphezk9rb4ghynw773-sm-753f55d6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF3"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQRH",
+   "position": 24,
+   "caption": "Title section with stylized Benito Antonio branding and campaign preview photos.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppmg08vbm38b0a109f-sm-ea95c825.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQRJ",
+   "position": 25,
+   "caption": "Product catalog filtering caps in the collection with prices and color swatches.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppxvv76b7g8qxmhj8p-sm-730ad208.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQRK",
+   "position": 26,
+   "caption": "Product catalog displaying graphic t-shirts filtered by category with prices and color options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppvzcvzq4g83kf4b76-sm-fa012055.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQRM",
+   "position": 27,
+   "caption": "Store locator showing country list, store location address, and an interactive map view.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp87bt9p96am6c9pkz-sm-ba6b4570.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQRN",
+   "position": 28,
+   "caption": "Fashion catalog feed displaying a knit wool blend jumper with pricing and details.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp48e66gfcee7t7mc4-sm-aea21d94.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQRP",
+   "position": 29,
+   "caption": "Two-column product catalog listing rings and suede ballet flats with sale prices.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp3z8mv4j9f2xhff3z-sm-7cebc3df.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQRQ",
+   "position": 30,
+   "caption": "Product browsing grid featuring a sleeveless knit top and leather ballet flats.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppchcd15bfydqk00wy-sm-4bc9b437.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQRR",
+   "position": 31,
+   "caption": "Product detail page for geometric rings showing model photo, pricing, and an Add button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp13rywwa3hg51d1jq-sm-d55cd62b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M6B04309G4BRAMZKSNX27AGJ"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQRS",
+   "position": 32,
+   "caption": "Product details section displaying composition info and isolated jewelry photography.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppg6mtxk8mzh7vc148-sm-269df822.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQRT",
+   "position": 33,
+   "caption": "Product recommendation grid showcasing suggested accessories, clothing, and fragrances.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppebq2pgjrjtb1rmrt-sm-30566cdb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQRV",
+   "position": 34,
+   "caption": "Product detail page with a bottom toast confirming the item has been saved.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppsbvxvtg690r5ax6z-sm-a51840d9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQRW",
+   "position": 35,
+   "caption": "Added to basket confirmation side panel with product details and recommended items.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp14w6qzhxq7t25h25-sm-970196f3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSH6",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQRX",
+   "position": 36,
+   "caption": "Cart drawer overlay displaying size selection menu over a recommended item.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pppwp4yzqnts4swrfk-sm-03fc17a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSH6",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQRY",
+   "position": 37,
+   "caption": "Side panel displaying an added ring item with price and a link to view shopping basket.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppq0r5sdhstych7280-sm-150ead28.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSH6",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQRZ",
+   "position": 38,
+   "caption": "Product page with an editorial photo, item details, price, and actions to add or process order.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp6xm3zfxp8qy4jgt1-sm-e5252145.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQS0",
+   "position": 39,
+   "caption": "Shopping bag with an added ring item, price, quantity controls, and continue button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pppffjf22h7ktjf2qw-sm-3378e5cc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSH6"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQS1",
+   "position": 40,
+   "caption": "Shopping bag screen with a centered loading dialog and spinner overlay.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppz3djbwsd8989j6k5-sm-acab6cd2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSH6"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQS2",
+   "position": 41,
+   "caption": "Billing address form with fields for name, address, city, region, and phone number.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppcfnbzvktrs2b6462-sm-35946b55.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQS3",
+   "position": 42,
+   "caption": "Billing address form filled out with name, address, zip code, and contact telephone number.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppah7h44swpza3yxkb-sm-737e051a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQS4",
+   "position": 43,
+   "caption": "Order summary screen displaying estimated delivery date, store pickup address, and order total.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp844mjtsk8f8fwy9j-sm-5e4c5d07.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQS5",
+   "position": 44,
+   "caption": "Payment method selection screen with options for credit or debit card and in-store card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp35pm35y4btznwp75-sm-493d593c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQS6",
+   "position": 45,
+   "caption": "Payment method screen with credit card entry fields for card number, expiration date, and CVV.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp9e4g3tss8t63rtbb-sm-51019254.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQS7",
+   "position": 46,
+   "caption": "Payment method selection and credit card details entry form during checkout.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp9g35kqhj5aqhxeb4-sm-85b2553d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQS8",
+   "position": 47,
+   "caption": "Order confirmation screen with a modal prompt asking to save payment details.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppkkn4amfqcj40vpvk-sm-7d401e4b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSH7"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQS9",
+   "position": 48,
+   "caption": "Order confirmation with delivery date, store collection details, and app tracking QR code.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pps280bcjjthnek1jv-sm-5130d1e2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSH7",
+    "01M6B04309G4BRAMZKSNX27AGV"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQSA",
+   "position": 49,
+   "caption": "Search input screen displaying recommended product suggestions below.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppvjp71x6yz7hyaqkz-sm-8c31f536.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQSB",
+   "position": 50,
+   "caption": "Search screen showing query autocomplete suggestions for dress styles.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppnkjgen21fkmjgbvn-sm-f7a3fd55.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQSC",
+   "position": 51,
+   "caption": "Search results grid displaying product photos for dresses with filter options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp092ndhh0hcrvqzk6-sm-cb5799a4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQSD",
+   "position": 52,
+   "caption": "Product search results grid with search query bar and category navigation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppwz4bkpw4dfrzq0kx-sm-720174be.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQSE",
+   "position": 53,
+   "caption": "Filter drawer on the right side over search results with sort, colour, price, and size options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppsrnfcxpyyrkgtsgf-sm-068e800c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQSF",
+   "position": 54,
+   "caption": "Product filter sidebar with ascending price sort selected and updated product results.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppvhg0bdpcc9tq8m32-sm-3df274fa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQSG",
+   "position": 55,
+   "caption": "Filter panel with sorting and black colour applied, showing filtered items in the background.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppxk1p9m27m6x1zt36-sm-b9e3bb73.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQSH",
+   "position": 56,
+   "caption": "Filter side sheet with price range slider adjusted to narrow down product listings.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppjnh1dfz4037kc4qj-sm-b9c2ef41.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQSJ",
+   "position": 57,
+   "caption": "Filtered product catalog displaying items with three active filters applied.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppzd1t3s54sf83yga6-sm-b71e8280.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQSK",
+   "position": 58,
+   "caption": "Shopping bag view with added items, item selectors, quantity steppers, and a continue button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppjvvp6yjfrsk9bhpz-sm-33724f2a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSH6",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQSM",
+   "position": 59,
+   "caption": "Purchases section in user account showing an online order with estimated delivery and item preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp10e78eexehd8vze7-sm-0cbf76f3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQSN",
+   "position": 60,
+   "caption": "In-store purchases tab with QR code instructions for scanning at the checkout till.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppm57mc4wv1gjxr9pz-sm-7f1797c3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQSP",
+   "position": 61,
+   "caption": "Returns tab displaying an empty state message with no active returns.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp5c5vav9pk8hftag1-sm-cfa61590.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQSQ",
+   "position": 62,
+   "caption": "Account details page listing addresses, measurements, payment methods, and personal settings.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppprwzkdd3hcfwb4ax-sm-a0e539c8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQSR",
+   "position": 63,
+   "caption": "Settings tab with newsletter subscription preferences and cookie configuration options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp8rt3sa6cz6n8fwsv-sm-01184e26.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQSS",
+   "position": 64,
+   "caption": "Notifications side drawer opened over account settings showing an empty notification list.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp5qfy6s3z79xfcea2-sm-2e74525c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQST",
+   "position": 65,
+   "caption": "Order details screen displaying purchase tracking, order number, delivery date, and items.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppwp6d207f1ww7786w-sm-dc5137c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQSV",
+   "position": 66,
+   "caption": "Order details screen with a copied notification banner at the bottom confirming copied text.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pppnd8zxzmfpqk2fgj-sm-ad3647df.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQSW",
+   "position": 67,
+   "caption": "Order details screen displaying purchased items, shipping address, payment method, and a cancel button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppbwm12b5f5fzd95f2-sm-8de13bb0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQSX",
+   "position": 68,
+   "caption": "Confirmation dialog asking to confirm order cancellation over dimmed order details.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp6ap8kx41t9wyzvkw-sm-dc7dc1c2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQSY",
+   "position": 69,
+   "caption": "Order details page with a toast notification banner confirming order cancellation at the bottom.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp54zeqfa2vh3s8e47-sm-73688af3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQSZ",
+   "position": 70,
+   "caption": "Wishlist screen displaying saved fashion items in a grid with sidebar actions.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppcgkdsayfp0s2q98y-sm-23dd9019.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M6B04309G4BRAMZKSNX27AGM",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQT0",
+   "position": 71,
+   "caption": "Drawer panel open on the right to enter a name for creating a new wishlist.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp2nt3fvbtzxa9kvyg-sm-d9408da5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQT1",
+   "position": 72,
+   "caption": "Drawer panel showing a typed list name and an active create button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppxfnbcq76fhfz645b-sm-ee832207.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQT2",
+   "position": 73,
+   "caption": "Empty state of a newly created wishlist with a success confirmation toast at the bottom.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp8z3bygbkn6xf75mq-sm-1287a376.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQT3",
+   "position": 74,
+   "caption": "Grid of saved favourite items in a custom list with checkboxes for selecting items.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp65jmy7hfq8esk6cv-sm-252098a2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQT4",
+   "position": 75,
+   "caption": "Wishlist grid with two items checked and options to move or delete on the left panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp84xj2zs20kkwe0j5-sm-53dede09.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQT5",
+   "position": 76,
+   "caption": "Side panel overlay showing list selection options to move selected items into another list.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppj89zvp5rver7wfdn-sm-b3c3d828.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSHV",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQT6",
+   "position": 77,
+   "caption": "Updated favourites list with a confirmation banner at the bottom stating items were saved.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp7xdeqt797s1qpcjj-sm-3d7dec52.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQT7",
+   "position": 78,
+   "caption": "Wishlist grid showing remaining saved items with add buttons and list navigation links.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp1c4s6wxdqqjqqtgf-sm-a61e62cd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQT8",
+   "position": 79,
+   "caption": "Saved items list in selection mode with checkboxes on product cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppdcdbpr4p6yz4c60s-sm-a76db9fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQT9",
+   "position": 80,
+   "caption": "Saved items list with two items selected for batch actions.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppj7qvyazff937sy08-sm-ab1c63ce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQTA",
+   "position": 81,
+   "caption": "Confirmation dialog asking to confirm deletion of selected items from favourites.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp9dsfdwcsym1p0fq7-sm-2dcb9e47.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQTB",
+   "position": 82,
+   "caption": "Favourites list showing remaining item and a deletion confirmation toast with undo.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp2y9vm1nnn2p59egm-sm-ab27263d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQTC",
+   "position": 83,
+   "caption": "Share modal dialog with an option to copy the link to a favourites list.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp8zkxfg93rthzx0c6-sm-5f83a9d8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQTD",
+   "position": 84,
+   "caption": "Share dialog with a confirmation toast notification that the link was copied.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp87v8vb6t5ctj3eh4-sm-53e5830f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQTE",
+   "position": 85,
+   "caption": "Favourites list sidebar overlay showing settings for list name and privacy level.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp07svtq5qtf4vgg84-sm-595edddd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQTF",
+   "position": 86,
+   "caption": "Favourites list sidebar with edited name and public privacy setting before saving.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppf3ydd4s1dajvah1e-sm-8cf33a44.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQTG",
+   "position": 87,
+   "caption": "Saved favourites collection view displaying item details and updated list title.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppzegaymc1ec804w7x-sm-886a4ef4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQTH",
+   "position": 88,
+   "caption": "Saved delivery addresses view with an add address button and footer navigation links.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppx4ar9whdq8fr7xqj-sm-2032557c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQTJ",
+   "position": 89,
+   "caption": "Empty address form for entering name, street address, city, zip code, and phone number.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppt2yfty1900d1ng27-sm-c32ea5ca.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQTK",
+   "position": 90,
+   "caption": "Address form filled with recipient contact details and postal information.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppq2cc134mz09x63c4-sm-e4b66f4a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQTM",
+   "position": 91,
+   "caption": "Updated address list showing existing and newly added delivery entries.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppwgqvtcj72r9m3543-sm-58671cc9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQTN",
+   "position": 92,
+   "caption": "Right side panel overlay over profile details prompting for name, favorite section, and year of birth.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppc2r29pthr41nt85r-sm-266f40a2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQTP",
+   "position": 93,
+   "caption": "Measurement setup panel with an open dropdown menu selecting a favorite department section.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppjm2nta11y8k86d7g-sm-00b8b023.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJN",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQTQ",
+   "position": 94,
+   "caption": "Measurement form side drawer with the favorite section filled in as Man.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppje5e60knpfv9yc1d-sm-cd9eb47f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQTR",
+   "position": 95,
+   "caption": "Measurement setup panel with name, department, and birth year selected, ready to continue.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppgm6w4zxnq2h0jr40-sm-79197b7c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQTS",
+   "position": 96,
+   "caption": "Height and weight inputs with measurement unit toggles in a side drawer step.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp7a8r8938gpj75v85-sm-bcc7d47c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQTT",
+   "position": 97,
+   "caption": "Height and weight step completed with selected values in centimeters and kilograms.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppa233eg8qzszkhwy2-sm-2511d82e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQTV",
+   "position": 98,
+   "caption": "Clothing fit preference question with a slider between fitted, normal, and loose set to normal.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppdy8ncpa0s4vqk8tn-sm-8fcfeea8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQTW",
+   "position": 99,
+   "caption": "Clothing fit preference slider adjusted to the fitted setting in a side drawer.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppfth66kfw8w3t8bfp-sm-5bee0a56.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8AW3AXCFRFG1FYV1NF1NQTX",
+   "position": 100,
+   "caption": "Body shape selection panel for abdomen and chest fit recommendations.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp48sx6gyrxp9604e1-sm-3efc341d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36P7",
+   "position": 101,
+   "caption": "Measurement options with medium abdomen and chest shapes selected.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppwra01n1a77s63xpm-sm-1d1c9a9b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36P8",
+   "position": 102,
+   "caption": "Measurement profiles list with active profile details and an add button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppj9pf62yc249krd70-sm-805485f4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36P9",
+   "position": 103,
+   "caption": "Saved payment methods showing a linked Visa card and an add button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppgf3sfn2ejzyatart-sm-9476ba0c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36PA",
+   "position": 104,
+   "caption": "Change email form with fields for current password and new email address.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppwx7d25tgq4sns0rm-sm-33ab64ff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36PB",
+   "position": 105,
+   "caption": "Change email form with entered password and new email address.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppsgdtb33vdr97f359-sm-52f4235f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36PC",
+   "position": 106,
+   "caption": "Account details page with a toast notification confirming email update.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp2mxp8rj3ryvhaky3-sm-7a05423b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36PD",
+   "position": 107,
+   "caption": "Account details and settings overview with navigation links.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp1n1zjmr2qj43ndw6-sm-b329a9b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36PE",
+   "position": 108,
+   "caption": "Password change form with empty current and new password input fields.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppxdjr7gjsytthgf97-sm-3edcc798.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36PF",
+   "position": 109,
+   "caption": "Password change form with masked password inputs and security requirements.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppfzg1frf7j6gj6dz5-sm-6c384036.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36PG",
+   "position": 110,
+   "caption": "Password change form showing visible entered passwords and a requirements note.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppjcf90gaa1j6k6xk4-sm-ce602391.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36PH",
+   "position": 111,
+   "caption": "Password change form with visible updated credentials ready to save.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp9mdc9vas3edxyp1x-sm-8ec67467.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36PJ",
+   "position": 112,
+   "caption": "Verification code entry screen with six input slots and a resend timer.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp7djf62wbeecg78ze-sm-94b5fa8b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36PK",
+   "position": 113,
+   "caption": "Verification screen with a six-digit code entered into the input slots.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppnz1vfp1qmzv46g5n-sm-9d586dd8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36PM",
+   "position": 114,
+   "caption": "Account details page showing profile options, personal details, and a sign out button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp8cvp23jazh3myw03-sm-6e63d8b9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36PN",
+   "position": 115,
+   "caption": "Account deletion warning page with policy details and a continue button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp4v1d79yacrnyx5yw-sm-8d3ec68e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36PP",
+   "position": 116,
+   "caption": "Account deletion confirmation form with email and password input fields.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppcvyp8za7xc1jyqqh-sm-6f0747ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE2"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36PQ",
+   "position": 117,
+   "caption": "Account deletion confirmation form with entered credentials and a delete button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppx8jw44kdnmjtt2js-sm-5ff18627.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36PR",
+   "position": 118,
+   "caption": "Storefront landing page featuring a promotional campaign hero photo.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pppc0yrwad4xyjhbdn-sm-0fb73785.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36PS",
+   "position": 119,
+   "caption": "Newsletter preference settings with checkboxes for interest categories.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pppnhkc32pbcga7cdg-sm-1022d4e6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36PT",
+   "position": 120,
+   "caption": "Newsletter settings with privacy terms accepted and category choices selected.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppnzrbt8rgqw8w4gnn-sm-62f6f752.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36PV",
+   "position": 121,
+   "caption": "Newsletter management screen with options to save preferences or unsubscribe.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp0087btqsh9664mer-sm-f08ce2f6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36PW",
+   "position": 122,
+   "caption": "Newsletter settings showing a confirmation toast for successful unsubscription.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppdff954mae5wr9xbc-sm-6399d44c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36PX",
+   "position": 123,
+   "caption": "Login entry form with an email text field and social access buttons beside a fashion photograph.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp1egkyrxbfsety0xz-sm-e40b49eb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36PY",
+   "position": 124,
+   "caption": "Verification code input prompt with digit slots, resend timer, and an editorial photograph.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp79egw0b754xsb9zr-sm-3d4e30fa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36PZ",
+   "position": 125,
+   "caption": "Login form displaying email and password fields, submit button, and social sign-in options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppbn7k53ypq6byc4fk-sm-ff44a452.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36Q0",
+   "position": 126,
+   "caption": "Login form with an entered email and masked password ready to submit.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp87e89s69g2r69jjx-sm-9127b4a2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36Q1",
+   "position": 127,
+   "caption": "Account dashboard displaying past purchases with order status and a vertical navigation menu.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/ppcxh0qsfgbv5j98mw-sm-d0951e8a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36Q2",
+   "position": 128,
+   "caption": "Password reset page with an email address text field and a continue button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp7jkqtq5mqjf1mw88-sm-a29e60f8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36Q3",
+   "position": 129,
+   "caption": "Confirmation dialog informing the user that password recovery instructions were sent.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pph4dqqqcmr9k3hck4-sm-7e56e207.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36Q4",
+   "position": 130,
+   "caption": "Password change screen with a new password text field and a save button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp9pjhsdn6ssyxjdaj-sm-8ee66e6a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36Q5",
+   "position": 131,
+   "caption": "Password change screen with a masked new password entered and a visibility toggle icon.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pppkm87wd6yf8hn9vp-sm-8b6f37fe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M8AW6VA2189GK3XG4ZYF36Q6",
+   "position": 132,
+   "caption": "Purchases history view showing previous orders with a password updated notification at the bottom.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8AVNHD58S5GHYW568W60SYX/pp6ywz31f6deeq5ncy-sm-f1027996.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  }
+ ]
+}

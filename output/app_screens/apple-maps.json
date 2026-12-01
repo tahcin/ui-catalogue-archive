@@ -1,0 +1,3071 @@
+{
+ "slug": "apple-maps",
+ "name": "Apple Maps",
+ "platform": "mobile",
+ "pixlpin_url": "https://pixlpin.com/apps/apple-maps",
+ "screen_count": 219,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XG1",
+   "position": 1,
+   "caption": "Grid map placeholder with a location alert and a bottom sheet for searching and saved places.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp7cz3ftm7tpqfrrj7-sm-201fec61.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XG2",
+   "position": 2,
+   "caption": "Road map view with an alert banner and bottom sheet featuring search and quick place shortcuts.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pphjbz7ytt06g3vkas-sm-ec5d4b62.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XG3",
+   "position": 3,
+   "caption": "Map view showing streets and temperature widget alongside a bottom sheet for search and places.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppngrrqa1kpdk9bka4-sm-02450e60.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XG4",
+   "position": 4,
+   "caption": "City street map showing points of interest, street names, and a floating search bar at the bottom.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppazw7ykd66s6x850z-sm-6b096453.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XG5",
+   "position": 5,
+   "caption": "Overview map of the San Francisco Bay Area with water bodies, scale bar, and bottom search bar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppmgjxc51qdgh1abw1-sm-0fdf1746.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XG6",
+   "position": 6,
+   "caption": "3D interactive globe view of North and South America against a starry space background.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppvgjhkj5w3je0fgcv-sm-10ab3f76.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XG7",
+   "position": 7,
+   "caption": "Expanded search sheet showing favorite places, recent search locations, and guide cards.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp46wby3z679zbtvcf-sm-cb6367dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XG8",
+   "position": 8,
+   "caption": "Bottom sheet menu showing custom guides and action buttons to share or mark location.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppeffm0j4z8ywtf342-sm-17e50ad2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XG9",
+   "position": 9,
+   "caption": "Expanded map search drawer featuring recent destinations, curated guide cards, and action shortcuts.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppxjmsrs1g3jnt4tpf-sm-5c8268a2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XGA",
+   "position": 10,
+   "caption": "Feature explanation sheet asking for route learning permissions with a route illustration.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pptqhaf9ta9txfm5j8-sm-bd8dd192.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XGB",
+   "position": 11,
+   "caption": "System permission dialog requesting access to preferred routes and predicted destinations.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppjh0csvmkdkrbv0p0-sm-0ba0842f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XGC",
+   "position": 12,
+   "caption": "Split screen view showing street imagery above an interactive map with a viewing direction indicator.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppqrgezgbx7842eswe-sm-1b2c1cf9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XGD",
+   "position": 13,
+   "caption": "Full-screen street view displaying panoramic road photography with street name and location details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pprw7y3gfh8swbx9pb-sm-db3f716f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XGE",
+   "position": 14,
+   "caption": "Street-level panoramic view with a navigation reticle circle indicating where to step forward.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppyjpr8qb0d1jfh461-sm-c944624d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XGF",
+   "position": 15,
+   "caption": "Street-level view showing an intersection with augmented point-of-interest labels for nearby businesses.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp3dnspkkey6hzjd5a-sm-ce7a854c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XGG",
+   "position": 16,
+   "caption": "Street imagery with location details sheet offering options to hide labels, share, or report an issue.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppncpevdvhyq3759r2-sm-1f2fdffd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XGH",
+   "position": 17,
+   "caption": "Street imagery with an open bottom sheet showing an option to show labels.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp3zdzynzj0wpspf9s-sm-4a71703f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XGJ",
+   "position": 18,
+   "caption": "Full-screen street imagery with minimal location title card at the bottom.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppb1a86hf8k87fdpfn-sm-ffd65b7a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XGK",
+   "position": 19,
+   "caption": "Report an issue sheet displaying location preview and a list of feedback categories.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp7a76r26k9hbxm3cs-sm-1efa570d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHS"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XGM",
+   "position": 20,
+   "caption": "Feedback input form with a text field, character limit, and open software keyboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppjh84rrbzgk9vvkyg-sm-03c8925b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHS"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XGN",
+   "position": 21,
+   "caption": "Issue details text entry filled with text and an active submit button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp0az1k4kvc9sa05z2-sm-12cababb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHS"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XGP",
+   "position": 22,
+   "caption": "Thank you confirmation screen with an app icon illustration after submitting a report.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp8exgwy8ssdq1m670-sm-2da4fd23.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XGQ",
+   "position": 23,
+   "caption": "3D overhead map view of a city with floating controls and a bottom search bar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp0vnpdg1rf2keefed-sm-6a7c915c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XGR",
+   "position": 24,
+   "caption": "Full map view of the Palo Alto area with a floating search bar and navigation controls.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppn3w30cf6456anj4z-sm-3059182c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XGS",
+   "position": 25,
+   "caption": "Map modes selection sheet with Explore, Driving, Transit, and Satellite preview tiles.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp4wrdyhc25f7ene25-sm-ed8da4c0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XGT",
+   "position": 26,
+   "caption": "Driving map view displaying colored traffic lines along highways and local streets.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppyy55kny9ya8p22px-sm-076b91ce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XGV",
+   "position": 27,
+   "caption": "Transit map view highlighting regional railway corridors and major stations.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppzwbjz2r4qpkzwh4t-sm-651b972a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XGW",
+   "position": 28,
+   "caption": "Satellite map settings overlay with toggles for traffic overlay and map labels.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppgspz72ggeb5wb8xb-sm-fabd9802.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XGX",
+   "position": 29,
+   "caption": "Satellite aerial imagery showing geography and terrain with floating 3D view controls.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppxge7ks7kqxb696hg-sm-44331b9b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XGY",
+   "position": 30,
+   "caption": "Full map view centered on current location with a search bar and weather indicator.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pptjgkfmazfypggep9-sm-48e6c4a7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XGZ",
+   "position": 31,
+   "caption": "Map view with a bottom sheet displaying current location details and a mark location button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp8c5am76srtqfcn9h-sm-497272f4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XH0",
+   "position": 32,
+   "caption": "Expanded sheet with location coordinates, address details, and an option to report missing info.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppdzwy19cs72jgc9sp-sm-c046ffd0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XH1",
+   "position": 33,
+   "caption": "Map with a marked pin and an overlay sheet offering directions, download, and move actions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp01eq5xsk7f22rfcf-sm-9ce321f6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XH2",
+   "position": 34,
+   "caption": "Expanded bottom sheet for a marked location with options to get directions, pin, and remove.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppv9keah7jcbj2csam-sm-4ef23528.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XH3",
+   "position": 35,
+   "caption": "Area selector frame over the map showing file download size and confirmation buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppkytfx561xdgyh1a2-sm-499c6beb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XH4",
+   "position": 36,
+   "caption": "Bottom sheet showing offline map download in progress alongside marked location details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp322sqm2y87k36j98-sm-ec807a5d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSJ0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XH5",
+   "position": 37,
+   "caption": "Marked location sheet showing downloaded offline status and an add note prompt.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppqqe86vyadd9eaxkj-sm-f3310d93.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSJ0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XH6",
+   "position": 38,
+   "caption": "Offline maps settings sheet showing downloaded areas and storage preferences with toggle switches.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppr2s89xktjnfy7ywx-sm-04616ede.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJ0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XH7",
+   "position": 39,
+   "caption": "Offline maps sheet with all storage and offline usage toggles enabled.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppcbf36ff3rv9fassa-sm-91570733.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJ0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XH8",
+   "position": 40,
+   "caption": "Downloaded offline map details with a preview card, resize option, and delete action.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppnxd6zhpe9hmcesby-sm-7790d967.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJ0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XH9",
+   "position": 41,
+   "caption": "Confirmation dialog prompting to delete the downloaded offline map from the device.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppcpzmq74kq2khfd3b-sm-5126609c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XHA",
+   "position": 42,
+   "caption": "Empty state screen for offline maps with an icon and explanatory text.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppepsd9emepmbcaqyy-sm-c5877e33.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSJ0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XHB",
+   "position": 43,
+   "caption": "Satellite map view for adjusting a marked pin with an option to remove the location.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppgj69e1g5mabypqkv-sm-de7be294.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XHC",
+   "position": 44,
+   "caption": "Map view with a bottom drawer showing a search bar and quick place shortcuts.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppfrvmm44evrxvbvf0-sm-2af81e48.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XHD",
+   "position": 45,
+   "caption": "Modal sheet to add a note to a marked location with a text area and delete button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp1eqzgcbxjkzajw2q-sm-1f118d8c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHK"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XHE",
+   "position": 46,
+   "caption": "Entering a note on a modal sheet over a map using the software keyboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppndy7njhj10f75jgv-sm-4ad5217b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHK"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XHF",
+   "position": 47,
+   "caption": "Marked location detail sheet showing the saved note, action buttons, and place info.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppm6ps3jka8bnv4k46-sm-b1290747.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XHG",
+   "position": 48,
+   "caption": "Report prompt asking what is missing from a location, showing an interactive map preview.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp5mjepg2q0f7zt3fp-sm-5fd05d07.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSHS",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XHH",
+   "position": 49,
+   "caption": "Full-screen map view for positioning a location pin to add a place.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pphvts7ywhygh96vhm-sm-4c5931c2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XHJ",
+   "position": 50,
+   "caption": "List of options to select what kind of item or place is missing from the map.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp2t5x6hxda3vt1416-sm-ff221f7d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSHS"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XHK",
+   "position": 51,
+   "caption": "Form for entering missing place details including category, place name, address, and hours.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp3jd3fk14ndkxk24d-sm-74c65568.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHS"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XHM",
+   "position": 52,
+   "caption": "Category selection list with radio buttons and an open keyboard for searching.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp34136k5zbermar0c-sm-b4427ed8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XHN",
+   "position": 53,
+   "caption": "Search results for hotel categories with unselected radio options and keyboard visible.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp7pkydf87tqc5hftw-sm-fd4697b7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XHP",
+   "position": 54,
+   "caption": "Search results for hotel categories with Apartment Hotel selected via radio button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppdp1skgqbcgrabptg-sm-be0fd7ef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XHQ",
+   "position": 55,
+   "caption": "Missing place report form displaying selected type, category chip, and entered name.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp658h4jmbyw5a02mx-sm-06a24895.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHS"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XHR",
+   "position": 56,
+   "caption": "Reporting form for a missing location with operating hours toggles, contact inputs and photo upload.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppd89d4csnw00ffnyv-sm-61d728a1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHS"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XHS",
+   "position": 57,
+   "caption": "Report confirmation screen thanking the user for contributing details to improve map information.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp0w1bs5g4zpanqmhd-sm-44cff951.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XHT",
+   "position": 58,
+   "caption": "Location details sheet with action buttons for directions, offline saving, unpinning and reporting.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppmq0v8tqhhtkbh9yr-sm-a99e31f7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XHV",
+   "position": 59,
+   "caption": "Map view with a bottom drawer displaying search bar, weather info, and pinned places.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppjg5a6jnw60z3fks5-sm-dc3bf1f9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XHW",
+   "position": 60,
+   "caption": "Rename dialog prompting for location name entry with on-screen keyboard displayed.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppscsvqg69f5e9171b-sm-201ece50.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XHX",
+   "position": 61,
+   "caption": "Rename dialog with custom location text entered into input field above mobile keyboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppra79312dt2jh70jz-sm-68956e60.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XHY",
+   "position": 62,
+   "caption": "Marked location modal sheet displaying address, coordinates and management options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppqkkxtmzv0xh94v1t-sm-17e74647.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XHZ",
+   "position": 63,
+   "caption": "Location details sheet showing the place added to Favorites collection guide.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppqyh80xrp5erv0dxz-sm-6bfa7ba1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFD",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJ0",
+   "position": 64,
+   "caption": "Map view of a park location with a half-height place detail card showing key actions and photo previews.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppbx0k49d7yaejdgc9-sm-d9e5dc44.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJ1",
+   "position": 65,
+   "caption": "Place detail page for a park showing overview information, action buttons, photos, and an about section.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp5nmddwxsrtvhj365-sm-5caf2727.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJ2",
+   "position": 66,
+   "caption": "Place detail page showing horizontally scrolled photo previews above the about section.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppr8j16yqehwra94dn-sm-b3be713a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJ3",
+   "position": 67,
+   "caption": "Place detail page scrolled to overall ratings, a rate button, and a list of park amenities.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp7hpfvta4p6q6cjva-sm-70fd0460.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJ4",
+   "position": 68,
+   "caption": "Place detail page showing featured guides, related nearby locations, and hiking trail recommendations.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp2bn3678x9e0a2t96-sm-5738a6a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJ5",
+   "position": 69,
+   "caption": "Place detail page displaying operating hours, hike information, and contact details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppzpaxb8zyhvhpgrrf-sm-7c029f4b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJ6",
+   "position": 70,
+   "caption": "Place detail page showing operating hours, address, phone number, and report and pin action buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppq4che574act5b1yr-sm-61d14292.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJ7",
+   "position": 71,
+   "caption": "Place details card for a park displaying photo previews, rating, distance, and action buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppxgwwzq4hb8x6esam-sm-0e87eea5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJ8",
+   "position": 72,
+   "caption": "Search overlay to select or change a destination stop with a current location shortcut.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pphezankmzgz32pkyv-sm-4bb826bf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJ9",
+   "position": 73,
+   "caption": "Destination search sheet with an active keyboard and a suggested matching address.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pps7wgn62ctasqab35-sm-87312534.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJA",
+   "position": 74,
+   "caption": "Directions sheet overlaid on a navigation map showing transport mode options and route details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp9zde0h6xdkg7w3ww-sm-9a6099cc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJB",
+   "position": 75,
+   "caption": "Driving route options list presenting multiple alternate paths with travel times and distances.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppzhjqj3m9q5a10tra-sm-97bc686d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJC",
+   "position": 76,
+   "caption": "Walking directions sheet displaying estimated travel time, distance, and elevation profile.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp7b4qcqr23acrb0eh-sm-4308daf9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJD",
+   "position": 77,
+   "caption": "Public transit directions sheet showing departure times, bus lines, fare cost, and walking legs.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppzyzjzem2kzbm5fxw-sm-e8607ee1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJE",
+   "position": 78,
+   "caption": "Cycling route options sheet featuring duration, elevation gain, and trail surface warnings.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp9smf0tbaj26zwwk6-sm-6b80065a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJF",
+   "position": 79,
+   "caption": "Directions sheet displaying a ride-hailing tab with an empty state notice.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppp4zvxc24k7etfjyx-sm-c9b1089a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJG",
+   "position": 80,
+   "caption": "Map route preview sheet showing stops, travel time, and an add stop button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppwxz5ws6fr8x62w9a-sm-68f8297a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJH",
+   "position": 81,
+   "caption": "Add Stop search interface with an active text input, keyboard, and recent places.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp1wfqyv0r946ye1nc-sm-17be1772.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJJ",
+   "position": 82,
+   "caption": "Add Stop search results list with query text entered and matching locations.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppqkcbd842tkgw56zg-sm-50b3e83a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJK",
+   "position": 83,
+   "caption": "Directions sheet listing three stops along the route with updated ETA and map path.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppf2m3qb2mkyfzkq7f-sm-fe7492d9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJM",
+   "position": 84,
+   "caption": "Directions sheet showing a waypoint row being dragged and reordered in the list.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppnt73p9r1cndczp0k-sm-c212b346.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSHW"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJN",
+   "position": 85,
+   "caption": "Directions sheet displaying the reordered stops and recalculated travel time on map.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppb5y1sq90da2rmh9m-sm-8137be52.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJP",
+   "position": 86,
+   "caption": "Route planner showing a multi-stop itinerary and travel mode selector.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pprw7kys436pwn81yh-sm-ae25037c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJQ",
+   "position": 87,
+   "caption": "Route planner with a swipe-to-delete action revealed on a waypoint stop.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp0g5g8fdv9eex6fth-sm-10f4f574.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFA",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJR",
+   "position": 88,
+   "caption": "Turn-by-turn navigation overlay with an upcoming maneuver banner above the map.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp2kasxbspe4kjtnxj-sm-4c849fef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJS",
+   "position": 89,
+   "caption": "Driving navigation screen displaying highway turn instructions along the route.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp2hwmtk58h65ary52-sm-da1343aa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJT",
+   "position": 90,
+   "caption": "Navigation view showing destination approach instructions over the map route.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp0e000mddqh9tww8f-sm-44cdc1dc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJV",
+   "position": 91,
+   "caption": "Active navigation sheet with destination options, details, and an End Route button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppjhe314e2vhd5h92q-sm-af5c933a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJW",
+   "position": 92,
+   "caption": "Route options bottom sheet comparing alternate driving routes and travel times.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppwd8pf3ey1xmj04d2-sm-4db4cd5e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJX",
+   "position": 93,
+   "caption": "Turn-by-turn driving directions to a destination displayed in a list over the map view.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp0a9erdw9s3daerjd-sm-e8830a17.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJY",
+   "position": 94,
+   "caption": "Elevation profile graph and turn-by-turn route directions to a park destination.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pppwat0f7a3a22rx79-sm-587027fa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XJZ",
+   "position": 95,
+   "caption": "Elevation profile header and arrival details at the end of a turn-by-turn route.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppv8n5yne7rrcf1r1x-sm-518a3995.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XK0",
+   "position": 96,
+   "caption": "Map interface with route creation instructions and a bottom card showing route creation preview.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppf1t7t7es084vba7j-sm-43e54203.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XK1",
+   "position": 97,
+   "caption": "Map interface showing custom route building with an illustrated preview sheet at the bottom.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppqvhd3g295m77dvnk-sm-f2e751fe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XK2",
+   "position": 98,
+   "caption": "Map view zoomed into the start pin with route control buttons and route builder sheet below.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppbts2tqkpws3bj2qe-sm-2ec1a0d8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XK3",
+   "position": 99,
+   "caption": "Map with an active drawn route, elevation profile chart, distance stats, and action buttons in a sheet.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp26kka8gxd01e968k-sm-2151b55d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88BR5D1PT5BZCME1KHN8XK4",
+   "position": 100,
+   "caption": "Map displaying an out-and-back route with an elevation profile and route details in a bottom sheet.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppbrzzdqr3n095abs1-sm-39bf6b9e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPTW",
+   "position": 101,
+   "caption": "Route naming and download prompt with an open keyboard and toggle switch overlaying the map.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppfy2k8g31966hjcgh-sm-ef4005b7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPTX",
+   "position": 102,
+   "caption": "Saved custom route summary showing elevation profile, offline download progress, and map overview.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppqfg9tge42nyh21fz-sm-648edb04.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPTY",
+   "position": 103,
+   "caption": "Saved route details sheet showing distance, duration, elevation profile, and a Directions button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp02aw13bgg6jj8yx2-sm-43dd1804.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPTZ",
+   "position": 104,
+   "caption": "Public transit directions showing route options, estimated travel times, and departure schedules.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppawtqfc8p5nqvf5xy-sm-5fa96c19.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPV0",
+   "position": 105,
+   "caption": "Date and time picker for transit departure or arrival scheduling with a monthly calendar view.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppqq69kd6nm351stjs-sm-1618b5ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPV1",
+   "position": 106,
+   "caption": "Date and time selection sheet with a specific day chosen for scheduled public transit directions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppb5qpjm6s9hrt8szf-sm-efe1c202.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPV2",
+   "position": 107,
+   "caption": "Transit route recommendations filtered by a custom scheduled departure date and morning time.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppg8jercvsa3nzcrda-sm-9076bd65.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPV3",
+   "position": 108,
+   "caption": "Bottom sheet filter for choosing preferred transit modes including bus, subway, rail, and ferry.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pphwxvstmm6g9pgxqh-sm-79f25d57.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPV4",
+   "position": 109,
+   "caption": "Transit preferences bottom sheet with bus selected and other transport options unchecked.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppp2zzw31tsvw6bc9r-sm-db16d1a4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPV5",
+   "position": 110,
+   "caption": "Transit directions list updated to display only bus routes with active filter chips and step details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp0rpeaf57grfkhtdh-sm-f5b6c5c3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPV6",
+   "position": 111,
+   "caption": "Transit direction options with an open dropdown menu to select fare payment method.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp0bg3gxfwzp6v14mv-sm-ffeacc1f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPV7",
+   "position": 112,
+   "caption": "Transit directions sheet showing route duration, bus number, and cash fares filter selected.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppt84388yvpaxfds68-sm-4a684087.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPV8",
+   "position": 113,
+   "caption": "Public transit directions sheet listing multiple departure times, routes, and duration cards.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pps6cwhj106f9ejbn3-sm-11a1985e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPV9",
+   "position": 114,
+   "caption": "Map view displaying a walking path to a transit stop with a preview bottom sheet card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppj0x2efrr56w6aamg-sm-77947e80.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPVA",
+   "position": 115,
+   "caption": "Detailed turn-by-turn transit directions sheet outlining walking segments, bus lines, and stops.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppw2kyjws4xxsbee59-sm-855632e2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPVB",
+   "position": 116,
+   "caption": "Transit line sheet showing upcoming bus departure cards with live delays and upcoming stops.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppj0mwba1366tdcrtv-sm-9409732f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPVC",
+   "position": 117,
+   "caption": "Transit line detail sheet with horizontally scrolled departure times, live status, and stop list.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pphvmhs1wpwxcrb7f2-sm-fad66063.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPVD",
+   "position": 118,
+   "caption": "Grid of visitor and Yelp photos for a park location.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppjxar9fsqxw0xqcba-sm-f2ec7cac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPVE",
+   "position": 119,
+   "caption": "Photo gallery grid displaying landscape and wildlife images of a park.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppsj5y7b9j5803yxxq-sm-64216d1c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPVF",
+   "position": 120,
+   "caption": "Full-screen photo view showing an animal in a park with photo count and source attribution.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp7c6sh6sezjsxk86q-sm-7236d327.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPVG",
+   "position": 121,
+   "caption": "Report options overlay displaying reasons to report a photo.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppp1g9k9rab7ktabqc-sm-6c7d44fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSHS",
+    "01M4YAQY86RV15AGB8FWMYRSJK"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPVH",
+   "position": 122,
+   "caption": "Empty text field for entering optional details when reporting a photo.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pppvz0y0487wr6j9yq-sm-e508a4a4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHS"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPVJ",
+   "position": 123,
+   "caption": "Report photo text field filled with details and a submit check button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp1cdtpwetbm196fpf-sm-0d759b06.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHS"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPVK",
+   "position": 124,
+   "caption": "Confirmation screen thanking the user for submitting a photo report.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppqhpkgxy5dsk5ht8p-sm-3e0a6db4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPVM",
+   "position": 125,
+   "caption": "Place details sheet over a map with quick actions, distance, and photo gallery preview.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppme607e4bpr36t0b4-sm-aeaec58e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPVN",
+   "position": 126,
+   "caption": "Context menu options popping up to choose an existing photo or take a new photo.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppnq5jjxz00pj58g2a-sm-c3cca052.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPVP",
+   "position": 127,
+   "caption": "Information sheet explaining photo contribution features, suggestions, and credit rules.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppnea3qw9e3gq9wjzc-sm-d64ac445.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSH2"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPVQ",
+   "position": 128,
+   "caption": "Photo picker sheet showing a grid of device photos to select for upload.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp4ppgkf8k4erne1k9-sm-6616aae4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPVR",
+   "position": 129,
+   "caption": "Photo picker grid with one selected image marked by a checkmark badge.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pprv159qyx71tvt1kd-sm-d8af10f7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPVS",
+   "position": 130,
+   "caption": "Review and photo submission overlay displaying a preview image and rating thumbs.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppswrr1ykgyt95j0tj-sm-ec452506.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPVT",
+   "position": 131,
+   "caption": "Submission sheet previewing the selected photo with overall thumbs up and down options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp0cs8838vj49g21s9-sm-a9585c8b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPVV",
+   "position": 132,
+   "caption": "Submission sheet with a thumbs-up rating selected above the photo preview.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppcnpcc3pqvt3kn7fy-sm-5d8996e2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPVW",
+   "position": 133,
+   "caption": "Photo submission preview for a place with rating buttons and photo credit details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppr6ya3czh349q2zfc-sm-be10530d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPVX",
+   "position": 134,
+   "caption": "Thank-you message modal confirming photos were contributed to the place.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppwcza3y53xvsftcqy-sm-de9e6e96.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPVY",
+   "position": 135,
+   "caption": "Photo Credit bottom sheet with a toggle switch to enable public credit for photos.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppdgcdfjyv02syr7sf-sm-52e8ef05.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPVZ",
+   "position": 136,
+   "caption": "Photo Credit bottom sheet with public credit toggled on, displaying a nickname input field.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppqk4m5xajhfvma3ck-sm-df0eba0c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPW0",
+   "position": 137,
+   "caption": "Photo Credit bottom sheet with a nickname entered and a confirmation button ready.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppt2tmdh4wrcm0pqbb-sm-5c830628.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPW1",
+   "position": 138,
+   "caption": "Rating prompt sheet showing thumbs up and down options and an Add a Photo button over place details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppjbga1ztwyq7wsw0z-sm-b263c8d1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPW2",
+   "position": 139,
+   "caption": "Rating prompt sheet with thumbs up selected and an Add a Photo button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppdgnpv3kpjwxavvc1-sm-c3b00f27.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPW3",
+   "position": 140,
+   "caption": "Rating submission sheet displaying a selected photo preview and thumbs up rating.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pptg03zq9mqnn4ecw1-sm-b83f8fa1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPW4",
+   "position": 141,
+   "caption": "Thank-you confirmation sheet acknowledging the submitted rating contribution.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppvf47p0vbaxf8e2cm-sm-9e3bdb72.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPW5",
+   "position": 142,
+   "caption": "Action menu opened over place details with options including Add to Guides and Favorite.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp3ztw0w4c0n4hneq3-sm-18abbd42.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSJK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPW6",
+   "position": 143,
+   "caption": "Guide selection screen displaying a Favorites list option to save the location.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp8jrvaa9xf401t114-sm-8ec890e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPW7",
+   "position": 144,
+   "caption": "Guide selection screen with the Favorites guide checked and a save confirmation button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppjv8b6kqnj36tj2m7-sm-50570b45.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPW8",
+   "position": 145,
+   "caption": "Map screen displaying location details card for Foothills Park with action buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp7nvqr6fcvctjf4an-sm-0f117e9e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPW9",
+   "position": 146,
+   "caption": "Interactive map with a bottom sheet previewing a curated regional travel guide.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pps0tvyrays0476pwr-sm-6db70266.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPWA",
+   "position": 147,
+   "caption": "Curated guide details in an expanded bottom sheet with action buttons to add or share.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp0cmxv4m68znygt85-sm-09b47288.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPWB",
+   "position": 148,
+   "caption": "Location details inside a guide bottom sheet with photos, description, and an add button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pptjjtzga4z3bttj46-sm-3eb8ea47.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPWC",
+   "position": 149,
+   "caption": "Place profile within a curated guide featuring a photo, description, and add button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppmy8318c1xz92m9ya-sm-4f6b968c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPWD",
+   "position": 150,
+   "caption": "Location entry in a guide displaying a blue checkmark confirming the place has been saved.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppckhkay89dhgaabz9-sm-524b1bbe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPWE",
+   "position": 151,
+   "caption": "Search overlay with category quick filters, recent queries, and recommended guides.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pptn9kk84ee69zkrgk-sm-b22b2428.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPWF",
+   "position": 152,
+   "caption": "Search view displaying scrolled category pills, search history, and explore guides.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp2c91fj81cddyz48x-sm-0e4edaa0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPWG",
+   "position": 153,
+   "caption": "Search bottom sheet expanded to reveal curated city guide recommendations.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp7a4ts76py75byack-sm-b54592f4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPWH",
+   "position": 154,
+   "caption": "Search suggestions and results list for Menlo Park over a map background.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppnh3s3jjsbwny310j-sm-8fc1dc4e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPWJ",
+   "position": 155,
+   "caption": "Map view with a bottom sheet displaying Menlo Park summary, stats, and action buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp4bqm1y6ns1qrq9qy-sm-6ccc08b6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPWK",
+   "position": 156,
+   "caption": "Expanded location detail sheet for Menlo Park with city facts, photos, and guide information.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pptkjm0c76q6h0xjj9-sm-fbe0901c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPWM",
+   "position": 157,
+   "caption": "Search screen with Find Nearby category tiles and curated city guides.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppwm1jcnxbd667q8xn-sm-5b0f0067.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPWN",
+   "position": 158,
+   "caption": "Map with gas station markers and a lower sheet displaying nearby results and filter chips.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppdz0h1g1at2jq2b29-sm-f0a83d65.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPWP",
+   "position": 159,
+   "caption": "Expanded list of nearby gas stations with filter chips and search bar at the top.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp8b18vft7a2pp6s8k-sm-5a0e96e1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPWQ",
+   "position": 160,
+   "caption": "Map focused on a selected gas station pin with a summary bottom sheet.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp10n0z5gts0h6dxnn-sm-1ec7059c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPWR",
+   "position": 161,
+   "caption": "Expanded details sheet for a gas station showing ratings, pricing photo, and contact options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp2xzbzt6ec286g93t-sm-b954f762.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPWS",
+   "position": 162,
+   "caption": "City guide overview for San Francisco featuring curated recommendations and interest categories.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppqxfmp3dyx1ze4w4e-sm-4481d729.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPWT",
+   "position": 163,
+   "caption": "Curated city recommendations and latest dining guides for San Francisco.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppx5mkepya7y90g07v-sm-0d16a8c7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPWV",
+   "position": 164,
+   "caption": "Curated San Francisco guides filtered by Things to Do category.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp5dq5bj5vv7wr9hvm-sm-747cddbc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPWW",
+   "position": 165,
+   "caption": "Directory of city guides and publishers available to browse.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppf3agch3n6ennrbmv-sm-62ea4ed1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPWX",
+   "position": 166,
+   "caption": "City selection grid organizing global destinations by region.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp1jh9b8gcyycf7n4w-sm-f34b5be8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPWY",
+   "position": 167,
+   "caption": "Worldwide guides page highlighting beautiful public libraries.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppspqk739vh8tsx5b7-sm-3d678af0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPWZ",
+   "position": 168,
+   "caption": "Publisher guide list with location filter chips and photo cards.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppd7df99k45ndx8dcg-sm-57eed0e5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPX0",
+   "position": 169,
+   "caption": "Publisher profile with filtered trail guides for San Francisco.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp3479a6amds96npwp-sm-71e63284.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPX1",
+   "position": 170,
+   "caption": "Guide detail page showing a hero landscape photo, description, and action buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppa8w2q43ejj7sc5nw-sm-ffad2241.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPX2",
+   "position": 171,
+   "caption": "Saved places overview with categories and recently added locations.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp86me5jcwjvrh01rx-sm-bf25dbad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPX3",
+   "position": 172,
+   "caption": "Places list displaying a context menu for an item with options like pin and share.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp7bjsnz511s0z348g-sm-d3da928b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPX4",
+   "position": 173,
+   "caption": "Places screen showing a pinned item badge and updated count.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp3dz2wp7kvdthxdw1-sm-14722f9b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPX5",
+   "position": 174,
+   "caption": "Pinned places list with home, work, and suggestions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pphjzebb9yj91f6eq0-sm-2c859a86.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPX6",
+   "position": 175,
+   "caption": "Details sheet for a pinned place showing label, address, type, and ETA sharing options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pphqwk4t33gkpz4zhh-sm-c859ffa6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPX7",
+   "position": 176,
+   "caption": "Scrolled details sheet displaying location information with an option to unpin the place.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppqvqbjk9fgj3v4mzf-sm-73267cb1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFA",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPX8",
+   "position": 177,
+   "caption": "List of pinned places and Siri suggestions shown over a map overlay.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pperjsr4v0pk8n6cqr-sm-c3adbc62.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFD",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPX9",
+   "position": 178,
+   "caption": "Empty note input sheet prompting to add personal notes about a place.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppy0mc5veqpgv9h443-sm-4e8eaf87.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHK"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPXA",
+   "position": 179,
+   "caption": "Text entry sheet with an active keyboard while writing a place note.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppzfa976d408s0ptn0-sm-b39df368.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHK"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPXB",
+   "position": 180,
+   "caption": "Recently added saved places list with titles, distances, and custom notes.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pps0k55jvwdh72hz4a-sm-fcd7db82.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPXC",
+   "position": 181,
+   "caption": "List of recent searches and locations with an option to clear history.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppnqm5m1meabxsr82r-sm-ddf7a528.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPXD",
+   "position": 182,
+   "caption": "Empty state screen showing a clock icon and a message that recents will fill up as places are viewed.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppzv48ebta1wrs5d0s-sm-d89426b7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPXE",
+   "position": 183,
+   "caption": "Map search sheet showing recents, guides card, and quick action buttons over a map view.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppvmx1mfszs0dyw5q6-sm-017d079a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPXF",
+   "position": 184,
+   "caption": "Guides overlay with Favorites list and bottom action controls.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp5qz50wa0a35jyv0z-sm-8cd83119.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPXG",
+   "position": 185,
+   "caption": "Guides overlay listing Sport Activity and Favorites custom collections.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp7mv87kaqrnpwvcg9-sm-e7af6c26.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPXH",
+   "position": 186,
+   "caption": "List of saved guides and favorites displayed on an overlay sheet.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pps7a5f7cn2s65hy3x-sm-23158349.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPXJ",
+   "position": 187,
+   "caption": "New guide creation sheet with a photo selector button and a title field.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppm5stytck0zbtz8z2-sm-bc62fdba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPXK",
+   "position": 188,
+   "caption": "Photo picker grid showing photo options with Photos and Collections tabs.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp5yt3fyggtgyhh2an-sm-1c1bfeba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPXM",
+   "position": 189,
+   "caption": "Full photo preview with options to cancel or confirm selection.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppvg99yv8ng53z8d0a-sm-ee180f6f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPXN",
+   "position": 190,
+   "caption": "New guide sheet with the selected cover photo thumbnail applied.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppcxt8ck21yjked52g-sm-7cbbdc75.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPXP",
+   "position": 191,
+   "caption": "New guide screen with an entered title and a blue confirmation checkmark.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp9w637vekjk857d7b-sm-98510e73.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPXQ",
+   "position": 192,
+   "caption": "Guides list displaying the newly added guide at the top of the collection.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pprbbqtv69tatdyser-sm-6f9fa859.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPXR",
+   "position": 193,
+   "caption": "List of guides with circular selection controls to manage or delete items.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppgn717wx6p3bhw1wb-sm-704b3e98.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPXS",
+   "position": 194,
+   "caption": "List of guides with a specific guide selected via checkmark for deletion.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppe71s5vw31n4a6gg3-sm-093f2dbe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPXT",
+   "position": 195,
+   "caption": "Confirmation prompt asking to confirm deletion of the selected guide.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp50xafg2tfw3dqh05-sm-f118edd5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA",
+    "01M4YAQY86RV15AGB8FWMYRSJK"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPXV",
+   "position": 196,
+   "caption": "Guides collection showing remaining saved guides after deletion.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppzpdfzdmgsykr1krw-sm-a29cd6c7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPXW",
+   "position": 197,
+   "caption": "Empty state view for the favorites guide showing zero saved places.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp6451ry5kvmav9pqg-sm-69a30764.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPXX",
+   "position": 198,
+   "caption": "Bottom sheet listing favorite locations overlaid on a topographic map.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp4zjbzrme37kyfzqz-sm-70f2dece.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPXY",
+   "position": 199,
+   "caption": "Save to guides sheet with a search field, on-screen keyboard, and recently viewed places.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppj5wezjkh2area3rg-sm-d938bfe7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M88CDH56H29XPCJVE0N4SPXZ",
+   "position": 200,
+   "caption": "Save to guides sheet with a selected location checkmark and active keyboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppe46r1kpce1xsddw1-sm-09237119.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M88CHATX3MZJNVKRYRMD7E19",
+   "position": 201,
+   "caption": "Map view with a favorites sheet displaying saved locations and action buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppap061rqsdm3jnd80-sm-da402670.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M88CHATX3MZJNVKRYRMD7E1A",
+   "position": 202,
+   "caption": "Sort by bottom sheet over map view showing options with Date Added selected.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pph1f96d4ykz50t60h-sm-b8e7cd15.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M88CHATX3MZJNVKRYRMD7E1B",
+   "position": 203,
+   "caption": "Sort by bottom sheet over map view with Name option checked.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp60v3e1gvthetmjz3-sm-5516d876.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M88CHATX3MZJNVKRYRMD7E1C",
+   "position": 204,
+   "caption": "Favorites sheet over map view displaying saved locations sorted alphabetically.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppw64bash3ckfjw3rs-sm-48be74fb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M88CHATX3MZJNVKRYRMD7E1D",
+   "position": 205,
+   "caption": "Favorites sheet showing saved places with circular selection controls and editing tools.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppswvmgpb7523yx04f-sm-7c7978b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M88CHATX3MZJNVKRYRMD7E1E",
+   "position": 206,
+   "caption": "Favorites sheet with both listed locations selected for deletion or organization.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppna88gkxxzs42fwps-sm-f1401c49.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M88CHATX3MZJNVKRYRMD7E1F",
+   "position": 207,
+   "caption": "Empty favorites sheet showing zero places with action buttons at the bottom.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pps2dbd3yz5md0s2wp-sm-a5df57c7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M88CHATX3MZJNVKRYRMD7E1G",
+   "position": 208,
+   "caption": "Exploration sheet with search bar, place quick actions, recent searches, and guides.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppvrej2ph9dw1knx0q-sm-e00d2d61.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M88CHATX3MZJNVKRYRMD7E1H",
+   "position": 209,
+   "caption": "User profile sheet displaying account details, places, reports, offline maps, and settings.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp53bk7q73rjrc4a6k-sm-87792664.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M88CHATX3MZJNVKRYRMD7E1J",
+   "position": 210,
+   "caption": "Places directory sheet organizing pinned locations, saved places, guides, and recents.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppzyq9wwt2pesnyzb1-sm-0289635f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M88CHATX3MZJNVKRYRMD7E1K",
+   "position": 211,
+   "caption": "Saved places list sheet showing bookmarked locations with add, sort, and search buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppr0aed5tv9v47vtet-sm-70f7bdaa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M88CHATX3MZJNVKRYRMD7E1M",
+   "position": 212,
+   "caption": "Reports sheet tracking reviewed and pending issue submissions with a button to report new issues.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppf4bw0gp2mqs8f69r-sm-e484dfee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M88CHATX3MZJNVKRYRMD7E1N",
+   "position": 213,
+   "caption": "Offline maps sheet showing an empty state message and a suggested downloadable area.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp361m33xpkw9698kq-sm-fd3af6eb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSJ0"
+   ]
+  },
+  {
+   "id": "01M88CHATX3MZJNVKRYRMD7E1P",
+   "position": 214,
+   "caption": "Offline maps screen with downloaded areas list and download configuration toggles.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppfx2skwpfqdrtvdy2-sm-4f17dc06.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJ0"
+   ]
+  },
+  {
+   "id": "01M88CHATX3MZJNVKRYRMD7E1Q",
+   "position": 215,
+   "caption": "Offline map details sheet with a map thumbnail preview, size details, and delete option.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pp309ztpc7hk368s3d-sm-a853fb46.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJ0"
+   ]
+  },
+  {
+   "id": "01M88CHATX3MZJNVKRYRMD7E1R",
+   "position": 216,
+   "caption": "Ratings and photos sheet displaying user place reviews and contribution history.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppqj4dfgnr93v4ppxz-sm-19edd1c1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M88CHATX3MZJNVKRYRMD7E1S",
+   "position": 217,
+   "caption": "Navigation preferences screen with transport mode selection and avoidance toggles.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppde3agsk35wahdygc-sm-3f8275ed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M88CHATX3MZJNVKRYRMD7E1T",
+   "position": 218,
+   "caption": "Navigation preferences sheet showing enabled avoidance toggles for walking and cycling.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/pphxqtw10w5xe5vbt1-sm-ae823744.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M88CHATX3MZJNVKRYRMD7E1V",
+   "position": 219,
+   "caption": "Navigation preferences sheet showing transit vehicle choices and photo credit setting.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M88AZGB0VQBMKBKNNB4WHFTA/ppzqbf1rwzsgys82zv-sm-a325aa25.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  }
+ ]
+}

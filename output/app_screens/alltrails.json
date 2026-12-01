@@ -1,0 +1,4427 @@
+{
+ "slug": "alltrails",
+ "name": "AllTrails",
+ "platform": "mobile",
+ "pixlpin_url": "https://pixlpin.com/apps/alltrails",
+ "screen_count": 316,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GTF",
+   "position": 1,
+   "caption": "App splash screen displaying a green mountain logo on a dark background.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppqys7k8zhvx6yhajg-sm-395de047.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSDY"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GTG",
+   "position": 2,
+   "caption": "Sign-up or log-in landing screen with social authentication options and email sign-up.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp2bqqeh01ne4gd69n-sm-0803edce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GTH",
+   "position": 3,
+   "caption": "Email input form for creating an account.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp0ccacp1pfyv003dj-sm-c54c1392.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GTJ",
+   "position": 4,
+   "caption": "Email address entered in the input field with on-screen keyboard visible.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppd0t4fzmgy31jezya-sm-24452edf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GTK",
+   "position": 5,
+   "caption": "Password creation step with a step progress indicator.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp32kf9xjag1zh95mj-sm-23e3e160.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GTM",
+   "position": 6,
+   "caption": "Active password creation step with an enabled continue button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppw5v74ee4c0k8n5cw-sm-4478a9a1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GTN",
+   "position": 7,
+   "caption": "Name entry step with first and last name text fields and a progress bar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp1srvb6q6gde3xh8w-sm-80afa717.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GTP",
+   "position": 8,
+   "caption": "First and last name fields filled out with keyboard displayed and finish button active.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp576fahsahc00s798-sm-66a5b6bf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GTQ",
+   "position": 9,
+   "caption": "Name entry screen with first and last name input fields and a software keyboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppjsnwdtaa4ma2xtdd-sm-2fe99b71.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GTR",
+   "position": 10,
+   "caption": "Subscription paywall presenting Peak and Plus annual plan options and feature comparisons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp29haskp7sadxta8z-sm-3d999283.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GTS",
+   "position": 11,
+   "caption": "Comparison table of subscription plan features with a free trial button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp366zke6dk73ath91-sm-ed022ec3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GTT",
+   "position": 12,
+   "caption": "Subscription feature comparison screen overlaid with a centered circular loading indicator.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppqr7wnctfae06w2a9-sm-cf74b912.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GTV",
+   "position": 13,
+   "caption": "Minimal transition screen displaying the Peak brand logo and text.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp91yn79bnk4qvv3ys-sm-18a931a7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSDY",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GTW",
+   "position": 14,
+   "caption": "White transition screen with a centered purple arrow icon.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppapx0gdggv6ebcv9z-sm-8e99c781.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSDY",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GTX",
+   "position": 15,
+   "caption": "Welcome screen displaying the Peak logo and a welcome message.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp6hrt09fr9dkfpeee-sm-dc1d29b6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GTY",
+   "position": 16,
+   "caption": "Explore feed layout placeholder with gray skeleton loader shapes.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppkq0cwvth5m8j990c-sm-41fc0a92.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDC",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GTZ",
+   "position": 17,
+   "caption": "Pop-up dialog announcing the free trial start with notification reminder options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppb29ya5gt2whj95yx-sm-9cf4b69c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GV0",
+   "position": 18,
+   "caption": "Feature overview list highlighting unlocked Peak membership benefits.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp4pn0kw0zhapwsrhc-sm-7bb63821.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GV1",
+   "position": 19,
+   "caption": "Trail explore feed showing cards with photos, route stats, category filter chips, and search bar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppmshh0950qc3pnvwk-sm-7d98dc25.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSDF",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GV2",
+   "position": 20,
+   "caption": "Explore feed featuring a promotional banner for a premium subscription alongside trail cards.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppcv1ct8p9a5p8bybr-sm-d3b75cee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GV3",
+   "position": 21,
+   "caption": "Promotional carousel slide introducing the Peak subscription with mockup device images.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppxc4p2aj59znpat5f-sm-2d98202f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GV4",
+   "position": 22,
+   "caption": "Feature detail slide explaining community heatmaps with a map preview graphic and a free trial CTA.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppsz08h9t1ssevvck6-sm-92b8d702.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GV5",
+   "position": 23,
+   "caption": "Explore home tab displaying filter chips and a photo card for Hemlock Falls Trail.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp9cy2nsydkt26bm8h-sm-4812e7a3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GV6",
+   "position": 24,
+   "caption": "Explore feed scrolled to Liberty State Park card with download action button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pprf2vz7n19zxb0ndv-sm-aff6c0b7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GV7",
+   "position": 25,
+   "caption": "Explore feed showing a satellite map view card for Rahway River Trail with preview actions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp0vkmsgd8ky6j65d4-sm-d3ed0892.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GV8",
+   "position": 26,
+   "caption": "Trail map view showing regional trail counts and filter chips.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppvny1gb2gepj5j9r5-sm-45da56e7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GV9",
+   "position": 27,
+   "caption": "Zoomed-in park map view displaying boundary, waypoints, and trail options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp0taj1csqjs5hgzrz-sm-6d3062b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCS",
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GVA",
+   "position": 28,
+   "caption": "Map view displaying a selected trail route with a summary card at the bottom.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pps2z244kj7wjxmhj8-sm-063b54a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GVB",
+   "position": 29,
+   "caption": "Map view with a bottom sheet open for selecting base map layers.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp3g1bz8xt9djc4n3b-sm-7f273d69.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GVC",
+   "position": 30,
+   "caption": "Full-screen sheet listing base map layer types to select.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppd5xsx0mh5tmx5ys4-sm-a75ac575.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GVD",
+   "position": 31,
+   "caption": "Base map selection menu highlighting the satellite layer option.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppea0zq5tytfdq4vmp-sm-32f4bbb4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GVE",
+   "position": 32,
+   "caption": "Park trail view rendered with satellite imagery map background.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppp31bhv8wnxms0qm7-sm-3f34226b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GVF",
+   "position": 33,
+   "caption": "Base map selection modal displaying options like AllTrails, Satellite, Terrain, and Road.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppvew83bvbpgsqc3p2-sm-59979042.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GVG",
+   "position": 34,
+   "caption": "Trail map view showing Cranberry Lake Preserve with filter chips and location details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp50f77hxprc0ky89q-sm-c8a032a7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GVH",
+   "position": 35,
+   "caption": "Zoomed-in terrain map of a park showing trail paths with no trail results popup below.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppenqc7sh2h89fvhjk-sm-4d7151b7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GVJ",
+   "position": 36,
+   "caption": "Map overlays selection modal featuring the community heatmap option with Peak branding.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppxkvnz6n6a0x98qk2-sm-362fce37.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GVK",
+   "position": 37,
+   "caption": "Subscription paywall overlay promoting the Peak plan with free trial timeline and feature breakdown.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp54k0vw3kk3p4p2vq-sm-65292424.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GVM",
+   "position": 38,
+   "caption": "Overlays bottom sheet displaying selected community heatmap card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppex84g1zq2xdy9gef-sm-c26481e0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GVN",
+   "position": 39,
+   "caption": "Interactive trail map showing purple community heatmap lines and activity density slider.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppd72y3857b6795vf8-sm-6967fc0c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GVP",
+   "position": 40,
+   "caption": "Survey sheet over a map asking to rate experience with the heatmap using radio options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp1e163r7cayp9n9z9-sm-2252a064.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GVQ",
+   "position": 41,
+   "caption": "Survey bottom sheet with a rating selected and an active Next button over a map.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppv033nj9atybh52am-sm-34c04739.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GVR",
+   "position": 42,
+   "caption": "Feedback bottom sheet asking for text comments with an empty text box over a map.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppwxk7sg1mqwrf3ey3-sm-6bc4b121.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GVS",
+   "position": 43,
+   "caption": "Feedback form with typed comments and an open software keyboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppe70295y8t8x64yqa-sm-e07974d5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GVT",
+   "position": 44,
+   "caption": "Survey sheet presenting multiple-choice reasons for using a feature over a map view.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppdzdgsj0zeqyz6t6t-sm-0e6d3546.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GVV",
+   "position": 45,
+   "caption": "Survey sheet with an option selected and an enabled Finish button over a map.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppyqyyn2w1ex8cc835-sm-0630ae66.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GVW",
+   "position": 46,
+   "caption": "Thank you confirmation sheet with a dandelion illustration over a map.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppy7py5rm268j4326n-sm-9dad6886.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GVX",
+   "position": 47,
+   "caption": "Subscription paywall sheet displaying discounted membership plans over a 3D terrain map.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppawajk8e8s07b3bsx-sm-c92de283.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GVY",
+   "position": 48,
+   "caption": "Interactive trail map of a preserve with search bar, filter chips, and bottom sheet.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppy7gg1q5vyv6j7csb-sm-2188436f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GVZ",
+   "position": 49,
+   "caption": "Park detail page featuring a lake photo hero image and an expandable details sheet.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppvttyqqrc0y9c56d3-sm-5616456c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GW0",
+   "position": 50,
+   "caption": "Park details sheet expanded showing a list of popular trails with ratings and distances.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppsw1jnszswhg5bad3-sm-30ae86be.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GW1",
+   "position": 51,
+   "caption": "Park detail sheet scrolled down to show additional trails and a Plan your visit section.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppabgzc1r5vxtepe77-sm-108a5c6f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GW2",
+   "position": 52,
+   "caption": "Confirmation modal to download offline park maps and trail data.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppp6qfhzsq2jchv4ya-sm-7f671d01.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GW3",
+   "position": 53,
+   "caption": "Park overview page with a floating toast notification indicating download progress.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pppf2t58n16k8vk158-sm-659e49e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GW4",
+   "position": 54,
+   "caption": "Park detail page showing a Downloaded status button and park stats.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppvmpf4qj72a6m958j-sm-a2145a97.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJ0"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GW5",
+   "position": 55,
+   "caption": "Action menu over a blurred map offering options like Live share and Download area.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp1r0nr316y7qc3www-sm-b63bbeee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCS",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GW6",
+   "position": 56,
+   "caption": "Feature explanation for live activity sharing with a map preview and Try it now button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp3n3g6wcp26q5j2vj-sm-f3e5558d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GW7",
+   "position": 57,
+   "caption": "Trail map selection interface displaying a toast notice that at least one trail is needed.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppybzdb9d18fhw55r3-sm-8cdc50cf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GW8",
+   "position": 58,
+   "caption": "Map selector framing a region with trails and a Download 5 trails button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppbmmfyp9y291xnebc-sm-85a2a01d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GW9",
+   "position": 59,
+   "caption": "Bottom sheet prompt to name a custom map area before saving.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp43rjk6cj6yw213e4-sm-2314987f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GWA",
+   "position": 60,
+   "caption": "Naming a map download area using an onscreen keyboard inside a bottom sheet.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppdt9gg1fs686pwhw8-sm-227606e6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GWB",
+   "position": 61,
+   "caption": "Main map view with a download complete notification toast at the bottom.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppqye3ajb6cqksfqzy-sm-51c64749.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GWC",
+   "position": 62,
+   "caption": "Downloaded area detail page listing trails with photos and statistics.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppmg6j60v36k8xeyds-sm-6c201b51.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJ0"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GWD",
+   "position": 63,
+   "caption": "Trail map interface with a tooltip prompting to tap two points to start building a custom route.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp2wrx3z7emc5vhffs-sm-56aa865b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GWE",
+   "position": 64,
+   "caption": "Custom route map builder showing a popover menu with options to explore a spot or add it to the route.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp9sp9ek4k2ker12j2-sm-752fbd7a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GWF",
+   "position": 65,
+   "caption": "Map view with a half-expanded bottom sheet showing a photo and details of Cranberry Lake.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppqnjr7rdv0mkrs53q-sm-5875f176.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GWG",
+   "position": 66,
+   "caption": "Expanded bottom sheet displaying lake photo and user reviews with an Add to route button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pps2g8518ebqa9jg0x-sm-31496614.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GWH",
+   "position": 67,
+   "caption": "Detailed view of Cranberry Lake displaying multiple community reviews and ratings.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp4wnpgewhf5zve7c8-sm-dd2e5bfb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GWJ",
+   "position": 68,
+   "caption": "Trail map view showing route planning with a bottom sheet and instructional tooltip banner.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp4xnzm4beq96kpv2x-sm-fd745b1a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GWK",
+   "position": 69,
+   "caption": "Custom route creation on a map with a selected trail path and bottom sheet controls.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp9yemne00cf5a7rxr-sm-6c179ecc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GWM",
+   "position": 70,
+   "caption": "Custom route summary with elevation profile chart and route stats over a map.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppk5j8sc90pvnsdryw-sm-e22f278d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GWN",
+   "position": 71,
+   "caption": "Detailed view of a saved custom trail route with elevation graph and action buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppe4az7axnwa0hh7fg-sm-5d0999f5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GWP",
+   "position": 72,
+   "caption": "Form for naming and describing a custom route with text fields and on-screen keyboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppfwc33q4pk723p5hx-sm-1fbaf483.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GWQ",
+   "position": 73,
+   "caption": "Editing route details with filled name and description inputs on an open keyboard sheet.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppzzxqya7jgjdbfpv6-sm-3025a015.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GWR",
+   "position": 74,
+   "caption": "Route summary sheet showing the updated trail name, description, and elevation graph.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp7nqa2484443vtprs-sm-b13ea596.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GWS",
+   "position": 75,
+   "caption": "Trail map editor displaying a route modification popover with directional and path options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppv08mfzz8zv4szbqt-sm-f1faea04.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GWT",
+   "position": 76,
+   "caption": "Map view displaying an edited hiking path with route metrics and a save button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppjs0ym5wmrvr821w9-sm-9803300e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GWV",
+   "position": 77,
+   "caption": "Trail route creation map showing a tooltip prompting to drag and draw a route.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppmffphp2j0s7e3002-sm-16f14ea1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GWW",
+   "position": 78,
+   "caption": "Drawing a custom path directly on a trail map with an active drawn line.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppkvh3aefm4y3yndpk-sm-0609a655.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GWX",
+   "position": 79,
+   "caption": "Route creation map showing a snapped trail path and updated route metrics in a bottom sheet.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp493tm2hbmp8ncscn-sm-d4f5107d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GWY",
+   "position": 80,
+   "caption": "Expanded route details sheet displaying an elevation profile chart and hiking metrics.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppvs9y0z54a66c21mr-sm-5bc4a652.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GWZ",
+   "position": 81,
+   "caption": "Completed custom route overview displaying an elevation graph and action buttons to download or start.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppxn2gekyrdy84e24w-sm-65ab6dde.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GX0",
+   "position": 82,
+   "caption": "Activity tracker dashboard over a street map with metrics for time, distance, pace, and speed.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppc7v5mxk56vtxars3-sm-ca10f325.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GX1",
+   "position": 83,
+   "caption": "Trail details with length, elevation, estimated time, and route type over a scenic photo.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp4thbvjtsrwcgmvh3-sm-84f9713f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GX2",
+   "position": 84,
+   "caption": "Weather forecast and trail conditions preview showing weekly forecast and temperature.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppf51jbspha3c87h20-sm-92c2aaeb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GX3",
+   "position": 85,
+   "caption": "Trail conditions card featuring a 3D elevation map and temperature info with a weather map button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pprc9d9rbkpescz45c-sm-caab8ea2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GX4",
+   "position": 86,
+   "caption": "Trail overview with a scenic photo header, difficulty rating, key stats, and action buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppb2jqg363ybpkdjjh-sm-2837838d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GX5",
+   "position": 87,
+   "caption": "Trail detail view featuring a forest path photo header and navigation controls.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pprv29myx9pcsyj4rr-sm-e516452b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GX6",
+   "position": 88,
+   "caption": "Trail description section with key statistics, summary text, and a map preview below.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppv7xmkpk8qxjwtwje-sm-0ac950ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GX7",
+   "position": 89,
+   "caption": "Interactive trail route map preview with highlighted points of interest and photo spots below.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppnpgcxrjv47x89nze-sm-60b1a5ca.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GX8",
+   "position": 90,
+   "caption": "Trail detail section showing notable spots, action options, and activity tags.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppv7yz9gdw0nwmj4xr-sm-9a0ec386.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GX9",
+   "position": 91,
+   "caption": "Trail detail options including route actions, tag chips, waypoints tabs, and a weather strip.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp24s8ghax9k6am2gf-sm-c9a45845.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GXA",
+   "position": 92,
+   "caption": "Waypoints and weather forecast section showing weekly conditions and temperature details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppt3k3gg7xyk7haanb-sm-842645f6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GXB",
+   "position": 93,
+   "caption": "Tips tab selected displaying trail organization information and local weather forecast.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pptemhq9ek6fg27rcv-sm-b91c186a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GXC",
+   "position": 94,
+   "caption": "Trail weather forecast with temperature, sunrise time, and current conditions card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp265ky7xbyaxjpjd1-sm-114656e3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GXD",
+   "position": 95,
+   "caption": "Weather forecast and trail conditions tab on a trail details page.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppxkdegd1h99jx8bfs-sm-8ba759ea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GXE",
+   "position": 96,
+   "caption": "Review summary and AI overview on a trail detail page.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppvnzhp0tk2dymvepc-sm-79e68dba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GXF",
+   "position": 97,
+   "caption": "User review feed with tags and conditions listed.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppf2zvmp8asdshz8vj-sm-0ee205fe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GXG",
+   "position": 98,
+   "caption": "Photo gallery grid sorted by date with category navigation pill.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp508w3aaz4kmnk7nd-sm-dcbb1447.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GXH",
+   "position": 99,
+   "caption": "Dense photo grid for a single date with floating category navigation.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppw3cqb616xx3402na-sm-c2711902.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M505ZBM52MHNSFQVBCBJ7GXJ",
+   "position": 100,
+   "caption": "Full-screen photo view showing user details and report option.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppkpq18t4nc89jp8qr-sm-28d11129.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KB1",
+   "position": 101,
+   "caption": "Interactive trail tour view with full photo background and elevation profile overlay.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppmwys17x20z3jr2f9-sm-53f10528.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KB2",
+   "position": 102,
+   "caption": "Full screen photo feed with filter categories and grid toggle button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp2f5qdhe27aj2assy-sm-6df2d6e4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KB3",
+   "position": 103,
+   "caption": "Interactive trail map with route outline, elevation profile graph, and download options in a bottom sheet.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppeh4dvrr7w32vs60m-sm-58594509.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KB4",
+   "position": 104,
+   "caption": "Expanded bottom sheet showing trail elevation graph and a list of route settings and options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppzn6b198teah072a7-sm-0e860da5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KB5",
+   "position": 105,
+   "caption": "Satellite map view showing a green trail outline looping through a forested area.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp3htjyr7w75610efz-sm-d2562276.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KB6",
+   "position": 106,
+   "caption": "Satellite 3D trail preview playing back route progress with distance and elevation overlay.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppv9b5g022a2gdhg53-sm-3300ad17.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KB7",
+   "position": 107,
+   "caption": "Paused 3D satellite trail preview showing progress along a loop route with length and elevation stats.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp1vd6var3fnbn3cwg-sm-0fb9e7cb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KB8",
+   "position": 108,
+   "caption": "Trail weather map overlay with current temperature, elevation profile, and timeline slider.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pptfe73aa0zvg975tf-sm-338fae42.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KB9",
+   "position": 109,
+   "caption": "Expanded trail weather bottom sheet showing precipitation chance, UV index, and wind details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pptjh9nnvhjae5rc5b-sm-be7e047a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KBA",
+   "position": 110,
+   "caption": "Trail conditions panel detailing temperature forecast, air quality index, and sun tracking.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppmz8hdr57n8jxt1mg-sm-3244e0a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KBB",
+   "position": 111,
+   "caption": "Sun and moon cycle view showing daylight hours and lunar illumination percentage.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp20h8jymyya0en1aw-sm-6da3c64d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KBC",
+   "position": 112,
+   "caption": "Interactive trail heat map timeline set to afternoon with playing animation controls.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pphacdk7fampx5tw08-sm-b4e3e70a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KBD",
+   "position": 113,
+   "caption": "Zoomed-out trail weather map with temperature overlay and playback slider control.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pprazry0spd6d1t1nn-sm-29d489f2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KBE",
+   "position": 114,
+   "caption": "Subscription paywall bottom sheet offering Plus and Peak plan options with discount pricing.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp4x932z1kkjvwx1nx-sm-bef6d7d5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KBF",
+   "position": 115,
+   "caption": "Trail overview with waterfall photo, stats on length and elevation gain, and download button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp56f7vhzs2kntq7b1-sm-5a86c50b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KBG",
+   "position": 116,
+   "caption": "Trail overview page showing the downloaded state on the action button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppve6x0835k5a8mw73-sm-59a3d38c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KBH",
+   "position": 117,
+   "caption": "Interactive trail map view with route outline, elevation profile chart, and start navigation options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppyhje5wbhf5avwa36-sm-e09bba9b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KBJ",
+   "position": 118,
+   "caption": "Trail map with elevation profile showing distance and grade tooltip overlay.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppz460t53arnwf0rg8-sm-4d023c3a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KBK",
+   "position": 119,
+   "caption": "Trail details sheet showing elevation profile and list of options like activity and alerts.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp1qhtnvb8ff7s4fdm-sm-f64c2b69.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KBM",
+   "position": 120,
+   "caption": "Trail map with an open bottom sheet showing base map style options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppg5n706d9r57dn89n-sm-93c5fc70.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KBN",
+   "position": 121,
+   "caption": "Expanded bottom sheet displaying base map types with download icons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppwn9300cw8wecnk9j-sm-82d1bc2f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KBP",
+   "position": 122,
+   "caption": "Map overlays list inside a sheet with heatmaps and trail weather conditions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp39jrxy4swjt45j3d-sm-4bd51f91.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KBQ",
+   "position": 123,
+   "caption": "Subscription paywall sheet comparing plan features over a map background.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pph9yaae000xpcma8v-sm-92d2e117.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KBR",
+   "position": 124,
+   "caption": "Map with active weather overlay and a bottom panel showing precipitation chance.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp82m0e2qznf5yn76z-sm-0884d9de.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KBS",
+   "position": 125,
+   "caption": "Detailed weather and conditions panel showing precipitation, temperature, and wind.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppwevvz7ycx9g0szhj-sm-9518f581.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KBT",
+   "position": 126,
+   "caption": "Trail conditions overview sheet detailing daily precipitation, air quality, and sun info.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppscdnr0e1qwr1axha-sm-ea0b6f19.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KBV",
+   "position": 127,
+   "caption": "Trail map with weather overlay and an expanded day picker menu showing the weekly forecast.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp6dmwdfcqhvcymvxf-sm-7b0aacd1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KBW",
+   "position": 128,
+   "caption": "Trail map showing precipitation overlay slider and a loading bottom sheet for forecast details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppzxhhj1ptsacvb15y-sm-2af93fe6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDC",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KBX",
+   "position": 129,
+   "caption": "Trail map with precipitation overlay and bottom sheet displaying chance of precipitation and elevation chart.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp6ws0vrr52en9nqkw-sm-d20f63ad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KBY",
+   "position": 130,
+   "caption": "Trail map editor with tap or draw mode selector, prompt toast, and route summary metrics.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp4k8p855n2cew9sxa-sm-3b958c70.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KBZ",
+   "position": 131,
+   "caption": "Route editing map with quick action menu options to reverse, shorten, or adjust elevation.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pprwr6bm76tnf76h7y-sm-17bd0921.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KC0",
+   "position": 132,
+   "caption": "Route editor showing confirmation toast of reduced elevation gain and recalculated trail path.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppkwz5vam3y5mdt7mr-sm-0c81ba27.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KC1",
+   "position": 133,
+   "caption": "Updated custom trail route on map with summary card showing length, elevation gain, and estimated time.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp88q7g78w8zwrqjkd-sm-0714bfb4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KC2",
+   "position": 134,
+   "caption": "Trail activities feed displaying recorded community hikes with route maps and stats.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppj87dd4hdzqcpcqqf-sm-c4ab7142.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSHG"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KC3",
+   "position": 135,
+   "caption": "Activities list with an open action sheet to sort community activity records.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppjd37d3d6kevtd9x6-sm-fec43d1a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJK"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KC4",
+   "position": 136,
+   "caption": "Activity feed sorted by oldest first, showing photos, hike details, and route preview.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp3fr7hx56gb7jracj-sm-9966d484.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSHG"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KC5",
+   "position": 137,
+   "caption": "Searchable list of community reviews featuring star ratings, condition tags, and text comments.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp2qcjqwrptg95xpdk-sm-820a95d4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KC6",
+   "position": 138,
+   "caption": "Trail details screen showing trail metrics, hero photo, and a confirmation toast notification.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp2xd99k95m11e2zvf-sm-222b21e0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KC7",
+   "position": 139,
+   "caption": "Star rating review prompt asking how the trail was, with a bottom progress indicator.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp1rqawqr26rqbr508-sm-dee5057c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KC8",
+   "position": 140,
+   "caption": "Trail review rating step with five stars, tag options, and a progress bar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pppmv6dkby8mnpe381-sm-7053f939.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KC9",
+   "position": 141,
+   "caption": "Star rating with selected attribute tags checked before proceeding.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppkd0yqm5cgdsb9y6d-sm-59c0837e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KCA",
+   "position": 142,
+   "caption": "Empty text entry box for writing detailed trail feedback and tips.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppk5495mtg55d6p10x-sm-4d616b9e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KCB",
+   "position": 143,
+   "caption": "Trail review screen filled with user feedback in the text box.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppdph629t4avdsq1qn-sm-b046fc8a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KCC",
+   "position": 144,
+   "caption": "Thank you confirmation screen with a plant illustration after submitting a review.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp2z736y01chs9qcfd-sm-593d3e98.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KCD",
+   "position": 145,
+   "caption": "Bottom sheet over a trail detail page showing lists to save the trail to.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppyvfpavgfgsshtnwg-sm-22b6ec0b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KCE",
+   "position": 146,
+   "caption": "Save to list bottom sheet with the Favorites collection checkbox selected.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp16pgr87m2r1cehtg-sm-a54a734f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KCF",
+   "position": 147,
+   "caption": "Trail details screen showing a confirmation toast after saving to Favorites.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppm151gw74sw2svsf5-sm-95c56915.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KCG",
+   "position": 148,
+   "caption": "Create list form with an active List name input field and keyboard displayed.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp9bnbqwqznf7vh0q7-sm-7e529e67.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KCH",
+   "position": 149,
+   "caption": "Create list form with filled name and description fields and active Save button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppkf30hyj2gzt77a6s-sm-afa0ed51.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KCJ",
+   "position": 150,
+   "caption": "Privacy level bottom sheet with radio buttons for public, followers, and private.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppwzcmj5ezqbz9rpqy-sm-f780e333.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KCK",
+   "position": 151,
+   "caption": "Trail details view displaying a confirmation toast that the trail was saved to a list.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp2awc1p3bv588z6fj-sm-34ab609b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KCM",
+   "position": 152,
+   "caption": "Search input field with system keyboard open and current location quick suggestion.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppntjar1db2bch9gzp-sm-ed5b104e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KCN",
+   "position": 153,
+   "caption": "Autocomplete search results list for a query with city, park, and trail suggestions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppp06vg4cna7mw8nr0-sm-8cd95fc5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KCP",
+   "position": 154,
+   "caption": "Map view displaying numbered trail clusters with category filter chips and a bottom sheet preview.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppg8dp8z5973xz6ksv-sm-35394244.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KCQ",
+   "position": 155,
+   "caption": "Feed of trail cards with scenery photos, ratings, difficulty, and distance information.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppqwt1yvbwb7vzzra1-sm-3017487d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KCR",
+   "position": 156,
+   "caption": "Trail card featuring a 3D topographic route map with preview and trail details buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppt1ea0zywt9v2cndx-sm-29106640.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KCS",
+   "position": 157,
+   "caption": "Trail filter modal with sorting radio options, distance slider, and activity choices.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppa61g2rc02q1p83ts-sm-aefeb90e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KCT",
+   "position": 158,
+   "caption": "Subscription paywall bottom sheet presenting Plus and Peak membership discount plans.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppe338keatkjj5q633-sm-35c6fa54.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KCV",
+   "position": 159,
+   "caption": "Trail filter modal showing sort options, a distance slider, and activity choices.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppchg00dd7d4e1dpgc-sm-f70b82a1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KCW",
+   "position": 160,
+   "caption": "Trail filter modal with newly added selected and distance slider adjusted to 60 miles.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp5psr2nvfm3tnbgcw-sm-e4712cba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KCX",
+   "position": 161,
+   "caption": "Filter modal showing difficulty checkboxes and length and elevation gain sliders.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pps6ebv3g73yqetchh-sm-2c623417.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KCY",
+   "position": 162,
+   "caption": "Filter modal with easy difficulty checked and an updated count on the show trails button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppkafpwk2vcw5vz60r-sm-b8851af4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KCZ",
+   "position": 163,
+   "caption": "Interactive map view with trail pins, filter chips, and a bottom sheet previewing results.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp7nz98x8f0e191y54-sm-475a9070.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KD0",
+   "position": 164,
+   "caption": "Trail feed with large satellite route card, action buttons, and a map toggle button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pphg93dnh79bews5wj-sm-62b7bad2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KD1",
+   "position": 165,
+   "caption": "Community feed displaying local activity posts with user info, photo, and trail route inset.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp1f664361ch480ktd-sm-22f8c0c2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSHD",
+    "01M4YAQY86RV15AGB8FWMYRSHG"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KD2",
+   "position": 166,
+   "caption": "Community following tab showing an invitation to connect with friends and grow community.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp8384dw1hh3p2m4gk-sm-360bd5a5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KD3",
+   "position": 167,
+   "caption": "Community feed showing a local hike activity with trail stats, photo, and review.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp6r188pt9kt55jhk7-sm-00e5412a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHG",
+    "01M4YAQY86RV15AGB8FWMYRSHM"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KD4",
+   "position": 168,
+   "caption": "Community feed post of a park hike featuring an image, recap button, and trail metrics.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppg62sz6edw3bwc7tx-sm-70d78c52.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHG"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KD5",
+   "position": 169,
+   "caption": "User profile screen showing follower counts, stats cards, follow button, and activity tabs.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppbwvbp582fvngj8ms-sm-9900fd26.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEW"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KD6",
+   "position": 170,
+   "caption": "List of followers with profile pictures, locations, and follow action buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppp3qbwpsn9ef76xfn-sm-2c0a0c6e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHC"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KD7",
+   "position": 171,
+   "caption": "User profile page with an updated Following button state and follower count.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppzp8wby9rwa0rfwzv-sm-790ee77e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEW",
+    "01M4YAQY86RV15AGB8FWMYRSHT"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KD8",
+   "position": 172,
+   "caption": "List of user-saved custom lists and map collections.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppsw1fm62erxg8cv55-sm-928d300b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KD9",
+   "position": 173,
+   "caption": "Saved trail list collection showing a trail card with image, metrics, and floating map button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp2a0cfqf0c62w4sc6-sm-12d13fed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KDA",
+   "position": 174,
+   "caption": "Trail list screen with an action sheet offering options to copy to lists or share.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppge3arefdgeb65vrb-sm-4818a7b4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSJK"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KDB",
+   "position": 175,
+   "caption": "Saved trail list view with trail cards and options to download map or find more trails.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppw70s3entdsfhthyv-sm-5ace0fad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KDC",
+   "position": 176,
+   "caption": "User profile with an action sheet showing options to share profile, report, or block user.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pptcx50kwccjjwm638-sm-0d6dd1de.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEW",
+    "01M4YAQY86RV15AGB8FWMYRSJK"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KDD",
+   "position": 177,
+   "caption": "Confirmation dialog prompting the user to confirm blocking an account.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp492q0j0sbcq7wjb5-sm-36a79abe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF8"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KDE",
+   "position": 178,
+   "caption": "Success modal confirming that a user has been blocked.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp8199w42ps1276pc9-sm-9ad66122.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF8"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KDF",
+   "position": 179,
+   "caption": "Activity recap screen displaying a hike title, ratings, tags, and photo gallery.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppj72braj61nzk4w94-sm-1e873955.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSHM"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KDG",
+   "position": 180,
+   "caption": "Activity detail stats showing distance, elevation gain, pace, and time.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppwfkvx0mgmcvgn7ws-sm-93d72f2e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHM"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KDH",
+   "position": 181,
+   "caption": "Activity detail view showing a route map with waypoints and captured photos.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pprwca717g9bqhry02-sm-39f42cc6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSHM",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KDJ",
+   "position": 182,
+   "caption": "Activity splits table showing miles, pace bars, and elevation gain for each mile.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppj5dzdk5sqgzbd24j-sm-fd44a853.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KDK",
+   "position": 183,
+   "caption": "Trail route detail with map view, elevation profile chart, and action buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp3pcgfkbfs7162m3e-sm-39a17e4c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KDM",
+   "position": 184,
+   "caption": "Full-screen photo view from an activity post overlooking a park pond and skyline.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppe72gratqavnpfjfq-sm-ae14d31d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSHM"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KDN",
+   "position": 185,
+   "caption": "Community feed showing a hiking activity post with image carousel and trail details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppgts0m3k1vx4nz999-sm-7775de46.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSHG"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KDP",
+   "position": 186,
+   "caption": "Community feed with a liked hiking post showing a filled heart icon.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppj5ndt210yf4jhwf7-sm-5f5b73e7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFG",
+    "01M4YAQY86RV15AGB8FWMYRSHG"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KDQ",
+   "position": 187,
+   "caption": "Post comments view with an empty state illustration and active keyboard for input.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pphwyeta7m2eqth0ad-sm-38f0a275.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSHB"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KDR",
+   "position": 188,
+   "caption": "Comment entry field with typed text and send button on an empty comments thread.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pphdyfmp36qxca240s-sm-519488ee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSHB"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KDS",
+   "position": 189,
+   "caption": "Post detail with a newly submitted comment listed below the activity summary.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pprt47refe5x0rwvpj-sm-72edb082.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHB",
+    "01M4YAQY86RV15AGB8FWMYRSHM"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KDT",
+   "position": 190,
+   "caption": "Post detail view showing a confirmation dialog prompting to permanently delete a comment.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp9vr59jdx83k883a0-sm-58de0445.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KDV",
+   "position": 191,
+   "caption": "Community following tab with prompts to connect with friends and suggested members to follow.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp6a243xz937wh5q35-sm-5aa4e5be.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEG"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KDW",
+   "position": 192,
+   "caption": "Following feed displaying an activity post from a friend with a completed trail photo and details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppmj8wf8eerh9fpnas-sm-6677c459.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHC",
+    "01M4YAQY86RV15AGB8FWMYRSHG",
+    "01M4YAQY86RV15AGB8FWMYRSHM"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KDX",
+   "position": 193,
+   "caption": "Connect screen offering Facebook, contacts sync, and a list of suggested members to follow.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp1kr6e4pr9fb9480t-sm-2bb43f01.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KDY",
+   "position": 194,
+   "caption": "Member search screen with a search bar and a keyboard over matching user profile results.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp49z64ytnr0nznfqz-sm-f09f89e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KDZ",
+   "position": 195,
+   "caption": "Permission screen asking the user to allow contact access to find friends.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp3t30dxrcbcg1ze85-sm-c2bc11ce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KE0",
+   "position": 196,
+   "caption": "Empty state screen confirming contacts sync with no connections currently found.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppqn43nt7bk3164h0a-sm-391f233e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KE1",
+   "position": 197,
+   "caption": "Connect screen after syncing contacts with suggested members list and Facebook integration option.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pptbq1y9zgpxq6s399-sm-f3c8fad2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KE2",
+   "position": 198,
+   "caption": "Invite friends screen with scenic header image, referral info, and sharing buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp9mt9qw5c800sjpva-sm-3fd080ce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KE3",
+   "position": 199,
+   "caption": "Explanation screen detailing how the invite program works with three numbered steps.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppa8x31vmm6954gqn2-sm-745fd06f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M506428REKE7A59V6FJ45KE4",
+   "position": 200,
+   "caption": "Invites tracker showing zero trees planted with an invite friends button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppsqy37kyxhqda0chs-sm-1071492c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJC8",
+   "position": 201,
+   "caption": "Invites celebration screen with confetti showing one tree planted.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppq956gsef9w7fcxmm-sm-dbbfe4dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSG4",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJC9",
+   "position": 202,
+   "caption": "Invites summary displaying a heart tree badge and one tree planted.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppfexe2k7c9zryds3t-sm-3d449dca.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJCA",
+   "position": 203,
+   "caption": "Empty notifications page with a plant illustration and connect button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pphya6bprp5560jfxm-sm-5720b0e3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJCB",
+   "position": 204,
+   "caption": "Notifications feed showing a new follower alert with a follow back button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppnq9t30we9cx4mctw-sm-815248a4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M4YAQY86RV15AGB8FWMYRSHC"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJCC",
+   "position": 205,
+   "caption": "Bottom sheet modal introducing free navigation over a map background.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppnhq0axv4y0539gyy-sm-884addce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJCD",
+   "position": 206,
+   "caption": "Modal sheet with options to select routes from downloads or custom lists.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp6c58cnk4k28ezezd-sm-ee521650.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJCE",
+   "position": 207,
+   "caption": "Trail list showing a card with a photo and details for Eldorado Canyon Trail.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppfn7rgec687p3h4m1-sm-7f24f9bd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJCF",
+   "position": 208,
+   "caption": "Topographic map view with route path and elevation profile bottom sheet.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppcf1qxtc41pcngc34-sm-62af3d06.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJCG",
+   "position": 209,
+   "caption": "Trail navigation map with a location permission prompt dialog overlay.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppyhnmrykap4qkvd7g-sm-a5ea352c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEF",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJCH",
+   "position": 210,
+   "caption": "Trail map with a dialog asking whether to wait to reach the trail before starting.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppan3s3gy0eqazx40m-sm-49bfbff2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJCJ",
+   "position": 211,
+   "caption": "Live GPS navigation tracking screen showing current pace, distance, and elevation profile.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppcweycqznnsf2bpyb-sm-01aa2469.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJCK",
+   "position": 212,
+   "caption": "Expanded activity tracking drawer showing settings and route options during a walk.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp42bhgqhpbs22q543-sm-5d21c6b9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJCM",
+   "position": 213,
+   "caption": "Paused activity controls with options to resume or finish the tracking session.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppth15x1mddjyq2r98-sm-33ac3031.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJCN",
+   "position": 214,
+   "caption": "Activity settings menu showing route management and a delete activity button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppd4ryhm73bf35p4sy-sm-e0479082.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJCP",
+   "position": 215,
+   "caption": "Confirmation dialog asking to confirm completion of the activity.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppfc4d0eheag99dg23-sm-e95e52b3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJCQ",
+   "position": 216,
+   "caption": "Minimal congratulatory screen praising the user for finishing their activity.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp11bk3r5vbhfp5q4x-sm-6aa1b3ed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJCR",
+   "position": 217,
+   "caption": "Minimal summary screen displaying recorded distance, elevation gain, and time metrics.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppx6jrsjcd17fhbv15-sm-8b45fffe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJCS",
+   "position": 218,
+   "caption": "Workout stats overview with a bottom sheet prompt asking to rate the trail experience.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp7ewxp11x63465y32-sm-3c2fa0f2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJCT",
+   "position": 219,
+   "caption": "Activity detail post with a photo carousel, title, star rating, tags, and recap banner.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppdc7x97ryx9425cyn-sm-c9801042.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSHM"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJCV",
+   "position": 220,
+   "caption": "Activity details with photo header, rating, description text, and persistent recap button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp1j3zj3bg966gtje2-sm-5284f724.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSHM"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJCW",
+   "position": 221,
+   "caption": "Activity summary metrics grid including distance, elevation, moving time, pace, and calories.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppprt9wvahhtcxpmcj-sm-fdacb4a1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHM"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJCX",
+   "position": 222,
+   "caption": "Activity route overview featuring a map showing the completed path and an attached photo gallery.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp3e5bnzvfbefkyhdf-sm-853b7b47.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSHM"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJCY",
+   "position": 223,
+   "caption": "Bottom sheet list of activity types with radio buttons to select the recorded sport.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppec1ajqzpjwrm7cwn-sm-35784041.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJCZ",
+   "position": 224,
+   "caption": "Live share settings sheet with option to enter estimated end time and share link button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppz2sn3eaa5zh35r84-sm-595ed76f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJD0",
+   "position": 225,
+   "caption": "Wheel picker overlay to select estimated end date and time for activity live sharing.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pptq8fxzp18bd71s8t-sm-3004e507.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJF"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJD1",
+   "position": 226,
+   "caption": "Live share bottom sheet with selected end time displayed and confirmation toast at the bottom.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp9r9mgj3atqg280pn-sm-1445cf3d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHY",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJD2",
+   "position": 227,
+   "caption": "Settings sheet for wrong-turn alerts featuring switches for banner and push notifications.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppz2tth8rzefz7sm2k-sm-93b92386.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJD3",
+   "position": 228,
+   "caption": "Wrong-turn alert settings sheet with both banner and push notification toggles enabled.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pparcb3pgn8gv63ed4-sm-9cfa0699.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJD4",
+   "position": 229,
+   "caption": "Apple Watch pairing screen showing disconnected status and a button to install the watch app.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp47asxf0622dj62cd-sm-b89b6036.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJD5",
+   "position": 230,
+   "caption": "Modal sheet with empty text fields to enter a title and description for a new waypoint.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppcq0xf7pqt9brxj2d-sm-95fb6fa5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJD6",
+   "position": 231,
+   "caption": "Modal sheet with title and address details filled in to save a waypoint.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp2q4f95hrknaqtja9-sm-2e2055a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJD7",
+   "position": 232,
+   "caption": "Activity menu sheet showing activity options and a toast notification confirming a waypoint was added.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp3m0jt99ty1kzdhff-sm-62a2e7a0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJD8",
+   "position": 233,
+   "caption": "GPS details modal listing coordinates, bearing, elevation, battery level, and accuracy.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppg1a66pcjaqaxked6-sm-c29ff1a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJD9",
+   "position": 234,
+   "caption": "Confirmation dialog asking to permanently delete an ongoing activity.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppn9myvvv9kym9gc6w-sm-fd111201.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJDA",
+   "position": 235,
+   "caption": "Trail review rating step with five stars, feedback tag chips, and a next button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppwfrbaaq7v9twqswd-sm-5515fc4d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJDB",
+   "position": 236,
+   "caption": "Trail review rating step with five stars selected and multiple amenity chips checked.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp6p8gvt2braa55kh9-sm-267cc7c1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJDC",
+   "position": 237,
+   "caption": "Photo sharing step with an add button and empty photo placeholders.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppz32esw4xnzyx25k6-sm-e8098430.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSHF",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJDD",
+   "position": 238,
+   "caption": "Photo upload step showing uploaded images with remove icons and cover photo badge.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppb9h0bg7g3q8vmzp6-sm-7a44f9a4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJDE",
+   "position": 239,
+   "caption": "Text review screen with an empty multi-line text input field and placeholder tips.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppgqkghfjg54jnmvse-sm-af1fd7e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJDF",
+   "position": 240,
+   "caption": "Text review step containing written details about a walk and nearby coffee shop.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppt8ct95065rfp9zcm-sm-a948029b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJDG",
+   "position": 241,
+   "caption": "Thank you confirmation screen with a dandelion illustration appreciating community reviews.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp2z736y01chs9qcfd-sm-593d3e98.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJDH",
+   "position": 242,
+   "caption": "Intro screen for an activity recap with walk title, date, and share button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp36wp41qr7mqyj20z-sm-ba9b85ae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJDJ",
+   "position": 243,
+   "caption": "Activity recap showing 3D satellite route overlay with distance, time, and elevation gain stats.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pppzn3pe683194e2e3-sm-00ac9fac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJDK",
+   "position": 244,
+   "caption": "Carousel preview of customizable activity cards with stats and map route to share.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppxpms7r9xk52jv39p-sm-0ec0ff7c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSHZ",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJDM",
+   "position": 245,
+   "caption": "Activity sharing carousel showing a simplified map style card option with stats.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp5pey1hfe5e6r4yhn-sm-6764e57b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSHZ",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJDN",
+   "position": 246,
+   "caption": "Activity detail screen with bottom sheet displaying trail crew members.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppv4q0gwztrqs1stt1-sm-244b8f4d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSHD",
+    "01M4YAQY86RV15AGB8FWMYRSHM"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJDP",
+   "position": 247,
+   "caption": "Activity detail screen with a toast notification confirming link copied.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppehew7d5adpaj9855-sm-111e1441.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHM"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJDQ",
+   "position": 248,
+   "caption": "Action sheet with options to edit, get directions, navigate, suggest trail, or delete an activity.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp25dnd876q8jn79q4-sm-eff4080e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJK"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJDR",
+   "position": 249,
+   "caption": "Form to edit activity name, activity type, attached photos, notes, and privacy level.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppprs2sqnwk25akdt7-sm-94e1c06a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJDS",
+   "position": 250,
+   "caption": "Scrolled view of activity edit form showing notes, privacy level, and a delete activity option.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp9v00k0zssr9qnt81-sm-99c31ab5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJDT",
+   "position": 251,
+   "caption": "Confirmation alert asking whether to permanently delete the completed activity.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppk261k6ymxbaq16er-sm-b97780a4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJDV",
+   "position": 252,
+   "caption": "Saved collections tab displaying lists including Favorites, Custom routes, and saved trails.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppehva647cgm1kmh7e-sm-685858b3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJDW",
+   "position": 253,
+   "caption": "Areas tab in saved section promoting offline map areas feature with an explore button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp8kjgm6eq5m12m8ax-sm-9231bef4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJDX",
+   "position": 254,
+   "caption": "Saved areas tab showing a search bar and a card for Liberty State Park with trail count.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppvqst9cx3d40y97k2-sm-16fae860.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJDY",
+   "position": 255,
+   "caption": "Empty state for saved parks with a tent illustration and a prompt to explore and download parks.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp1v931sfy9ycmgp0m-sm-e3474ec7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJDZ",
+   "position": 256,
+   "caption": "Saved parks list displaying a search bar and a card for Bromo Tengger Semeru National Park.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppqdg9w3nwqcpdkt1n-sm-e7aeb0da.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJE0",
+   "position": 257,
+   "caption": "Downloaded trails list featuring a completed trail card with rating, distance, and duration.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppfw6qb8bbxhbbfk1g-sm-cfb73349.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSJ0"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJE1",
+   "position": 258,
+   "caption": "Favorites empty state with a backpack icon and a button inviting the user to explore trails.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pphe5qghaqxxk2eqmx-sm-19dc052d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJE2",
+   "position": 259,
+   "caption": "Custom routes and maps list with a build route shortcut and an existing custom route card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppfzhx45t2b9mayrbk-sm-b0a9af11.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJE3",
+   "position": 260,
+   "caption": "Custom routes feed showing interactive map preview cards and a floating map button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppaam2jp5prthg28av-sm-0a6191bc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJE4",
+   "position": 261,
+   "caption": "Trail collection list with saved trails, photos, details, and action buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppfqha0qqhde6brzr3-sm-285a2bd8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJE5",
+   "position": 262,
+   "caption": "End of a saved trail list with a prompt to explore and add more trails.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp3jh63rzesbet9hv1-sm-1da53abb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJE6",
+   "position": 263,
+   "caption": "Bottom sheet overlay presenting options to invite collaborators or share a view-only list.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppj7hrcpqqtqhjhpc6-sm-fa6eff9f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJE7",
+   "position": 264,
+   "caption": "Modal dialog prompting to invite collaborators to edit and share the list.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp7r4ejpv6ssymphk4-sm-b3220f80.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJE8",
+   "position": 265,
+   "caption": "Saved trail list showing updated collaborator avatars at the top.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppecjqp8gws7bwsssz-sm-dd97172f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJE9",
+   "position": 266,
+   "caption": "Bottom sheet listing current collaborators and options to add or manage them.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppyg470cyx94pxw4c4-sm-7eb89be7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEW",
+    "01M4YAQY86RV15AGB8FWMYRSHD"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJEA",
+   "position": 267,
+   "caption": "Confirmation dialog asking to remove a collaborator from the list.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppy418yh7sm779rpk9-sm-8e2f11ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJEB",
+   "position": 268,
+   "caption": "Collaborators sheet displaying a success toast confirming collaborator removal.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp9p1dhgq6ee177dac-sm-49390dc6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJEC",
+   "position": 269,
+   "caption": "Trail list with a bottom sheet showing sorting options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppsecx7cdc2az282rg-sm-e020c48c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJED",
+   "position": 270,
+   "caption": "Trail list showing saved trails with download and map buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppqj7f9bfgqfxbe6cp-sm-21d3ba23.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJEE",
+   "position": 271,
+   "caption": "Saved list with an action sheet offering options to edit or share.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppp45hz9ybcy6ncc5k-sm-299d643a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSJK"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJEF",
+   "position": 272,
+   "caption": "Form for editing list details including name, description, and privacy level.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppjy9abw2hd233vbsr-sm-be197555.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJEG",
+   "position": 273,
+   "caption": "Form for editing list details with updated description text.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppavhzmwsv3ndxygk7-sm-0801f8b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJEH",
+   "position": 274,
+   "caption": "Saved trail list displaying updated description and saved items.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppbqhkesrrvkjeks80-sm-4c9b709d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJEJ",
+   "position": 275,
+   "caption": "Confirmation dialog asking to confirm list deletion.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppbv7bs7va7j3ag2c4-sm-c23842dc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJEK",
+   "position": 276,
+   "caption": "Trail details view displaying a toast notification that the item was removed from favorites.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pptc1sjnbjs8v49scw-sm-d12bd774.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJEM",
+   "position": 277,
+   "caption": "Full screen map view showing downloaded areas with tab navigation and map layer controls.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppk17xrpbrvwch0nx8-sm-83c74bfb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJEN",
+   "position": 278,
+   "caption": "User profile screen with stats, follower counts, and an empty trail journal promotion card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pprmneny47vq3st93y-sm-792790f9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJEP",
+   "position": 279,
+   "caption": "Profile detail card showcasing trail tracking stats and a call-to-action button to try Navigator.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppcqtfrg3xgtef7jz3-sm-ec3e2cc0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJEQ",
+   "position": 280,
+   "caption": "User profile with follower count, yearly activity stats, and a feed tab.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pptbjm74d5b3rmdc43-sm-6283a5c4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJER",
+   "position": 281,
+   "caption": "Activity feed item showing photo, walking stats, recap button, and user note.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppyca9bmmd4xcvx74p-sm-80ed8212.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSHG"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJES",
+   "position": 282,
+   "caption": "Activity stream showing completed trail post with waterfall photo, like, and comment options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppb92rzkfpvjfwwjs6-sm-89f3ca17.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSHG",
+    "01M4YAQY86RV15AGB8FWMYRSHM"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJET",
+   "position": 283,
+   "caption": "Grid of uploaded user photos under the profile photos tab.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp93w944j1mhe077rb-sm-5a793876.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJEV",
+   "position": 284,
+   "caption": "Profile reviews tab displaying star rating distribution and a written trail review.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppxed8ferfz630d96n-sm-831f6021.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJEW",
+   "position": 285,
+   "caption": "Activities tab displaying a search bar and a logged walking activity card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppq3qb6as84s4d6gdd-sm-de0ee912.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJEX",
+   "position": 286,
+   "caption": "Completed trails tab featuring a search bar and a completed trail summary card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp7w8w71hp3szf890w-sm-f1899997.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJEY",
+   "position": 287,
+   "caption": "User profile with an action sheet menu to take a new photo, select photo, or view in full screen.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppzybq4qee9qs7p8h2-sm-36b10899.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJK"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJEZ",
+   "position": 288,
+   "caption": "Move and scale image crop tool with a circular mask preview.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp8smve2p4vfmte4kw-sm-566cd6d5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJF0",
+   "position": 289,
+   "caption": "User profile showing updated avatar photo, activity stats, and photo feed tabs.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp8z8bex8anrh5qe3z-sm-a638b801.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJF1",
+   "position": 290,
+   "caption": "Achievements section displaying a tree badge for longest activity above a progress preview sheet.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp7bzcqa9ncmrw7rb9-sm-434630a3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJF2",
+   "position": 291,
+   "caption": "Achievements carousel showing a leaf badge for most elevation gain.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppw6k8nd9q4n0v83av-sm-1b0e7a3f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJF3",
+   "position": 292,
+   "caption": "End of achievements carousel with a prompt to unlock more badges.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp4thptqzp6v8wtj0f-sm-b946808c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJF4",
+   "position": 293,
+   "caption": "Activity progress screen for 2025 with monthly bar charts and summary metric cards.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp62xzvw1f956ftyt0-sm-adb1c2c4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJF5",
+   "position": 294,
+   "caption": "Activity progress screen for 2024 displaying monthly breakdown and total stats.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppxw937d048qfgepfh-sm-35450b49.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJF6",
+   "position": 295,
+   "caption": "All-time activity progress dashboard with multi-year bar chart and cumulative metrics.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp8s6wmnf8x2n0b4pa-sm-e809c3ec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJF7",
+   "position": 296,
+   "caption": "User profile with an open action sheet offering options to share or edit profile.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp10xajcmem43yhdpa-sm-a4eb93e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJK"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJF8",
+   "position": 297,
+   "caption": "Edit profile form with fields for personal information, location, and favorite activity chips.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppvgez4s6f7x4pymav-sm-d24c8357.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJF9",
+   "position": 298,
+   "caption": "Edit profile form showing several activity chips selected.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp0qys2nacg8hz1heg-sm-bd5e4b99.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJFA",
+   "position": 299,
+   "caption": "Updated user profile showing activity statistics, feed tab, and navigation options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pptbjm74d5b3rmdc43-sm-6283a5c4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4"
+   ]
+  },
+  {
+   "id": "01M506928EEF3HVYN2666KSJFB",
+   "position": 300,
+   "caption": "Settings menu showing preferences and account options in stacked rows.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp978ry45vgttmjb0n-sm-4a5fe196.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5069X7WDDBYMD4M13YVZFMP",
+   "position": 301,
+   "caption": "Account settings list showing connected services, notifications, and subscription options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp1jq8agj3yr2dadfn-sm-633352aa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5069X7WDDBYMD4M13YVZFMQ",
+   "position": 302,
+   "caption": "Settings section displaying data, legal, and support options with a log out button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pprthnxhv38448p6fv-sm-c9c5a751.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5069X7WDDBYMD4M13YVZFMR",
+   "position": 303,
+   "caption": "Radio button options for selecting Imperial or Metric measurement units.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pphzeqvxn9wkkf3twb-sm-9bbf551e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5069X7WDDBYMD4M13YVZFMS",
+   "position": 304,
+   "caption": "Units selection screen with Metric option selected via radio button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp9t5h8nw25dbn7dhs-sm-5a6f192b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5069X7WDDBYMD4M13YVZFMT",
+   "position": 305,
+   "caption": "Form with empty text fields for height, weight, and birthday, followed by a save button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pptbncgr0va598sr1q-sm-d8cffd5c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5069X7WDDBYMD4M13YVZFMV",
+   "position": 306,
+   "caption": "Calorie info form filled with height, weight, and birthday details above a save button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pps6we98gz8d57cd8b-sm-d0084381.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5069X7WDDBYMD4M13YVZFMW",
+   "position": 307,
+   "caption": "Options to log in with Facebook and sync Facebook friends.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppz7zb43xmkh6y7bk0-sm-377d597a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M5069X7WDDBYMD4M13YVZFMX",
+   "position": 308,
+   "caption": "Contacts sync settings showing a toggle switch and an option to remove synced contacts.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppfkgmcj070rxaejm3-sm-047c90d4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5069X7WDDBYMD4M13YVZFMY",
+   "position": 309,
+   "caption": "Checklist of push notification categories and topics.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppbz108k7npvhe45ss-sm-307d4a0e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M5069X7WDDBYMD4M13YVZFMZ",
+   "position": 310,
+   "caption": "Privacy settings list with dropdown buttons to set visibility for community and content.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppk254bhknnpx8ws32-sm-cdc5cfcf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5069X7WDDBYMD4M13YVZFN0",
+   "position": 311,
+   "caption": "Confirmation dialog prompt asking to delete account with warning details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppnbx759zva2krmk76-sm-6d63cb41.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M5069X7WDDBYMD4M13YVZFN1",
+   "position": 312,
+   "caption": "Bottom sheet modal offering multiple sign-in and sign-up options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pprkj4dpggf4sfneps-sm-43fea9bf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M5069X7WDDBYMD4M13YVZFN2",
+   "position": 313,
+   "caption": "Email address input field with a disabled Continue button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppsjazn3yf02wxz6ad-sm-94f4cd70.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M5069X7WDDBYMD4M13YVZFN3",
+   "position": 314,
+   "caption": "Email input field filled with an address and the virtual keyboard open.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppcw63x23js40gkgjp-sm-d089564f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M5069X7WDDBYMD4M13YVZFN4",
+   "position": 315,
+   "caption": "Password entry form with an empty input field and forgot password link.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/ppsqqb3m3wx5dhp5dd-sm-a43ead19.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M5069X7WDDBYMD4M13YVZFN5",
+   "position": 316,
+   "caption": "Password input step with an active Continue button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYDG1R7T1PTTNJ8BA1EDBV/pp9fpqb7psj9qy42j1-sm-56e31f5a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  }
+ ]
+}

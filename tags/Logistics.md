@@ -1,0 +1,29 @@
+# Tag: Logistics
+
+23 designs, newest first. [All tags](README.md)
+
+| Design | Section › Category | Type | Creator | Files |
+|---|---|---|---|---|
+| **Moverunion Logistics Brand Identity Motion** | Motion › Brand Animation | video | [Obrazur Brands](https://www.instagram.com/obrazur/) | [video](../media/designs/01M6GZDVDBGKQXGRZ91GS2GTTX/mp4-8f52665a.mp4) · [meta](../media/designs/01M6GZDVDBGKQXGRZ91GS2GTTX/meta.json) |
+| **AI Fleet Tracking SaaS Hero Section** | Sites › SaaS | video | [Ayda Oz](https://x.com/aydaoz) | [video](../media/designs/01M50YSPPAM9MT8ABMJA2M7EK8/mp4-97db5724.mp4) · [meta](../media/designs/01M50YSPPAM9MT8ABMJA2M7EK8/meta.json) |
+| **Dark Mode Logistics Node Flow Canvas** | Apps & Screenshots › Business and SaaS | image | [Tuki](https://x.com/TukiFromKL) | [image](../media/designs/01M50XFHSMFVAXPH9RTQRMSP67/imagemd-153047b4.webp) · [meta](../media/designs/01M50XFHSMFVAXPH9RTQRMSP67/meta.json) |
+| **Logista Sustainable Logistics Landing Page Hero** | Sites › SaaS | video | [Lost](https://x.com/lostdoesart) | [video](../media/designs/01M50WBXMEXR0QDDD1VCE2E54S/mp4-bc245420.mp4) · [meta](../media/designs/01M50WBXMEXR0QDDD1VCE2E54S/meta.json) |
+| **Hylix Logistics Brand Poster Series** | Graphic › Posters | image | [Ab studio \| Brand Designer](https://x.com/Abstudiobrand) | [image](../media/designs/01M50H5C5780S1SWVE5PXMM8SJ/imagemd-b22fe7b2.webp) · [meta](../media/designs/01M50H5C5780S1SWVE5PXMM8SJ/meta.json) |
+| **Logistics SaaS Bento Grid Feature Section** | Sites › SaaS | image | [Anuar D.](https://x.com/Anuar_DesignX) | [image](../media/designs/01M50BSSRC0P80TB9M4W5TZ972/imagemd-63a7784b.webp) · [meta](../media/designs/01M50BSSRC0P80TB9M4W5TZ972/meta.json) |
+| **Stuart Inc. Combination Mark Logo** | Graphic › Logos | image | [Sam Stoof](https://x.com/samstooff) | [image](../media/designs/01M4ZN3Y1DX9A9404DVNBZP6S1/imagemd-52cc7cae.webp) · [meta](../media/designs/01M4ZN3Y1DX9A9404DVNBZP6S1/meta.json) |
+| **HONK Website Footer with 3D Landscape** | Sites › Cars and Mobility | image | [Fred Wanders](https://x.com/FredWanders) | [image](../media/designs/01M4Z2J91VGXKYEN4GF2TVXWYB/imagemd-f721645f.webp) · [meta](../media/designs/01M4Z2J91VGXKYEN4GF2TVXWYB/meta.json) |
+| **Honk Driver Rewards Landing Page** | Sites › Cars and Mobility | video | [Puran Mehra](https://x.com/Puran_designs) | [video](../media/designs/01M4Z2DRT1GA1NEMRQZFQXB7QN/mp4-56dd21d3.mp4) · [meta](../media/designs/01M4Z2DRT1GA1NEMRQZFQXB7QN/meta.json) |
+| **Sustainable Cardboard Delivery Box Tear Strip Animation** | Motion › 3D Motion | video | [Paniv](https://x.com/PanivMp) | [video](../media/designs/01M4YFKTESCD14YAXT7ZXBGM3Z/mp4-bf920313.mp4) · [meta](../media/designs/01M4YFKTESCD14YAXT7ZXBGM3Z/meta.json) |
+| **Activity Log and Timeline Feed UI** | UI Elements › Lists and Tables | image | [ørllar](https://x.com/HAFEEZOLAMIDE1) | [image](../media/designs/01M4Y3YGZ9QVJ3W3RN6NBSPWVP/imagemd-f6914bbb.webp) · [meta](../media/designs/01M4Y3YGZ9QVJ3W3RN6NBSPWVP/meta.json) |
+| **Glossy Skeuomorphic Order Now Buttons** | UI Elements › Buttons | image | [Ráz](https://x.com/Razthedesigner) | [image](../media/designs/01M4Y3BKH11E2JFKEXHA0DB6TX/imagemd-c9767d93.webp) · [meta](../media/designs/01M4Y3BKH11E2JFKEXHA0DB6TX/meta.json) |
+| **Industrial Telematics Bento Grid Animation** | Sites › SaaS | video | [Benten](https://x.com/bentenwoodring) | [video](../media/designs/01M4X8ZQ6JMR83N5R9ZM9DP76W/mp4-8a971589.mp4) · [meta](../media/designs/01M4X8ZQ6JMR83N5R9ZM9DP76W/meta.json) |
+| **Corporate Brand Identity Poster Series** | Graphic › Posters | video | [Vadim Carazan](https://x.com/vadimcarazan) | [video](../media/designs/01M4X5BP6KGMEWVK5G68D4TA2M/mp4-bec8a820.mp4) · [meta](../media/designs/01M4X5BP6KGMEWVK5G68D4TA2M/meta.json) |
+| **Swiss Style Bento Grid Component Exploration** | UI Elements › Cards | image | [Mike I Creative Mints](https://x.com/creativemints) | [image](../media/designs/01M4X4K0FZWK3X8WC8DP96WAC0/imagemd-f849622a.webp) · [meta](../media/designs/01M4X4K0FZWK3X8WC8DP96WAC0/meta.json) |
+| **Tally Smart Shipping Container Brand Showcase** | Motion › Brand Animation | video | [Dawood](https://x.com/DawoodUI) | [video](../media/designs/01M4WWD4NAYN7D9H9M4NCD50V0/mp4-27d5e0a8.mp4) · [meta](../media/designs/01M4WWD4NAYN7D9H9M4NCD50V0/meta.json) |
+| **Pallet** | Sites › AI | video | [Pallet](https://www.pallet.com/) | [video](../media/designs/01M4RJS1MWJ5MCAZKQVY9GJGYT/mp4-be68052d.mp4) · [meta](../media/designs/01M4RJS1MWJ5MCAZKQVY9GJGYT/meta.json) |
+| **Fura** | Sites › Cars and Mobility | video | [Fura](https://fura.com/) | [video](../media/designs/01M4R4AE4SW1PH3TYGFQPKVV7R/mp4-4cf854c2.mp4) · [meta](../media/designs/01M4R4AE4SW1PH3TYGFQPKVV7R/meta.json) |
+| **Aurora** | Sites › Cars and Mobility | video | [Aurora](https://aurora.tech/) | [video](../media/designs/01M4KTK01WMZ66JF94VSH4471T/mp4-52cf6554.mp4) · [meta](../media/designs/01M4KTK01WMZ66JF94VSH4471T/meta.json) |
+| **Zipline** | Sites › Deep Tech | video | [Zipline](https://www.zipline.com/) | [video](../media/designs/01M4KQJEXSJ615X0KGJ8GVKT4M/mp4-52310abe.mp4) · [meta](../media/designs/01M4KQJEXSJ615X0KGJ8GVKT4M/meta.json) |
+| **United Carriers** | Sites › Cars and Mobility | video | [United Carriers](https://unitedcarriers.com/) | [video](../media/designs/01M4H7FPHJNHY01YMC7DZHECN7/mp4-e17cd43f.mp4) · [meta](../media/designs/01M4H7FPHJNHY01YMC7DZHECN7/meta.json) |
+| **Ultra OP-1 Robotics Identity** | Graphic › Brand Identity | image | [Kyle Anthony Miller](https://x.com/kyleanthony) | [image](../media/designs/01M4G6BQH20ZA69GV6A2WC2YJB/imagemd-17f38875.webp) · [meta](../media/designs/01M4G6BQH20ZA69GV6A2WC2YJB/meta.json) |
+| **Oslo 1980 Stamp** | Graphic › Illustration | image | [Kris Darzins](https://x.com/krisdarzins) | [image](../media/designs/01M4FVAMRFKY8J3378GH1JC2JW/imagemd-024de371.webp) · [meta](../media/designs/01M4FVAMRFKY8J3378GH1JC2JW/meta.json) |

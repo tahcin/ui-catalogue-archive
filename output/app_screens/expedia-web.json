@@ -1,0 +1,4938 @@
+{
+ "slug": "expedia-web",
+ "name": "Expedia",
+ "platform": "web",
+ "pixlpin_url": "https://pixlpin.com/apps/expedia-web",
+ "screen_count": 355,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S08",
+   "position": 1,
+   "caption": "Travel booking homepage with service search tabs, destination input fields, and accommodation stay types.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppj3sv537d1zq0efb7-sm-2f7a017a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCS",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S09",
+   "position": 2,
+   "caption": "Homepage with an open rewards popover offering sign-in and member benefit information.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppf43f3v85d0hfmq61-sm-e24a1b7c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S0A",
+   "position": 3,
+   "caption": "Sign-in or registration screen with a Google login option and an empty email input field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppbr5evx6s11ffyvk9-sm-4d766c28.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S0B",
+   "position": 4,
+   "caption": "Sign-in or registration form with an email address entered into the input field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp8w9p5e8bv7dgdnfs-sm-2ba805c5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S0C",
+   "position": 5,
+   "caption": "Sign-in screen displaying a loading spinner at the bottom while processing email input.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppy1jtythc01j51e9t-sm-06fb481a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S0D",
+   "position": 6,
+   "caption": "Email confirmation screen with a blank six-digit code text field and keep me signed in option.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppg0pvzd7y88t2w6ck-sm-82bb24bf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S0E",
+   "position": 7,
+   "caption": "Email confirmation screen with a six-digit verification code filled into the input field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp9gedft4h8nbrz76q-sm-97627aa7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S0F",
+   "position": 8,
+   "caption": "Account completion screen explaining shared account access across family brand logos.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp1anezws8zs10vszz-sm-91ccf386.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S0G",
+   "position": 9,
+   "caption": "Name input form asking what name the user uses on their travel ID, with first and last name fields.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppwpayfk3ag9qrh2jp-sm-4860cb0c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S0H",
+   "position": 10,
+   "caption": "Completed travel ID name form with first and last name entered as Jamie and an active Continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppf456atnvganh127c-sm-31f6807a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S0J",
+   "position": 11,
+   "caption": "Password creation form with an empty password input field and a disabled Create password button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp6j67dpcq7wj6bgfz-sm-fd5885f7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S0K",
+   "position": 12,
+   "caption": "Password creation form displaying a weak password strength meter and a list of password criteria.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppaqf72n7wdv8bjb57-sm-7de4aaf5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S0M",
+   "position": 13,
+   "caption": "Password creation field with the password revealed as plain text and a weak strength indicator.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp8331qeeek87gswcw-sm-9c053c6b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S0N",
+   "position": 14,
+   "caption": "Password creation form showing a very strong password strength rating with a green progress bar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp7pfb00fvx3hq44j2-sm-8aee6def.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S0P",
+   "position": 15,
+   "caption": "Welcome screen introducing One Key rewards and the Blue tier status for the new user.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppg070z0ad417ea51v-sm-38ab62de.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S0Q",
+   "position": 16,
+   "caption": "Homepage with a travel search widget and an overlay prompting to download the mobile app with a QR code.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppsm3198e72ymmmmgy-sm-a9af4402.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJN",
+    "01M6B04309G4BRAMZKSNX27AGV"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S0R",
+   "position": 17,
+   "caption": "Travel search tool with category tabs, inputs for destination, dates, and guests, and stay type cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp02qhx8394ycy4x19-sm-3cc54a4b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S0S",
+   "position": 18,
+   "caption": "Home screen showing an expanded Shop Travel dropdown navigation menu.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp7z2wmxw3984x5yxy-sm-876afc03.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S0T",
+   "position": 19,
+   "caption": "Promotional package bundle banner above a carousel of trending travel destinations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppc55k4rp5jmpwx4ye-sm-6594f821.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S0V",
+   "position": 20,
+   "caption": "Trending destinations carousel scrolled to show additional beach and vacation locations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp4crnqzwcv9yz3hfr-sm-3a383cb1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S0W",
+   "position": 21,
+   "caption": "Horizontal cards showing last-minute weekend hotel deals with pricing, ratings, and member discounts.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppzg6hj8r2yy7cqp49-sm-b882a3e1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S0X",
+   "position": 22,
+   "caption": "Curated travel cards featuring rewards, flight offers, and seasonal trip inspiration.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppwaabxhf5vm0x8c41-sm-a8b5aa64.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S0Y",
+   "position": 23,
+   "caption": "Website footer displaying hotel links by domestic destination and corporate site links.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppm2dhkpgxcwkdn5er-sm-b9148e47.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S0Z",
+   "position": 24,
+   "caption": "Hotel stays search bar with destination and date inputs above curated trip destination cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp101g3ezv73kmq00f-sm-0f0611ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S10",
+   "position": 25,
+   "caption": "App download promo card with a QR code above hotel booking tips and informational text.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp479jnpacpgetxhhc-sm-d5526c60.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S11",
+   "position": 26,
+   "caption": "Hotel booking FAQ and advice columns above the website footer navigation links.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppy5f0vbvxq7xay64s-sm-ae4e9333.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S12",
+   "position": 27,
+   "caption": "Hotel search form with a dropdown menu displaying popular destination suggestions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppmh7z8nkakg7x0pst-sm-219cce56.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S13",
+   "position": 28,
+   "caption": "Destination search input with autocomplete suggestions displayed in a dropdown.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppm311k8kjwd2x5z57-sm-20f4cf83.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S14",
+   "position": 29,
+   "caption": "Stays search bar with selected destination, date selector, and travel inspiration cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp1vy5k8dn9ja6mrd8-sm-ad41985a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S15",
+   "position": 30,
+   "caption": "Date picker popover showing monthly calendars with selected check-in and check-out dates.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppd6wh2vbhj3fbk5p9-sm-8856e298.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S16",
+   "position": 31,
+   "caption": "Date picker popover with modified check-in and check-out dates selected on the calendar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp0q451fn61g87qegh-sm-278fa0ea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S17",
+   "position": 32,
+   "caption": "Flexible dates selection tab with duration pill buttons and selectable travel months.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppt2ez1jxw2kv17qze-sm-c6e39350.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S18",
+   "position": 33,
+   "caption": "Flexible dates popover with four to five nights selected for stay duration.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pprf7c12gpedf55znc-sm-033239d7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S19",
+   "position": 34,
+   "caption": "Flexible dates popover with stay duration selected and weekend inclusion enabled.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp500g1x0fpqyx8c6z-sm-822d81c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S1A",
+   "position": 35,
+   "caption": "Flexible dates selection popover over the search form with duration chips and month selectors.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppgmn89vravjvezr3y-sm-afda4958.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S1B",
+   "position": 36,
+   "caption": "Travel search form with destination and flexible dates selected, above inspiration cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp1ddarb5hseapqp1c-sm-d977c6fc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S1C",
+   "position": 37,
+   "caption": "Guest count selection popover with adult and child steppers over the search form.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pptyd7vbyd8g385d9n-sm-118af7c3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJE",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S1D",
+   "position": 38,
+   "caption": "Guest count popover with adult traveler quantity updated to two.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp97q2wpdaje0z86x3-sm-6522718c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJE",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S1E",
+   "position": 39,
+   "caption": "Completed stays search bar with destination, dates, and traveler count selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp7k9188zyfg9shngz-sm-7a83d8bd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S1F",
+   "position": 40,
+   "caption": "Hotel search results page featuring filter options, map thumbnail, and property cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppk5418q3948a0tnph-sm-6eb4e00c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S1G",
+   "position": 41,
+   "caption": "Lower section of hotel search results with additional property cards and recommended areas.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppbgqxb8e5jfpkbbch-sm-4fc218e2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S1H",
+   "position": 42,
+   "caption": "Hotel search results sorted by price from low to high alongside a filter sidebar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppm0ge2c1xbe9f6wkc-sm-57ba97ea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S1J",
+   "position": 43,
+   "caption": "Full-screen map view with property price pins and cluster markers around Lake Tahoe.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp0cmxj1qdxk0dsapv-sm-614cf900.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S1K",
+   "position": 44,
+   "caption": "Zoomed-in map view with price pills and a search this area button at the top.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppwhbkq0wyq4dxmerd-sm-9b53b193.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S1M",
+   "position": 45,
+   "caption": "Map view with a selected property preview card overlay showing photo, rating, and rate.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp3ngkqkmjgaspsgfb-sm-c4d4c2d9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCS",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S1N",
+   "position": 46,
+   "caption": "Detailed listing page for a condo stay with photo collage, pricing breakdown, and amenities.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppy8xgc36vra98qpa8-sm-1facab45.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S1P",
+   "position": 47,
+   "caption": "Hotel search results list with a filter sidebar, map preview, and sorting dropdown.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pphw3kap17f58c81b2-sm-504146bd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S1Q",
+   "position": 48,
+   "caption": "Hotel listings with active price and amenity filter tags above property cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppxhrza09rccfta67t-sm-6c2b588d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S1R",
+   "position": 49,
+   "caption": "Hotel search view scrolled to rating options, payment type, and property type filters.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp43ckgpawdxf9eg10-sm-3a41580e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S1S",
+   "position": 50,
+   "caption": "Filtered hotel results displaying active chips for breakfast, price limit, and rating.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp00pt6rtcjp361tfs-sm-9798dfe8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S1T",
+   "position": 51,
+   "caption": "Hotel search results with guest rating selected and star rating button toggled.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp9fs5hax1k1kfnwm9-sm-599e6863.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S1V",
+   "position": 52,
+   "caption": "Search results feed showing high-rated hotels and bed & breakfast options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppgnv6je8tjeh1v7nh-sm-530c3203.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S1W",
+   "position": 53,
+   "caption": "Hotel search results refined with multiple star rating and price filter chips.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp6xg6vs9rmmjaggyw-sm-8ebc192d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S1X",
+   "position": 54,
+   "caption": "End of search results prompt suggesting filter removal alongside unmatched properties.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppw1yyc3chc39q84f5-sm-7a443870.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S1Y",
+   "position": 55,
+   "caption": "Hotel search results with amenity filters on the sidebar and listing cards with pricing and photos.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppxj98ar5q90w5ndvc-sm-9c13aef7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S1Z",
+   "position": 56,
+   "caption": "Hotel overview page with photo grid, rating, key amenities, and an area map.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppmzxd0cjcsv465k2b-sm-e1ceeecd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S20",
+   "position": 57,
+   "caption": "Room selection section showing date picker, price indicator, and available room cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp41e51ajcn162q5ta-sm-b4175835.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S21",
+   "position": 58,
+   "caption": "Detailed room cards with cancellation policies, extras, total price, and reserve buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp7bm3dhzqatg724nf-sm-109af2cc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S22",
+   "position": 59,
+   "caption": "Additional room choices with pricing and availability status alongside reserve buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppz3tjh8vjgh72etv2-sm-b3bfcf98.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S23",
+   "position": 60,
+   "caption": "Hotel description and policies section detailing check-in, check-out, and pet guidelines.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppz1t94f1wsnmqty3s-sm-465bc053.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S24",
+   "position": 61,
+   "caption": "Property policies and important information section including accepted payment types and fees.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppgg3veh14a8nxbv00-sm-1f305f94.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S25",
+   "position": 62,
+   "caption": "Frequently asked questions accordion and guest reviews breakdown with rating score.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppxx3kvd527hg80jkk-sm-2bf041b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S26",
+   "position": 63,
+   "caption": "Hotel photo gallery overlay showing categorized pictures of outdoor patio, exterior, and bedrooms.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppjgb1ys10vaqbew8e-sm-85815abb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S27",
+   "position": 64,
+   "caption": "Hotel photo gallery showing interior lobby, business center, and hotel exterior photos.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppgrs94fbxwqnr1k62-sm-97ca4afa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S28",
+   "position": 65,
+   "caption": "Filtered photo gallery displaying hotel guest rooms and bathroom interiors.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp7py18h9na08nz5jw-sm-589d40cf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S29",
+   "position": 66,
+   "caption": "Full-screen photo viewer showing a hotel room interior with navigation arrows.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppa24et9fscrjwsgss-sm-1fb3ec26.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S2A",
+   "position": 67,
+   "caption": "Guest reviews modal with AI summary, rating bars, search input, and filter dropdowns.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppw02kjrhmvdc6pad9-sm-2cc0ddea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S2B",
+   "position": 68,
+   "caption": "Guest reviews list showing verified guest comments and thumbs-up feedback buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp2rjdqtt643fcr4yx-sm-c19c475c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S2C",
+   "position": 69,
+   "caption": "Guest reviews feed showing an updated like counter on a helpful review.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp62p5j23183cych2f-sm-f0f597d2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFG",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S2D",
+   "position": 70,
+   "caption": "Modal dialog displaying neighborhood highlights, nearby attractions, and photos over a property detail page.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pptxrjahmnzfhby18e-sm-7b3f4867.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S2E",
+   "position": 71,
+   "caption": "Scrolled modal showing transit information and nearby restaurants around the selected property.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppbetstpbsqsed9n8k-sm-6ffb854b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S2F",
+   "position": 72,
+   "caption": "Property detail page with an open share popover displaying social sharing buttons and a copy link option.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppp8zkyt63tahfq13y-sm-82a5484e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSHZ",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S2G",
+   "position": 73,
+   "caption": "Property detail page showing a dark toast notification confirming that the link was copied.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pphacha9svy447fqzb-sm-3e02e409.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S2H",
+   "position": 74,
+   "caption": "Hotel overview page with a bottom snackbar notification confirming the property was saved to a trip.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppcx32kyz5ryxkhrny-sm-de7d6d3e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFD"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S2J",
+   "position": 75,
+   "caption": "Room selection page with an open calendar date picker showing monthly rates for July and August.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppc23k5bv5f7a968bb-sm-2d7ce5b2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S2K",
+   "position": 76,
+   "caption": "Room selection view with updated check-in and check-out dates highlighted in the calendar dropdown.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppzyccyt6sx8wsc53k-sm-eca15d1b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S2M",
+   "position": 77,
+   "caption": "Skeleton loading screen while room availability and pricing details are being retrieved.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppht46y8fr3j582yd2-sm-946337e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDC",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S2N",
+   "position": 78,
+   "caption": "Room selection page with filter chips, price slider indicator, and room comparison cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppkevr80yrge0vwjea-sm-d8e8fcac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S2P",
+   "position": 79,
+   "caption": "Room options listing showing room cards with photo carousels, cancellation policies, and prices.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppe02my1hqv459z9yr-sm-092e88b6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S2Q",
+   "position": 80,
+   "caption": "Filtered room options for 1 bed rooms with reservation details and pricing per room type.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp90s4nw05xbknn642-sm-8abfc850.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S2R",
+   "position": 81,
+   "caption": "Room listing showing hotel room cards with browsing photo gallery carousel controls.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppgpsg24xfcr40j0fe-sm-890e9543.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S2S",
+   "position": 82,
+   "caption": "Room selection page displaying cancellation policy options with radio button selection.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppnfgkq0zs8gh4jjz2-sm-091cc320.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S2T",
+   "position": 83,
+   "caption": "Modal dialog offering payment options: pay now or pay when you stay.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp4rgjbzkpy586m3bx-sm-159be423.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S2V",
+   "position": 84,
+   "caption": "Room information modal showing a photo carousel of the room, highlights, and basic amenities.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pptm845y6yvm45ehhh-sm-ca566686.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S2W",
+   "position": 85,
+   "caption": "Room information modal showing bed photo in carousel with room highlights listed below.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp57kcmey66wf79hzk-sm-f104de96.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S2X",
+   "position": 86,
+   "caption": "Modal listing comprehensive room amenities categorized by accessibility, bedroom, bathroom, and more.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pppf003dkd91ekj12z-sm-197a28fe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S2Y",
+   "position": 87,
+   "caption": "Room options modal showing cancellation policy radio choices and reserve button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp8qref6faj499pxvv-sm-b46413ca.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S2Z",
+   "position": 88,
+   "caption": "Price details modal breaking down nightly rate, taxes, service fee, and total amount.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppvd2ek42fb8es3bgh-sm-97bfbbfb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEM"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S30",
+   "position": 89,
+   "caption": "Modal explaining property reporting policies with alternative support links and a continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppz39x5zzt66gq5nj1-sm-04381b23.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSHS"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S31",
+   "position": 90,
+   "caption": "Property report reason selection modal with unselected radio button options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp5f1rdjt72yjkjvjp-sm-eec88e79.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSHS"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S32",
+   "position": 91,
+   "caption": "Property report reason modal with an inaccurate information option selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp8f8p6zzrgdennfg4-sm-735a450a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSHS"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S33",
+   "position": 92,
+   "caption": "Form modal specifying inaccuracies with radio options and an optional details text area.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppcva0jxwt1e45f46a-sm-0c93d43b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHS"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S34",
+   "position": 93,
+   "caption": "Form modal with missing details selected and an optional explanation text box.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppmnqyfvcp3xn7734m-sm-e92741b5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHS"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S35",
+   "position": 94,
+   "caption": "Confirmation modal acknowledging receipt of property feedback with a customer service link.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pphvmejba0d688jk3x-sm-e8559958.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S36",
+   "position": 95,
+   "caption": "Hotel overview page with photo gallery, amenities, rating, and location map.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pphgfn0rfpgqvmrd9v-sm-27816952.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S37",
+   "position": 96,
+   "caption": "Room selection list showing cards for available room options, prices, and cancellation policies.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppp1dxyg2gp1gfbsv7-sm-5de75d45.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S38",
+   "position": 97,
+   "caption": "Room selection cards with updated cancellation policy options selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp0bphgdskv390f6pz-sm-a5656ab0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S39",
+   "position": 98,
+   "caption": "Payment options modal popup comparing Pay Now versus Pay When You Stay choices.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pprzfd23w8sa08phc5-sm-13f8295a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S3A",
+   "position": 99,
+   "caption": "Checkout page collecting primary guest information with hotel booking summary on the side.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppsfwdv93ec10g52j4-sm-7379a857.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7X02Y9YCSWXKN9SAATT9S3B",
+   "position": 100,
+   "caption": "Checkout payment details section with empty credit card fields and price summary sidebar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppwa2kcpbz6dm208bn-sm-d446b8ea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FNP",
+   "position": 101,
+   "caption": "Payment details form filled in with card number, expiration, and billing ZIP.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pprg63mdsz5bee1tkh-sm-f940dbdb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FNQ",
+   "position": 102,
+   "caption": "Checkout form with payment fields completed and the option to save the card checked.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppvkv410e81ra3jtxs-sm-c2bd14c0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FNR",
+   "position": 103,
+   "caption": "Travel protection options during hotel checkout with coverage details and radio button selection.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppm1xkp4e8wcf05yng-sm-0982e7ff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FNS",
+   "position": 104,
+   "caption": "Travel protection selection during checkout with the decline option selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppwcnwa1ba554gzkfv-sm-e82bdaf6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FNT",
+   "position": 105,
+   "caption": "Final hotel booking step with property policies, terms agreement, and Complete Booking button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp50s4nxs3376v84z1-sm-1bab0ada.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FNV",
+   "position": 106,
+   "caption": "Loading modal with a progress spinner processing a hotel booking request.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppe4eebtybmeggctkm-sm-5e78eb47.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FNW",
+   "position": 107,
+   "caption": "Hotel booking confirmation page displaying reservation number, trip details, and an illustration.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp9nrn4hpy6sycnx0n-sm-b78b386a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSH7"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FNX",
+   "position": 108,
+   "caption": "App download promotion card featuring a QR code below the hotel reservation summary.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppns3y1tcx0d58c288-sm-2ece9bc4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSH7",
+    "01M6B04309G4BRAMZKSNX27AGV"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FNY",
+   "position": 109,
+   "caption": "Trips overview displaying booked and saved destinations with photos and dates.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppte89g3yccj599ke7-sm-1e9e2eb2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YKVVYY90TWSRWF1MZYC5YD"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FNZ",
+   "position": 110,
+   "caption": "Trip details with booked hotel card, lodging recommendations, and a map view.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pprwnwz1866gsfsv34-sm-15d6f7c9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSH8",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FP0",
+   "position": 111,
+   "caption": "Hotel reservation details with photo, itinerary number, and location map.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp3jq683yvw22fd6hq-sm-1867ca13.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FP1",
+   "position": 112,
+   "caption": "Reservation check-in times, contact and cancellation actions, and address details.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppfwqmhqcyh3x70pwn-sm-d4eaeab3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSH8",
+    "01M4YAQY86RV15AGB8FWMYRSJG",
+    "01M6B04309G4BRAMZKSNX27AGJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FP2",
+   "position": 113,
+   "caption": "Trip pricing summary, insurance protection options, and room specifications.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppjgyvd7j5rwjvtmp7-sm-219b3bb4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FP3",
+   "position": 114,
+   "caption": "Local activity recommendations and customer support contact options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp1ffx9bpc5zy2wsgz-sm-5db4114a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSEG"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FP4",
+   "position": 115,
+   "caption": "Booking management page with cancellation policies, change or cancel actions, and property support contacts.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppdzkfgy6q7jdfmmzz-sm-bc285ebc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF9",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FP5",
+   "position": 116,
+   "caption": "Cancellation confirmation modal over booking details asking to confirm or keep the hotel reservation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp18gp2hq6tmc1jkc6-sm-c9a19980.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FP6",
+   "position": 117,
+   "caption": "Stay overview page with property photo, map view, rebooking prompt, and recommendations for similar stays.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pprm9nmp4mazetsvcr-sm-d11a210c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FP7",
+   "position": 118,
+   "caption": "Cancelled reservation summary showing check-in rules, pricing breakdown, and a location map.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pptkfegz8mh5qq81j2-sm-6bf1c5e1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSH8",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FP8",
+   "position": 119,
+   "caption": "Roundtrip flight search form with departure, destination, date range, travelers, and promotional banners.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp8tyrcwkg216h2bwd-sm-5f2ad95a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FP9",
+   "position": 120,
+   "caption": "One-way flight search form with origin, destination, single date input, traveler count, and deal banners.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp5kgx4g6srs3gqv3d-sm-ac84e3da.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FPA",
+   "position": 121,
+   "caption": "Multi-city flight search form with multiple route input rows, date selectors, and an option to add flights.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppfvv0hrjg8z8kpkgt-sm-52ae1415.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FPB",
+   "position": 122,
+   "caption": "Grid of popular flight destinations and curated travel deal cards with scenic photography.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pph6kwfv83e91bbbxa-sm-4df1db05.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FPC",
+   "position": 123,
+   "caption": "Flight search form with departure and arrival inputs, date range picker, and destination cards below.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp3hp11qf79vrqzayr-sm-ff592bdb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FPD",
+   "position": 124,
+   "caption": "Flight search form with updated departure and return dates selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppdjpf2xn4qjy93dcc-sm-2817d3ab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FPE",
+   "position": 125,
+   "caption": "Flight search form with an open dropdown menu for selecting travel cabin class.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pprtffez5b3kzsvsa5-sm-9ad3f87e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FPF",
+   "position": 126,
+   "caption": "Flight search form with premium economy class selected and destination cards below.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pph0yphgpvb42e051k-sm-a803c7fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FPG",
+   "position": 127,
+   "caption": "Flight search form with the direct flights filter selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppqsj9vpmvyms9j35x-sm-de78a2a1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FPH",
+   "position": 128,
+   "caption": "Flight search results page showing skeleton loading placeholders with date tabs and filters.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pprx0yghnrtvy78wj7-sm-b0d959d1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDC",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FPJ",
+   "position": 129,
+   "caption": "Flight search results list showing flight options, pricing, and filter sidebar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp27qpkbvj75wq2gtj-sm-14b368b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FPK",
+   "position": 130,
+   "caption": "Scrolled view of flight search results with detailed departure times, prices, and filter options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppjgy0avvf15t8g4f8-sm-5d0f3ff5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FPM",
+   "position": 131,
+   "caption": "Flight search results with left filter sidebar, fare date picker strip, and recommended flight cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppmkr1m5rzk10sagp8-sm-2b41e593.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FPN",
+   "position": 132,
+   "caption": "Flight search results filtered by departure time and nonstop flights with listing cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp49rd3y0zkxw942pe-sm-d0f35dd5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FPP",
+   "position": 133,
+   "caption": "Side drawer displaying fare options and tiered cabin pricing cards for a selected flight.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppykxakck7d3bbywmq-sm-1b6025d8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCS",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJN",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FPQ",
+   "position": 134,
+   "caption": "Side drawer showing expanded flight details, route timeline, amenities, and fare tier cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppdxae46p83sdy5cxz-sm-d3578b02.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FPR",
+   "position": 135,
+   "caption": "Side drawer scrolled to show Economy Flexible and Business fare comparison cards and policies.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp1kxpesmmpwh964ec-sm-660f6aa2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FPS",
+   "position": 136,
+   "caption": "Flight summary with route details, fare options, and price breakdown sidebar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pphq8krj24ab6wzwft-sm-d9c38a3b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FPT",
+   "position": 137,
+   "caption": "Flight summary with expanded flight duration, aircraft model, and route details.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppds1qa0c7as4gknj3-sm-ad85e426.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FPV",
+   "position": 138,
+   "caption": "Flight summary showing selected seat, baggage policies, and total price breakdown.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppe8j1t2prafykwvz8-sm-bb496afa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FPW",
+   "position": 139,
+   "caption": "Passenger information form with traveler name, contact number, gender, and birth date.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppdh2mwwtpmfmgndh3-sm-19c5f1ee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FPX",
+   "position": 140,
+   "caption": "Payment form with credit card fields, cardholder name, and billing address inputs.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp8kea93fbj1jzzfsh-sm-f5532f6c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FPY",
+   "position": 141,
+   "caption": "Travel protection insurance options with benefit details and pricing selections.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp3vj1zbyf6p58nv50-sm-abae405d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FPZ",
+   "position": 142,
+   "caption": "Checkout section with flight protection warning banner and booking rules summary.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppq61bkhecwtax4ezv-sm-f574ea10.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQ0",
+   "position": 143,
+   "caption": "Final booking review with terms acceptance, policy details, and complete booking button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppz4rh07b723hdhza9-sm-73dec1d8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQ1",
+   "position": 144,
+   "caption": "Airplane seat selection map panel open over flight checkout details.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppe4zdws3qqj89944v-sm-6a594800.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQ2",
+   "position": 145,
+   "caption": "Airplane seat map drawer scrolled to economy cabin rows with seat pricing.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppvbkk9za99nsd2cpg-sm-0a442de4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQ3",
+   "position": 146,
+   "caption": "Seat map drawer displaying selected seat details with an action button to confirm.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp9bpd1mk90hq3hg60-sm-ffe262fa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQ4",
+   "position": 147,
+   "caption": "Seat map drawer showing highlighted seat and a confirmation toast notification.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp1ddc9trgzj5xnn52-sm-796cd0cf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQ5",
+   "position": 148,
+   "caption": "Flight checkout page showing added seat selection and updated price summary.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppwcc392d13qyfnnrr-sm-c026c472.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQ6",
+   "position": 149,
+   "caption": "Flight search form for Cancun with airline logos and promotional benefits.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppr84khhy19s4hy4dg-sm-53c6a88b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQ7",
+   "position": 150,
+   "caption": "Flight deals listing with airline logos, departure dates, and roundtrip prices.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppg48kfcj89vpkza3y-sm-bfd8463a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQ8",
+   "position": 151,
+   "caption": "Destination travel guide with paragraphs of flight advice and airport information.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppqa8x9xcfky5dme83-sm-0262d722.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQ9",
+   "position": 152,
+   "caption": "Frequently asked questions list with collapsed accordion items for destination flights.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppe3myshak05m83ksn-sm-5b7cf7c7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQA",
+   "position": 153,
+   "caption": "Expanded accordion question detailing flexible change policies and airline options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppn5qd0hnp3045gh0b-sm-c2c3182d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQB",
+   "position": 154,
+   "caption": "Destination flight summary table, package deal promo, and trending flight fares.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp7wra54csvjp5ne69-sm-9f628f83.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQC",
+   "position": 155,
+   "caption": "Car rental search form with location fields, date and time pickers, and promotional cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppsd97e0zaj0md56bf-sm-3dd6692a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQD",
+   "position": 156,
+   "caption": "Grid selections of popular rental vehicle categories and trending travel destinations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp3x5dtjvhd7ddj7fk-sm-fc401667.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQE",
+   "position": 157,
+   "caption": "App download QR code banner followed by an informational car rental guide and FAQ section.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppq638w9qw5f4ak802-sm-92f3fbf7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQF",
+   "position": 158,
+   "caption": "Car rental search form with a pick-up location dropdown showing recent searches.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppvcw062f77x9cmxcq-sm-d590f45b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQG",
+   "position": 159,
+   "caption": "Car rental search form with pick-up location entered and date/time fields.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppzqs3a2c1a212nc57-sm-16d5733b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQH",
+   "position": 160,
+   "caption": "Calendar popover selecting a pick-up date for rental car booking.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp8pqzhe4s6vhd17ym-sm-b893f385.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQJ",
+   "position": 161,
+   "caption": "Calendar date range picker showing selected pick-up and drop-off dates.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppeqjjwaqmgetdn79w-sm-74d61cdd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQK",
+   "position": 162,
+   "caption": "Car rental search form populated with selected dates and default times.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppqbawwh8z00ypctc9-sm-488a430a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQM",
+   "position": 163,
+   "caption": "Car rental search form with modified pick-up and drop-off times.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppka94c8w79c9bfnt0-sm-f01541bd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQN",
+   "position": 164,
+   "caption": "Car rental search form with AARP member rates checkbox selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppbp6m04cyvw0185ma-sm-83d0b679.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQP",
+   "position": 165,
+   "caption": "Loading state with placeholder skeletons while fetching car rental search results.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppxd8xe7vm8anx14fj-sm-6f11a3aa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDC",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQQ",
+   "position": 166,
+   "caption": "Car rental search results listing available vehicles alongside filter options and search parameters.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp9d0e3va3mjj79378-sm-8450916f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQR",
+   "position": 167,
+   "caption": "Car rental results filtered by special offers with an active filter chip displayed above the vehicle list.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppreggsdj5j4cjwh62-sm-5d9608ed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQS",
+   "position": 168,
+   "caption": "Sidebar filter categories for car rentals including price, company, airport pick-up, and specifications.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pphn3mk56c17rz1m4t-sm-a3116dd7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQT",
+   "position": 169,
+   "caption": "Rental car specifications, pickup location, traveler ratings, and total price breakdown with a reserve button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppfrqqgbs91taay3ps-sm-3e718517.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQV",
+   "position": 170,
+   "caption": "Included rental perks, optional add-on equipment checklist, and similar car recommendations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppz6dke3jr91cb18jh-sm-4ec7f5a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQW",
+   "position": 171,
+   "caption": "Optional add-on equipment section with a seat belt extension selected in the rental car booking flow.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppgc88ae8pczdyg47v-sm-e162e610.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQX",
+   "position": 172,
+   "caption": "Side drawer displaying detailed customer ratings and satisfaction percentages across rental categories.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppm59jrpf5bzzd9277-sm-c3da12d8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSHF",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQY",
+   "position": 173,
+   "caption": "Rental car rating details drawer opened with breakdown metrics and an empty feedback text box.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppyxtfx3nffrmbw9g3-sm-d8683b57.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHF",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FQZ",
+   "position": 174,
+   "caption": "Rating details drawer with feedback text entered into the text field and active submit button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppfwcf57k2nkf10ema-sm-842c5948.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHF",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FR0",
+   "position": 175,
+   "caption": "Rating details side drawer showing a thank you confirmation message after feedback submission.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppcvfxpzm2z5ntwrrt-sm-b4e18c27.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHF",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FR1",
+   "position": 176,
+   "caption": "Airport transportation search form with airport, hotel, date, and time inputs above travel deals.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppnzcf8em8jtxt4jt4-sm-e68f3110.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FR2",
+   "position": 177,
+   "caption": "Airport shuttle search form filled with pickup airport and drop-off hotel details.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pph0ywxmg91wvy8byk-sm-71f69c32.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FR3",
+   "position": 178,
+   "caption": "Airport transportation search form with a checked roundtrip box displaying return date and time fields.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppx3rgte377cwpz8a4-sm-ca2c1c23.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FR4",
+   "position": 179,
+   "caption": "Airport transportation search form with an updated return departure date of June 24.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp7mmj6g6v0ebxf0nx-sm-2611d2fc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FR5",
+   "position": 180,
+   "caption": "Airport transportation search form with flight departure time adjusted to 2:00 pm.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp41s4qbavtd2q487p-sm-ed934b7e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FR6",
+   "position": 181,
+   "caption": "Search results list for airport transportation options featuring pricing, car photos, and filters.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp8mpr5kpzjcn09hdg-sm-0f0a8b58.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FR7",
+   "position": 182,
+   "caption": "SUV car rental search form with location, date, and time inputs above featured deals.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppz27fdtrfz6fm8nex-sm-2315e683.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FR8",
+   "position": 183,
+   "caption": "Grid of car rental deal cards with vehicle details, pricing, and locations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppxv9jrc4d542prdwf-sm-9f953288.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YKVVYY90TWSRWF1MZYC5YD",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FR9",
+   "position": 184,
+   "caption": "Travel article feature, quick links, and a destination photo grid above FAQ section.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp5n4msw7cwkf9bzsw-sm-15f17865.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FRA",
+   "position": 185,
+   "caption": "List of FAQ answers followed by collapsed accordion menus for rental destinations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppj17xcnkx36badj4n-sm-5cec20fc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FRB",
+   "position": 186,
+   "caption": "Expanded accordion category showing top destinations to rent a car.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppfpkfhkk9sv8thb48-sm-4b8e43cc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FRC",
+   "position": 187,
+   "caption": "Vacation package search bar with promotional cards and destination teasers.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppah1ee0x6jeqmrtp3-sm-36840d6b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FRD",
+   "position": 188,
+   "caption": "Domestic and international vacation destination grids with thumbnail photos.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppcs9v9627xcqa06be-sm-8da8a152.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FRE",
+   "position": 189,
+   "caption": "Grid of vacation category cards with imagery and descriptions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pphw8gzh5s6dwdxfzf-sm-21f8ee65.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FRF",
+   "position": 190,
+   "caption": "Vacation package search bar with destination inputs, trip dates, travel perks, and promotional cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp0m630jkht3xz1a75-sm-4be732b7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FRG",
+   "position": 191,
+   "caption": "Search results list of vacation packages showing resort cards, pricing, reviews, and filter sidebar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppdy0h77fcgs546gt7-sm-8da6edf8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FRH",
+   "position": 192,
+   "caption": "Hotel details page with photo gallery, resort amenities, rating, and location map.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppa9jxjrv3qd56s0tb-sm-af95d8e8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FRJ",
+   "position": 193,
+   "caption": "Room selection page displaying cards of available room types with prices and amenities.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppk2ghz1v2rbwpkgv1-sm-05beaf98.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FRK",
+   "position": 194,
+   "caption": "Flight selection list with sidebar filters and available departing flight options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppzwgwm9z7rp7jvr0j-sm-49913205.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FRM",
+   "position": 195,
+   "caption": "Side drawer displaying fare tier options and inclusions for a selected departing flight.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp7d6d643r959e0kcn-sm-06f619db.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FRN",
+   "position": 196,
+   "caption": "Returning flight selection with sidebar filters and available flight times and prices.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppzan7w6s2vwjt29yr-sm-270b95db.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FRP",
+   "position": 197,
+   "caption": "Side drawer showing fare comparison options and baggage rules for the return flight.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp8xqr3wttq4fcppjs-sm-5c2cc687.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FRQ",
+   "position": 198,
+   "caption": "Package review summary showing booked stay, flight itinerary, and price breakdown.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppmfa4dfahkcq52mm4-sm-ca4fcb54.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSH8",
+    "01M6B04309G4BRAMZKSNX27AGG"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FRR",
+   "position": 199,
+   "caption": "Package review summary with a price tooltip detailing charges and fees.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp8th9y6fkj4qdr1h2-sm-94ca20fe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M7X0B359A84XS13QENZK0FRS",
+   "position": 200,
+   "caption": "Selected flight summary with fare details and a button to proceed to final details.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp3rswde3zykj2t2ac-sm-e818ef6e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXBX",
+   "position": 201,
+   "caption": "Cards showcasing airport transportation options to add to a package booking.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp35z2jqkjv4xvf1d2-sm-bb097740.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXBY",
+   "position": 202,
+   "caption": "Activity recommendation cards with ratings, prices, and add to package buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pprn42ee9rdrnr2yeb-sm-6ea9dda2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXBZ",
+   "position": 203,
+   "caption": "Hotel room details overlay with a photo gallery and list of room highlights.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppx02qt1j2jcx3sx5g-sm-53e017e4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXC0",
+   "position": 204,
+   "caption": "Hotel room gallery showing a view of the bed and furniture with room features.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppqcjxgs8g9tage2mz-sm-b5c7a292.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXC1",
+   "position": 205,
+   "caption": "Airport shuttle option marked as added to the package with an option to remove.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppswty5vgtqk6r5f65-sm-0b75825b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSH6"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXC2",
+   "position": 206,
+   "caption": "Activities discovery page with destination and date search inputs and featured destinations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppyr3h50twm7cnt43p-sm-9c44981e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXC3",
+   "position": 207,
+   "caption": "Travel activity recommendations organized in a grid of destination photo cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppw57m5cyxhzkhk468-sm-d80cdf1a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXC4",
+   "position": 208,
+   "caption": "Travel activity search page with destination input, date selector, and featured destination cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pphsk2zctbsfmgyryj-sm-67cd41cc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXC5",
+   "position": 209,
+   "caption": "Activity search form with updated July travel dates above featured destination cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppqpr2m77d7hsnp2e0-sm-ae588266.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXC6",
+   "position": 210,
+   "caption": "Search results for Mexico City activities featuring filter sidebar, category tiles, and tour cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp4zsrdtjs5ghsxta2-sm-d6540a6a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXC7",
+   "position": 211,
+   "caption": "Tours and day trips subcategory results with category filter chips and tour card grid.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppymaztt9eyexdctd7-sm-6dbd3c0d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXC8",
+   "position": 212,
+   "caption": "Filtered tour results showing active rating filter chip and updated activity cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppsm7bgjhmxj9jcegm-sm-5a57097c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXC9",
+   "position": 213,
+   "caption": "Activity listings grid with budget, location, and start time filter options in sidebar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppedp2kzxsbqd6gq3j-sm-9328afd2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXCA",
+   "position": 214,
+   "caption": "Filtered tours list matching budget under 25 dollars and high rating with active chips.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp343nmvh7e0aygzcs-sm-5c24e5fa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXCB",
+   "position": 215,
+   "caption": "Lower section of filtered activity results showing low-cost walking tours and entrance tickets.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp8aq4c15qet93wqyy-sm-3f574c34.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXCC",
+   "position": 216,
+   "caption": "Tour ticket details page displaying a photo gallery, pricing, overview, and quick facts.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppfpsgyedvfx5px5vf-sm-0749173c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXCD",
+   "position": 217,
+   "caption": "Ticket booking section with date selection, traveler count, price breakdown, and book button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pphv7na0jv925s5jfp-sm-20b9d8c3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXCE",
+   "position": 218,
+   "caption": "Activity details section with inclusions, know before you book guidelines, and an area map.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppefngd0g5demwgh4v-sm-16662115.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXCF",
+   "position": 219,
+   "caption": "Tour location details alongside a horizontal grid of recommended alternative activities.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp01kbmrk11cmd33sn-sm-fd9efb91.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXCG",
+   "position": 220,
+   "caption": "Ratings and customer reviews section with traveler testimonials and destination highlights.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppwb7jcwe410bff7bh-sm-a2eb8631.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXCH",
+   "position": 221,
+   "caption": "Traveler contact details form with price summary sidebar during activity booking checkout.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp419e9898skkr6wae-sm-b252c8df.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXCJ",
+   "position": 222,
+   "caption": "Traveler information form with phone number filled in and order summary on the right.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppm1ectd113bfkvd7s-sm-19701ae7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXCK",
+   "position": 223,
+   "caption": "Payment card details form with cardholder name, card number, and expiration inputs.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppy4pys3bwejc0kb2k-sm-3a90d9ba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXCM",
+   "position": 224,
+   "caption": "Payment section with an expanded coupon code field above credit card entry inputs.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp3fcg0shgpnkg74a9-sm-dae570be.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXCN",
+   "position": 225,
+   "caption": "Coupon code entry with a reminder message prompting to apply the entered code.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp4r7shzy3k45k6faa-sm-e9e13be3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXCP",
+   "position": 226,
+   "caption": "Coupon code input displaying an invalid code error message in red text.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppyjsax9m876kj53cc-sm-d8f918fc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXCQ",
+   "position": 227,
+   "caption": "Credit card form with card number, Visa logo, expiration date, and billing details filled.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pppbf9dxpr251jgr1t-sm-c186e88d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXCR",
+   "position": 228,
+   "caption": "Payment card form with filled details and a checked option to save the card for future use.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pppn1cecchqvnqdy02-sm-f834871d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXCS",
+   "position": 229,
+   "caption": "Checkout review section with confirmation email, important activity info, and complete booking button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppnbw30yj56hddex9p-sm-0cb5f0e3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXCT",
+   "position": 230,
+   "caption": "Booking confirmation loading screen with an animated spinner and status message.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppd9nmj1a95krqzc5n-sm-c2bbc03c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXCV",
+   "position": 231,
+   "caption": "Trip confirmation page with itinerary details, mobile app download QR code, and recommended activities.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp8ekqwq66t7dmkfnp-sm-f12a01e8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSH7",
+    "01M6B04309G4BRAMZKSNX27AGV"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXCW",
+   "position": 232,
+   "caption": "Recommendations and website footer with destination links, partner services, and language selector.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppq89gdvv682fmgczz-sm-63b80be6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXCX",
+   "position": 233,
+   "caption": "Travel deals landing page with a promotional hero banner and search form for flights and stays.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppd6jjpfsm4zezz1vy-sm-5f571243.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXCY",
+   "position": 234,
+   "caption": "Weekend getaway hotel deals list displaying discounted member rates and hotel thumbnails.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp06wbasv2ktq46hnf-sm-958b20b9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXCZ",
+   "position": 235,
+   "caption": "Travel deals page showing member hotel discounts and inspirational vacation travel cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppwc3h1fhfcp23s815-sm-a4d683ea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXD0",
+   "position": 236,
+   "caption": "FAQ and terms and conditions section explaining hotel deals and One Key rewards discounts.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp8rbrz4qaavbny9na-sm-7dd54d1c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXD1",
+   "position": 237,
+   "caption": "Hero section for all-inclusive vacation deals with a promotional heading and banner image.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp7v5fmxrmjwd1qegv-sm-155c1bf3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXD2",
+   "position": 238,
+   "caption": "Grid of all-inclusive resort cards with member pricing, ratings, and location details.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppckf9z9m1q1x3ej9v-sm-0efefdb8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YKVVYY90TWSRWF1MZYC5YD",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXD3",
+   "position": 239,
+   "caption": "Package deals carousel followed by a search bar for destinations, dates, and guests.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pphj47ww7ac8x3qwxv-sm-02b35e47.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXD4",
+   "position": 240,
+   "caption": "Landing page for group hotel rates with an interactive quote request form overlay.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppxc1406gxbamqavm7-sm-c33f9f9a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXD5",
+   "position": 241,
+   "caption": "Group travel page highlighting expert team benefits and meeting space options beside quote form.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp9ppg1w9cx503rfk8-sm-fad9a721.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXD6",
+   "position": 242,
+   "caption": "Step-by-step explanation of the group hotel booking process alongside the quote form.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppxabh2rvx3vahb9mg-sm-36c47518.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXD7",
+   "position": 243,
+   "caption": "Customer testimonials and reviews section for group travel booking with quote form.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pps3hadb81nk2rfmp4-sm-12455790.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXD8",
+   "position": 244,
+   "caption": "Group hotel quote request form overlaying a resort hero background.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppp63t1cdhb8j6wwf2-sm-e84e441b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXD9",
+   "position": 245,
+   "caption": "Calendar popover opened for selecting check-in date on a group booking form.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp2wce3386ea2302ft-sm-e2baaf43.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXDA",
+   "position": 246,
+   "caption": "Calendar popover showing selected stay dates for group hotel booking.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppqbn610tskzsjy0ds-sm-ba2795e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXDB",
+   "position": 247,
+   "caption": "Group hotel quote form filled with dates and contact information fields.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppb5gh25a2hj97r23q-sm-6dde86fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFH",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXDC",
+   "position": 248,
+   "caption": "Group hotel quote form expanded with a second destination input field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp0pmqy44az6fdg1xa-sm-6f0a4579.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXDD",
+   "position": 249,
+   "caption": "Group hotel booking form with group type selected as Business Meeting.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppwqmc6hmrfavrr8d4-sm-cc88aa14.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXDE",
+   "position": 250,
+   "caption": "Group hotel booking form with ten rooms per night specified.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppw55ta059a0m71ght-sm-4168eff7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXDF",
+   "position": 251,
+   "caption": "Dropdown menu expanded to select hotel star rating range.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppz3tc8g95dej8mcwm-sm-e8d308d8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXDG",
+   "position": 252,
+   "caption": "Group hotel quote request form with an open star rating dropdown menu.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppbx40st61883dxshr-sm-9f9ecd0a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXDH",
+   "position": 253,
+   "caption": "Group hotel quote form showing selected star rating and nightly budget range slider.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp2tcmw2wpytt7mx52-sm-1fee8a93.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXDJ",
+   "position": 254,
+   "caption": "Group hotel quote form with contact name and email fields completed.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppcmzj8tjba39s7yre-sm-e043651f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFH",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXDK",
+   "position": 255,
+   "caption": "Follow-up group details form asking for event name, room types, and contact info.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppv57dyv8hteyt22yh-sm-e2f95709.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXDM",
+   "position": 256,
+   "caption": "Follow-up group hotel inquiry form with selected room type preference.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppj840tgqyxdakd023-sm-2e77a5b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXDN",
+   "position": 257,
+   "caption": "Room details modal dialog with daily room count inputs across dates.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp9grxgfxh16c8vcmg-sm-0270aaa3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXDP",
+   "position": 258,
+   "caption": "Room details modal dialog populated with requested room counts per date.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp1zefnmqjf0xpf0ka-sm-16ef1bf1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXDQ",
+   "position": 259,
+   "caption": "Group quote inquiry form showing updated room details with an edit option.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp5h1cvv574h00n0v8-sm-5a32f14f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXDR",
+   "position": 260,
+   "caption": "Dialog overlay to add meeting space specifications when requesting group hotel rates.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp1hheez179r26qawv-sm-495739b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXDS",
+   "position": 261,
+   "caption": "Meeting space dialog filled with attendee count, room dimensions, date, and duration.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppspcaqmnb0t09pj6t-sm-a0cba766.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXDT",
+   "position": 262,
+   "caption": "Meeting space form with catering and audiovisual equipment checkboxes selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppyazxm340tfgyvmcc-sm-6e72ab23.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXDV",
+   "position": 263,
+   "caption": "Sidebar quote form showing configured meeting space summary and contact input fields.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp6e19vn4rjx51z849-sm-3e4ccc23.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXDW",
+   "position": 264,
+   "caption": "Reservation dashboard displaying group booking details, assigned agent, and room breakdown.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppffrp9es3pcvbqkp9-sm-3657fe38.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXDX",
+   "position": 265,
+   "caption": "Hotel offers list with a left filter sidebar for bid status, star ratings, and amenities.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppg7chyysax4gzcqy6-sm-dae5c3fe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YKVVYY90TWSRWF1MZYC5YD"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXDY",
+   "position": 266,
+   "caption": "Form to modify comments and event details for a hotel group reservation request.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp95wa82br3xa62kgx-sm-65a67e84.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXDZ",
+   "position": 267,
+   "caption": "Form with filled comments outlining meeting space requirements for a hotel group request.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppg56mjt7a332fmyzx-sm-1efeb987.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXE0",
+   "position": 268,
+   "caption": "Reservation summary showing dates, room requirements, space specifications, and hotel offers.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppd3ct7n0nmhbcj1hw-sm-b36d19de.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXE1",
+   "position": 269,
+   "caption": "Dialog modal asking for confirmation and a reason before stopping hotel bidding.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppwfw7m4g47bxy0ckx-sm-105ef8cd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXE2",
+   "position": 270,
+   "caption": "Stop bidding confirmation dialog with a selected cancellation reason.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppcp5k24cjgad7d2qa-sm-c7c36a97.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFH"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXE3",
+   "position": 271,
+   "caption": "Account summary listing closed group requests with reactivation and copy options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppehwfr3tjgdn4aycq-sm-51f44796.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXE4",
+   "position": 272,
+   "caption": "Trips overview page with an empty state illustration and an option to find bookings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppz944dqkr32apn5r1-sm-29ef7055.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXE5",
+   "position": 273,
+   "caption": "Trips hub showing a saved vacation destination card with photo and dates.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp3qs4x8exqgnvqwea-sm-662653cd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXE6",
+   "position": 274,
+   "caption": "Create a new trip side panel with a trip name validation error over the trips overview.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppb78n1hyhp9kc5n44-sm-acbb7f90.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXE7",
+   "position": 275,
+   "caption": "Create a new trip side panel with trip name entered as San Francisco.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppb28baxbgksa3hxax-sm-37bdbbd3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXE8",
+   "position": 276,
+   "caption": "Trips page listing saved trips with a confirmation toast notification at the bottom.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp33ex8jmv9b4v0cc7-sm-cc12e01f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXE9",
+   "position": 277,
+   "caption": "Empty saves tab on a trip detail page with an invitation to save items and a Let's go button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppsa0fp3nfg3m2rnk0-sm-56039bff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXEA",
+   "position": 278,
+   "caption": "Trip detail view showing saved car rental, hotel suggestions, and an interactive map.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp436n6a77x1q1dekm-sm-4fb7fe45.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXEB",
+   "position": 279,
+   "caption": "Trip itinerary recommendations with activities, transportation options, and a map.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppfr0jnserwj0dg041-sm-a34ba3d6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXEC",
+   "position": 280,
+   "caption": "Destination guide and activities section alongside an interactive map.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp8wehqk10qh8js4my-sm-09d5f997.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXED",
+   "position": 281,
+   "caption": "Trip details page with an open menu displaying options to edit or delete the trip next to an interactive map.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pps2s23z1nghdygc95-sm-5a28a04e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXEE",
+   "position": 282,
+   "caption": "Edit trip side drawer open over the trip details view with form fields for trip name and description.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppd18n892vq5rz7kkp-sm-28b5c898.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXEF",
+   "position": 283,
+   "caption": "Edit trip drawer with an updated trip name entered into the text field above a save button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppzx7dkhjg42gvc8r7-sm-bffe94da.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXEG",
+   "position": 284,
+   "caption": "Trip details page with an updated title and a confirmation toast notification at the bottom.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppj4q2g184h0kz9j8d-sm-70ce3935.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXEH",
+   "position": 285,
+   "caption": "Slide-over drawer with fields to invite co-travelers to a trip via email.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp74a3vmnz3sqkhy17-sm-b11333ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSHZ",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXEJ",
+   "position": 286,
+   "caption": "Invite drawer with an entered email address to share a trip itinerary.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppfcje09g9qr9150fd-sm-4ea1b485.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSHZ",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXEK",
+   "position": 287,
+   "caption": "Invite drawer filled out with an email address and personalized message.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp0tmxe8z5eq052680-sm-c9296cf1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSHZ",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXEM",
+   "position": 288,
+   "caption": "Trip planner page showing a confirmation toast after sending an invite.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppk9krcppdzyg73aw3-sm-30343815.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXEN",
+   "position": 289,
+   "caption": "Bookings tab of a trip planner showing an empty state with no bookings yet.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pph9pzrysmdqqzxhqx-sm-03db0494.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXEP",
+   "position": 290,
+   "caption": "Dialog overlay prompting confirmation to delete the saved trip.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp62k99faq9hpnrqvd-sm-fb53a5e1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXEQ",
+   "position": 291,
+   "caption": "Trip planner screen showing a toast notification that the trip was deleted.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp18adab3mq7gypya4-sm-6aed6c41.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXER",
+   "position": 292,
+   "caption": "Destination travel guide header with photo collage, search inputs for dates and guests, and video section.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp07z4z37bb1pk9e9e-sm-50b8cbc8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXES",
+   "position": 293,
+   "caption": "Travel guide video player embedded with side navigation and written overview text.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppp1epnbds68pjf7mg-sm-bc32075e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSJB",
+    "01M4YKVVYY90TWSRWF1MZYC5YC",
+    "01M6B04309G4BRAMZKSNX27AH4"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXET",
+   "position": 294,
+   "caption": "Neighborhood guide grid highlighting places to stay with descriptions and review ratings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp4pntznftxasthv7e-sm-5574063a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXEV",
+   "position": 295,
+   "caption": "Hotel deals section with property cards, pricing, reviews, and hotel availability dates list.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppy1t3dgkfkw5rsv4w-sm-95db0100.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEP"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXEW",
+   "position": 296,
+   "caption": "Vacation rentals section showing listed properties with photos, prices, reviews, and dates.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppedz662xj6s6bvmnw-sm-df822bcc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEP"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXEX",
+   "position": 297,
+   "caption": "Travel advice section detailing public transportation and best times to visit with accordion blocks.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppvymzgnew4dsjjbzk-sm-b596a2c4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXEY",
+   "position": 298,
+   "caption": "Popular attractions grid with landmark cards, visitor ratings, and short descriptions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppm29ccehfhz8jeq3f-sm-b6dd9655.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXEZ",
+   "position": 299,
+   "caption": "Destination traveler reviews page with rating breakdown chart and individual feedback entries.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppcf59bf5m1cfvmcdn-sm-4fc0d10d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M7X0JX1RSS30Z1WKDCWDKXF0",
+   "position": 300,
+   "caption": "Travel guide browsing nearby cities and destination recommendations with photo cards and links.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppyyhhf1gzjawq38gf-sm-ea0e03a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEG1",
+   "position": 301,
+   "caption": "Empty notifications tab with a bell illustration and a button to explore travel deals.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp41j3kc0c7qg7dedp-sm-1d5b2556.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEG2",
+   "position": 302,
+   "caption": "Notifications list displaying booking status updates for recent hotel reservations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppq1k1syq07z8hjrnd-sm-8780e1d9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSDE",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEG3",
+   "position": 303,
+   "caption": "Empty messages tab with a chat bubble illustration and placeholder guidance.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp7ekakbg39se8txen-sm-e5c68279.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSF0"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEG4",
+   "position": 304,
+   "caption": "Message thread with hotel booking details, policy notice, and text input box.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp7fmm43733zc88jvd-sm-40a94283.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSF0"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEG5",
+   "position": 305,
+   "caption": "Composing a message to the hotel in the chat input field regarding a cancellation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppwdmy2w4wq8b2vfb9-sm-87a4116a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSES"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEG6",
+   "position": 306,
+   "caption": "Hotel chat conversation showing the sent message bubble and delivery status.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppz1839jv977j6bpxn-sm-9fb85df9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSDE",
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YKVVYY90TWSRWF1MZYC5YD"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEG7",
+   "position": 307,
+   "caption": "Hotel message thread displaying automated confirmation that the message was sent.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp6qh8xj75zr44hapj-sm-1e89a807.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSES"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEG8",
+   "position": 308,
+   "caption": "Notifications list showing booking alerts with an action menu open to mark an item as read.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppbx3jw4d12htm776j-sm-4800b9a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEG9",
+   "position": 309,
+   "caption": "Notifications feed with a canceled booking marked as read and an unread confirmed booking.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppy8vgxj0ez48z3h0w-sm-2ba15442.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEGA",
+   "position": 310,
+   "caption": "Travel home page with an open profile dropdown showing user rewards balance and account links.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppcvby3v9p9dacreh0-sm-d1778bcd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEGB",
+   "position": 311,
+   "caption": "Account overview displaying basic information, contact details, traveler settings, and sidebar nav.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppcz5bznx43twwqf85-sm-d5fe6239.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEGC",
+   "position": 312,
+   "caption": "Lower section of the profile page detailing travel preferences, reward programs, and sign out link.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp1stm7ac4ybjzm4c8-sm-8ec73cb6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEGD",
+   "position": 313,
+   "caption": "Basic information form with fields for name, bio, date of birth, gender, and accessibility needs.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppwqfmbv5nmwvhxepx-sm-1331de6e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEGE",
+   "position": 314,
+   "caption": "Basic information form with a filled-out bio section.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppwzpeqq8kspmvjdd0-sm-2183ae12.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEGF",
+   "position": 315,
+   "caption": "Basic information form with bio and date of birth fields completed.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppt2j68enbtph7wwt1-sm-3684571a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEGG",
+   "position": 316,
+   "caption": "Basic information form with bio, birth date, and gender selection marked.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppgdapx0jb2vz55mdp-sm-836bcb00.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEGH",
+   "position": 317,
+   "caption": "Basic information form scrolled down showing gender selection and a save button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp77w17174tqx850hj-sm-5b8a846e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEGJ",
+   "position": 318,
+   "caption": "Completed basic information form with accessibility option selected and a save button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppnp530zzkarhkz0ap-sm-ffb96d0e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEGK",
+   "position": 319,
+   "caption": "Account profile overview showing saved personal details, contact info, and rewards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppd36de2jwnxpe8q27-sm-2afc2862.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEGM",
+   "position": 320,
+   "caption": "Communications settings menu listing brand preferences and notification options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppx4pms8ewbacr1jpz-sm-f7c543ba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEGN",
+   "position": 321,
+   "caption": "Notification preferences categories for bookings and shopping communications.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp7vwvh2mmh192an17-sm-31ab63f4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEGP",
+   "position": 322,
+   "caption": "Offers and inspiration notification settings with email and SMS options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppp77v2zjzt9nwkw8s-sm-4a1953b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEGQ",
+   "position": 323,
+   "caption": "Offers and inspiration notification preferences with unchecked email and SMS options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp3czamavpf1a9d88b-sm-9df28bb8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEGR",
+   "position": 324,
+   "caption": "Offers and inspiration settings showing a circular loading spinner while saving.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp4e727hg80fdvr6ky-sm-d81e1f65.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEGS",
+   "position": 325,
+   "caption": "Notification settings screen displaying a confirmation toast notification at the bottom.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp42sbvtxe85t6xjwb-sm-ed31e833.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEGT",
+   "position": 326,
+   "caption": "Account management menu with Payment Methods selected in an accordion list.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp93dn3tkxd6cfgt5d-sm-0ea35934.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEGV",
+   "position": 327,
+   "caption": "Payment methods section indicating no saved payment cards are available.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp9ax5jvp4yz6v6c7c-sm-f1b1be9d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEGW",
+   "position": 328,
+   "caption": "Saved credit card details with masked card number, cardholder name, and a remove button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppkv8wwwqhp61k1rm3-sm-aae65de6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEGX",
+   "position": 329,
+   "caption": "Account credits page displaying rewards balance in sidebar and airline credit status in main panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppv9yk8h2jp69yv92k-sm-654c5e7b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEGY",
+   "position": 330,
+   "caption": "Security and account settings page with options for email, password, and account deletion.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp4p26tymjc8cvc4z6-sm-15ce013f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEGZ",
+   "position": 331,
+   "caption": "Account deletion survey asking why the user is leaving with a list of selectable checkboxes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp7abzw9dz889cxbqt-sm-d260af8c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEH0",
+   "position": 332,
+   "caption": "Account deletion exit survey with the other checkbox selected and a submit button below.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppkdsw8kvgfwrh6721-sm-9b31ba30.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEH1",
+   "position": 333,
+   "caption": "Account deletion warning listing lost rewards and perks with a permanent delete action button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp4cb9axh7nzzskk9z-sm-b5180765.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEH2",
+   "position": 334,
+   "caption": "Notice acknowledging account deletion request and processing time with a confirmation button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp1nmzx2czh8eavmet-sm-1ac332f8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEH3",
+   "position": 335,
+   "caption": "Account dashboard with a help and feedback section offering chat, help center, and call options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp6jw00mxzgyckzhyp-sm-c4bce307.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSED"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEH4",
+   "position": 336,
+   "caption": "Website feedback form with rating buttons, recommendation score, topic dropdown, and comment input.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppmxfnxgvcebpfwd39-sm-75fad66f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEH5",
+   "position": 337,
+   "caption": "Website feedback form with an overall satisfaction rating of five stars selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppn35v6esf5rm0ss4w-sm-1d290662.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEH6",
+   "position": 338,
+   "caption": "Website feedback form with satisfaction rating and a recommendation score of eight selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppm8ranehns9avj5ra-sm-ce1a9691.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEH7",
+   "position": 339,
+   "caption": "Website feedback form with rating, NPS score, and compliment topic selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppkj82nm8d4q30tt9e-sm-a4deb055.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEH8",
+   "position": 340,
+   "caption": "Completed feedback form with ratings, compliment topic, and text comments entered.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pprzppjs7e6cve6zgq-sm-dba5f680.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEH9",
+   "position": 341,
+   "caption": "Feedback confirmation page displaying a thank-you message after submitting.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppkz1campd1kkyf205-sm-accda32c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEHA",
+   "position": 342,
+   "caption": "Travel booking homepage displaying an opened sign-in popover with One Key rewards information.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppnyasvhtqbzdkqhjq-sm-8f9760d3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEHB",
+   "position": 343,
+   "caption": "Sign-in and account creation form with Google single sign-on and an email input field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppbr5evx6s11ffyvk9-sm-4d766c28.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEHC",
+   "position": 344,
+   "caption": "Sign-in screen showing an entered email address and an active continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp8w9p5e8bv7dgdnfs-sm-2ba805c5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEHD",
+   "position": 345,
+   "caption": "Password entry screen showing account email, empty password field, and remember me checkbox.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppvs311qp1em5w17mk-sm-3907fe21.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEHE",
+   "position": 346,
+   "caption": "Password entry form with masked password entered and an active sign-in button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppamhwmttpq98gdhdg-sm-1d145cd8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEHF",
+   "position": 347,
+   "caption": "Password entry form showing a top error banner for mismatched credentials.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppn65hmeb40wt9jd2z-sm-0a29778e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEHG",
+   "position": 348,
+   "caption": "Password entry screen with retyped password ready for sign-in submission.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppmz6ht7xnty7jwxej-sm-3755b989.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEHH",
+   "position": 349,
+   "caption": "Personalized home screen showing user account status, rewards cash banner, and recent searches.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppt2fxxmg3p5p4xxyy-sm-bb953b3d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEHJ",
+   "position": 350,
+   "caption": "Email entry field to request a password reset link.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pph4mx1ymkks347zma-sm-fab64d13.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEHK",
+   "position": 351,
+   "caption": "Completed email entry with an active button to send a password reset link.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp2cqvjv8gg2c2v903-sm-640bbdd9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEHM",
+   "position": 352,
+   "caption": "Password creation field with a visibility toggle button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppe5nzvtrtw62f3k0d-sm-57f7a78d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEHN",
+   "position": 353,
+   "caption": "Password entry showing strength indicator and character requirement guidelines.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp7v2kc5jcjtwpenp6-sm-7de00166.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEHP",
+   "position": 354,
+   "caption": "Validated password entry with a very strong strength indicator and active continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/ppzptp6cqshnqs4djc-sm-92b58b57.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M7X0PT6YFFQ86J9C0BK1XEHQ",
+   "position": 355,
+   "caption": "Password reset success message with a link to continue.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WZSAPF2518AWTKH6N74Z2F/pp0cv9j5enkwd4mtsm-sm-12cf1748.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  }
+ ]
+}

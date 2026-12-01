@@ -1,0 +1,2218 @@
+{
+ "slug": "lovi-49ze",
+ "name": "Lovi",
+ "platform": "mobile",
+ "pixlpin_url": "https://pixlpin.com/apps/lovi-49ze",
+ "screen_count": 160,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ00",
+   "position": 1,
+   "caption": "Splash with a frosted app logo tile centred on a soft purple and blue gradient background.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppekxd4fw3eh3n0880-sm-97fe5ccb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSDY"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ01",
+   "position": 2,
+   "caption": "Welcome page with a logo, an AI cosmetologist tagline, email sign-in and no-account buttons over a gradient.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pph9jp36bkq1r93b8a-sm-3d8e3b89.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ02",
+   "position": 3,
+   "caption": "Email entry page with an empty email field, a disabled Continue button and a support email above the keyboard.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp5ycj6erxt5c551qe-sm-9ecbf491.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ03",
+   "position": 4,
+   "caption": "Email entry page with a typed, blurred email address and an active purple Continue button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppb0zc3jtpgvn1ppth-sm-4247f8f5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ04",
+   "position": 5,
+   "caption": "Email entry page with a spinner beside the typed email while the address is being checked.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppcz98bgt1jvk4r0rp-sm-bb13a9e2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ05",
+   "position": 6,
+   "caption": "Email code entry with an empty verification field, a resend timer and a number pad.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppb4gfwnt4gf42wc96-sm-08894ae6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ06",
+   "position": 7,
+   "caption": "Email code entry with a six-digit code typed in, a resend countdown and an active Continue button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppr1623anty47282ce-sm-caddc5d7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ07",
+   "position": 8,
+   "caption": "Welcome page with a logo, tagline and a spinner in the lower button as sign-in finishes.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppfqfswn0ew0q2k63t-sm-b13a360b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ08",
+   "position": 9,
+   "caption": "Smiling 3D mascot face greeting the user with an intro message about boosting skincare results.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppat25w523nqad1sjs-sm-74768af6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSE1"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ09",
+   "position": 10,
+   "caption": "Age question from a smiling mascot with five rounded age range options to pick from.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppry70609fbbaye28d-sm-4a94f09f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ0A",
+   "position": 11,
+   "caption": "Age question with the 25 to 34 option highlighted by a pink outline.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppadmmdt027p2zw2d2-sm-5bcb83f6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ0B",
+   "position": 12,
+   "caption": "Skin sensitivity question with sensitive and non-sensitive option cards with icons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppm42vw5g1exs33jbe-sm-75601500.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ0C",
+   "position": 13,
+   "caption": "Encouraging message from a 3D smiling mascot with a Let's start button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppnd1j7bktkhr84adw-sm-cccaed61.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ0D",
+   "position": 14,
+   "caption": "Multi-select list of skin concerns with icons and empty check circles; Next button disabled.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppk0trr8f17dmak0ep-sm-8983bae9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ0E",
+   "position": 15,
+   "caption": "Skin concerns list with Pimples or acne checked in pink and the Next button now active.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppzx7m11eqzh517a1t-sm-c64cb0bc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ0F",
+   "position": 16,
+   "caption": "Scrolled skin concerns list with icons for puffy eyes, dryness and more, Dark circles checked.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppte7hyn3qbtnf5yat-sm-ca292d61.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ0G",
+   "position": 17,
+   "caption": "Skincare budget question with four price tier options, each with a colored icon and short note.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pphb6rhppehpxerv57-sm-dea2495b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ0H",
+   "position": 18,
+   "caption": "Skin questionnaire asking about chronic conditions, with selectable tiles for rosacea, eczema and psoriasis.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppt501d1t6x2nbzjqn-sm-d4058f45.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ0J",
+   "position": 19,
+   "caption": "Chronic skin conditions question with \"No, I don't\" selected and an active Continue button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp1x7x64rx6pr6ety1-sm-c113d020.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ0K",
+   "position": 20,
+   "caption": "Question asking whether to add a Korean skincare routine to the plan, with a photo and Yes or Not Now.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppcwd7yga74mqawm4e-sm-792f052d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ0M",
+   "position": 21,
+   "caption": "Notification permission prompt with a phone lock screen mockup showing a skincare reminder.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppwzz17gndz6es1pth-sm-7c3de72c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEF",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ0N",
+   "position": 22,
+   "caption": "Face scanner intro with a face photo labeled with wrinkles, pigmentation and oily skin callouts.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp0tmx7s2c777pbg5s-sm-4a5e4db9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ0P",
+   "position": 23,
+   "caption": "Face scan tip card over a selfie camera view telling the user to find an area with good lighting.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp1pvas6s2375z4q3d-sm-06460a1c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ0Q",
+   "position": 24,
+   "caption": "Face scan tip card over a camera view advising removing glasses and makeup for best results.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppwmqqrvyysz75gg3p-sm-8cf7e06b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ0R",
+   "position": 25,
+   "caption": "Plain white prompt asking to allow camera and photo gallery access to scan skin, with a Continue button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pph4x2v0sscpj68fch-sm-e1939627.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ0S",
+   "position": 26,
+   "caption": "Dark face scanner view with a lighting OK indicator, help and close buttons, and a glowing Start button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp5xyz47rapd42ebc9-sm-25d2f933.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ0T",
+   "position": 27,
+   "caption": "Face scanner with an oval ring partly filled green, prompting the user to move their head slowly.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppdr1dyj04y7xh70mn-sm-7d804dc0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSFW",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ0V",
+   "position": 28,
+   "caption": "Face scanner with the oval progress ring fully filled in green as the head scan completes.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppvzcgbdjv37prwjgq-sm-4d7980e0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ0W",
+   "position": 29,
+   "caption": "Sheet over a blurred camera asking to allow photo processing for algorithm training, with two choices.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppa077jawc0r5t0qea-sm-6b2a749e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEF",
+    "01M4YAQY86RV15AGB8FWMYRSH3"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ0X",
+   "position": 30,
+   "caption": "Black loading view with two progress bars for analysing scan results and building a scan report.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppcmxnbnj4250nvmyz-sm-5192ab94.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ0Y",
+   "position": 31,
+   "caption": "Dark loading view with two checked progress bars for analysing scan results and building a skin report.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp88gh3acmqqg24s0w-sm-4aa550e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ0Z",
+   "position": 32,
+   "caption": "Skin analysis results with filter chips for wrinkles and freckles above a card on post-acne spots on cheeks.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppwx0q358dqsth1mk1-sm-fe2b83ae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ10",
+   "position": 33,
+   "caption": "Skin analysis report listing face-area concerns with cropped face photos above filter chips for skin issues.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp49b2fqhaeyg351kc-sm-13cfbe41.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ11",
+   "position": 34,
+   "caption": "Skin analysis report scrolled to skin strength cards and a skin profile summary of goal and skin type.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppk52pzseezs2s6fsx-sm-456c93fe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ12",
+   "position": 35,
+   "caption": "Skin strengths carousel swiped to a balanced hydration card above the skin profile summary.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppy6egp3dm21jyayek-sm-76d46c89.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ13",
+   "position": 36,
+   "caption": "Main goal validation card with face crops, an alignment badge and a scale from not present to aligns.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppa4evjr640zvdngza-sm-f378d118.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ14",
+   "position": 37,
+   "caption": "Numbered skincare recommendations for post-acne spots covering cleansing, treatment, hydration and SPF.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pppbrs6f28rxsr0vwh-sm-4258d4aa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ15",
+   "position": 38,
+   "caption": "Generate routine card with product thumbnails and a message from the AI skincare assistant summarizing the report.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppa2zg3xmsvy2f3vrz-sm-b4d38917.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ16",
+   "position": 39,
+   "caption": "Blank light gray page with a small centered loading spinner.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp01zmkvvhgq209jdh-sm-2ca28ccc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ17",
+   "position": 40,
+   "caption": "Dark starry loading page showing a large product count while the skincare program is tailored.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppdcqgynzgqfzdxyy5-sm-5782a582.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ18",
+   "position": 41,
+   "caption": "Personalized skincare program reveal with a large number of matched products on a gradient background.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppznqezjteeb8v77ka-sm-2d8f4a7a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ19",
+   "position": 42,
+   "caption": "Commitment prompt with a slide-to-commit control and a cited research card below.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp8b2b7vgg2jyvf3hf-sm-869fd451.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ1A",
+   "position": 43,
+   "caption": "Completed slide-to-commit control with a celebratory message and falling confetti.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp436gvv7wgtxba06q-sm-d4ff59ad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSG4"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ1B",
+   "position": 44,
+   "caption": "Premium paywall with before and after photos, a free trial toggle and weekly or yearly plans.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppnwk22jm39ewvyc3h-sm-5048d55f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ1C",
+   "position": 45,
+   "caption": "Personalized skincare routine with morning, evening and weekly tabs and a recommended cleanser product.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppkfrtksxd21wqjsse-sm-d78780bf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSEG"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ1D",
+   "position": 46,
+   "caption": "Feedback request sheet with a support agent photo, personal note, signature and two buttons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppdsw3yqgkmcs3qmh2-sm-39266fc8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ1E",
+   "position": 47,
+   "caption": "Daily home with a greeting, day selector and checklist of first steps and daily plan tasks.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppj9hhbqd9baycezeb-sm-5c88363d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDF",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ1F",
+   "position": 48,
+   "caption": "Premium paywall with before-and-after photos, free trial toggle, and weekly or yearly plan options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppz68ajtm3astr5yxr-sm-dbbe12b3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ1G",
+   "position": 49,
+   "caption": "Premium paywall with free trial switched on, showing 3-day trial plans and a start trial button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp62pajy95pxph4w6b-sm-aeb342bb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ1H",
+   "position": 50,
+   "caption": "Loading spinner over a blurred premium paywall while the trial purchase processes.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppz0979n7rwmepn72r-sm-79f26e13.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ1J",
+   "position": 51,
+   "caption": "AI skincare assistant start page with a smiling avatar, suggested prompt bubbles, chat history and New Chat button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppe20xm83h1gwbc1r3-sm-5d8e8038.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ1K",
+   "position": 52,
+   "caption": "Empty AI chat with suggested skincare question bubbles and a message field above the keyboard.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppkt3e1s26j6wc5y2z-sm-fa4aec52.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ1M",
+   "position": 53,
+   "caption": "AI chat with a typed breakout question in the message field and an active send button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppzjh6ypeht124ptey-sm-bb85c66d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ1N",
+   "position": 54,
+   "caption": "Sent question bubble in an AI chat with a typing indicator while the assistant composes a reply.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppmzsd7wpzf0ypky0n-sm-c2a8e572.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ1P",
+   "position": 55,
+   "caption": "AI assistant reply recommending skincare products for a breakout under the user's question bubble.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp9gb1fqdrqwrzy0ts-sm-99fae1d6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ1Q",
+   "position": 56,
+   "caption": "End of an AI skincare answer followed by suggested follow-up question bubbles and a message field.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp1zpmpcvd8q3shf98-sm-3a7faeed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ1R",
+   "position": 57,
+   "caption": "Full list of suggested skincare chat prompts over a blurred background with a close button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppyhd60djhem32vypr-sm-399396b4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ1S",
+   "position": 58,
+   "caption": "AI chat reply long-pressed, with a context menu offering Copy Text, Add to Saved and Share.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp9ka06d36kyb1q680-sm-d1fbd6ca.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ1T",
+   "position": 59,
+   "caption": "AI skincare assistant chat with a bookmarked reply and a question input field at the bottom.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppxq33es4jzm4c5vmh-sm-24ce66e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHX",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ1V",
+   "position": 60,
+   "caption": "Overlay to start a new scan with Face and Cosmetics & Food cards showing remaining free scans.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp7np0r8h8e89pf8f8-sm-6b84ebd8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ1W",
+   "position": 61,
+   "caption": "New scan picker overlay with Face and Cosmetics & Food options and a close button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppjxb60kgsmh469sr0-sm-7be63139.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ1X",
+   "position": 62,
+   "caption": "Product scan tip showing a hand holding a cleanser in a camera frame, step one card and Next button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppnjyzab7ab9p7we86-sm-847f84cb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ1Y",
+   "position": 63,
+   "caption": "Second tutorial tip suggesting uploading a product photo from the gallery, with a Got it button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp1vfk12955svj8kq9-sm-5d81612f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ1Z",
+   "position": 64,
+   "caption": "Camera viewfinder with scan frame corners, shutter button, gallery picker and remaining scans count.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppfdeh3kb65rm65vd2-sm-988f0a8a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ20",
+   "position": 65,
+   "caption": "Captured product photo with a scanning line animation and a processing the image message.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppaznjhq928qyvq3gv-sm-b8ef76fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ21",
+   "position": 66,
+   "caption": "Scanned skincare product result with an 80% fit score, ratings, Amazon price and action buttons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppsmhnawaasdyw8p65-sm-5a580ee3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ22",
+   "position": 67,
+   "caption": "Report form asking what's wrong with the scanned product, with a list of radio-button reasons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppwp9cz0dwhca3saej-sm-a950c2ab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHS"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ23",
+   "position": 68,
+   "caption": "Scrolled list of report reasons including shops and prices and other, with a disabled Next button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppx1ak64b8j5tszamj-sm-cb30d610.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHS"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ24",
+   "position": 69,
+   "caption": "Report reason list with Other selected by a pink check and an active blue Next button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppynfa3frvt5ydnaw7-sm-6d2c2e3c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSHS"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ25",
+   "position": 70,
+   "caption": "Empty text box asking what's wrong with the product, with a Skip link and keyboard open.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppbw8fx0en95xetr1s-sm-ee118b9f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHS"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ26",
+   "position": 71,
+   "caption": "Feedback text box filled with a short note, a smiling mascot and an active Next button above the keyboard.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp91necrwvxys5992d-sm-a4f8a699.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHS"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ27",
+   "position": 72,
+   "caption": "Scanned skincare product page with an 80% fit score, ratings, an Amazon price and a Wrong? report button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppsmhnawaasdyw8p65-sm-5a580ee3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ28",
+   "position": 73,
+   "caption": "Daily skincare home with a day selector, first-steps checklist and morning and evening routine tasks.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp9r8xgqs7tv3amngp-sm-edefb496.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ29",
+   "position": 74,
+   "caption": "Evening home view with day 1 marked complete and the daily plan tasks checked off.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppnejrae81hdcn3cr0-sm-5080a7ff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ2A",
+   "position": 75,
+   "caption": "Completed routine tasks, a skin diary mood picker with face icons and recommended routine products.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppgfkkpf1fa40v2ap0-sm-59598670.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ2B",
+   "position": 76,
+   "caption": "Recommended skincare products in a horizontal card row with fit scores and Amazon price buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppdntrn01nbvcz4pcn-sm-5619aa43.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ2C",
+   "position": 77,
+   "caption": "Suggested questions for an AI cosmetologist, an ask field and a blurred daily affirmation to reveal.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppqamsy9395zkw5n6d-sm-7552e1ba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ2D",
+   "position": 78,
+   "caption": "Guided morning routine video with a woman cleansing, step cards and playback controls.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppsmf3n502771sv1q3-sm-849cf02e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSJB",
+    "01M4YKVVYY90TWSRWF1MZYC5YC"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ2E",
+   "position": 79,
+   "caption": "Routine video on step 2, toner, with a step card row, scrubber and play controls.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppprhqsmr3333zkh5w-sm-909b6df8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSJB",
+    "01M4YKVVYY90TWSRWF1MZYC5YC"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ2F",
+   "position": 80,
+   "caption": "Loading transition for routine step 3, face serum, over a blurred gradient with player controls.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp3wc1wx98t7491qwm-sm-4adc5d2b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ2G",
+   "position": 81,
+   "caption": "Skin diary entry with an empty photo placeholder, skin feeling rating and morning and evening routine chips.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppcct76k8bwst7y5qm-sm-19011655.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ2H",
+   "position": 82,
+   "caption": "Skin diary entry with an attached selfie photo, skin feeling Good and routine step chips to tick off.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp1n9pnb5nnnrmcxdr-sm-8832610b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCS",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ2J",
+   "position": 83,
+   "caption": "Skin diary with morning routine chips animating away as steps are marked done, beside an attached photo.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pprm33wp7mprf0zgmx-sm-22f0d428.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ2K",
+   "position": 84,
+   "caption": "Skin diary questions about period, supplements, sleep and activity with choice chips and sliders.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppfj66zrzkynj4ggrv-sm-0db5d0b9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ2M",
+   "position": 85,
+   "caption": "Supplements question expanded into an empty text box with the keyboard open in a skin diary.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppzxyk659ywby2mesv-sm-5e9bb043.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ2N",
+   "position": 86,
+   "caption": "Supplements text box filled with \"vitamin D\" and the keyboard open in a skin diary.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp1w2kdpsdfjc1tm9j-sm-28346f93.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ2P",
+   "position": 87,
+   "caption": "Sliders for sleep, physical activity and sun exposure plus other factor chips in a skin diary.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp9qn38a90758jzpbe-sm-4e67ef25.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ2Q",
+   "position": 88,
+   "caption": "Sleep slider moved to Great with a smiling emoji bubble above it, among other skin diary questions.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp968ym22yjvajbtsm-sm-a6646032.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ2R",
+   "position": 89,
+   "caption": "Skin diary questions on sleep, activity and sun exposure answered with emoji sliders.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp8jzpk48rpsctxjjf-sm-ccb5abc5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ2S",
+   "position": 90,
+   "caption": "Skin diary with lifestyle factor chips, a water glass counter and an empty note field.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppy4xhee4j8zf49vd3-sm-c45c0878.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ2T",
+   "position": 91,
+   "caption": "Skin diary water counter raised to 4 of 8 glasses, with factor chips and a note field.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppm8v22yetyd7qqvq7-sm-47d76ba4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ2V",
+   "position": 92,
+   "caption": "Skin diary scrolled to the note field below factor chips and the water counter.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppf42w8ss44mrgn2tb-sm-2753bcdb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ2W",
+   "position": 93,
+   "caption": "Skin diary with a typed note about hydrated skin above the Complete button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppt7e703f205cdtyg9-sm-96019753.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ2X",
+   "position": 94,
+   "caption": "AI assistant reply with skincare advice, suggested question bubbles and a message field.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppms0mmws39pk5ttqk-sm-76038bdf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ2Y",
+   "position": 95,
+   "caption": "Daily plan with checked routines and confetti, a skin mood picker and product cards.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppx1kjztnza3c7prez-sm-edf69bf7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSG4"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ2Z",
+   "position": 96,
+   "caption": "Daily plan with all routines and the skin diary checked off above recommended product cards.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp2f8t4h4pnpnmpxp7-sm-0b644015.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ30",
+   "position": 97,
+   "caption": "Home feed with AI cosmetologist question chips and a daily affirmation card on a soft purple gradient.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppcnkmgrjy5xdbfykf-sm-bc412fe0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ31",
+   "position": 98,
+   "caption": "Share affirmation sheet with a gradient quote card and options for Stories, Post, Copy Text and Save.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppqp1hfmjgxbm20ef8-sm-f2ea4664.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ32",
+   "position": 99,
+   "caption": "Share affirmation sheet with the copy option changed to a Copied! confirmation label.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp86770sbnq8w4ajgx-sm-70514371.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M67G22YENMGM1A27TEWVZZ33",
+   "position": 100,
+   "caption": "Gift card offer for a one-week premium membership with a 3D gift box and a Send gift card button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppcgb9wq45q1jaqf7n-sm-ff3683f7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW48",
+   "position": 101,
+   "caption": "Products tab with a cosmetics search bar, shelf shortcuts and swipeable product cards with fit scores.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppekcneast1pnrvyzx-sm-9b3c12a2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW49",
+   "position": 102,
+   "caption": "Products tab scrolled sideways to Recent Scans, above a carousel of recommended acne spot patches.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp5hr99pnj6e1ybycr-sm-b80a5b4a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW4A",
+   "position": 103,
+   "caption": "Recommended skincare product cards with fit percentages and Amazon price buttons in horizontal rows.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppbad1695fnpf013eq-sm-57a7f56d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW4B",
+   "position": 104,
+   "caption": "Hydrating serum recommendations shown as product cards with fit scores and Amazon prices.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppepsjwgwz6q64dfqg-sm-10f10704.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW4C",
+   "position": 105,
+   "caption": "Cosmetics search field with a list of popular product searches, heart icons and an open keyboard.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp66kb3bqj44vx9jcd-sm-52199284.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW4D",
+   "position": 106,
+   "caption": "Search results for a typed brand name listing skincare products with thumbnails and heart icons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pprqkgp9gjhk9106vw-sm-ac460fad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW4E",
+   "position": 107,
+   "caption": "Scrolled list of brand search results showing skincare products with thumbnails and heart icons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppgzs01wqrhwp1gwkd-sm-4996655d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW4F",
+   "position": 108,
+   "caption": "Product sheet loading with grey placeholder shapes for an image, title and score cards.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppb8krtjgrm7xx00h1-sm-d32824ed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDC",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW4G",
+   "position": 109,
+   "caption": "Moisturizer details with a product photo, a 67% fit score, skin fit ratings and an Amazon buy price.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppdwr564a2qrsfgn8e-sm-4bd6635b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW4H",
+   "position": 110,
+   "caption": "Personalized skincare routine with morning, evening and weekly tabs and a recommended cleanser card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp3raqrdfzwcnn499a-sm-c2afc60b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW4J",
+   "position": 111,
+   "caption": "Expanded routine formula panel listing skin goal, age, skin type, price range and concerns.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp5k3b844ze1t4svz4-sm-1a6c11ec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW4K",
+   "position": 112,
+   "caption": "Morning routine step for a moisturizer with fit score, verification badge and reason it was picked.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp197vxe5ebhjjdv55-sm-2c3b7760.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW4M",
+   "position": 113,
+   "caption": "Routine scrolled into the evening section showing a pre-cleanser oil with fit and verified badges.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppw5pmebc5g3x96fxs-sm-162f3f0c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW4N",
+   "position": 114,
+   "caption": "Buy routine page with Essential, Advanced and All Extra tiers and selectable pre-cleanser products.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp01hmwvrfbykxwnrk-sm-a9e33268.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSH6"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW4P",
+   "position": 115,
+   "caption": "Essential routine tier with a sunscreen step offering three product options to choose from.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppg9cabs0whjj8wec0-sm-b1156d42.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSH6"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW4Q",
+   "position": 116,
+   "caption": "Skincare shelf tab listing one saved cleanser with its fit score and a cart icon.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppeezwt0z906ats3v8-sm-9e1a1990.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW4R",
+   "position": 117,
+   "caption": "Scans tab listing a previously scanned balm with its fit score and time scanned.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp1h2tc88awwex0s2v-sm-cf688d50.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW4S",
+   "position": 118,
+   "caption": "Sunscreen moisturizer detail sheet with product photo, 87% skin fit score, ratings and Amazon price.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppmak1yat8nwvsv2zb-sm-0cae7dd9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW4T",
+   "position": 119,
+   "caption": "AI assistant explanation of product suitability with suggested follow-up questions and buy link.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppjdajkpk59j02fan7-sm-278ac4d0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW4V",
+   "position": 120,
+   "caption": "Alternative skincare products in a sideways carousel with fit scores and prices, then application tips.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pppyt60xgk1xrhgbyv-sm-453d302a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW4W",
+   "position": 121,
+   "caption": "How-to-apply instructions for sunscreen with a tutorial video link and overall review rating.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp11w1ycm0jaa0x5q0-sm-6b03906f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW4X",
+   "position": 122,
+   "caption": "Review summary with 4.5 rating, sources and lists of positive and negative review points.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppf7gpcvw7pd5xb73d-sm-42c2f40d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW4Y",
+   "position": 123,
+   "caption": "Full ingredient list for a moisturizer followed by an Amazon buy-online option with price.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppznvgac8wnc4d90sh-sm-0e9bed3b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW4Z",
+   "position": 124,
+   "caption": "Save product overlay with My Shelf and Wishlist tiles over a blurred product page.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp3hsdg5vfercabm3q-sm-23a6e65a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW50",
+   "position": 125,
+   "caption": "Sunscreen product page with photo, 87% skin fit score, ratings and Amazon buy price.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp4mv1dvhj4a40kjbk-sm-2cce8ce7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW51",
+   "position": 126,
+   "caption": "Sunscreen product page with filled heart showing it was saved to the wishlist.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp480z8kkhc4wfe11h-sm-51b842e4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFD"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW52",
+   "position": 127,
+   "caption": "Product fit assessment with an 87% gauge and a written explanation of skin suitability.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppvhnbb41yxjs5k7mh-sm-ea95b51a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW53",
+   "position": 128,
+   "caption": "Numbered breakdown of skin fit, effectiveness and safety along a vertical timeline.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp7wyq6y6y7x6x6y63-sm-9f504535.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW54",
+   "position": 129,
+   "caption": "List of scientific sources with organisation logos and links behind a product assessment.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppvjgb8shgtth5rc4e-sm-0a13c423.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW55",
+   "position": 130,
+   "caption": "Sources list ending with a medical director's photo, signature and approval credit.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pphjycq0924xvm0sex-sm-ac19434f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW56",
+   "position": 131,
+   "caption": "Insights page with swipeable article cards about the scanners and a skincare trends section with photos.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppn5rxqjta5e1ee0r9-sm-ab1051dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW57",
+   "position": 132,
+   "caption": "Scrolled insights feed with article cards, a face massage carousel and skincare guide cards.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp55whv5qb93ym80ej-sm-2791ed08.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW58",
+   "position": 133,
+   "caption": "Skincare guide cards in a horizontal row with tags, read time and a lock on premium content.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppx8gvgeseegm41d85-sm-fd1d02f3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW59",
+   "position": 134,
+   "caption": "Step-by-step skincare video guides carousel with a Watch & Learn button below guide cards.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp3bvg7q9e34ewef26-sm-bfee2b14.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW5A",
+   "position": 135,
+   "caption": "Story-style article page showing a phone scanning a cleanser bottle with segmented progress bars.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppc2jffbxv9gyze5av-sm-4f63aec7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSHQ"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW5B",
+   "position": 136,
+   "caption": "Story slide with a photo of a hand scanning a skincare tube and an Upload photo option.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp0gym6xmqmess0qj3-sm-bb7f1c28.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSHQ"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW5C",
+   "position": 137,
+   "caption": "Forehead massage program detail with a large photo, target and time chips, about text and a start button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppxet06tv74yn6tpav-sm-ebfe9411.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW5D",
+   "position": 138,
+   "caption": "List of five massage videos with thumbnails and durations above a start full program button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppdsgapnq60xtcyaaf-sm-dd857a52.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW5E",
+   "position": 139,
+   "caption": "Scrolled list of facial massage video lessons with thumbnails and minutes, plus a start program button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppwbcnenh3z0d679vd-sm-21ed6925.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW5F",
+   "position": 140,
+   "caption": "Paywall for a hair treatment guide with a checklist of benefits, lifetime price and continue button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppqsbmj3zh7w6bm0hp-sm-96320720.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW5G",
+   "position": 141,
+   "caption": "Profile tab with an avatar placeholder, user name and a monthly scans and diary calendar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppwkfyrr9jhdee5f4m-sm-48d287f8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFV"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW5H",
+   "position": 142,
+   "caption": "Profile menu grouped into personal and help sections with skin profile, routine, subscription and FAQ rows.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppey1m8acap8x7qdgk-sm-28e4c75a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW5J",
+   "position": 143,
+   "caption": "Bottom of the profile menu with social links, legal pages, log out, delete account and version info.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp1mxtkzcmfbenmq8k-sm-c23ff07a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW5K",
+   "position": 144,
+   "caption": "Profile with an uploaded photo avatar above a scans and diary calendar and a premium upgrade button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppjbcsatzyqa5nayk9-sm-ff10eeaf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFV"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW5M",
+   "position": 145,
+   "caption": "Skin profile list with face scan photo, target goal, gender, age and skin type rows and a Close button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppt20zmw1ajfp510fy-sm-aa7a5d1c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW5N",
+   "position": 146,
+   "caption": "Scrolled skin profile list showing skin concerns, skin and health conditions and focus face area.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppmr0n2hg5wh12py36-sm-86dddc1f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW5P",
+   "position": 147,
+   "caption": "Routine preferences list with price range, current routine and Korean skincare settings and a Close button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppxtbe79bcc0nm0zcn-sm-15928ff5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW5Q",
+   "position": 148,
+   "caption": "Budget question with four price tier option cards, each with an icon and short description.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppgk55maspn5tspw0w-sm-c4385831.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW5R",
+   "position": 149,
+   "caption": "Routine preferences list showing the updated Professional & Innovative price range.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppds0znq8ftse87g0x-sm-1d5fc1c9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW5S",
+   "position": 150,
+   "caption": "Progress tracking sheet with an assistant message, a dated face scan entry, on-track badge and scan button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp7mm89yc2296jx29x-sm-922c7f19.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW5T",
+   "position": 151,
+   "caption": "App settings with a single language row and a note about changing it in system settings.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppjscmzz1k16373jzt-sm-e87a05e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW5V",
+   "position": 152,
+   "caption": "Log out confirmation dialog warning face scans will be deleted, over a profile menu with legal links.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp1sh7j7qmqq8e3cqt-sm-a3e9d921.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW5W",
+   "position": 153,
+   "caption": "Reset account confirmation dialog warning that all data and progress will be permanently deleted.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppaz493j7hy9xnw01s-sm-4edf8f14.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW5X",
+   "position": 154,
+   "caption": "Sign-in welcome with logo on a purple-blue gradient, email sign-in button and no-account option.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp1fytxa9e48zwrq8f-sm-1dd5b85d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW5Y",
+   "position": 155,
+   "caption": "Registered email entry with an empty field, disabled Continue button and keyboard open.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppt3kt9m19550vthzb-sm-9e2da1e3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW5Z",
+   "position": 156,
+   "caption": "Email entry filled in with an enabled glowing Continue button above the keyboard.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppq5ywxx1rtarav0k7-sm-85705fff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW60",
+   "position": 157,
+   "caption": "Email verification code entry with resend countdown, disabled Continue button and number pad.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/ppej9z5h8j096d02yc-sm-052d7c76.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW61",
+   "position": 158,
+   "caption": "Six-digit email verification code entered with an enabled Continue button and number pad.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp754vbmg174n7s1h7-sm-76089ede.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW62",
+   "position": 159,
+   "caption": "Welcome back message with a smiling gradient blob illustration and a Let's start button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp4ph6ps8gjd7grm0j-sm-e8fac8aa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M67G578TBSGE0B2PQWZDTW63",
+   "position": 160,
+   "caption": "Daily skincare plan home with day selector, routine checklist with locked tasks and premium upsell.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M676YPTY3P5VVP0AXKT3GJ2Z/pp028mxhfzkh1bt4tg-sm-87a12dd1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  }
+ ]
+}

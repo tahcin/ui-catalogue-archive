@@ -1,0 +1,3991 @@
+{
+ "slug": "myfitnesspal",
+ "name": "MyFitnessPal",
+ "platform": "mobile",
+ "pixlpin_url": "https://pixlpin.com/apps/myfitnesspal",
+ "screen_count": 290,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB37",
+   "position": 1,
+   "caption": "App splash screen with a white logo centered on a solid blue background.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppkmkekyp4zcg7ehjt-sm-df8a29b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSDY"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB38",
+   "position": 2,
+   "caption": "Welcome screen featuring an onboarding carousel with workout imagery and sign-up options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppwg6ksm3scs25seve-sm-e77fbcef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB39",
+   "position": 3,
+   "caption": "Welcome screen carousel slide highlighting mindful eating with nutrition stats overlay.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppd306d6sc93pjtt39-sm-c932154a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB3A",
+   "position": 4,
+   "caption": "Sign-up options screen offering email, Google, and Apple login methods.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppe7dsck5c9sasvdm9-sm-23215461.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE1"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB3B",
+   "position": 5,
+   "caption": "Account setup prompt asking for first name with an open keyboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppvkes7xxy54wk9d4e-sm-50c06afb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB3C",
+   "position": 6,
+   "caption": "First name input step with entered name and Next button at the bottom.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppeesshzky4zss5m9f-sm-2ad05cb0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB3D",
+   "position": 7,
+   "caption": "Goals selection list displaying multiple fitness options with checkboxes.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppphyn86qhj1480e12-sm-1f70d3ed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB3E",
+   "position": 8,
+   "caption": "Goals questionnaire with Gain Weight selected among health goals.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppr6v7vre2ysqaw3tb-sm-97bad6b5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB3F",
+   "position": 9,
+   "caption": "Motivational interstitial about food tracking with a progress indicator and Next button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppn1jxk9p7jt7hb1cr-sm-2df62571.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB3G",
+   "position": 10,
+   "caption": "Healthy habits selection screen with unselected pill tag chips and a progress bar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppmvfjj21bw3gqhqpm-sm-a59ccf64.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB3H",
+   "position": 11,
+   "caption": "Healthy habits selection screen with multiple highlighted chips and a Next button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pprddanqt957kwadff-sm-6c8d6786.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB3J",
+   "position": 12,
+   "caption": "Motivational interstitial featuring a graphic illustration about building small habits.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pprfgdtg9dwv21vk75-sm-81c675af.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB3K",
+   "position": 13,
+   "caption": "Questionnaire asking about meal planning frequency with radio button options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppkrwz5ncqd2b30w0g-sm-28b9efe2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB3M",
+   "position": 14,
+   "caption": "Activity level questionnaire with detailed radio button options and descriptions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppsp1xw9p55qn94y4x-sm-02369a7a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB3N",
+   "position": 15,
+   "caption": "Demographic form with biological sex selectors, age field, and location inputs.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppvs35shcq94jfg61d-sm-3005847e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB3P",
+   "position": 16,
+   "caption": "Completed demographics form with sex, age, country, and postal code filled in.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp8dygzxg67k8s7z7q-sm-8daba6b2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB3Q",
+   "position": 17,
+   "caption": "Form to enter height, current weight, and goal weight in imperial units.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppm8pcbh83d2a1cb8m-sm-7961506e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB3R",
+   "position": 18,
+   "caption": "Form to enter height, current weight, and goal weight in metric units.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pphb3yw96c72x6m8ew-sm-c296306f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB3S",
+   "position": 19,
+   "caption": "Completed form with height, current weight, and target weight entered in metric units.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppc8gjyaa4k4k5v0e6-sm-7d021901.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB3T",
+   "position": 20,
+   "caption": "Weekly weight gain goal selection with radio buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pped461t7wp303m1pm-sm-521add6d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB3V",
+   "position": 21,
+   "caption": "Account creation form with email, password fields, and terms agreement checkbox.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp7775c7fs4nm3tyw0-sm-181caacb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB3W",
+   "position": 22,
+   "caption": "Sign-up form with email and password fields, unchecked legal terms, and a next button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppdevvcvqf5g6agq2r-sm-ac15a95a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB3X",
+   "position": 23,
+   "caption": "Create account form with filled details, checked terms agreement checkbox, and a next button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppe4chc2d3q9bcy346-sm-5e137977.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB3Y",
+   "position": 24,
+   "caption": "Goal summary screen displaying daily calorie target and notification opt-in checkboxes.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp2hx0ep3gnjfac0tk-sm-4f6d0375.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB3Z",
+   "position": 25,
+   "caption": "Feature highlights screen with a strawberry illustration and food logging tool benefits.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp7qxvd8tdbzgk6bjy-sm-eb6635e0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB40",
+   "position": 26,
+   "caption": "Paywall offering annual and monthly subscription options with a free trial button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp0msmkhhg6yb3wv9e-sm-5d0700d6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB41",
+   "position": 27,
+   "caption": "Premium welcome confirmation screen on a warm yellow-orange gradient background.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppw4ygzy17hzrk3jz3-sm-0e015e13.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB42",
+   "position": 28,
+   "caption": "Nutrition tracker home screen with an onboarding prompt dialog pointing to the add button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppy3jhgncnb0jw7x1h-sm-7902d8ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB43",
+   "position": 29,
+   "caption": "Food diary screen displaying calorie count, macronutrient breakdown, and meal logging options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp6jyvk3a8ntr2wkdq-sm-5cc0af0f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB44",
+   "position": 30,
+   "caption": "Subscription paywall with a purchase confirmation dialog prompt overlaid on top.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppmk68th31q417cxwk-sm-3875fb3c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB45",
+   "position": 31,
+   "caption": "Daily nutrition dashboard displaying calories, macro grams, and food diary meal logs.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pprgqmhfq0em3amy12-sm-527e1c69.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDF",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB46",
+   "position": 32,
+   "caption": "Today dashboard with calorie progress bar, macro percentage breakdown, and food diary entries.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pps6s2ds9ctj1c5mf6-sm-d97964b9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB47",
+   "position": 33,
+   "caption": "Daily diary feed showing healthy habits including water intake, exercise, steps, and weight card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppachcfasn8drjfe5h-sm-504f7647.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB48",
+   "position": 34,
+   "caption": "Daily calories breakdown with a pie chart by meal and a list of foods highest in calories.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp9750ran4wfxrsp59-sm-bfa1b004.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB49",
+   "position": 35,
+   "caption": "Nutrient summary list showing total intake, daily goals, and remaining amounts for macros and fats.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp9rbnjabmyyjhwmaq-sm-8b3a6e66.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB4A",
+   "position": 36,
+   "caption": "Nutrient detail list displaying intake and goals for minerals, sodium, potassium, and vitamins.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppsy26248dvb56hqn9-sm-30232ca3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB4B",
+   "position": 37,
+   "caption": "Macronutrient breakdown showing a pie chart of carbs, fat, and protein alongside high carb foods.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp2ry8es02jaf4z97m-sm-be1950d4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB4C",
+   "position": 38,
+   "caption": "Ranked food lists highlighting items with the highest content in fat and protein.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp983bzcfeqzbr3pzb-sm-779724a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB4D",
+   "position": 39,
+   "caption": "View options menu showing choices for Day View, Week View, and Change Date above calorie charts.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppx1pm6186ykvgxfsz-sm-2b2af141.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB4E",
+   "position": 40,
+   "caption": "Weekly calorie bar chart with total and net options, day labels, and highest calorie foods list.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppd1h46ehx9xvnzfpj-sm-05eddb9e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB4F",
+   "position": 41,
+   "caption": "Weekly stacked bar chart displaying daily macronutrient distribution compared to weekly average goals.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppr3yymwnmjct64g2j-sm-41069fab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB4G",
+   "position": 42,
+   "caption": "Daily food log overview showing calorie and macronutrient breakdown charts with meals listed below.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp4afv5saab3ngnr8d-sm-d67eec44.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB4H",
+   "position": 43,
+   "caption": "Scrolled food diary list categorized by breakfast, lunch, and dinner with a log more action button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppha9zm23e6e5ctt4c-sm-81d562dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB4J",
+   "position": 44,
+   "caption": "Food log with an open dropdown menu to filter by meal categories such as breakfast, lunch, and dinner.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp0q0nbc40wp4naw7a-sm-35403763.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB4K",
+   "position": 45,
+   "caption": "Lunch breakdown displaying calorie and macronutrient stats, quick actions, and logged items.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppb7c43cwx4vkvdbjs-sm-380e9c6c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB4M",
+   "position": 46,
+   "caption": "Food entry details with serving size, number of servings, and calorie breakdown charts.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppda7m05rtbegna5tm-sm-ab6220ff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB4N",
+   "position": 47,
+   "caption": "Entry editing screen with a fraction picker bottom sheet open for number of servings.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppffftwz1k2kfyaah1-sm-4860188f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB4P",
+   "position": 48,
+   "caption": "Picker bottom sheet selecting 1 5/8 servings, updating calorie and macro statistics in real time.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp08dwjvzhghcd7b6b-sm-5bb608c3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB4Q",
+   "position": 49,
+   "caption": "Updated food entry view showing increased serving size and updated daily nutrient goals.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppajy87b8syjpza6n5-sm-2e7d1949.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB4R",
+   "position": 50,
+   "caption": "All food diary list grouped by meal categories with overall calories and macro totals at the top.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pph8ce5bm0mxkpwcz4-sm-9236c5ad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB4S",
+   "position": 51,
+   "caption": "Copy meal bottom sheet with dual wheel pickers for meal type and destination date.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppxd5cngsx4pf8b8n4-sm-f13f6e82.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB4T",
+   "position": 52,
+   "caption": "Date wheel scrolled to a future date within the copy meal bottom sheet overlay.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp6qb1thnnkwfeb1h9-sm-c1baceec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB4V",
+   "position": 53,
+   "caption": "Meal overview displaying a confirmation snackbar banner that food was logged to a future date.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppwk2v3b01qmgv0cp5-sm-2fedc2ea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB4W",
+   "position": 54,
+   "caption": "Meal editor form with photo placeholder, title field, macro breakdown, and list of food items.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pppmpssye98nsmt3b8-sm-565c677e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB4X",
+   "position": 55,
+   "caption": "Completed meal summary showing a salad photo, nutritional macros, ingredients, and recipe directions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp7r9p38wkkfe9rn89-sm-8a18544c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSHN"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB4Y",
+   "position": 56,
+   "caption": "Meal created confirmation alert overlaying a lunch logging screen.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp717e8aykdzzkzyg8-sm-43ee1756.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB4Z",
+   "position": 57,
+   "caption": "Camera viewfinder screen with shutter button, gallery icon, and camera switch button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp7p46803pww6ye78d-sm-6fd55ad6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB50",
+   "position": 58,
+   "caption": "Photo confirmation screen showing a preview of a salad bowl with a confirm button in the header.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp8vgptvgcegk790se-sm-68a99405.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB51",
+   "position": 59,
+   "caption": "Meal creation form displaying the confirmed recipe photo, name, and nutritional details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp63wb3gkb953w60bp-sm-6e81de72.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB52",
+   "position": 60,
+   "caption": "Text entry screen for recipe directions with placeholder text and an open keyboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp0rjqwe8af4xgweha-sm-28d46797.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB53",
+   "position": 61,
+   "caption": "Text editing screen with numbered cooking steps entered and an active keyboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pppf51t1nj53whxnpt-sm-31244b78.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB54",
+   "position": 62,
+   "caption": "Diary completion bottom sheet displaying a weight projection estimate and a button to view progress.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppg0zjehwmc2x11b3z-sm-a0680ef3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB55",
+   "position": 63,
+   "caption": "Daily food log dashboard with completed meal entries and healthy habit trackers.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp119bjj280a2mjwyh-sm-978d55f1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB56",
+   "position": 64,
+   "caption": "Empty water tracker screen featuring a bottle illustration and a button to log intake.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppzq9g7crn5t659q46-sm-d7af75cf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB57",
+   "position": 65,
+   "caption": "Water logging screen with an input field, quick amount buttons, and a numeric keypad.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp9mypas62hh61an7v-sm-3b740ec5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB58",
+   "position": 66,
+   "caption": "Water entry screen showing 250 ml entered into the field above quick-add presets and a number pad.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp22z16f81nbwwbe8h-sm-a70bfa69.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB59",
+   "position": 67,
+   "caption": "Daily water tracking screen showing a logged entry of 250 ml with an option to log more.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp0v2nw8se6b7kygvj-sm-fb1d776f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB5A",
+   "position": 68,
+   "caption": "Exercise tracking screen displaying a synced calorie adjustment entry and a button to log more.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp5k9pzca91rr8491m-sm-0444d375.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB5B",
+   "position": 69,
+   "caption": "Activity tracking status card showing iPhone calorie adjustment with a learn more button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppvnj38zyr8x7m4m78-sm-7508001e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSED"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB5C",
+   "position": 70,
+   "caption": "Detailed breakdown explaining daily calorie adjustment calculations comparing tracked and projected burns.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp7ad61a2nggphjgps-sm-336a4491.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSED"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB5D",
+   "position": 71,
+   "caption": "Logging menu bottom sheet with quick action tiles and list options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppww5x593xb0aag8vx-sm-1d728345.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB5E",
+   "position": 72,
+   "caption": "Exercise category selection action sheet with options for cardio, strength, and routines.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp6dx8raaj45kqvwvs-sm-975dcca4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJK"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB5F",
+   "position": 73,
+   "caption": "Cardio exercise search screen with tab navigation and an empty history state.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp2t7p2grs9f3bkhjq-sm-d809efa5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB5G",
+   "position": 74,
+   "caption": "New exercise creation form with text input fields and active keyboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp7p1xzrzd5a3w4dcr-sm-d0ddc873.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB5H",
+   "position": 75,
+   "caption": "Completed exercise details form with numeric keypad open for calorie input.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp0gptzj0sqdgdmhrr-sm-5300c5bc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB5J",
+   "position": 76,
+   "caption": "Alert dialog confirming an exercise has been added successfully over the daily diary.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppfqw0fek8pf19fpqf-sm-e21e15b7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB5K",
+   "position": 77,
+   "caption": "Daily habit tracker dashboard showing logged exercise, water intake, steps, and weight.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp0jcvgqddewm4p7tc-sm-19b2bab7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB5M",
+   "position": 78,
+   "caption": "Weight measurements view displaying a progress chart and logged entries list.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp7qpjswezxxy5p004-sm-d24cf7ad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB5N",
+   "position": 79,
+   "caption": "Form to log body weight with numeric keypad, date selection, and progress photo option.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp7625p3ehrtkx3v2d-sm-ace7f264.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB5P",
+   "position": 80,
+   "caption": "Body weight logging screen displaying input fields for weight and date above a numeric keypad.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppycxfawwjer2wt36y-sm-01867838.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB5Q",
+   "position": 81,
+   "caption": "Weight progress chart and entry history with a weight logged toast notification at the bottom.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppkb6vn3y4vdg4gkx2-sm-5a096fde.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB5R",
+   "position": 82,
+   "caption": "Daily diary screen with an open calendar popover displaying monthly dates.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pppk57ea8314xbtgzb-sm-92f8e001.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFV"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB5S",
+   "position": 83,
+   "caption": "Daily dashboard showing calorie intake progress, macronutrient bars, and meal diary sections.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp41zrm3b5jsawq7q6-sm-f41abe2f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB5T",
+   "position": 84,
+   "caption": "Promotional intro screen for Meal Planner featuring food photography and a get started button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppq3wvat0f6np6vwad-sm-6f5320e4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB5V",
+   "position": 85,
+   "caption": "Goal selection checklist with multi-select options and a Next button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppdz95mwrdm49d7bwj-sm-590230d6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB5W",
+   "position": 86,
+   "caption": "Questionnaire asking about motivation level with radio option cards.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp3jkcwdw5nzf0r220-sm-dd404db3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB5X",
+   "position": 87,
+   "caption": "Change pace selector with a slider and projected weight progression graph.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppy3emj0zevh4vs8gg-sm-d08fae32.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB5Y",
+   "position": 88,
+   "caption": "Pace slider set to steady change with an updated weight gain curve.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pppy05xz1rck7pvyjh-sm-5a6eb678.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB5Z",
+   "position": 89,
+   "caption": "Diet plan selection grid displaying various eating styles with photo tiles.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppb2chzbjkhpq9f0pr-sm-ff87d882.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB60",
+   "position": 90,
+   "caption": "High protein diet summary with macro breakdown, calorie target, and meal tips.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp8a993w8vx41p203v-sm-bbd0411c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB61",
+   "position": 91,
+   "caption": "Adjusted high-protein diet overview with 2800 calorie target and macro ratios.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppgbs89gpnmgy5vb6r-sm-48a89c27.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB62",
+   "position": 92,
+   "caption": "Single-choice question about previous experience with a high-protein diet.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp1k9tb94thvrmk57q-sm-dda4e295.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB63",
+   "position": 93,
+   "caption": "Allergy selection list with checkboxes during meal plan onboarding.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppp47xtnzqm8mrvh7z-sm-ad36822c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB64",
+   "position": 94,
+   "caption": "Food restrictions and dislikes selection with search bar and ingredient chips.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp9qfhp2bt456sv6ac-sm-da16b3e7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB65",
+   "position": 95,
+   "caption": "Food restrictions screen displaying selected dislike tags and ingredient chips.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp7cbvx5cm5c5prvgc-sm-4d01d95e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB66",
+   "position": 96,
+   "caption": "Cuisine preferences questionnaire with thumbs up and thumbs down rating controls.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp87trhra39t6wr14q-sm-0c2f5995.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB67",
+   "position": 97,
+   "caption": "Cuisine preference selection with active thumbs up and thumbs down ratings.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppeb6v7d5jqsm86zfv-sm-b0e4e185.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB68",
+   "position": 98,
+   "caption": "Cooked vegetables selection grid with food dish photos and favorite heart icons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppm8rhg02vekdgkby4-sm-65bc5a1a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB69",
+   "position": 99,
+   "caption": "Cooked vegetables grid with favorited dishes marked by filled heart icons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pppxrh986yd8q22hxm-sm-fb2ee177.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFD",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZJSCC06S97Z6K1731HNB6A",
+   "position": 100,
+   "caption": "Recipe recommendation card with calorie count and like or dislike buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppjysa5hws81a9ppzg-sm-ef0a2d8c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659VR",
+   "position": 101,
+   "caption": "Recipe preference rating screen displaying a dish photo, calorie count, and like or dislike buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppkjn889akvng4gphw-sm-d8ff759a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659VS",
+   "position": 102,
+   "caption": "Serving size configuration screen with plus and minus steppers for lunch and dinner portions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppy21f9bd37s0dmkrd-sm-5db0e435.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659VT",
+   "position": 103,
+   "caption": "Meal factor prioritization screen with horizontal sliders for recipe criteria and dietary goals.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp67b4q9aq9st1r77a-sm-e676b55c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659VV",
+   "position": 104,
+   "caption": "Meal factors questionnaire showing adjusted slider positions from very important to less important.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppschpkg25vjdqq0js-sm-2b879fdf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659VW",
+   "position": 105,
+   "caption": "Loading screen featuring a grocery basket illustration and status text calculating traits.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp4jy2rfangbqkv36x-sm-838d8946.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659VX",
+   "position": 106,
+   "caption": "Informational screen highlighting time saved using the meal planner with a wristwatch graphic.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pph13yhmcdrgpkb1x8-sm-1cf6c772.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659VY",
+   "position": 107,
+   "caption": "Summary screen presenting personalized plan details across categorized information cards.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppjhzhfafcygy508c9-sm-0f192e72.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659VZ",
+   "position": 108,
+   "caption": "Partner promotion screen highlighting an Instacart grocery delivery discount with coupon artwork.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppgwma64wa93zj2xed-sm-e748dfe1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659W0",
+   "position": 109,
+   "caption": "Promotional screen introducing Meal Planner with Premium+ and a mobile preview mockup.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppxqs8b463qbz5psvr-sm-fd0856b0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659W1",
+   "position": 110,
+   "caption": "Subscription tier selection displaying annual pricing and top features of Premium+.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppc8n6stdzwa8m25wg-sm-0c8c4460.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659W2",
+   "position": 111,
+   "caption": "Detailed benefits list for Premium+ membership with a subscription CTA button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pphkem84r043pb1se2-sm-efbe194a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659W3",
+   "position": 112,
+   "caption": "Macro target configuration showing daily calories and percentage steppers for carbs, protein, and fat.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppwr122s2p43ccqayc-sm-c30ce9e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659W4",
+   "position": 113,
+   "caption": "Adjusted macro targets showing 2800 calories with modified carbohydrate and protein percentages.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppg70g466eyqavsqz3-sm-214cd013.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659W5",
+   "position": 114,
+   "caption": "Action sheet dialog warning of high protein targets with options to keep or edit the setting.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pptqe889vs86t0h7jx-sm-0a011dda.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSJK"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659W6",
+   "position": 115,
+   "caption": "Daily tracker dashboard with an open bottom sheet for logging food, scans, water, and exercise.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp2rrmgnpjj3xsgddw-sm-606e6524.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659W7",
+   "position": 116,
+   "caption": "Food search screen with quick logging actions, history, and food suggestions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp3c904yx4g42vnjys-sm-9738564f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659W8",
+   "position": 117,
+   "caption": "Saved meals tab showing options to create or copy a meal and a list of existing custom meals.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppmv53gktkm680katr-sm-c6991d44.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659W9",
+   "position": 118,
+   "caption": "Empty state for recipes with an illustration and prompts to create, discover, or import recipes.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppa3x6gjz5pewm4d8q-sm-145f9f82.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659WA",
+   "position": 119,
+   "caption": "Saved recipes list displaying custom recipe items alongside action buttons to add or import.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppvk1an7e5z5gw0rnn-sm-b55a0c3a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659WB",
+   "position": 120,
+   "caption": "Custom foods tab displaying saved individual food items with buttons to create or quick add.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppx0vv16d622340cna-sm-3b7985e8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659WC",
+   "position": 121,
+   "caption": "Food search interface with an active keyboard and a coach mark tooltip explaining search tips.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp8qg4tqpce4fp3ncd-sm-5c36f971.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659WD",
+   "position": 122,
+   "caption": "Food query typed in search bar with keyboard open and a list of suggested search terms.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppsvnmjv2ejnb5pxyr-sm-1bbb38d2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659WE",
+   "position": 123,
+   "caption": "Food search results list with a blue tutorial tooltip explaining how to select an item.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppgr6q1qxmh8xz9jyn-sm-9e630cce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659WF",
+   "position": 124,
+   "caption": "Food search results with an open dropdown menu to select a meal category.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppw70qb87ejd7vekey-sm-c15f61ca.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659WG",
+   "position": 125,
+   "caption": "Search results showing a food logged snackbar toast and a Quick Log feature tooltip.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp782ptsb0rwq8vre9-sm-cc5b7783.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659WH",
+   "position": 126,
+   "caption": "Search results displaying a checked food item and a bottom toast confirming food logged.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppdt3wh6xyctf8skx6-sm-edbe86af.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659WJ",
+   "position": 127,
+   "caption": "Sort and filter options for meal history with selection checkmarks.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp58tj71n6ba31etdd-sm-b237d7d5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659WK",
+   "position": 128,
+   "caption": "Sort and filter options with Breakfast and Most Recent selected.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppzt3e0p4251k2p2yj-sm-d69bbe02.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659WM",
+   "position": 129,
+   "caption": "Food logging screen with a search bar, quick log shortcuts, and meal history.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppjfrfz7x2brs5dc3h-sm-5ac74447.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659WN",
+   "position": 130,
+   "caption": "Sort and filter options with Breakfast and Z to A order selected.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppbf57cyx5kzf2kyws-sm-da108d19.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659WP",
+   "position": 131,
+   "caption": "Food logging screen showing meal history sorted from Z to A.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp1gar2z8ym8ckarjq-sm-7b489fbb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659WQ",
+   "position": 132,
+   "caption": "Form to enter recipe title and servings, with a toggle for bulk importing ingredients.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppcmahmt33hpz0280g-sm-a9d9641c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659WR",
+   "position": 133,
+   "caption": "Recipe creation form with entered title, servings, and a text box listing imported ingredients.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppz0cs769qzqm6yxt5-sm-a865dd7a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659WS",
+   "position": 134,
+   "caption": "Matched ingredients list showing individual food items, calories, and total calories per serving.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pptfsjyjqamq5a7x24-sm-23bce76d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSHN"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659WT",
+   "position": 135,
+   "caption": "Updated ingredient match list displaying edited ingredients and updated total calorie count.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppdv40k10c404gkjzr-sm-820d4aaf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSHN"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659WV",
+   "position": 136,
+   "caption": "Recipe summary screen with calculated macro nutrition facts per serving and save action buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppwmxxjty2etjnwgsm-sm-e3d93597.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSHN"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659WW",
+   "position": 137,
+   "caption": "Centered modal dialog with a loading spinner while the recipe is being saved.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp3hgfyrx8wa5q2r6t-sm-d4975c36.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659WX",
+   "position": 138,
+   "caption": "Ingredient search screen with a search bar and suggested food results.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppwe4tdkf4vvknm5c9-sm-c55af6ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659WY",
+   "position": 139,
+   "caption": "Search results list for chocolate chips with calories per serving.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pprr13d1g8tytx5xdp-sm-db42bbaa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659WZ",
+   "position": 140,
+   "caption": "Ingredient confirmation screen showing serving size and nutrition facts breakdown.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppw38ccxf01nezkhm9-sm-8ec082c4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659X0",
+   "position": 141,
+   "caption": "List of matched recipe ingredients with buttons to add or edit ingredients.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppcgwfmqgy9zpjcb7z-sm-f8ba5eae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659X1",
+   "position": 142,
+   "caption": "Recipe ingredients list in edit mode showing remove indicators beside each item.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppx45dmw2zb4971kge-sm-1960a595.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFA",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659X2",
+   "position": 143,
+   "caption": "Ingredients edit list showing a revealed delete action on an item.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppnhmyhrxv165a2ek3-sm-ef9cbb88.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFA",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659X3",
+   "position": 144,
+   "caption": "Recipe ingredients list in edit mode after removing an item with updated total calories.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppq9brdnynkrvhg0qh-sm-b573e660.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659X4",
+   "position": 145,
+   "caption": "Recipe feed organized in horizontal carousels by dietary categories.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppxssxvj1x5dfdtdmm-sm-6a3e7807.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659X5",
+   "position": 146,
+   "caption": "Browsing breakfast recipe cards horizontally across a category section.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp3t17kjc0sfmh807p-sm-9f740a83.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659X6",
+   "position": 147,
+   "caption": "Recipe overview with hero photo, category tags, nutrition breakdown, and ingredients.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppcwt48e582ka0xrc4-sm-6de1ee65.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCS",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSHN",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659X7",
+   "position": 148,
+   "caption": "List of recipe ingredients and initial cooking instructions with a fixed log button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppzcbxx09fdv5tnmgz-sm-3a72a847.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHN"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659X8",
+   "position": 149,
+   "caption": "Step-by-step cooking directions for a recipe with a bottom action button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pph4eavfahgn4pw8ge-sm-b6cef407.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHN"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659X9",
+   "position": 150,
+   "caption": "Recipe detail view with a highlighted bookmark icon to save the recipe.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp0ttbw1vx5wr5d9kv-sm-e272c706.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFD",
+    "01M4YAQY86RV15AGB8FWMYRSHN",
+    "01M4YAQY86RV15AGB8FWMYRSHX",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659XA",
+   "position": 151,
+   "caption": "Form to enter food details with brand name, description, and serving sizes above an open keyboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppp4qb14qm6pdrwgc8-sm-082744a4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659XB",
+   "position": 152,
+   "caption": "Completed food name and serving fields with an active cursor and keyboard displayed below.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppe5y8ffjghy8ts7aj-sm-3b7f3861.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659XC",
+   "position": 153,
+   "caption": "Nutrition facts list with calorie and macro fields above an open number pad.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppefg8d9p1ebc1j2xm-sm-f3690d66.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659XD",
+   "position": 154,
+   "caption": "List of entered nutritional values including calories, fat, carbohydrates, and protein.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppmbm5gfyvbz5yya0w-sm-adca9718.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659XE",
+   "position": 155,
+   "caption": "Confirmation dialog prompting to add more nutrient details over a dimmed nutrition list.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp9x8xmqreqq10xdby-sm-0e93d32b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659XF",
+   "position": 156,
+   "caption": "Food entry overview with serving inputs, macro distribution chart, and daily goal progress bars.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppmxcsfye75vekckb3-sm-85860b0e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659XG",
+   "position": 157,
+   "caption": "Barcode scanning viewfinder overlay with a manual barcode text entry field at the bottom.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp5bmejx3ygab5xydc-sm-40b9fac7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659XH",
+   "position": 158,
+   "caption": "Matched barcode item details with serving inputs, date picker row, and nutrient distribution chart.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppbc8gt29saxv2xpfz-sm-67d28693.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659XJ",
+   "position": 159,
+   "caption": "Barcode entry screen with a text input field and numeric keypad over a camera viewfinder.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppkywdtgha1av4wcpr-sm-31b8b2dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659XK",
+   "position": 160,
+   "caption": "Voice logging prompt in a bottom sheet over the meal search screen.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppwe8c4nq2apdpv7rt-sm-3fc4a2bb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSJ4",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659XM",
+   "position": 161,
+   "caption": "Voice processing loading state displayed inside an open bottom sheet.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppcr6bp0h0gyqjx027-sm-f73613d8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659XN",
+   "position": 162,
+   "caption": "Bottom sheet displaying recognized food items from voice input with options to log.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppzrz7y24nsv0px5dg-sm-2913a5fe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659XP",
+   "position": 163,
+   "caption": "Food search screen showing a confirmation toast indicating foods were logged.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp2g9kkvaajhb587t2-sm-03d0184b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659XQ",
+   "position": 164,
+   "caption": "Meal scan camera screen with capture button and option to upload a photo.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppj4ew74xtbpmwk1jm-sm-4c1d23e5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659XR",
+   "position": 165,
+   "caption": "Bottom sheet listing detected meal items ready to be logged for breakfast.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pppk2b382890kcnfx9-sm-54e95362.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659XS",
+   "position": 166,
+   "caption": "Daily dashboard showing calorie and macro progress with a logged meal toast notification.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppncjg0vtb9d5213gy-sm-8aecfffd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659XT",
+   "position": 167,
+   "caption": "Progress dashboard displaying weekly average cards for carbs, fat, and protein intake.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp957astqe62y7f5z0-sm-4f560bb3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659XV",
+   "position": 168,
+   "caption": "Progress overview scrolled down showing macro cards, manage goals button, and weekly digest link.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp5sbpsqjemajh3pz7-sm-4088cd01.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659XW",
+   "position": 169,
+   "caption": "Bottom sheet explaining focus areas for weight gain and macronutrient balance.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppxwmzxhs6g4ykz50n-sm-98533cb0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659XX",
+   "position": 170,
+   "caption": "Goals management list showing starting weight, goal weight, weekly target, and nutrition settings.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppmykd0mp6pqpbnped-sm-78fef8f7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659XY",
+   "position": 171,
+   "caption": "Goals settings list displaying nutrition goal toggles and fitness workout targets.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppz8rxccb7qgm053pq-sm-7b9cffc3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659XZ",
+   "position": 172,
+   "caption": "Bottom sheet with a horizontal ruler slider to select starting weight, currently set to 70 kg.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp62tjg8ep59t2jeda-sm-5c5ff3d7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659Y0",
+   "position": 173,
+   "caption": "Bottom sheet ruler slider dragged to adjust starting weight to 71 kg.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppfba0a9awrec9j7yx-sm-7665e69d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659Y1",
+   "position": 174,
+   "caption": "Goals screen updated to show the new starting weight value of 71 kg.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppye8qr7t5gphj21g8-sm-160bf378.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659Y2",
+   "position": 175,
+   "caption": "Calorie and macro goals summary with a promo card to add custom daily goals.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppx4484yp68ab6pfgw-sm-e3c8a0ab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659Y3",
+   "position": 176,
+   "caption": "Add daily goal screen with weekday selector buttons and calorie breakdown.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppf0pgw5rf391skgjk-sm-18420084.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659Y4",
+   "position": 177,
+   "caption": "Add daily goal screen with Thursday selected and updated calorie values.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppkczh736rr0a5p1yw-sm-d854503f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659Y5",
+   "position": 178,
+   "caption": "Calorie and macro goals list updated with custom Thursday targets.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppxn5n16jcd6jtjhbq-sm-01c7a648.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659Y6",
+   "position": 179,
+   "caption": "Meal goals screen with a toggle switch to enable calorie tracking by meal.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppvybrq4b4nmrrnt9r-sm-66f3ee95.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659Y7",
+   "position": 180,
+   "caption": "Meal goals configuration table listing calorie percentages across meals.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp0jk0fat62b05c9rt-sm-b309b921.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659Y8",
+   "position": 181,
+   "caption": "Goals overview menu displaying weight, nutrition, and fitness preferences.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppws68c3zyhd7rraab-sm-4316c122.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659Y9",
+   "position": 182,
+   "caption": "Number wheel picker bottom sheet to select weekly workouts over the goals screen.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppj4pcrjnddjv06nt9-sm-41525c82.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659YA",
+   "position": 183,
+   "caption": "Number picker bottom sheet scrolled to select three workouts per week.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppc9dawd7kzzb00ycc-sm-c2eb37ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659YB",
+   "position": 184,
+   "caption": "Goals settings list displaying updated workouts per week under fitness goals.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppqtew8wj38def8zbn-sm-6fe483df.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659YC",
+   "position": 185,
+   "caption": "Weekly digest header with date range and food insights cards showing vegetable and fruit counts.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppvhfwfx2e9g6wca7t-sm-4011e4c0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659YD",
+   "position": 186,
+   "caption": "Weekly digest stats for treats and drinks alongside an in-app feedback prompt with thumbs up and down.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppvpnk6n0226kp5939-sm-e3a60749.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659YE",
+   "position": 187,
+   "caption": "Week at a glance card with weekly calorie goal, calories logged, and calories burned.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp5akz4k0vveqjthkj-sm-d49445f4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659YF",
+   "position": 188,
+   "caption": "Weekly calories chart with daily meal breakdown and a preview of frequently logged foods.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppcy3ksb1xwqhqmnzb-sm-f21a5f52.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659YG",
+   "position": 189,
+   "caption": "Frequently logged foods list showing times eaten and total calories for egg, bacon, and chicken.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppqrd41ayn9t0tfwts-sm-59f54995.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659YH",
+   "position": 190,
+   "caption": "Macronutrients bar chart displaying daily consumption compared to goals for fat, carbs, and protein.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppp629sft659re9kdb-sm-ba101283.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659YJ",
+   "position": 191,
+   "caption": "Exercise and steps overview card showing logged workouts, minutes, calories burned, and step counts.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppvpey0cw6zdcrtj6b-sm-85d11707.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659YK",
+   "position": 192,
+   "caption": "Step goal bar graph above all-time stats and an active login streak encouragement banner.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppdxzaqz427f5qbhrh-sm-ccdeb89a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659YM",
+   "position": 193,
+   "caption": "Export information options with date range selector, informational text, and export button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp9kt8sm7p2z8711ha-sm-616ecaf1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659YN",
+   "position": 194,
+   "caption": "Confirmation screen stating export information is sent to email with an envelope icon.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppeqrkes8fpm0ed7x3-sm-e7e12e8a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659YP",
+   "position": 195,
+   "caption": "More menu displaying user stats, profile link, and navigation list for fitness features.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppjaz4j70spne59y0z-sm-3df99248.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659YQ",
+   "position": 196,
+   "caption": "More menu showing user profile with photo, streak count, and various feature links.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pphyb2q5gweam36d0q-sm-7bf1cbf0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659YR",
+   "position": 197,
+   "caption": "Additional settings and community links in the More tab list.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pps0g24c0p18f6ehej-sm-61c0fcc0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659YS",
+   "position": 198,
+   "caption": "User profile screen with avatar, location, stats summary, and edit profile button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pph09j02g13a4madd9-sm-56f01f29.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659YT",
+   "position": 199,
+   "caption": "Profile edit form with rows for username, photo, personal measurements, and account details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pps3bacdmgwh25mnzp-sm-2e363e6b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5ZJYKHDB3FXGVTGZPG659YV",
+   "position": 200,
+   "caption": "Profile edit screen displaying updated user photo alongside personal and account info.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppn3dmceva9mx3b3sd-sm-9442ec0e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAT3",
+   "position": 201,
+   "caption": "Premium subscription benefits overview with an active plan banner and feature breakdown.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppqq78cqywphvj2ewf-sm-0480629c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAT4",
+   "position": 202,
+   "caption": "Scrolled list of premium perks alongside included free plan features.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp2wvrs84z4cmkytwe-sm-9811c5a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAT5",
+   "position": 203,
+   "caption": "Introduction screen for GLP-1 support features with an activation toggle and a start button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp4ckckh8tn8y7mh2t-sm-46c41cac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAT6",
+   "position": 204,
+   "caption": "Disclaimer and feature cards for GLP-1 support with a primary action button at the bottom.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp9g8kxdt33xqqvbmh-sm-604c5a5c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAT7",
+   "position": 205,
+   "caption": "GLP-1 feature overview with the support toggle switched to active.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppzkwaxatjfrpc1ahr-sm-1817fa96.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAT8",
+   "position": 206,
+   "caption": "Daily nutrition dashboard showing calorie count, macros, and a GLP-1 medication tracker card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppasfbrksck9gy77a8-sm-d1f97a2b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAT9",
+   "position": 207,
+   "caption": "Introduction screen for GLP-1 medication tracking with a pill and bottle illustration.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppt63wkybk527zxh9c-sm-3a0d1632.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MATA",
+   "position": 208,
+   "caption": "List of GLP-1 medications to select from with radio buttons and a Next button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp9e9j48jdpqyjyf1b-sm-1e1eb37f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MATB",
+   "position": 209,
+   "caption": "Medication selection step with Ozempic selected from a list of options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppde1xgv4yw11dsed0-sm-7bebb9a3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MATC",
+   "position": 210,
+   "caption": "Numeric input field for entering the last medication dose in milligrams.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppk2j5ey5vh82gx07c-sm-b88ac29b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MATD",
+   "position": 211,
+   "caption": "Dosage entry step with 1 mg entered into the text field.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp07yna5qenmt22g67-sm-c209247c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MATE",
+   "position": 212,
+   "caption": "Date and time picker for recording when a medication dose was taken.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp8xx6c9zkta9bcfeb-sm-1d8c5d16.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MATF",
+   "position": 213,
+   "caption": "Selection list of injection sites with Abdomen: lower left selected.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppf2nr60gg4fnkbmqj-sm-b0f6f20b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MATG",
+   "position": 214,
+   "caption": "Disclaimer bottom sheet overlay regarding medication tracking over a log summary screen.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp7vp1rechbqavbbhj-sm-b225842b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSH5"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MATH",
+   "position": 215,
+   "caption": "Medication details review with dose, injection site, date, and time before logging.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppa2y62eqmccmcpa9f-sm-c1d02ce2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MATJ",
+   "position": 216,
+   "caption": "Daily nutrition dashboard showing calorie count, macros, and a dose logged confirmation toast.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp3akqqc0qa6kbq8ne-sm-653ed810.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MATK",
+   "position": 217,
+   "caption": "Introduction to intermittent fasting featuring a large stopwatch illustration and feature highlights.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppv46rn5e3qkmpwxxe-sm-f9bc8e01.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MATM",
+   "position": 218,
+   "caption": "Fasting goal selection screen showing cards for different fasting durations and difficulty levels.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppbfw0tsnjdj6ttgds-sm-76bcf45e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MATN",
+   "position": 219,
+   "caption": "Fasting plan options list with highlighted cards for 12:12, 14:10, and 16:8 schedules.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp3q4aqqkcgmvaqhxc-sm-ed8c339a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MATP",
+   "position": 220,
+   "caption": "Start time prompt asking the user to select an ideal start time for their fast.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppxatenp4xd8dd4k04-sm-e1c7eb27.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MATQ",
+   "position": 221,
+   "caption": "Bottom sheet wheel time picker for choosing a fasting start time.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppkx3w1zn3rpmegbt7-sm-8f8ca55d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJF"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MATR",
+   "position": 222,
+   "caption": "Time picker bottom sheet scrolled to select midnight as the start time.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp12hs749dx731fb30-sm-b2409e9b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJF"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MATS",
+   "position": 223,
+   "caption": "Start time setup screen displaying chosen start time and calculated end time.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppxdfzd6ttxykj47zh-sm-b2e1c3ba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MATT",
+   "position": 224,
+   "caption": "Confirmation summary screen confirming fasting setup with tips for success.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppz38qspe3n5yv4pjg-sm-82a715c2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MATV",
+   "position": 225,
+   "caption": "Empty fasting history page showing an empty 7-day average chart and no recorded fasts.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppgp8qe7c84a44hs1c-sm-23b85120.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MATW",
+   "position": 226,
+   "caption": "Manual fast logging form with start and end date and time selectors and a duration meter.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp5z83xq1rgvffqvph-sm-6ddfbeb8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MATX",
+   "position": 227,
+   "caption": "Fast logging form filled with start date, end date, and 24-hour duration meter.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp80vgk37vn0z99v2v-sm-aab23df5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MATY",
+   "position": 228,
+   "caption": "Celebratory modal dialog with a trophy illustration showing total fasting duration.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppqz9vcwsh7zkrzhpm-sm-6a076900.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MATZ",
+   "position": 229,
+   "caption": "Fasting history screen with an informational banner, 7-day bar chart, and a logged 24-hour fast entry.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pptzgzr1xk4m5jkj8a-sm-c9ece4b5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAV0",
+   "position": 230,
+   "caption": "Fasting settings screen with an active tracker toggle and configuration preferences.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppw66n6myczyv0k26x-sm-fe17384e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAV1",
+   "position": 231,
+   "caption": "Fasting settings screen with the tracker switch toggled off and disabled pattern options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pphj8pzgwgfjb82m3a-sm-c1afc922.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAV2",
+   "position": 232,
+   "caption": "Feature explanation for sleep tracking with an illustration and permission prompt button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pps9annj2xk656t62z-sm-bb4da422.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEF",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAV3",
+   "position": 233,
+   "caption": "Feature intro for sleep tracking with button to view synced data.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppaff7wtvy1er2e6wv-sm-45dbb014.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAV4",
+   "position": 234,
+   "caption": "Daily sleep tracker dashboard with total sleep breakdown, sleep factors, and logged foods.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppthtap35wskbv3mdk-sm-1fc19743.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAV5",
+   "position": 235,
+   "caption": "Workout routines explore screen showing a horizontal carousel of workout cards.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp0nfqd744ax8e42be-sm-c4d7a3af.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAV6",
+   "position": 236,
+   "caption": "Explore workout routines page scrolled horizontally to show warm-up exercise card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppk1eb7enj28e5hyjr-sm-6bc8c5eb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAV7",
+   "position": 237,
+   "caption": "Explore workout routines feed featuring full-body burn workout cards.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp420cjsqwwwt1dsj8-sm-66e9d0a3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAV8",
+   "position": 238,
+   "caption": "User's saved workout routines list with details and a button to build a routine.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppjn2etvezexj2dadm-sm-7c793927.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAV9",
+   "position": 239,
+   "caption": "Saved workout routines page showing routine cards and a feedback section.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppd6gng6w3x376k6nn-sm-b970155d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAVA",
+   "position": 240,
+   "caption": "Workout routine overview with video preview, duration, circuit description, and list of exercises.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppwg4xnxy1r52mdrw5-sm-ef5f3da0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAVB",
+   "position": 241,
+   "caption": "Routine details screen listing exercises, repetitions, rest periods, and cool down movements.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppqtt4kecefqmnebfh-sm-a60fd3fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAVC",
+   "position": 242,
+   "caption": "Loading screen with Get Ready text and a progress bar loading workout videos.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppwswyct82njbvrqqe-sm-12cffc8e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAVD",
+   "position": 243,
+   "caption": "Workout round overview displaying the strength exercise list and target reps.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppavrxttn1a821awpt-sm-c5fda9ce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAVE",
+   "position": 244,
+   "caption": "Active workout screen with a demonstration video, countdown timer, and routine list.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppjzxr3krsnj587e2m-sm-9b481a7c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSG3",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAVF",
+   "position": 245,
+   "caption": "Cooldown video demonstration screen with countdown timer and list of ending stretches.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppzdwb9ettzxeesgn4-sm-7246ffac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG3",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAVG",
+   "position": 246,
+   "caption": "Breathing exercise timer screen showing large title, seconds countdown, and exercise list.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppdw32r5bc9ygrjnym-sm-d8cd18ef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAVH",
+   "position": 247,
+   "caption": "End workout prompt dialog overlaying workout progress and calories burned.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppbfb23hb9e4xd9fky-sm-4ba6d50b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAVJ",
+   "position": 248,
+   "caption": "Workout logging form summarizing workout type, duration, and calories burned.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppvt5e3k9gm92nn9t5-sm-01952e06.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAVK",
+   "position": 249,
+   "caption": "Daily habit tracker dashboard showing logged exercise, water intake, and weight.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppnk99p553b6vmrqb9-sm-922d4e6c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAVM",
+   "position": 250,
+   "caption": "Empty workout routine builder screen with fields for routine name, notes, and an add exercise button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppf74y1r35dd4gqme3-sm-9e594552.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAVN",
+   "position": 251,
+   "caption": "Text input form for entering the routine name and description with keyboard open.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp9hjtvrg5dm0mrbfj-sm-757cd845.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAVP",
+   "position": 252,
+   "caption": "Workout routine builder showing entered title and description with an add exercise button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppge2kbmpwm3142gb2-sm-b3986887.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAVQ",
+   "position": 253,
+   "caption": "Exercise selection list with a search bar and top exercises listed with radio buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pprr1dtee7w960wfq1-sm-7ff61c6d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAVR",
+   "position": 254,
+   "caption": "Exercise selection list with multiple exercises checked and an add button at the bottom.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppmk3zkbf1n0e1s8be-sm-2eba197d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAVS",
+   "position": 255,
+   "caption": "Routine builder displaying added exercises with input fields for duration, weight, and reps.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppr8jspt39kazf5px4-sm-a319fefc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAVT",
+   "position": 256,
+   "caption": "Completed workout routine details showing planned volume, duration, calories, sets, and reps.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppk7jahz8w8t2j07ef-sm-2b4c3200.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAVV",
+   "position": 257,
+   "caption": "A heads-up dialog about routine privacy overlaying the workout routine builder.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pph8ew995tt2e5trqx-sm-ed7c99eb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAVW",
+   "position": 258,
+   "caption": "List of meal and weight reminders with toggle switches and an add button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppxk3f3y6e9htqkhpk-sm-5f44bac1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAVX",
+   "position": 259,
+   "caption": "Add reminder form with options for meal selection and reminder time.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp60fhqqrzpz6dw238-sm-34847e8f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAVY",
+   "position": 260,
+   "caption": "Bottom sheet picker for selecting reminder type over a dimmed form screen.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppa90gtvb0y2c2sbrp-sm-449017c7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAVZ",
+   "position": 261,
+   "caption": "Bottom sheet picker wheel scrolled to select weight reminder type.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp3qhtptd88efceb2z-sm-3322764f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAW0",
+   "position": 262,
+   "caption": "Reminder settings form configured for weekly weight logging on Mondays.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppnr1gze4sta3s6csm-sm-0ad4dd11.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAW1",
+   "position": 263,
+   "caption": "Updated reminders list displaying a newly added weekly weight reminder.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp9gq4jba69d6bepyk-sm-4f9dce53.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAW2",
+   "position": 264,
+   "caption": "List of connectable apps and fitness tracker devices with tabs and search.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp49226jkn0091h8pb-sm-1fe6c9c2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAW3",
+   "position": 265,
+   "caption": "Step tracking settings with device selection and daily step goal field.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppfc9vs5nexatj3kt3-sm-68057a9e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAW4",
+   "position": 266,
+   "caption": "Empty friends list with tabs for all friends and requests, plus an Add Friends button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp74jgesn2e08zbj6x-sm-6e207cc9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSHC"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAW5",
+   "position": 267,
+   "caption": "Inbox message list displaying a welcome message from the community and tabs for inbox and sent.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppjg612v61m0sdk6ra-sm-6431c3e6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAW6",
+   "position": 268,
+   "caption": "Settings list menu showing options for profile, app appearance, privacy, and notifications.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp7kwhdk23r3wbp393-sm-e1df4ee9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAW7",
+   "position": 269,
+   "caption": "App appearance options with System Default selected in light mode.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pph6hhtjnkcwpws4eb-sm-ad79cb4f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAW8",
+   "position": 270,
+   "caption": "App appearance options with Dark Theme selected in dark mode.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppcz36fq2t5kn0b7vg-sm-2f111f72.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAW9",
+   "position": 271,
+   "caption": "Daily nutrition dashboard showing calorie goals, macro breakdowns, and breakfast diary.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppw3b647tbjdgf2b6j-sm-eeab5f43.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAWA",
+   "position": 272,
+   "caption": "Food logging search screen with meal scanning shortcuts and suggested items.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp8c699fa9wv9a981y-sm-5d18bfd5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAWB",
+   "position": 273,
+   "caption": "Food entry details with serving inputs, macro distribution chart, and daily goal percentages.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppe04eemjkmyx4fht8-sm-3ce14250.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAWC",
+   "position": 274,
+   "caption": "Progress overview showing weekly averages and target insights for carbs, fat, and protein.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp348ghxe9pabxthpa-sm-a1871c3a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAWD",
+   "position": 275,
+   "caption": "Diary settings list with switches for carbs display, net carbs tracking, and food insights.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp6mg3ev2v76hfazcp-sm-23e7d3a3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAWE",
+   "position": 276,
+   "caption": "Diary settings screen with multiple nutrition tracking switches enabled.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp5wgrcjbsp0ygeky1-sm-3f5cdc92.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAWF",
+   "position": 277,
+   "caption": "Diary sharing settings options with Private selected.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppmnw0m1z31w8jj701-sm-4961ec72.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAWG",
+   "position": 278,
+   "caption": "Diary sharing settings with Friends Only option selected.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp43tmjx2a1jkt3w4q-sm-2454d815.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAWH",
+   "position": 279,
+   "caption": "Sharing and privacy settings list with links to diary sharing and connected accounts.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppbzprqp6qp5svv1zt-sm-c089b5db.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAWJ",
+   "position": 280,
+   "caption": "Subscription status card showing active Premium membership and expiration date.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pphhmakf38y6tg8kx2-sm-c89a3350.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAWK",
+   "position": 281,
+   "caption": "Manage subscription menu with options to learn more or cancel subscription.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppm0kjtm1k3ktx0ean-sm-63dc4ad9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAWM",
+   "position": 282,
+   "caption": "Cancellation survey presenting a list of radio buttons to select a reason for leaving.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp7ze9jrpwrmakr69m-sm-c91c16c2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAWN",
+   "position": 283,
+   "caption": "Cancellation survey with one reason selected and an enabled continue button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppg924q8mncv7d95db-sm-fca87d81.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAWP",
+   "position": 284,
+   "caption": "Login screen with email and password text fields, a log in button, and third-party login options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppxyd1gn3t49hxtqph-sm-6501a465.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAWQ",
+   "position": 285,
+   "caption": "Login form with pre-filled email address, password field, and social sign-in buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppn3mkjbc0nhtvy8r6-sm-3d111b2f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAWR",
+   "position": 286,
+   "caption": "Login screen displaying a loading indicator and 'Logging in...' status text.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/pp1tybddc6q0kgc0kp-sm-3b80698f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAWS",
+   "position": 287,
+   "caption": "Daily dashboard showing calorie summary, macronutrient breakdown, and food diary options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppz3thfpd1d9n1h397-sm-9249a557.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAWT",
+   "position": 288,
+   "caption": "Overview of multiple home screen widgets displaying water intake, calories, and macros.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppxtsgv5pmcme7rsa0-sm-3af0e09d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAWV",
+   "position": 289,
+   "caption": "Three widget cards showing daily water consumption, calorie targets, and macronutrient progress.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppt993zgrq422dw3vd-sm-7cbff8d2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  },
+  {
+   "id": "01M5ZK3433D352AS7SVFJ5MAWW",
+   "position": 290,
+   "caption": "Two small square widgets showing water intake tracking and calorie count summary.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M5Z6GM9NGETW443718PXDCB6/ppebrs38ny932kjdpn-sm-075d69b3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  }
+ ]
+}

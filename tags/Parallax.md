@@ -1,0 +1,43 @@
+# Tag: Parallax
+
+37 designs, newest first. [All tags](README.md)
+
+| Design | Section › Category | Type | Creator | Files |
+|---|---|---|---|---|
+| **Parallax Draggable Carousel Component** | UI Elements › Carousels and Galleries | video | [Soyeb ✦](https://x.com/sekhsoyebali) | [video](../media/designs/01M4ZCXBH1S0DD0XQ29VQ44KPD/mp4-946c3bca.mp4) · [meta](../media/designs/01M4ZCXBH1S0DD0XQ29VQ44KPD/meta.json) |
+| **Paper Roadmap Interactive Landing Page** | Sites › Design Tools | video | [Agu Seguí](https://x.com/agusegui) | [video](../media/designs/01M4ZA5G8P92NJ6J5BK7FAEVWY/mp4-2d76d255.mp4) · [meta](../media/designs/01M4ZA5G8P92NJ6J5BK7FAEVWY/meta.json) |
+| **Parallax Image Scroll Web Interaction** | UI Elements › Scroll Effects | video | [Framer University](https://x.com/learnframer) | [video](../media/designs/01M4Z6S3RTE2RHWGK69MQT6C41/mp4-900964df.mp4) · [meta](../media/designs/01M4Z6S3RTE2RHWGK69MQT6C41/meta.json) |
+| **Interactive 3D Stats Cards with Floating Cloud** | UI Elements › Cards | video | [Nick Stepuk](https://x.com/stfnco) | [video](../media/designs/01M4XTVVQQK5K63CQ9CR2A92RV/mp4-e9dd2513.mp4) · [meta](../media/designs/01M4XTVVQQK5K63CQ9CR2A92RV/meta.json) |
+| **United in Football Interactive Editorial Landing Page** | Sites › Media and Editorial | video | [Till Janek](https://x.com/tilljanek) | [video](../media/designs/01M4WS5ZP1BBEM71VDB7SZDTN9/mp4-cd5b0e07.mp4) · [meta](../media/designs/01M4WS5ZP1BBEM71VDB7SZDTN9/meta.json) |
+| **The Real Hotels** | Sites › Travel and Hospitality | video | [The Real Hotels](https://www.therealhotels.com/) | [video](../media/designs/01M4T9H5WW1TC1M17CBHTVJTS9/mp4-540a7688.mp4) · [meta](../media/designs/01M4T9H5WW1TC1M17CBHTVJTS9/meta.json) |
+| **Locomotive Scroll** | Sites › Developer Tools and Docs | video | [Locomotive Scroll](https://scroll.locomotive.ca/) | [video](../media/designs/01M4T8V5HSKT7FED3Q0YB6CGQ3/mp4-a963932d.mp4) · [meta](../media/designs/01M4T8V5HSKT7FED3Q0YB6CGQ3/meta.json) |
+| **Zach Hamed** | Sites › Portfolio | video | [Zach Hamed](https://zmh.org/) | [video](../media/designs/01M4S23JDR4EF40FC7WSJESZ99/mp4-2aad12cf.mp4) · [meta](../media/designs/01M4S23JDR4EF40FC7WSJESZ99/meta.json) |
+| **Trestle Inc.** | Sites › Creative Experiments | video | [Trestle Inc.](https://trestle.inc/) | [video](../media/designs/01M4RYWHWASB114K037HYMREXB/mp4-48aef0b0.mp4) · [meta](../media/designs/01M4RYWHWASB114K037HYMREXB/meta.json) |
+| **SOAR** | Sites › Finance and Fintech | video | [SOAR](https://trysoar.com/) | [video](../media/designs/01M4RSSNE62BHW82BSGPRVDC6A/mp4-e77a51e6.mp4) · [meta](../media/designs/01M4RSSNE62BHW82BSGPRVDC6A/meta.json) |
+| **Shopify Editions \| Winter '26** | Sites › SaaS | video | [Shopify Editions \| Winter '26](https://www.shopify.com/) | [video](../media/designs/01M4RSHFZJTQBYFDDQS5B8DHZ1/mp4-cdc1acd8.mp4) · [meta](../media/designs/01M4RSHFZJTQBYFDDQS5B8DHZ1/meta.json) |
+| **Open Field** | Sites › SaaS | video | [Open Field](https://of.domains/) | [video](../media/designs/01M4RH8WDW1NGRA1XBC02V3D1Q/mp4-669a4e9c.mp4) · [meta](../media/designs/01M4RH8WDW1NGRA1XBC02V3D1Q/meta.json) |
+| **Google Health** | Sites › Health and Wellness | video | [Google Health](https://healthapp.google/) | [video](../media/designs/01M4R58XDTSVMHV4ZTNTJ3V32Q/mp4-a1d63b78.mp4) · [meta](../media/designs/01M4R58XDTSVMHV4ZTNTJ3V32Q/meta.json) |
+| **EP-133 by Teenage Engineering** | Sites › Consumer Devices | video | [EP-133 by Teenage Engineering](https://teenage.engineering/) | [video](../media/designs/01M4R1HA0KHEHJBMW1GJE56JD9/mp4-820dfa2f.mp4) · [meta](../media/designs/01M4R1HA0KHEHJBMW1GJE56JD9/meta.json) |
+| **Burkinow** | Sites › Nonprofit and Government | video | [Burkinow](https://burkinow.com/) | [video](../media/designs/01M4QVMJFMP9XHE143M73A3336/mp4-5a5a98cb.mp4) · [meta](../media/designs/01M4QVMJFMP9XHE143M73A3336/meta.json) |
+| **Bedrock Computer** | Sites › SaaS | video | [Bedrock Computer](https://www.bedrock.computer/) | [video](../media/designs/01M4QSNMWTK3CY9PTC1H6VD79R/mp4-d88d5a61.mp4) · [meta](../media/designs/01M4QSNMWTK3CY9PTC1H6VD79R/meta.json) |
+| **Acctual** | Sites › Crypto and Web3 | video | [Acctual](https://www.acctual.com/) | [video](../media/designs/01M4QN59F5E68GSBXV6AVJ2BRF/mp4-fbc03c6f.mp4) · [meta](../media/designs/01M4QN59F5E68GSBXV6AVJ2BRF/meta.json) |
+| **Navigate** | Sites › Crypto and Web3 | video | [Navigate](https://nvg8.io/) | [video](../media/designs/01M4KTEK84P7ZPD54Z0NZGEZ23/mp4-aee8c098.mp4) · [meta](../media/designs/01M4KTEK84P7ZPD54Z0NZGEZ23/meta.json) |
+| **Wizz** | Sites › Social and Community | video | [Wizz](https://wizzapp.com/) | [video](../media/designs/01M4KTADDSW9A5HZ5SSRW8M96K/mp4-88bc0909.mp4) · [meta](../media/designs/01M4KTADDSW9A5HZ5SSRW8M96K/meta.json) |
+| **Daylight** | Sites › Deep Tech | video | [Daylight](https://godaylight.com/) | [video](../media/designs/01M4KQK75WBMK82GYJ4BAQQTDE/mp4-65bd563a.mp4) · [meta](../media/designs/01M4KQK75WBMK82GYJ4BAQQTDE/meta.json) |
+| **General Intelligence Company** | Sites › AI | video | [General Intelligence Company](https://www.generalintelligencecompany.com/) | [video](../media/designs/01M4KNCDQ3R9M9E4WQBWH1NVY6/mp4-25ae2a72.mp4) · [meta](../media/designs/01M4KNCDQ3R9M9E4WQBWH1NVY6/meta.json) |
+| **MindMarket** | Sites › Professional Services | video | [MindMarket](https://mindmarket.com/) | [video](../media/designs/01M4HD92Z9WJ1FFMBPM6A3BZ8R/mp4-68d65c99.mp4) · [meta](../media/designs/01M4HD92Z9WJ1FFMBPM6A3BZ8R/meta.json) |
+| **Structured** | Sites › Crypto and Web3 | video | [Structured](https://structured.money/) | [video](../media/designs/01M4HD4AZHQM5K37KGK9EMCQCW/mp4-33706e98.mp4) · [meta](../media/designs/01M4HD4AZHQM5K37KGK9EMCQCW/meta.json) |
+| **Joby Aviation** | Sites › Cars and Mobility | video | [Joby Aviation](https://www.jobyaviation.com/) | [video](../media/designs/01M4HC2BT9W51H0VT493SXHEVC/mp4-055c29bb.mp4) · [meta](../media/designs/01M4HC2BT9W51H0VT493SXHEVC/meta.json) |
+| **UGLYCASH** | Sites › Finance and Fintech | video | [UGLYCASH](https://ugly.cash/) | [video](../media/designs/01M4HAW0S0X53TEXG73D8R0YA6/mp4-7461c1d6.mp4) · [meta](../media/designs/01M4HAW0S0X53TEXG73D8R0YA6/meta.json) |
+| **Fixa** | Sites › Health and Wellness | video | [Fixa](https://fixaplan.com/) | [video](../media/designs/01M4H8FPNAV5ZBTCCNFJN9RCNA/mp4-355442a7.mp4) · [meta](../media/designs/01M4H8FPNAV5ZBTCCNFJN9RCNA/meta.json) |
+| **Save.design** | Sites › Design Tools | video | [Save.design](https://save.design/) | [video](../media/designs/01M4H3590QXMYK1AN692N40B5R/mp4-ae989bdd.mp4) · [meta](../media/designs/01M4H3590QXMYK1AN692N40B5R/meta.json) |
+| **Him & Hers** | Sites › Health and Wellness | video | — | [video](../media/designs/01M4GGATN00T06J08XVWJYAGKQ/mp4-03daf096.mp4) · [meta](../media/designs/01M4GGATN00T06J08XVWJYAGKQ/meta.json) |
+| **Jonnie Hallman** | Sites › Portfolio | video | — | [video](../media/designs/01M4GG7Q96HGVVJQWRHW38CRG3/mp4-ed721b2d.mp4) · [meta](../media/designs/01M4GG7Q96HGVVJQWRHW38CRG3/meta.json) |
+| **1Password: A Vision of the Future** | Sites › SaaS | video | — | [video](../media/designs/01M4GD44PBSZTZJKNDR45T345F/mp4-3a6ab7ff.mp4) · [meta](../media/designs/01M4GD44PBSZTZJKNDR45T345F/meta.json) |
+| **Mixpanel** | Sites › SaaS | video | — | [video](../media/designs/01M4GCVJ9Z9CX57BV34AZ786TA/mp4-c2fb655e.mp4) · [meta](../media/designs/01M4GCVJ9Z9CX57BV34AZ786TA/meta.json) |
+| **Amie** | Sites › SaaS | video | — | [video](../media/designs/01M4GBT4SWTCWDBATWG1S23DM9/mp4-a8f66e8b.mp4) · [meta](../media/designs/01M4GBT4SWTCWDBATWG1S23DM9/meta.json) |
+| **Superpower** | Sites › Health and Wellness | video | — | [video](../media/designs/01M4GBMYD8X3SCHZCMJ9K6GKTC/mp4-5572bcf9.mp4) · [meta](../media/designs/01M4GBMYD8X3SCHZCMJ9K6GKTC/meta.json) |
+| **Shopify Editions** | Sites › SaaS | video | — | [video](../media/designs/01M4GADC4GP812A2MHZ82CYCF3/mp4-78537092.mp4) · [meta](../media/designs/01M4GADC4GP812A2MHZ82CYCF3/meta.json) |
+| **Augen** | Sites › AI | video | — | [video](../media/designs/01M4GACM2N1MPXMG0X4WHD7ZDV/mp4-7c882a24.mp4) · [meta](../media/designs/01M4GACM2N1MPXMG0X4WHD7ZDV/meta.json) |
+| **Spatial Depth Effect** | Motion › 3D Motion | video | [A. Hassan](https://x.com/azhassan_) | [video](../media/designs/01M4G29R17HE5QTPREMV36Y860/mp4-e35044e5.mp4) · [meta](../media/designs/01M4G29R17HE5QTPREMV36Y860/meta.json) |
+| **3D Trading Card** | UI Elements › Cards | video | [Putri Karunian](https://x.com/putrikarunian) | [video](../media/designs/01M4ARE5GKRJW9JYFCK24YK7EH/mp4-7cc1d0ec.mp4) · [meta](../media/designs/01M4ARE5GKRJW9JYFCK24YK7EH/meta.json) |

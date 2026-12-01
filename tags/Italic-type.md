@@ -1,0 +1,32 @@
+# Tag: Italic type
+
+26 designs, newest first. [All tags](README.md)
+
+| Design | Section › Category | Type | Creator | Files |
+|---|---|---|---|---|
+| **Reecho Creative Agency Website Template** | Sites › Agency and Studio | video | [Zaid Khan](https://x.com/zaidkhan3419) | [video](../media/designs/01M50ZP6320WW467CHSB1TM438/mp4-2ca33738.mp4) · [meta](../media/designs/01M50ZP6320WW467CHSB1TM438/meta.json) |
+| **Audrion Compliance and Audit Website** | Sites › SaaS | video | [Daksh Aswall](https://x.com/dakshpixelup) | [video](../media/designs/01M50SBAZ8Q3GMA84R7YXQTW51/mp4-874a44f7.mp4) · [meta](../media/designs/01M50SBAZ8Q3GMA84R7YXQTW51/meta.json) |
+| **Delve Jewellery Minimalist Invitation Cards** | Graphic › Stationery and Merch | image | [Aesse](https://x.com/aessestudio) | [image](../media/designs/01M50JSERM66ZV8CJC791MH8WY/imagemd-aa6c73a2.webp) · [meta](../media/designs/01M50JSERM66ZV8CJC791MH8WY/meta.json) |
+| **Tembo AI Coding Agent SaaS Landing Page Hero** | Sites › AI | image | [benja](https://x.com/benjaminakar) | [image](../media/designs/01M508TG39QA3C5HR74R4D0GBP/imagemd-7c798c2c.webp) · [meta](../media/designs/01M508TG39QA3C5HR74R4D0GBP/meta.json) |
+| **Scrollable Typography Project Navigation** | UI Elements › Scroll Effects | video | [Joel](https://x.com/joelbqz) | [video](../media/designs/01M4ZYAX68A274768BS7Y2XWWA/mp4-a744c33a.mp4) · [meta](../media/designs/01M4ZYAX68A274768BS7Y2XWWA/meta.json) |
+| **Dark 3D Portfolio Reveal Animation** | Sites › Portfolio | video | [Basit A. Khan](https://x.com/basit_designs) | [video](../media/designs/01M4ZG63SA5A2QK5TB123A3W8P/mp4-8e839d62.mp4) · [meta](../media/designs/01M4ZG63SA5A2QK5TB123A3W8P/meta.json) |
+| **Agrovia Smart Farming Website** | Sites › SaaS | image | [Sajibur Rahman Sagor](https://x.com/sajiburdesign) | [image](../media/designs/01M4Z4FYRH186YHST4TE6888HD/imagemd-6f93b90d.webp) · [meta](../media/designs/01M4Z4FYRH186YHST4TE6888HD/meta.json) |
+| **Alex Monroe Artist Portfolio and Gallery Website** | Sites › Portfolio | video | [Svaco](https://x.com/Matvej274) | [video](../media/designs/01M4Z02HRCF45GG5XQFXX5M82K/mp4-36071af1.mp4) · [meta](../media/designs/01M4Z02HRCF45GG5XQFXX5M82K/meta.json) |
+| **Adapta AI Talent Acquisition Landing Page** | Sites › AI | video | [Mehmet Özsoy](https://x.com/mehmetozsoyart) | [video](../media/designs/01M4YV9NMKDWNYKK7RNVJB1DP8/mp4-75d9019a.mp4) · [meta](../media/designs/01M4YV9NMKDWNYKK7RNVJB1DP8/meta.json) |
+| **Aethera SaaS Landing Page with ASCII Dove Animation** | Sites › SaaS | video | [Oriku](https://x.com/Oriku175) | [video](../media/designs/01M4YFWSBY8025DGD2ZS66RDJK/mp4-db232470.mp4) · [meta](../media/designs/01M4YFWSBY8025DGD2ZS66RDJK/meta.json) |
+| **Frames Mac App Book Hover Interaction** | UI Elements › Cursor and Hover Effects | video | [Peter Damrongpiriyapong](https://x.com/peterdpong) | [video](../media/designs/01M4XYM2FX5Y3KW3D5NFFR380A/mp4-ff77a6fa.mp4) · [meta](../media/designs/01M4XYM2FX5Y3KW3D5NFFR380A/meta.json) |
+| **Portfolio Risk and Contracts Kinetic Typography** | Motion › Kinetic Typography | video | [Adrian](https://x.com/adrianinmotion) | [video](../media/designs/01M4XJYW4Q5MKR2R0J6H6N5MY9/mp4-2f5e623a.mp4) · [meta](../media/designs/01M4XJYW4Q5MKR2R0J6H6N5MY9/meta.json) |
+| **Beautiful Typefaces Kinetic Typography Animation** | Motion › Kinetic Typography | video | [Sandeep Prabhakaran](https://x.com/sandeepdotco) | [video](../media/designs/01M4WMX48VWVAQPNZRW2GDK99J/mp4-95d1883f.mp4) · [meta](../media/designs/01M4WMX48VWVAQPNZRW2GDK99J/meta.json) |
+| **Interactive Pixel Sky Portfolio Hero** | Sites › Portfolio | video | [Andreas Kruszakin-Liboska](https://x.com/andreaskruszaki) | [video](../media/designs/01M4WHW45NMBN9371XXSYMZXAR/mp4-e7627045.mp4) · [meta](../media/designs/01M4WHW45NMBN9371XXSYMZXAR/meta.json) |
+| **Anatomy AI Agent** | Ads › Launch Film | video | [R](https://x.com/wheresryan22) | [video](../media/designs/01M4SVRDWW09HN1VZ8SD5P6CQ7/mp4-e91d3cb4.mp4) · [meta](../media/designs/01M4SVRDWW09HN1VZ8SD5P6CQ7/meta.json) |
+| **Trestle Inc.** | Sites › Creative Experiments | video | [Trestle Inc.](https://trestle.inc/) | [video](../media/designs/01M4RYWHWASB114K037HYMREXB/mp4-48aef0b0.mp4) · [meta](../media/designs/01M4RYWHWASB114K037HYMREXB/meta.json) |
+| **Home** | Sites › Health and Wellness | video | [Home](https://practicewithhome.com/) | [video](../media/designs/01M4R6B7Z20V5ANDMZ1ATQR3BP/mp4-7fc4ca02.mp4) · [meta](../media/designs/01M4R6B7Z20V5ANDMZ1ATQR3BP/meta.json) |
+| **Base Habitation** | Sites › Real Estate and Architecture | video | [Base Habitation](https://basehabitation.com/) | [video](../media/designs/01M4QSJ7XJ1Q7PD012KWD4HEAJ/mp4-f0986c0a.mp4) · [meta](../media/designs/01M4QSJ7XJ1Q7PD012KWD4HEAJ/meta.json) |
+| **Microsoft AI** | Sites › AI | video | [Microsoft AI](https://microsoft.ai/) | [video](../media/designs/01M4KSA0KABCTF8FW3JX6NQQR0/mp4-70051255.mp4) · [meta](../media/designs/01M4KSA0KABCTF8FW3JX6NQQR0/meta.json) |
+| **ISO Meet** | Sites › Social and Community | video | [ISO Meet](https://www.isomeet.com/) | [video](../media/designs/01M4KPG2T9557HA2QSCXG4E6GB/mp4-a2ae345b.mp4) · [meta](../media/designs/01M4KPG2T9557HA2QSCXG4E6GB/meta.json) |
+| **basement.studio** | Graphic › Social Media Graphics | image | — | [image](../media/designs/01M4GJGBGZA5YN3H2R5M2RM59A/imagemd-542c0d71.webp) · [meta](../media/designs/01M4GJGBGZA5YN3H2R5M2RM59A/meta.json) |
+| **Ezekiel Aquino** | Sites › Creative Experiments | image | — | [image](../media/designs/01M4GH7VQMYGEB5K0BQ6GWAPXC/imagemd-bec9c21d.webp) · [meta](../media/designs/01M4GH7VQMYGEB5K0BQ6GWAPXC/meta.json) |
+| **Simon Rogers** | Sites › Portfolio | video | — | [video](../media/designs/01M4GGBPW5RJR95NHZHZQKHYVG/mp4-cede0b63.mp4) · [meta](../media/designs/01M4GGBPW5RJR95NHZHZQKHYVG/meta.json) |
+| **Trestle Inc.** | Sites › SaaS | video | [Jake Dow-Smith](https://x.com/jakedowsmith) | [video](../media/designs/01M4G3SW1Y17KZKT6BCHCNKSTY/mp4-53d8fdd2.mp4) · [meta](../media/designs/01M4G3SW1Y17KZKT6BCHCNKSTY/meta.json) |
+| **Ticket Reveal** | UI Elements › Cards | video | [the_world](https://x.com/world_is_web) | [video](../media/designs/01M4G2BDRYKRS9BQ81EAFFXMG2/mp4-2bc05198.mp4) · [meta](../media/designs/01M4G2BDRYKRS9BQ81EAFFXMG2/meta.json) |
+| **Koi Fish Hero** | Sites › Portfolio | video | [Agatha Richards](https://x.com/thedesignely) | [video](../media/designs/01M4ARZXSZBTV5GSMTMEA05D02/mp4-a836a749.mp4) · [meta](../media/designs/01M4ARZXSZBTV5GSMTMEA05D02/meta.json) |

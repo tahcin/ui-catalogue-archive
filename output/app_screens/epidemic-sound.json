@@ -1,0 +1,2161 @@
+{
+ "slug": "epidemic-sound",
+ "name": "Epidemic Sound",
+ "platform": "web",
+ "pixlpin_url": "https://pixlpin.com/apps/epidemic-sound",
+ "screen_count": 153,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQVD",
+   "position": 1,
+   "caption": "Homepage with headline, trial call to action, vinyl record graphic, and navigation bar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppdks7jam2mjqfptr8-sm-f6262669.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQVE",
+   "position": 2,
+   "caption": "Subscription pricing comparison cards with billing interval toggle and free trial buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppbq1y2epqnvrm7hdn-sm-acdcd2b2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQVF",
+   "position": 3,
+   "caption": "Account registration form with social login options, email, password fields, and artwork banner.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppnfe78rpmk2mfdxps-sm-1bb0fb6f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQVG",
+   "position": 4,
+   "caption": "Filled account creation form showing validated email and password criteria.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppsfbq1p4kx9dx60y0-sm-96c8e225.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQVH",
+   "position": 5,
+   "caption": "Login form with email and password inputs, social sign-in buttons, and an artistic collage panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp6jjr5jspw5fdc1s7-sm-049dd34c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQVJ",
+   "position": 6,
+   "caption": "Subscription trial checkout page with plan duration options, card inputs, and plan summary.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp9zyzw3hgysw3mz7v-sm-93f0121f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQVK",
+   "position": 7,
+   "caption": "Billing address input fields on the trial checkout screen with business subscription checkbox.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppyj3kdz5m8t6cfn83-sm-ac6f6c44.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQVM",
+   "position": 8,
+   "caption": "Completed checkout form with card details and address filled in, ready to confirm trial.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppb0vhredsvpp1hnne-sm-d298536a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQVN",
+   "position": 9,
+   "caption": "Subscription checkout page with plan options, billing address fields, and an order summary.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppn61tskkd28t6ekr7-sm-26bc5b7a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQVP",
+   "position": 10,
+   "caption": "Discover page with playlist tiles and an email verification prompt banner along the bottom.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppwywjzkdm8mnpvc1h-sm-ddfaf0f5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQVQ",
+   "position": 11,
+   "caption": "Discover screen displaying a toast confirmation stating that the email address is confirmed.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppmb6gzvcvfpfprzw1-sm-bcd77aba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQVR",
+   "position": 12,
+   "caption": "Discover home view with a search bar and a grid of featured playlists and themes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppp5t60x5cfbvy8xdr-sm-abd2aeb6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQVS",
+   "position": 13,
+   "caption": "Staff picks tracklist with song metadata, waveforms, tempo, and action buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppaq6898hz2s8vtgvh-sm-b2eaca82.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQVT",
+   "position": 14,
+   "caption": "New releases section showing a grid of album cover artwork cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp84garf7e70fh8q83-sm-c8b8a7c7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQVV",
+   "position": 15,
+   "caption": "Website footer displaying categorized navigation links, language selection, and social icons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp37dv89nbbnxgwgxr-sm-4f212f72.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQVW",
+   "position": 16,
+   "caption": "Music and sound library home screen with search bar category dropdown open to choose Music or Sound Effects.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pppscgf5jbgfdg6jan-sm-22b45f80.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQVX",
+   "position": 17,
+   "caption": "Search bar with SFX selected against a dark background with featured playlist cards below.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pppatj65h7z7wkkyd9-sm-70aa0718.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQVY",
+   "position": 18,
+   "caption": "Search input with keyword entry and autocomplete suggestions dropdown menu.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppvfzrvp6mj19ve9dc-sm-8b687d3b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQVZ",
+   "position": 19,
+   "caption": "Sound effects search results list displaying audio waveforms, duration, tags, and action buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp2sh3a55tbqmztwkt-sm-0a702d23.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQW0",
+   "position": 20,
+   "caption": "Modal dialog prompting user to upload or select a sample video to get music recommendations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppkxev7jtnk69e2v33-sm-d69ee6d3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQW1",
+   "position": 21,
+   "caption": "Dialog displaying an uploaded video player for selecting a frame to match music vibes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppdnbhcjhnkx7jcdc2-sm-baad9762.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQW2",
+   "position": 22,
+   "caption": "Dialog with a video player paused on a specific frame showing media playback controls.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp267qemt01k8ar4z6-sm-0a0f2637.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQW3",
+   "position": 23,
+   "caption": "Dialog previewing video playback to select a frame for music recommendations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppw4v93y5bfs7qdp1b-sm-942457e3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQW4",
+   "position": 24,
+   "caption": "Dialog with a loading spinner on the recommendation button while processing the selected frame.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppmmswgqwdzkecateh-sm-a5271d1e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQW5",
+   "position": 25,
+   "caption": "Music search results matched to a video with waveform audio tracks and picture-in-picture video preview.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp3gcra7rnspb32xbk-sm-17d540d8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJ3",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQW6",
+   "position": 26,
+   "caption": "Music discovery page featuring colorful genre tiles and a search bar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppwtnf5f0z3pd68n83-sm-74c19fb9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQW7",
+   "position": 27,
+   "caption": "Music browsing screen showing a grid of curated theme cards with illustrations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp09gzx1caq4nf0fnv-sm-56bb1edc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQW8",
+   "position": 28,
+   "caption": "Music genre page displaying a list of pop tracks with waveforms, duration, and metadata.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppjjawndb9599jt7e1-sm-13c60806.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSHP",
+    "01M6B04309G4BRAMZKSNX27AGG"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQW9",
+   "position": 29,
+   "caption": "Music genre page with mood filter tags expanded above track listings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppydqhyg0y9anfzjsd-sm-5f0d8524.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQWA",
+   "position": 30,
+   "caption": "Genre page showing an active mood filter and filtered music results.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp2jq7t9bdbtwc7xys-sm-05c1e184.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQWB",
+   "position": 31,
+   "caption": "Duration filter slider open on a music genre page.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppyntf4x901w95q3kd-sm-f7b68107.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQWC",
+   "position": 32,
+   "caption": "Music genre track list filtered by mood and customized duration range.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp9t95q3k5qmtn59y7-sm-b604c79d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQWD",
+   "position": 33,
+   "caption": "BPM filter slider displayed above the filtered track list on a genre page.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp69abynja4t8tp6nx-sm-a18b68a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQWE",
+   "position": 34,
+   "caption": "Music tracks filtered by mood, duration, and BPM range on a genre page.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppfar1q5vkwhkqjzmx-sm-f4fd1319.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDE",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQWF",
+   "position": 35,
+   "caption": "Music track list in the pop genre with a structure filter dropdown menu open.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp6b36gfpek25x56zm-sm-e9255323.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQWG",
+   "position": 36,
+   "caption": "Music track list in the pop genre with filter and sort buttons displayed.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppwye3bymq81dec863-sm-e7533720.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQWH",
+   "position": 37,
+   "caption": "Music track list in the pop genre with a sort-by dropdown menu open.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppz8hrtw15bbce37h6-sm-546c7ee2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQWJ",
+   "position": 38,
+   "caption": "Music track list in the pop genre sorted alphabetically from A to Z.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppgn7wzw51bp3j2whw-sm-734d9376.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQWK",
+   "position": 39,
+   "caption": "Music track list in the pop genre with a play button on a hovered track.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppqrmd4wx9ehq6a3nk-sm-ef2627bd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQWM",
+   "position": 40,
+   "caption": "Music track playing with a persistent audio player bar docked at the bottom.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppwnjd5tfdjfjbjm3r-sm-76068ff9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQWN",
+   "position": 41,
+   "caption": "Music player bar at the bottom with the repeat mode button enabled.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppmt0qnnsteazgvkp0-sm-0fdb416f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQWP",
+   "position": 42,
+   "caption": "Music catalog tracklist with a persistent bottom player and an open stem selection menu.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppckeyca9b2bxh0k5v-sm-4df3e1ba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJ3",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQWQ",
+   "position": 43,
+   "caption": "Pop music list with an active bottom audio player showing the selected Bass stem.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppvh2cc68q0wb5jkc7-sm-69c47592.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQWR",
+   "position": 44,
+   "caption": "Music version editor with timeline waveform selection, length options, and generated cuts.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppbrj4wys463d1qp10-sm-47bdefa7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQWS",
+   "position": 45,
+   "caption": "Audio waveform timeline with an open context menu offering track selection actions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppbvr60jtprf3dzkjz-sm-5d235e9d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AH5"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQWT",
+   "position": 46,
+   "caption": "Track version generator displaying regenerated cut versions below the edited waveform.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp6rdxsf70wec1j8wr-sm-b82d5669.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQWV",
+   "position": 47,
+   "caption": "Audio version creator showing an excluded section with a diagonal striped overlay on timeline.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppsvaxw8xpwqcac8z1-sm-23cda9ef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQWW",
+   "position": 48,
+   "caption": "Track version generator with 45s duration selected and updated 45-second audio cuts listed.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp43rk2vr8mvt4k3p1-sm-582a25de.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQWX",
+   "position": 49,
+   "caption": "Audio version generator with 45s length selected and the loopable toggle switch enabled.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppm8dv6t4ev2jmevvn-sm-0b97b58b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQWY",
+   "position": 50,
+   "caption": "Modal showing similar tracks based on an audio waveform selection with music player controls.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppac7yq7xwahxpej62-sm-c067215b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQWZ",
+   "position": 51,
+   "caption": "Similar tracks modal displaying an open context menu with song action options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppddxapkkzbchy0a6t-sm-e7f77f29.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AH5"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQX0",
+   "position": 52,
+   "caption": "Similar tracks modal with a confirmation toast notification indicating track saved to liked tracks.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppbzqc4j4qkj7xg3cy-sm-c66f9720.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSFD"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQX1",
+   "position": 53,
+   "caption": "Similar tracks modal with a toast notification confirming track link copied to clipboard.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppydze722exc17kv2v-sm-47d6417e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEG"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQX2",
+   "position": 54,
+   "caption": "Dialog to select a music license type with pricing tiers before adding a song to the cart.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppd4z0fhcr656whs7v-sm-01e38f44.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQX3",
+   "position": 55,
+   "caption": "License selection modal with the private license option selected and an enabled add to cart button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppkywh8vkmv2daep4s-sm-6750c05a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQX4",
+   "position": 56,
+   "caption": "Checkout page showing order summary, discount code option, and production details form fields.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppttve28g57hqjer10-sm-5a9bec0e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQX5",
+   "position": 57,
+   "caption": "Checkout form with the production name input field filled in.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppeyhwwjdw30b0fhdp-sm-9ee444e0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQX6",
+   "position": 58,
+   "caption": "Payment method selection section of checkout with license agreement checkbox and continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp4r9yndrry0ahhq1e-sm-8642181c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQX7",
+   "position": 59,
+   "caption": "Credit card entry form fields within checkout including card number, expiry date, and CVV.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp6ehsj6we9am7692g-sm-166d1018.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQX8",
+   "position": 60,
+   "caption": "Checkout screen showing an error banner requiring acceptance of the music license agreement.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppz017wk6r7frv3a26-sm-679491ff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQX9",
+   "position": 61,
+   "caption": "Checkout view with the license agreement checkbox checked after an error notification.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppxvhmvgya84etm3rx-sm-06673e61.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQXA",
+   "position": 62,
+   "caption": "Payment step during checkout with a transaction processing error notification.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp2a89xakre2ascvby-sm-864e7344.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQXB",
+   "position": 63,
+   "caption": "Checkout form with item summary, discount code input field, and customer details.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppzjz7n8jcsa6jhvd6-sm-8d454801.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQXC",
+   "position": 64,
+   "caption": "Checkout page displaying an invalid discount code error message below the input field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppt92tnbscvpkw7h3v-sm-a04535c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQXD",
+   "position": 65,
+   "caption": "Download modal dialog offering stem and file format options for an audio track.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppwds15tygyt0wpe3v-sm-7ebfd9fa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQXE",
+   "position": 66,
+   "caption": "Download modal dialog showing segment trimmer with waveform preview for downloading a clip.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppjh0gs3a4hn18thkn-sm-b76e4d0a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQXF",
+   "position": 67,
+   "caption": "Download modal dialog with an adjusted segment duration highlighted across the audio waveform.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppyg68zb79fsb4w4gr-sm-28ee6c2c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQXG",
+   "position": 68,
+   "caption": "Dialog prompting the user to clear channels for copyright protection, with download toast.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppwnvptefrgerpgwmn-sm-208f9486.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQXH",
+   "position": 69,
+   "caption": "Pop genre music catalog with track waveforms, action icons, and persistent audio player bar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppsy5xy3ywgttftnbh-sm-3251f422.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQXJ",
+   "position": 70,
+   "caption": "Track detail page with an audio player, track artwork, action buttons, and a list of similar tracks.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppstynsjpynkpxq3vv-sm-b25a446e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSHP",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQXK",
+   "position": 71,
+   "caption": "Track details tab showing metadata including genre, mood, tempo, duration, and composer.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppnh17etk7vzhcss5n-sm-c1a8a761.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHP"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQXM",
+   "position": 72,
+   "caption": "Artist profile page featuring an artist portrait, genre tags, and a list of latest tracks.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp9gn0s8pmzbfq4whq-sm-8e57d961.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSEW",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQXN",
+   "position": 73,
+   "caption": "Releases section on an artist profile displaying albums and their associated track listings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp6ecrvqmhts19g6j7-sm-1f363dad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSEW",
+    "01M4YAQY86RV15AGB8FWMYRSHP"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQXP",
+   "position": 74,
+   "caption": "Sound effects exploration page featuring a search bar and a grid of colorful category tiles.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp2561qps1dyr5dyj1-sm-60c46559.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQXQ",
+   "position": 75,
+   "caption": "Sound effects category page listing swoosh sound clips with waveform previews and filter options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppwyfsj4zs01yp7g0e-sm-03b81526.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQXR",
+   "position": 76,
+   "caption": "Saved library showing playlists and projects with a search bar and playlist creation shortcut.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp796rh40sqda4t0n5-sm-fd7fffb9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSJ1"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQXS",
+   "position": 77,
+   "caption": "Downloads section of the saved library showing recently downloaded audio tracks.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppf5v1mvcmzm21g7j1-sm-d578330c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQXT",
+   "position": 78,
+   "caption": "Modal dialog with options to create either a new playlist or a project.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp4njtke07fg6mrm8n-sm-8abae7a8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQXV",
+   "position": 79,
+   "caption": "Create playlist modal with name input and project selection dropdown.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp4wpnjappeyg83rp6-sm-eacb6c09.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQXW",
+   "position": 80,
+   "caption": "Create playlist dialog with an entered playlist title.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp47zcnxs8qnbqn8ke-sm-84bfbf4c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQXX",
+   "position": 81,
+   "caption": "Saved section showing a list of playlists including the newly created one.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp6ftryjnehzxhj9dk-sm-c37a48fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSJ1"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQXY",
+   "position": 82,
+   "caption": "Empty playlist detail view with a call to action to browse the catalogue.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppxnw97bd7evscrrmv-sm-b2b51229.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSJ1"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQXZ",
+   "position": 83,
+   "caption": "Multi-column directory of music genres and subgenres.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppmt86tp55f9tcf3kv-sm-764e00b4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQY0",
+   "position": 84,
+   "caption": "Track list for solo guitar genre with audio waveform previews and filter options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp3cremgf5d5ft41af-sm-d463e20b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQY1",
+   "position": 85,
+   "caption": "Add to playlist dialog overlay with search bar and list of existing playlists.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppta2dyzs4h5q1gnqp-sm-c85a4852.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSHX",
+    "01M4YAQY86RV15AGB8FWMYRSJ1"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQY2",
+   "position": 86,
+   "caption": "Track listing view with a toast notification confirming track added to playlist.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppcbrvfebxctg6kfnh-sm-49d8b0ef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQY3",
+   "position": 87,
+   "caption": "Playlist detail page with track listing, filter field, and suggested tracks below.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppr4pdhp39m4yv5pzg-sm-307d8524.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSJ1"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQY4",
+   "position": 88,
+   "caption": "Note input popover open below a track in the playlist view.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pptwtkemw80tcp1tfg-sm-03dab4de.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ1",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQY5",
+   "position": 89,
+   "caption": "Entered note text shown inside a popover attached to a playlist track.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppff24sb8erv6dvt10-sm-d6d04497.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ1",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQY6",
+   "position": 90,
+   "caption": "Playlist view showing an active note indicator icon on a saved track.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp8xkscgva836z2ene-sm-fd227439.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ1"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQY7",
+   "position": 91,
+   "caption": "Playlist page displaying an open track options menu highlighting the remove option.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppmf7j05pb2can47vv-sm-be2b8778.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ1",
+    "01M6B04309G4BRAMZKSNX27AH5"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQY8",
+   "position": 92,
+   "caption": "Confirmation dialog asking to remove a track from the playlist.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppanygnhv5b772jdwd-sm-41ed1f8a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQY9",
+   "position": 93,
+   "caption": "Empty playlist view displaying a removal toast notification and a browse catalog button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppbwsq0fmkztqtvwcb-sm-436aacea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSJ1"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQYA",
+   "position": 94,
+   "caption": "Modal dialog for adding playlist collaborators via email address.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppk9q69vvkvq1gav22-sm-04556c2f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSJ1"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQYB",
+   "position": 95,
+   "caption": "Add collaborators modal with an email address typed into the input field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppm5xtnna16095zz74-sm-463a5fd5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSJ1"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQYC",
+   "position": 96,
+   "caption": "Collaborator invite modal showing the updated collaborator list and a success toast alert.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppzfxn8kwvb7hkyvp3-sm-c79a9483.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQYD",
+   "position": 97,
+   "caption": "Modal dialog to share a playlist with a toggle to enable a public listening link.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppv2c7xvb710tf4f25-sm-577a1435.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSHZ",
+    "01M4YAQY86RV15AGB8FWMYRSJ1"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQYE",
+   "position": 98,
+   "caption": "Share playlist dialog with active public link toggle and options to copy link or preview.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppf2kx3k83xgf6dbba-sm-df298e04.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSHZ",
+    "01M4YAQY86RV15AGB8FWMYRSJ1"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQYF",
+   "position": 99,
+   "caption": "Share playlist dialog with a toast notification confirming the public link was copied.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pprhtfp38w0jd3pfep-sm-d67ed5d0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M7YB2RK2VC6316AHQ1BRNQYG",
+   "position": 100,
+   "caption": "Public preview of a music playlist displaying the title and a track with an audio waveform.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppb78rhgct7myyd03s-sm-b1e419fa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHP",
+    "01M4YAQY86RV15AGB8FWMYRSJ1"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAFD",
+   "position": 101,
+   "caption": "Playlist view showing an opened context menu with options to rename or delete the playlist.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppf5e0qpthq5aqaekq-sm-ce69630d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ1",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAFE",
+   "position": 102,
+   "caption": "Modal dialog to rename a playlist with a text input field prefilled with the current title.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pprnze4cxqnjqs9j8w-sm-fad80b86.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJ1"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAFF",
+   "position": 103,
+   "caption": "Modal dialog showing an edited playlist name in the text input field before saving.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp37qt7m7bfqgqtep8-sm-6a312dcf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJ1"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAFG",
+   "position": 104,
+   "caption": "Playlist detail screen reflecting the updated title alongside track listings and suggestions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppzdaky8fjkpt5z1sj-sm-7149d9ea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJ1"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAFH",
+   "position": 105,
+   "caption": "Confirmation dialog asking to delete a playlist over the dimmed playlist page.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppdmq6de9cprsqszh4-sm-c18dd558.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAFJ",
+   "position": 106,
+   "caption": "Saved playlists list showing a toast confirmation that the playlist was deleted.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp701er3sw4m4prb4b-sm-4748a8c1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSJ1"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAFK",
+   "position": 107,
+   "caption": "Modal dialog with a text input field to create a new project.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppp5qs80pmvg9gxxcx-sm-66fd9880.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAFM",
+   "position": 108,
+   "caption": "Create project modal dialog with a name entered into the text field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp241jrdcde1dtbq5y-sm-5ae3ea5d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAFN",
+   "position": 109,
+   "caption": "Saved view displaying a list of playlists and projects including the newly created project.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pptp6z837k46xfdamg-sm-c4116c66.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSJ1"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAFP",
+   "position": 110,
+   "caption": "Expanded project view showing an empty state with a message to move or create playlists.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp6w6p426v30gfmx8x-sm-dd1b42fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSJ1"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAFQ",
+   "position": 111,
+   "caption": "Playlists list showing a playlist being dragged into a project folder.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp8nsqp93dq99zp3gk-sm-86418723.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHV",
+    "01M4YAQY86RV15AGB8FWMYRSJ1"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAFR",
+   "position": 112,
+   "caption": "Saved list with the playlist nested inside the project folder.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppcdt7dse66fadey5y-sm-bc17b889.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSJ1"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAFS",
+   "position": 113,
+   "caption": "Music discovery feed with an open profile dropdown menu showing account and logout options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pphcyxn4r5cqnb0e0r-sm-87252cb4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAFT",
+   "position": 114,
+   "caption": "Account subscription page displaying plan details, trial status, and saved payment method.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppc6k5nm5fha7695pr-sm-9f3982a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAFV",
+   "position": 115,
+   "caption": "Safelist settings tab with input fields to link social channels and websites for copyright clearance.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppn2hrarxyzzcqtrdy-sm-567ee9fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAFW",
+   "position": 116,
+   "caption": "Profile tab with forms to change email address and update the account password.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pphwbdq2fdj8wagp4y-sm-b1f4cc0c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAFX",
+   "position": 117,
+   "caption": "Preferences tab showing radio button choices for default audio download format.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppj805dmkqs13qdjm1-sm-7879fd4b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAFY",
+   "position": 118,
+   "caption": "Subscription management options to change plan or cancel trial alongside artistic collage imagery.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pph1hq086ffcwp5yw0-sm-8f682166.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAFZ",
+   "position": 119,
+   "caption": "Confirmation dialog reminding user of remaining trial days before proceeding with cancellation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppkz8f9wnkqbmzbg55-sm-aa485c1e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAG0",
+   "position": 120,
+   "caption": "Cancellation survey with reason radio buttons and future subscription intent choices.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pphz3zk65cxnz5fzs1-sm-6d86e74a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAG1",
+   "position": 121,
+   "caption": "Completed cancellation feedback form with an active button to confirm cancellation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pprnrw14yb8tmn5ma3-sm-9f131c77.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSF9",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAG2",
+   "position": 122,
+   "caption": "Success screen confirming trial cancellation with details on remaining days and content rights.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppgzxmbjg0v46s3q5e-sm-527a01da.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAG3",
+   "position": 123,
+   "caption": "Billing settings with payment details, address, tax info, and subscription receipts.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppj76rrc2ymxpxbkr5-sm-1bffa30a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEH"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAG4",
+   "position": 124,
+   "caption": "Address editing form with input fields and a surreal collage illustration on the right.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pprvyxn2fmw9z2mwvv-sm-d2ffaeca.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAG5",
+   "position": 125,
+   "caption": "Change address form showing an updated street address field beside an illustration.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppqbk4936m677hvnnh-sm-7a4b5656.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAG6",
+   "position": 126,
+   "caption": "Billing information view reflecting the newly saved address.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp8sv0m0t1by0k2xtn-sm-1034b4af.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAG7",
+   "position": 127,
+   "caption": "Modal dialog over account safelist channels prompting to enter a website URL.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppj16np3e63apywj0t-sm-51bb9e22.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAG8",
+   "position": 128,
+   "caption": "Add Website URL dialog displaying an input validation error message.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppx81yjvkd3nr6f651-sm-05eec58a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAG9",
+   "position": 129,
+   "caption": "Add Website URL dialog with a valid web address entered and enabled submit button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp4jf9gdgfdqeyc0v2-sm-9a6632de.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAGA",
+   "position": 130,
+   "caption": "Channel safelist page with a toast confirming successful website URL update.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp9ak3dndsqrmnam86-sm-959d4ef8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAGB",
+   "position": 131,
+   "caption": "Account profile settings with email address and password update forms.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppdz0waaez3wv64p0e-sm-4efb5f2f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAGC",
+   "position": 132,
+   "caption": "Account profile view showing a confirmation toast for successful email update.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppca1jb82rj50fnw5t-sm-afee6704.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAGD",
+   "position": 133,
+   "caption": "Account profile screen with forms to change email address and password.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppqgq43vqsb9n0vvmv-sm-ecb2e773.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAGE",
+   "position": 134,
+   "caption": "Password update form with real-time validation criteria checkmarks.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppbkv94wna1h9h11f7-sm-ed77a623.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAGF",
+   "position": 135,
+   "caption": "Account profile view displaying a success toast after updating the password.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp8pnjefcmewqef7a5-sm-3149fbda.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAGG",
+   "position": 136,
+   "caption": "Audio preferences tab with format options selectable via radio buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppq1hkh28qnfxfx5rh-sm-8412ed21.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAGH",
+   "position": 137,
+   "caption": "Audio preferences page displaying a toast confirmation for updated format.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppb9rmaw9m19aqxast-sm-bbffac2e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAGJ",
+   "position": 138,
+   "caption": "Community referral dashboard with ambassador program level progress, sharing link, and playlist options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp8vrv3etpt2qk6epx-sm-01093fe1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAGK",
+   "position": 139,
+   "caption": "Downloadable promotional creative assets list for community ambassadors and referrers.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp1v2bdn273hem5crm-sm-0a3d5bb0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAGM",
+   "position": 140,
+   "caption": "Referral sharing links, performance stats, and instructions on how the referral program works.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp05w8neryqx6x1r5m-sm-4f151f72.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAGN",
+   "position": 141,
+   "caption": "Referral dashboard with a selected playlist attached to the shareable referral link.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp5va3e2jppgrx301f-sm-9ba57de6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAGP",
+   "position": 142,
+   "caption": "Modal dialog displaying referral link options and pre-composed messages for sharing a playlist.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppnk1vabq8vbk875pa-sm-8729867c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAGQ",
+   "position": 143,
+   "caption": "Referral dashboard showing a line chart of link activity clicks over the last 30 days.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pptvjj50tqvy56mj2g-sm-d80144f6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAGR",
+   "position": 144,
+   "caption": "Referral dashboard displaying a tooltip with specific date and click counts on the activity chart.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pppt12jnacp4fbphqs-sm-4d9758f0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAGS",
+   "position": 145,
+   "caption": "Login page with social sign-in options, email inputs, and a surreal split-screen music illustration.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp2qm80mknxngkymqf-sm-bb9c778c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAGT",
+   "position": 146,
+   "caption": "Login form with social sign-in buttons, email and password inputs, and surreal artwork on the right.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp29rkc2mjyg4gzzqf-sm-bcfc1096.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAGV",
+   "position": 147,
+   "caption": "Discover page featuring a top search bar and a grid of colorful playlist cards with cover art.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppyjvdphyg2fk27f9k-sm-f6314274.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAGW",
+   "position": 148,
+   "caption": "Forgot password entry page with an empty email input and a send email button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp8eg8vp4k3t484cdz-sm-cac29122.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAGX",
+   "position": 149,
+   "caption": "Forgot password form with a filled email address and submit button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pphvy5qyyk1jqsfdky-sm-1e09e125.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAGY",
+   "position": 150,
+   "caption": "Login page showing a green banner confirming that a password reset email has been sent.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppcgkay0a86z16qyhj-sm-a280c878.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAGZ",
+   "position": 151,
+   "caption": "Password reset page with an alert banner, empty password field, and requirement checklist.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/pp6sfwzsx2kbjv2g99-sm-a1552f41.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAH0",
+   "position": 152,
+   "caption": "Password reset page with a completed password input and a reset password button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppj55m501zvhdx7gc5-sm-daf7959f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M7YB64YYC7DTRE18ENEBRAH1",
+   "position": 153,
+   "caption": "Music discovery catalog with a search bar and a grid of themed playlist tiles.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7YATXV9QD70PZDZZGW2HVDS/ppf0p1ws4mb8ng81tm-sm-20a34456.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  }
+ ]
+}

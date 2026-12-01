@@ -1,0 +1,5756 @@
+{
+ "slug": "veed-ts57",
+ "name": "VEED",
+ "platform": "web",
+ "pixlpin_url": "https://pixlpin.com/apps/veed-ts57",
+ "screen_count": 420,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX6F",
+   "position": 1,
+   "caption": "Landing page with an AI video prompt bar, quick action buttons, and sample video cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppdrh4599cmqp14ww9-sm-7cfbd00b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX6G",
+   "position": 2,
+   "caption": "Sign-up modal with social login buttons and sample video previews.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppmj6hm8q2be8cwtr3-sm-b4718a7b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX6H",
+   "position": 3,
+   "caption": "Email entry form for sign-up with an illustration of video previews.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppnrhw0p6jwm9c4tf7-sm-23740b3a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX6J",
+   "position": 4,
+   "caption": "Filled email input field with a validation checkmark and a continue button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppmappvy7bhphdeyxy-sm-0d42bf5a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX6K",
+   "position": 5,
+   "caption": "One-time code entry screen with four empty digit slots and a paste code button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pptp34gh6w0eh953dr-sm-87168915.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX6M",
+   "position": 6,
+   "caption": "One-time code verification screen with entered numbers and a countdown timer.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppndg8vy631cstf0zh-sm-22859e71.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX6N",
+   "position": 7,
+   "caption": "Account creation screen prompting for first name input.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppsxehzk2zd30tnk42-sm-16978765.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX6P",
+   "position": 8,
+   "caption": "Account creation form with first name entered and continue button enabled.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pprn4187sn37qzx6af-sm-138259a1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX6Q",
+   "position": 9,
+   "caption": "Onboarding question asking what the user will use the platform for with selection tiles.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppjx0p6vcn9e1n3qsj-sm-3ba05814.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX6R",
+   "position": 10,
+   "caption": "Selected marketing content tile on the onboarding intent question.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppwb68j5egh69k8d7q-sm-7b7feb06.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX6S",
+   "position": 11,
+   "caption": "Referral source question with an ear lollipop graphic and a list of channel options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppkv5bx01zwnrxet6f-sm-cf69c619.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX6T",
+   "position": 12,
+   "caption": "Email opt-in permission prompt showing a mini printer illustration with accept and decline buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp8w9r8nzyrgpbwd66-sm-f3e99561.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX6V",
+   "position": 13,
+   "caption": "Subscription plans comparison with monthly or yearly billing toggle and feature lists.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppd1a1g47sat5tpvnb-sm-8e8d44fb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX6W",
+   "position": 14,
+   "caption": "Prompt asking what brings the user to the app today with action options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppy4d9gax98bc4td35-sm-87e0f343.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX6X",
+   "position": 15,
+   "caption": "App loading screen displaying a faint brand logo and sidebar skeleton.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppvb5yhkxmst9ceran-sm-2791bbdf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX6Y",
+   "position": 16,
+   "caption": "Workspace dashboard with sidebar navigation, creation cards, and a referral reward popover.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp8w6zjx5ktbxsd2yq-sm-e5c1aa23.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX6Z",
+   "position": 17,
+   "caption": "Workspace dashboard with quick video creation action cards and an empty recent videos section.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppkkpwava1mvejhba5-sm-57f08ba4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX70",
+   "position": 18,
+   "caption": "Creation modal menu offering new blank project, AI video tools, and editing utilities over a workspace.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp9whn9vjcxxe0ftk6-sm-8e7139fb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX71",
+   "position": 19,
+   "caption": "Video creation dialog prompting to upload media, record, or generate with AI over an empty editor canvas.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppfb5478p9h5ww7m06-sm-3d05f2eb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX72",
+   "position": 20,
+   "caption": "Video editor interface displaying upload progress banner, AI tools panel, and timeline controls.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppb6axnzhdx05pzs9x-sm-722c99cc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX73",
+   "position": 21,
+   "caption": "Video editor showing imported landscape footage on the canvas, AI enhancement tools, and editing timeline.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppyyz7zggq3y9tydg5-sm-9f27cd1e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX74",
+   "position": 22,
+   "caption": "Video canvas formatted as a vertical short with overlay template and timeline track below.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppfwwrqzg5wjwv2m8n-sm-1db8463c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX75",
+   "position": 23,
+   "caption": "Video editor adjusted to YouTube Short aspect ratio with side editing sidebar and playback bar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppyp6sxp10hfa5697w-sm-dd9a10d0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX76",
+   "position": 24,
+   "caption": "Export view showing rendering progress percentage on video preview and sharing options card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppbezxm56rkn6pjsms-sm-8c6bbb7d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX77",
+   "position": 25,
+   "caption": "Completed video export view with vertical preview alongside sharing and distribution panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp7vsy2d7q9ch0acch-sm-369ded9b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX78",
+   "position": 26,
+   "caption": "Workspace dashboard displaying quick AI video creation options and recent projects.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppkary7tekshmsfzwf-sm-a9a1ee02.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX79",
+   "position": 27,
+   "caption": "Workspace home screen displaying video creation shortcuts and a grid of recent video drafts.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppt3nccpb8eynw9xbe-sm-cc6b8efe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJH",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX7A",
+   "position": 28,
+   "caption": "Video editor interface with media preview canvas, timeline track, and editing toolbar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppepya0vs0pga9wv3g-sm-319a74a5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX7B",
+   "position": 29,
+   "caption": "Video editing workspace with audio fade in and fade out duration sliders enabled.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp56z7bfrcs1efym9r-sm-c2857838.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX7C",
+   "position": 30,
+   "caption": "Video editor panel showing transformation settings including opacity, rotation, and AI video effects.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppp6ke2h1rb1xp7ehy-sm-aea6d2f3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX7D",
+   "position": 31,
+   "caption": "Video editor preview showing a transformed video with rounded corners and inverted rotation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp1xh3yfbdf9p26eby-sm-eed84f19.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX7E",
+   "position": 32,
+   "caption": "Video editor showing animation presets panel on the left with a video canvas and timeline.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pptkbrkk1k6hdaz70h-sm-50bdbb5a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX7F",
+   "position": 33,
+   "caption": "Animation panel with Drop selected and a duration slider alongside the video preview canvas.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppg6c018643cnpmgen-sm-211c3bf6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX7G",
+   "position": 34,
+   "caption": "Zoom animation settings panel with preview thumbnail, intensity presets, and speed slider.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppy6x8v5v8qrd56kht-sm-39e90ed3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX7H",
+   "position": 35,
+   "caption": "Zoom animation settings with target point repositioned on thumbnail and Moderate intensity selected.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppr549c3b6x8vsj0y1-sm-22e0a11f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX7J",
+   "position": 36,
+   "caption": "Video clip properties panel with playback speed, volume control, and list of AI tools.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pprpmhg06x6ha3tpxk-sm-49dc4e4d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX7K",
+   "position": 37,
+   "caption": "Video adjustment panel with sliders for color correction parameters and visual effects.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppsxkvmmt13dphqyxg-sm-5f40a7ec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX7M",
+   "position": 38,
+   "caption": "Video adjustment panel with color and effect sliders modified, previewing altered footage.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp9r12s3dxsb1rrsfp-sm-388e6595.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX7N",
+   "position": 39,
+   "caption": "Video clip settings panel displaying muted volume slider at zero percent.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppxax6wkyj41r5z6nk-sm-64371e61.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX7P",
+   "position": 40,
+   "caption": "Video editor interface displaying a transition preset library sidebar and a timeline beneath the video player.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppkgfy74mvkrgzx420-sm-e6a9bca1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX7Q",
+   "position": 41,
+   "caption": "AI transition setup sidebar with start and end clip pickers, a custom prompt input, and credit cost.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp9hvrvf8sgn41pwns-sm-c54ed96b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX7R",
+   "position": 42,
+   "caption": "Generating screen in the side panel showing an animated logo and status text for the AI transition.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppg0zqbh0gx1e22t0z-sm-eda4fa1c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX7S",
+   "position": 43,
+   "caption": "Video editor with the generated AI transition placed on the timeline and a reset prompt panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp1k0edpv79ezgy54t-sm-7007032e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX7T",
+   "position": 44,
+   "caption": "Video editor workspace with an open contextual options menu over the canvas preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppjv5fcs0ddprrgjvb-sm-a892aa60.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AH5"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX7V",
+   "position": 45,
+   "caption": "Video editor with the filters panel open displaying color grading presets in a grid.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppw2vhjb13dkchpna2-sm-3a02543d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX7W",
+   "position": 46,
+   "caption": "Video editor with a selected color grading filter preset showing intensity controls.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp1azatv1jr3hn34ps-sm-53138f56.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX7X",
+   "position": 47,
+   "caption": "Video editor displaying a grid of visual effect filters in the left sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp1yxmkabefgz3dg7x-sm-504503cb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX7Y",
+   "position": 48,
+   "caption": "Video editor with the film burn effect applied at full intensity to the video canvas.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pphq6psd0pcq8tcdfj-sm-f0d8a418.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX7Z",
+   "position": 49,
+   "caption": "Video editor with the film burn effect intensity adjusted to 59 percent via slider.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppdmtznjxsdmp6b2wf-sm-3d0cd216.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX80",
+   "position": 50,
+   "caption": "Video editor timeline with a tooltip on the play button and AI tools in the sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppsgk3q86dd6gsh2tj-sm-1eca83da.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX81",
+   "position": 51,
+   "caption": "Video editor playing back footage with active timeline scrubber and pause button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppp0b0hewx8gdqd98p-sm-e2c42454.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX82",
+   "position": 52,
+   "caption": "Video editor with a left sidebar showing asset libraries and stock videos, and a timeline below the canvas.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppg6x4t9vdc9b03f89-sm-6a967e52.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX83",
+   "position": 53,
+   "caption": "Stock video browser panel with category chips and video thumbnail groups alongside the video player canvas.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp0h039gd2dq8zb02m-sm-7da57e3a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX84",
+   "position": 54,
+   "caption": "Business stock videos displayed in a two-column grid inside the editor's left panel next to the main canvas.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp8xjmks5ygvdeapcs-sm-86244818.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX85",
+   "position": 55,
+   "caption": "Stock video grid in the sidebar with an expand preview icon visible on hover over a selected video tile.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp7407wr8x7mbha8gc-sm-4e3775a0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX86",
+   "position": 56,
+   "caption": "Modal dialog previewing a selected stock video with playback controls and an Add button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppnnxthf4mhyveqetj-sm-eb1e18ce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX87",
+   "position": 57,
+   "caption": "Editor canvas updated with the added stock video clip reflected on the timeline track below.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppd97whxr0vbpdth1f-sm-bb96d741.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX88",
+   "position": 58,
+   "caption": "Stock video search results for 'Drone' shown in the sidebar grid beside the video project.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppwhax3p9tahsgk8ft-sm-30baeea8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX89",
+   "position": 59,
+   "caption": "Video editor with stock footage gallery and orientation filter dropdown menu open.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppsdwawkqayrnj7dnm-sm-717c9b16.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX8A",
+   "position": 60,
+   "caption": "Stock video browser panel in an online video editor displaying business video clips.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppz9mv90vrpsk0d4c6-sm-739fda54.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX8B",
+   "position": 61,
+   "caption": "Audio tools sidebar menu in a video editor featuring AI voice, upload, and stock music options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppzzbmznttzgv8phq5-sm-080360aa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX8C",
+   "position": 62,
+   "caption": "Text-to-speech creation panel in a video editor with input area and language selector.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp26127t8ef8vde2wb-sm-4c5982f3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX8D",
+   "position": 63,
+   "caption": "Configuring text-to-speech script and voice actor with credit cost before generating audio.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppnchqshfz8x84kak8-sm-185e4fd7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX8E",
+   "position": 64,
+   "caption": "Voice selection popover menu listing available AI voice actors with sample playback buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp9wm4mgdzgnmjsegz-sm-b7e5fcbb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX8F",
+   "position": 65,
+   "caption": "Text-to-speech panel with a selected voice actor ready to generate audio.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp8sfnn40nb712cjde-sm-c7fc18a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX8G",
+   "position": 66,
+   "caption": "Generated text-to-speech clip settings with volume slider and re-generate button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp1j2zb4kmwvb62fft-sm-85766294.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX8H",
+   "position": 67,
+   "caption": "Video editor interface with an AI voice selection panel, video canvas preview, and editing timeline.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppham34nxpzvck66xw-sm-1a33dd23.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX8J",
+   "position": 68,
+   "caption": "Video editor workspace with text-to-speech tools and voice clone recording options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp4d55qq64mq5yxs2f-sm-f299181e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX8K",
+   "position": 69,
+   "caption": "Add your voice dialog modal displaying terms and conditions consent checkbox.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppdk034ywz8njv65tz-sm-66776dcb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX8M",
+   "position": 70,
+   "caption": "Add voice modal with the terms and conditions checkbox selected.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppqd9gspknr654xnsb-sm-e3243004.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX8N",
+   "position": 71,
+   "caption": "Voice clone recording modal displaying sample script text and a record button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppqwhdecqp5vmtn1wh-sm-41029bf4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX8P",
+   "position": 72,
+   "caption": "Active voice recording modal showing an elapsed timer and script to read aloud.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp00h42ggaydnryjj6-sm-e1724ad9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX8Q",
+   "position": 73,
+   "caption": "Recorded voice review modal with buttons to retake, listen, or continue.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp2te3jpzq4ft0j8q2-sm-ddcdf2b0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX8R",
+   "position": 74,
+   "caption": "Recorded voice preview dialog ready to proceed with clone creation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppxfaveyg12hsdpe4j-sm-68b6193c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX8S",
+   "position": 75,
+   "caption": "Success dialog confirming content verification and voice clone creation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppxe9tqjbmk57gq43v-sm-8c22b084.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX8T",
+   "position": 76,
+   "caption": "Video editor with text-to-speech settings sidebar, cloned voice option, and video preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppgvexgyx4pn4yd8nv-sm-aae1d753.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX8V",
+   "position": 77,
+   "caption": "Video editor with a voiceover panel instructing to record audio in the timeline.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppvgpn9ecdy5aarcet-sm-a2ee86f9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX8W",
+   "position": 78,
+   "caption": "Video editor displaying a countdown overlay before starting audio recording.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp9d40eq3nrn1twfyy-sm-25a2c6a0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSG3",
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX8X",
+   "position": 79,
+   "caption": "Video editor recording voiceover audio actively with waveform track in the timeline.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppvndc0gvq43w4p8b4-sm-8d94e1b0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX8Y",
+   "position": 80,
+   "caption": "Video editor displaying recorded voiceover track in timeline with audio action controls.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppeq7w2w2ynp9yegdd-sm-244e9ba7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX8Z",
+   "position": 81,
+   "caption": "Video editor with stock music library sidebar showing categories and audio tracks.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp7ea40tfqhhmyg03f-sm-40619437.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX90",
+   "position": 82,
+   "caption": "Video editor stock music sidebar with an add button hovered on a track item.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pppeeqd3zw0mdp2t2z-sm-4e68b1a1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX91",
+   "position": 83,
+   "caption": "Video editor timeline showing added background music track alongside the video.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppgkwv6mqm591a35z6-sm-9dced58b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX92",
+   "position": 84,
+   "caption": "Video editor with an images library panel showing assets, stock photos, and a video canvas.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp5yng42zjdwa3j9e8-sm-4e3fc2a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX93",
+   "position": 85,
+   "caption": "Video editor panel to choose an AI style for generating B-roll images.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp0xs07cvd2pqaqf5y-sm-c8c1a3fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX94",
+   "position": 86,
+   "caption": "Video editor with the anime style option selected for AI B-roll generation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppd0pkstfqbatjfpkt-sm-78921c4a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX95",
+   "position": 87,
+   "caption": "Error notification banner displayed while generating B-roll images in the video editor.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppxvgxkqrhx8kc3cs6-sm-220e3d85.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX96",
+   "position": 88,
+   "caption": "Video editor panel browsing background gradients and GIF options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppjcat4cewsbqg4ywp-sm-df4a9443.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX97",
+   "position": 89,
+   "caption": "Image editing controls with opacity, rotation, and animation options over a video canvas.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppxvzw8r71p0h3y6cd-sm-fbfbcbe3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX98",
+   "position": 90,
+   "caption": "Video editor with an added gradient image overlay on the canvas and timeline.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp1rj4fe0j97q6nv7a-sm-f5bb8e04.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX99",
+   "position": 91,
+   "caption": "Video editor interface with a sidebar displaying text styles and templates next to the video preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppbfpx3cxq2g1nw0mp-sm-593bf837.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX9A",
+   "position": 92,
+   "caption": "Video editor canvas with selected text elements and an option to group them.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp0a0y7z91smmcsfzt-sm-bc53940a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX9B",
+   "position": 93,
+   "caption": "Text editing panel in a video editor with font controls, styling tools, and timeline position.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppygy3wx2db1nspdj0-sm-7fa62507.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX9C",
+   "position": 94,
+   "caption": "Video editor displaying a tooltip popover to save grouped assets to the brand kit.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppe8tjqm8fyftgmehs-sm-c13a1208.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJM",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX9D",
+   "position": 95,
+   "caption": "Video editor showing grouped text options including ungroup and save to brand kit.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppdty47rxf1gm8j9es-sm-b01bbbd3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX9E",
+   "position": 96,
+   "caption": "Save to Brand Kit modal dialog prompting for asset name and workspace brand kit selection.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppa3wcfzenvf6cac97-sm-89731513.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX9F",
+   "position": 97,
+   "caption": "Save to Brand Kit modal filled out with title name and selected destination brand kit.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppkf393xr6s4b3b1mc-sm-50abf2e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX9G",
+   "position": 98,
+   "caption": "Video editor displaying the brand kit assets panel with a confirmation toast for the saved asset.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppk61h0yb7physw8q1-sm-c024f90a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX9H",
+   "position": 99,
+   "caption": "Video editor workspace with a text editing sidebar, video canvas preview, and bottom timeline tracks.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppe950gfg5xf9e5wbr-sm-053c36c5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5MXT62ACXXDZCS9V9CX9J",
+   "position": 100,
+   "caption": "Video editor showing text style presets and customization options like outline and shadow in the sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppx7m08r2p26hcskz7-sm-8ac7bedb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQ3",
+   "position": 101,
+   "caption": "Video editing screen with text style presets and outline settings in the left properties panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppm0jdgcjsgyhfj7k5-sm-7c43fcf4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQ4",
+   "position": 102,
+   "caption": "Video editor displaying customized text background shapes and outline adjustments in the sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppep61wtttwefcgj4z-sm-0f5d876a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQ5",
+   "position": 103,
+   "caption": "Video editing canvas with an opened popover menu adjusting text shadow distance, blur, and angle sliders.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp79vkfpshe9y6tkg2-sm-649e28c7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQ6",
+   "position": 104,
+   "caption": "Video editor with text shadow popover adjusting the distance slider value to six.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppk04wh6nsb6zj42sy-sm-06e72876.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQ7",
+   "position": 105,
+   "caption": "Video editing canvas displaying the applied text style with subtle shadow and background box.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppydb425hfdbh1ybpm-sm-96628a3d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQ8",
+   "position": 106,
+   "caption": "Video editor canvas with a left panel displaying elements, stickers, shapes, and visualizers.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pphn40atc5q0pytkhp-sm-a278c6dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQ9",
+   "position": 107,
+   "caption": "Video editor side panel showing animated stickers, shapes, visualizers, and CTA pop-ups.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp200wzywfydc2exvt-sm-b167daa4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQA",
+   "position": 108,
+   "caption": "Sticker editing panel with color picker, rotation, duration controls, and canvas overlay tools.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppeded79aa8syt8x2d-sm-680ebeb0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQB",
+   "position": 109,
+   "caption": "Project settings panel with size, export quality, background, duration, and timeline toggles.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp2s4r2mfxag7qkznt-sm-78615aed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQC",
+   "position": 110,
+   "caption": "Project settings panel with YouTube Short aspect ratio selected and preview overlay on canvas.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp2dye12gnjvbz9x94-sm-20700144.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQD",
+   "position": 111,
+   "caption": "Video editor interface with project settings panel, canvas preview, and an open timeline comment box.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp5g4x02vd84wqj64k-sm-9a122c7c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSHB",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQE",
+   "position": 112,
+   "caption": "Video editor timeline with text typed into the comment popover at a specific timestamp.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp8h083yqw98zrnwbz-sm-cf4efc37.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSHB",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQF",
+   "position": 113,
+   "caption": "Video timeline with an active comment box containing text and an emoji ready to send.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppzgxtrw4jppfqxm17-sm-08597f99.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSHB",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQG",
+   "position": 114,
+   "caption": "Video editor with left panel showing duration, timeline settings, and audio cleanup options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppe38b2grt1sxgvabn-sm-489afdf2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQH",
+   "position": 115,
+   "caption": "Video editor view displaying an open emoji picker popover over the timeline comment box.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppenx3qbbj6ksjhrda-sm-5f232139.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSHB",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQJ",
+   "position": 116,
+   "caption": "Video editing dashboard showing AI tools panel and video preview with highlighted project title.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppq91kez2z4m2yavzr-sm-f8eb5ed2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AH2"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQK",
+   "position": 117,
+   "caption": "Video editor workspace with a project menu showing duplicate, template, and version history options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppxx3mxq6c17wdhp28-sm-ba32a706.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQM",
+   "position": 118,
+   "caption": "Duplicate video modal with input fields to set the copy name, workspace, space, and folder destination.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppdzgt5zxp7hmcrmm0-sm-c0e54465.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQN",
+   "position": 119,
+   "caption": "Video editor workspace displaying a confirmation toast that the project was duplicated successfully.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppfdyma9vv6r1s46mw-sm-5808b891.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQP",
+   "position": 120,
+   "caption": "Video editor workspace showing a green toast notification confirming the project was saved as a template.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppepbtdjb4vn3964e0-sm-667cb503.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQQ",
+   "position": 121,
+   "caption": "Version history modal with dropdown pickers to select a restoration point and destination workspace.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp02ewrvc2pvhqmevb-sm-9de832df.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQR",
+   "position": 122,
+   "caption": "Version history modal with a selected timestamp restoration point and an active Restore button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp0m6mpgd420b8b4vs-sm-554cc4eb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQS",
+   "position": 123,
+   "caption": "Video editing workspace showing the restored version of a project with an updated timeline and title.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppkc2e09g074wrfkpz-sm-c4d22625.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQT",
+   "position": 124,
+   "caption": "Command palette search modal overlaid on a video editor workspace.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppcvhzjh546j0hd83z-sm-cbb78bb5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AH0"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQV",
+   "position": 125,
+   "caption": "Command palette with search results for resize tools over a video editor.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp6eeac1w2nkf8awk2-sm-144c7897.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M6B04309G4BRAMZKSNX27AH0"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQW",
+   "position": 126,
+   "caption": "Help dropdown menu open from the top navigation bar in a video editor.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp5eswvbhhv1tf01pv-sm-c370d486.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQX",
+   "position": 127,
+   "caption": "Modal dialog listing keyboard shortcuts over a video editor workspace.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppybhsvtz6hswcp5me-sm-294199c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AGN"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQY",
+   "position": 128,
+   "caption": "Invite collaborators dialog overlaying the video editor workspace.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppjh3cz8c4w3mvfdrt-sm-3f539aa1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNQZ",
+   "position": 129,
+   "caption": "Email address typed into the invite collaborators modal in the video editor.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppckq8bm0wkag8df32-sm-2f90f2b3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNR0",
+   "position": 130,
+   "caption": "Dropdown menu open to select collaborator role as Reviewer, Editor, or Brand Owner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pppr6dfanpj5hsqbaq-sm-707f7171.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNR1",
+   "position": 131,
+   "caption": "Loading popup estimating additional member cost over the collaborator modal.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp54gkafrd0vpsfxwm-sm-865071a1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNR2",
+   "position": 132,
+   "caption": "Confirmation modal to add a paid editor with pricing details and confirm button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp45bn3167ash9kwte-sm-a2490ea8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEH"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNR3",
+   "position": 133,
+   "caption": "Invite modal displaying a copied to clipboard notification for the project link.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp231mvc433bqs933w-sm-a2615b21.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNR4",
+   "position": 134,
+   "caption": "Share popover with link copied notification, social sharing buttons, and embed options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppegrt6x9cntwr5wc8-sm-49d4ae6f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSHZ",
+    "01M4YAQY86RV15AGB8FWMYRSJB",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNR5",
+   "position": 135,
+   "caption": "Video preview workspace with editable showcase panel for title, description, and custom button creation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppxrqaag1xm3h3ac26-sm-1d278d34.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNR6",
+   "position": 136,
+   "caption": "Video preview editor displaying added description text and an option to create a custom button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pph9vmzf1tqwnekrta-sm-45d94ec2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNR7",
+   "position": 137,
+   "caption": "Video editor interface showing stacked success notifications for updated description, title, and visibility.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppr773hhpzpxbc7vb1-sm-a564619e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNR8",
+   "position": 138,
+   "caption": "Modal dialog to create a custom button with input fields for link and label over video preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp43s7mawdmrhe34f5-sm-9874fd96.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNR9",
+   "position": 139,
+   "caption": "Create custom button modal dialog with edited label and blank link field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppqwnt35yg4eyc9nje-sm-3587e555.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNRA",
+   "position": 140,
+   "caption": "Video editor with a newly created custom call-to-action button and a top success alert.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp2w40fefcy5pj8s68-sm-5f3177d0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNRB",
+   "position": 141,
+   "caption": "Video preview with an AI dubbing popover showing target language, voice dropdowns, and toggles.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp4zah909s5whxs1tr-sm-63991259.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNRC",
+   "position": 142,
+   "caption": "Video preview with AI dubbing settings configured to French with lipsync enabled.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp1jp2qgnbsax0199t-sm-da198773.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNRD",
+   "position": 143,
+   "caption": "Dubbing progress screen with an animated pixelated logo, status text, and action buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppv1c0c8j9sg8mk0q5-sm-85983850.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNRE",
+   "position": 144,
+   "caption": "Video player with a download format selector showing MP4, MP3, and GIF options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp2g5ww7mac5p7tfde-sm-8d51dc99.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNRF",
+   "position": 145,
+   "caption": "Vertical video player with a play button overlay, author header, and floating side toolbar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppfkdg9m6757qw375b-sm-68dec6c4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNRG",
+   "position": 146,
+   "caption": "Video player alongside an empty comments panel with an input box at the bottom.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppyh1paad09ndas18q-sm-370a4cf4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSHB"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNRH",
+   "position": 147,
+   "caption": "Video player with a comments sidebar displaying a user comment, banner, and text input.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp64jz33ntgrm8kks1-sm-7712be08.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSHB"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNRJ",
+   "position": 148,
+   "caption": "Video preview with a comments sidebar open displaying comments and a reply field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp79jxj9fq9zgraadb-sm-ff6f3173.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHB",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNRK",
+   "position": 149,
+   "caption": "Comments sidebar with text entered in the reply box next to the video preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppesxaa8zd621e491h-sm-6b43fc96.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSHB",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNRM",
+   "position": 150,
+   "caption": "Comments sidebar showing a published reply in a comment thread alongside the video.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp28n2v3fbxrzdnh62-sm-1f19c0df.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSHB",
+    "01M4YAQY86RV15AGB8FWMYRSJB",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNRN",
+   "position": 151,
+   "caption": "Comments sidebar displaying a liked comment alongside the video preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp6f5nxhbm0y7p5zjy-sm-9690b901.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFG",
+    "01M4YAQY86RV15AGB8FWMYRSHB",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNRP",
+   "position": 152,
+   "caption": "Dialog with a QR code to upload media from a phone inside a video editor.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppt8sr2r0ek21xnc18-sm-ed118265.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AGV"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNRQ",
+   "position": 153,
+   "caption": "Video editor workspace displaying a video on the canvas, timeline, and AI tool sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pphanw2t1x3s95p53b-sm-a3dcc283.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNRR",
+   "position": 154,
+   "caption": "Video rendering progress screen with percentage indicator and a share link card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppnkth1efq848rmppa-sm-1b5f46d5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNRS",
+   "position": 155,
+   "caption": "Video player displaying a vertical video playback with side action controls.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pptktgdchprtsvh8d0-sm-b7f582c7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNRT",
+   "position": 156,
+   "caption": "Modal overlay for AI video generation with prompt text input, model options, and sidebar tool categories.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppg0rr3f2segxed6ja-sm-36244352.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNRV",
+   "position": 157,
+   "caption": "AI video generation modal with a text prompt bar and model configuration options over a video editor.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppzp8zaf8ded53zqqs-sm-391b7803.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNRW",
+   "position": 158,
+   "caption": "AI video generation dialog showing a reference image upload indicator in the prompt bar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppzxek6j4ehzb666hc-sm-36031c54.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNRX",
+   "position": 159,
+   "caption": "AI video generation dialog with an uploaded reference portrait photo attached to the prompt input.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp5yckr2fvx954jgks-sm-9b9127b6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNRY",
+   "position": 160,
+   "caption": "Popover menu displaying available AI video models such as Google Veo and Seedance in the prompt modal.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppfe904zfsva2xef8j-sm-7d7ed5db.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNRZ",
+   "position": 161,
+   "caption": "AI video generator modal configured with Seedance 2 model and a reference portrait image.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppscvvz857fzrg2brd-sm-6bc7a9bc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNS0",
+   "position": 162,
+   "caption": "Aspect ratio popover menu showing Portrait, Square, and Landscape selection options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp67ykn83px1m0jyca-sm-de7f0e58.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNS1",
+   "position": 163,
+   "caption": "Warning popover alerting that the uploaded reference image aspect ratio does not match the selected ratio.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppzee46e8g07r1vq90-sm-bbf85db7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNS2",
+   "position": 164,
+   "caption": "AI video creation dialog with final prompt, portrait aspect ratio, and generate button ready.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp0pvz4z88zsfzb6x1-sm-129b3c2a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNS3",
+   "position": 165,
+   "caption": "Modal dialog showing video generation progress percentage with generation prompt and settings below.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppztd6r36c3rg9nmce-sm-23e9bdb1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNS4",
+   "position": 166,
+   "caption": "Generated video preview dialog with playback controls, action buttons, and a success notification toast.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp74h7v3chg9ev8eqe-sm-bc5e51e7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNS5",
+   "position": 167,
+   "caption": "Generated video preview dialog with playback controls, add to project action, and prompt details.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppsjr4jara8zzxx8tz-sm-7a90c7f4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNS6",
+   "position": 168,
+   "caption": "Video editor workspace with canvas preview, left asset panel, and bottom editing timeline.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppzeg7crza8pwggdyz-sm-afe6842a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNS7",
+   "position": 169,
+   "caption": "Video editor workspace showing video canvas and playhead positioned on the timeline.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pppyzd9s8f5gxggp2z-sm-b05ee71c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNS8",
+   "position": 170,
+   "caption": "Video editor workspace with a split video clip selected on the timeline and editing toolbar visible.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppq0dzramncdx5t899-sm-45c07f4e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNS9",
+   "position": 171,
+   "caption": "Video editor timeline clip with a context menu showing options to split, copy, and replace media.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp9ajjt9zqeg8g3gyn-sm-422cb07f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AH5"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNSA",
+   "position": 172,
+   "caption": "Video editor showing a nested context menu for replacing media from various sources.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppdqk0axeg5j5by77e-sm-6d85cb9d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AH5"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNSB",
+   "position": 173,
+   "caption": "Replace Media modal dialog displaying a searchable asset library grid.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppxynps7zb312vz80s-sm-57307aee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNSC",
+   "position": 174,
+   "caption": "Video editor interface showing image editing controls and timeline after replacing a clip.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppfka6x1ngn2acrgkt-sm-c67209be.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNSD",
+   "position": 175,
+   "caption": "Video editor clip context menu open to audio options including hiding soundwave.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp51b32djztwkk1tzd-sm-8a81a40b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AH5"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNSE",
+   "position": 176,
+   "caption": "Video editor timeline displaying the video clip without soundwave visualizer.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppbf89d8ddq0z2tcvp-sm-f9385c88.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNSF",
+   "position": 177,
+   "caption": "Video editor displaying a progress toast banner indicating that audio is being detached.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppzr10hpx8mcjca342-sm-730005e7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNSG",
+   "position": 178,
+   "caption": "Video editor interface confirming detached audio track on the timeline with a success toast.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppaz3d6bpvebxcdfcv-sm-5b677a45.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNSH",
+   "position": 179,
+   "caption": "Video editing workspace with a blank vertical canvas, left tool sidebar, and timeline track below.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppdjtx8k9p7q5rs866-sm-b09700c8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNSJ",
+   "position": 180,
+   "caption": "Video editor showing an AI avatar on the canvas, editing options panel on the left, and video timeline below.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp3j0cedeq46ngt5h2-sm-a95e4792.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNSK",
+   "position": 181,
+   "caption": "Video editor interface with a section download popover showing preview and quality settings.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppkdp66whtype088gg-sm-9069f392.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNSM",
+   "position": 182,
+   "caption": "Video editor with an open quality dropdown menu in the download section modal.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppnyfkdr5h4yvgzwfg-sm-fcf341b4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNSN",
+   "position": 183,
+   "caption": "Download section modal in a video editor with standard quality selected.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppxgemh0nxnmqh5nfj-sm-17366e90.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNSP",
+   "position": 184,
+   "caption": "Advanced export settings card showing framerate, resolution, quality, and compression controls.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppxv8wqsn8rf5sfjyp-sm-6072a222.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNSQ",
+   "position": 185,
+   "caption": "Advanced export settings card with the framerate limit slider adjusted to 36 fps.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppvxrx26p12v9derr7-sm-75c81588.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNSR",
+   "position": 186,
+   "caption": "Advanced export settings with an open resolution selection dropdown menu.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp7g38k9smevpcdnzf-sm-cb3bac7a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNSS",
+   "position": 187,
+   "caption": "Resolution dropdown menu with 480p highlighted for selection in advanced export settings.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp9sfsfxxagzg1fxgh-sm-3625e44a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNST",
+   "position": 188,
+   "caption": "Advanced export settings modal with 480p resolution and 36 framerate limit configured.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppgmzh1gsmyrxzv991-sm-c9d2abc5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNSV",
+   "position": 189,
+   "caption": "Video editor workspace with an export settings card open showing framerate and resolution options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppgdzf45kpj5m28tad-sm-8a1f272a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNSW",
+   "position": 190,
+   "caption": "Video editor with a progress dialog overlay preparing and rendering the exported video.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppwt0kryb76tz4g77a-sm-bfd44dab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNSX",
+   "position": 191,
+   "caption": "Video editor displaying a completion modal confirming the exported video is ready for download.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppn0fbew46agks11pd-sm-e0b10966.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNSY",
+   "position": 192,
+   "caption": "Video editor interface with an open aspect ratio and social media resize menu below the preview canvas.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppg7nrgbnkq8z04v6b-sm-ec9b48d0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNSZ",
+   "position": 193,
+   "caption": "Resize modal with video preview and format controls, highlighted by a guided tooltip.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp8qsve5kg44tnsgw5-sm-5553c5c5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNT0",
+   "position": 194,
+   "caption": "Dialog for resizing a video for social media with canvas fit options and a live preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppjadtn0pv9rthwmdy-sm-98a96ad4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNT1",
+   "position": 195,
+   "caption": "Resize dialog with Twitter aspect ratio selected and fit and center applied to the preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppaaagdhwchx8gfe2x-sm-6c8a44e3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNT2",
+   "position": 196,
+   "caption": "Resize dialog with a custom green background color applied around the centered video.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pps749fr67m5ns2rx0-sm-8b7875cf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNT3",
+   "position": 197,
+   "caption": "Resize dialog confirming completion with a button to open the duplicated project in a new tab.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppbwkdwerkqrvvp2t5-sm-9dae7975.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNT4",
+   "position": 198,
+   "caption": "Video editing workspace displaying the resized video with custom background and an AI tools panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp1pp5z58nweqa1s7y-sm-7f89d4f9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNT5",
+   "position": 199,
+   "caption": "Modal for resizing video for social media with an open color picker overlay.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp0fe8gwxb5pst1n5k-sm-b86a3327.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A5Y50QQ2DSS87GWED9SNT6",
+   "position": 200,
+   "caption": "Video resize modal with a green color selected in the color picker.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppa1venhz3pvfr80g9-sm-05838eb4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTKA",
+   "position": 201,
+   "caption": "AI generation overlay showing character uploaded and option to add audio.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppxc9a4r936m1g9yey-sm-b8c231ca.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTKB",
+   "position": 202,
+   "caption": "Speech generation popup with options to use AI voice, record, or upload audio.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp3r9rsgga3kxrvh9n-sm-daa34661.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTKC",
+   "position": 203,
+   "caption": "Speech input modal with text entered into the script field for AI voice generation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppffay801gawmh7ssh-sm-1e262c90.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTKD",
+   "position": 204,
+   "caption": "Talking video generator setup with both character and audio uploaded.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp3yh0h12dbeh3y8wh-sm-365a32ce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTKE",
+   "position": 205,
+   "caption": "Generated talking video preview with playback controls and action buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp4eqs2p0ntsy4p08m-sm-ee23f191.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTKF",
+   "position": 206,
+   "caption": "Video editor interface featuring an AI tools sidebar, canvas preview, and video timeline.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppasck5a1bdf48xr3d-sm-e3823f13.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTKG",
+   "position": 207,
+   "caption": "Clean audio tool preview tooltip showing waveform and noise removal description in video editor.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pprn11dmzjnmrbr1mr-sm-926b0bf9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTKH",
+   "position": 208,
+   "caption": "Video editor canvas with selected video clip, active clean audio toggle, and timeline.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp0xq5ybh9wnqwpk71-sm-32f72da0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTKJ",
+   "position": 209,
+   "caption": "Face filter settings with intensity options and a success toast in a video editor.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppf7tdj8cf509d6zy6-sm-2c2cb86c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTKK",
+   "position": 210,
+   "caption": "Video editor with subtitle generation options including language selection and auto-subtitle button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppwebjwppbgs3zqcgj-sm-81fdd93a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTKM",
+   "position": 211,
+   "caption": "Progress state while generating subtitles for a video project in the editor.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppgamftrqmv9yr9a1s-sm-70261ec1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTKN",
+   "position": 212,
+   "caption": "Subtitle style selection gallery with thumbnail presets alongside video preview and timeline.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp15jp400yj39f7mtq-sm-e297bcd2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTKP",
+   "position": 213,
+   "caption": "Subtitle editor panel displaying transcribed lines, rating prompt, and video preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pprhh71nrejbej9mk2-sm-6a7953c4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTKQ",
+   "position": 214,
+   "caption": "Subtitle timing and text editor with timestamps for video lines.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppbsx5bmphzrt16h7h-sm-b7f669e7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTKR",
+   "position": 215,
+   "caption": "Subtitle editor showing feedback confirmation banner after rating transcription.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppwaq3f3jmq4gdry06-sm-a4e044d6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTKS",
+   "position": 216,
+   "caption": "Text-based script editing panel with an instructional tip card above the transcript.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp8z9yky10cg0bgfkp-sm-cf4c15de.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTKT",
+   "position": 217,
+   "caption": "Script editor panel with highlighted transcript text alongside video preview and timeline.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp5zgq8hdrzrzaqeqx-sm-f5eba657.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTKV",
+   "position": 218,
+   "caption": "Media library modal displaying a grid of AI-generated images and videos with search and category filters.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppdzprj5vg99n8r5a7-sm-35b7c7db.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTKW",
+   "position": 219,
+   "caption": "AI image generator dialog with an empty workspace and a text prompt bar with model selection controls.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp628kq7r34sb1d5rw-sm-ff2c2e92.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTKX",
+   "position": 220,
+   "caption": "AI image generator with a portrait prompt entered and settings configured for model, aspect ratio, and count.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppa9pey8h5tves7yn9-sm-8a327f7c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTKY",
+   "position": 221,
+   "caption": "AI image generator with prompt settings updated to generate two image variations simultaneously.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppq0h6n0rgwjx6av1g-sm-aa840989.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTKZ",
+   "position": 222,
+   "caption": "AI image prompt input displaying a popover suggestion with the expanded portrait description text.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppa1na8wfjkdcyxs7b-sm-ef9234a0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTM0",
+   "position": 223,
+   "caption": "AI image generator with prompt details confirmed and the enhance toggle turned off before submission.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppqpd93zvem74n428q-sm-09bbf1d0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTM1",
+   "position": 224,
+   "caption": "AI image generation view showing two skeleton loading cards while processing the portrait prompt.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppf6ydytrzsf327zdm-sm-17cb25ff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTM2",
+   "position": 225,
+   "caption": "Two generated portrait images displayed on cards with action buttons to make video or edit image.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppm2jq48bxe99dkgax-sm-e8ba5aae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTM3",
+   "position": 226,
+   "caption": "Upload area modal for image editing within an AI creation workspace.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppp44bv2hq1mzag8m5-sm-f5d2fdc3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTM4",
+   "position": 227,
+   "caption": "Image editor modal showing an uploaded portrait photo with AI prompt text field and side tools.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppcfh7xemm11vk1fcc-sm-1b791c54.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTM5",
+   "position": 228,
+   "caption": "Color adjustment popover over an image editor with brand kit colors and palette presets.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp8bs83bhyrk9ymxm3-sm-398f2798.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTM6",
+   "position": 229,
+   "caption": "Expanded color presets grid popover for recoloring a portrait image.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppwg3bt4v4es4ykbed-sm-cd3d9d2f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTM7",
+   "position": 230,
+   "caption": "Image editor displaying a portrait after applying a blue color scheme preset.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppat7qhxqsdx76b8vh-sm-c62d9f42.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTM8",
+   "position": 231,
+   "caption": "Background removal tool popover showing before and after preview toggle.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp7e11k1p57b2rtb0z-sm-970fe8c9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTM9",
+   "position": 232,
+   "caption": "Portrait image with the background removed displayed in the AI editor.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp3fgjmmhyybpnzyhz-sm-5c66e465.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTMA",
+   "position": 233,
+   "caption": "Upload prompt card with a file dropzone area and next button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pprhd74gscw2agwka0-sm-9d3cb835.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTMB",
+   "position": 234,
+   "caption": "Upload card displaying an uploaded video thumbnail and an add button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppdfer981cbn7qtsrc-sm-7cf3f74b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTMC",
+   "position": 235,
+   "caption": "Style selection step displaying preview cards for video styles.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp7ssmzextpcr85dne-sm-8ce3612c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTMD",
+   "position": 236,
+   "caption": "Transcript processing card showing progress message and video preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp341sbatrd6rhravb-sm-0b32eeb2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTME",
+   "position": 237,
+   "caption": "Video editor interface with auto-edit sidebar controls and a central video player.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppcx3ngfky6nbp42a5-sm-353f29bf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTMF",
+   "position": 238,
+   "caption": "Video editor screen showing TikTok social media overlay preview on the video.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp0h4qy2bvzh1gksve-sm-0695fbfd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTMG",
+   "position": 239,
+   "caption": "Video editor with an open dropdown menu showing available music tracks.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppz14drcwfysfjjf7c-sm-140b8841.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTMH",
+   "position": 240,
+   "caption": "Video editor screen after selecting a music track with TikTok preview enabled.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppqsf4xbken8jjwcxw-sm-fad37a23.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTMJ",
+   "position": 241,
+   "caption": "Video editor with a style templates panel and a vertical video preview in TikTok format.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppsjby07aj0dtxg0af-sm-e42c2ea6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTMK",
+   "position": 242,
+   "caption": "Video editor showing a template selection sidebar and a central placeholder avatar in the canvas.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp50xawm4c77a7ykaq-sm-e9aad83b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTMM",
+   "position": 243,
+   "caption": "Video editor sidebar with subtitle presets and text animation style toggles.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppchkfb2wttzcvmq83-sm-f53eefd6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTMN",
+   "position": 244,
+   "caption": "Video editor sidebar displaying subtitle choices, animation styles, and video transition options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppchdxspwdg5bkfyrd-sm-a32f83bd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTMP",
+   "position": 245,
+   "caption": "AI video creation dashboard with UGC avatar cards, a text prompt input box, and idea suggestion chips.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppa0gjcv9s41mdt7ee-sm-f3a29334.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTMQ",
+   "position": 246,
+   "caption": "AI video generation home with sample video cards and a prompt entry box.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppbzy9ca7p1zfd9ttk-sm-d9e138de.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTMR",
+   "position": 247,
+   "caption": "Loading screen with progress text indicating that the video is generating.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppcan3632zrzcvcjb2-sm-2b107889.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDC",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTMS",
+   "position": 248,
+   "caption": "Video editor workspace showing scenes, script panel, video preview, and scene editing options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp7r93wcd52rej7kqz-sm-fc448512.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTMT",
+   "position": 249,
+   "caption": "Video editor with Aisha character selected in the scene editor panel and video preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp2qkb5yvrc4zx76rg-sm-379b387f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTMV",
+   "position": 250,
+   "caption": "Video editor displaying a grid of AI avatar characters to select from.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppwny534d1ehrsscww-sm-f3c0c5fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTMW",
+   "position": 251,
+   "caption": "Video editor previewing the selected female character Vicky with a lip-sync notification banner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp42tgtfcrf2ssjhqr-sm-a6b3a8ed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTMX",
+   "position": 252,
+   "caption": "Video editor showing a list of voiceover audio options with language selector.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppebz4f0rdnk3dd7ns-sm-8b944d0a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTMY",
+   "position": 253,
+   "caption": "Video editor showing subtitle styling presets and categories in the side panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp73kjq7e0va7f42s9-sm-702ef9dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTMZ",
+   "position": 254,
+   "caption": "Video editor interface with script breakdown, center video player, and subtitle styles sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppkses5hzz603ap6pn-sm-f84641a2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTN0",
+   "position": 255,
+   "caption": "Video editor panel showing background music library options next to video preview and script.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp585yyz9g22ab8he1-sm-82ce681e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTN1",
+   "position": 256,
+   "caption": "Video generation progress screen featuring a branded logo graphic and status message.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppbt9nc4zbh9ha6aby-sm-a1b9b6e6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTN2",
+   "position": 257,
+   "caption": "Finished video preview with an open popover dialog for sharing and exporting options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppwfsk8wdkcxytrzs1-sm-5166e1f2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHZ",
+    "01M4YAQY86RV15AGB8FWMYRSJB",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTN3",
+   "position": 258,
+   "caption": "Upload interface for creating AI clips with a dropzone card and sample preview cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppray52vsr75vwe93m-sm-5e7c2a48.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTN4",
+   "position": 259,
+   "caption": "Video customization panel with language, goals, subtitle styles, and clip length settings next to a preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pppswb1b2vw037mxp9-sm-f343a0c0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTN5",
+   "position": 260,
+   "caption": "Customization options form with a bottom continue button beside an updated video preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppegyq80p6ra39res9-sm-4254aed1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTN6",
+   "position": 261,
+   "caption": "Loading state showing transcription progress and notification message while creating clips.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp24sa04as89xep83e-sm-ffb2cab4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTN7",
+   "position": 262,
+   "caption": "Error screen stating the uploaded video does not have enough speech, with a try another video button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppm0bpcpe0cn302c4x-sm-3221dcf7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTN8",
+   "position": 263,
+   "caption": "AI script generator prompt form with topic input field and customization options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppk1bjhke2x1qz0jas-sm-1a7f9251.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTN9",
+   "position": 264,
+   "caption": "AI script generator input filled with a topic description and options below.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppq7gq7ad3f6r29dna-sm-473b30b5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTNA",
+   "position": 265,
+   "caption": "Target audience dropdown menu opened with selection options in the AI script tool.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppcgn7qfcr3a51gj3t-sm-293bead9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTNB",
+   "position": 266,
+   "caption": "AI script generator with entered topic and selected audience parameters.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pppv280ent7dbkyddj-sm-979e5bce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTNC",
+   "position": 267,
+   "caption": "Generated video script review and editor page with settings sidebar on the right.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppwgdmteykzkf9ve7d-sm-fd0e0633.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTND",
+   "position": 268,
+   "caption": "Upload modal over a video editor workspace with drag and drop file upload prompt.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppzf5d1f5hty3rhtb0-sm-c9bab320.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTNE",
+   "position": 269,
+   "caption": "Modal with compression settings for video quality and resolution over video editing canvas.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppm7hya424mpb0qv58-sm-1ecbc004.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFH",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTNF",
+   "position": 270,
+   "caption": "Dialog showing circular progress indicator for compressing video with time estimate.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppm7htf766wf3zeekt-sm-0d25a1cc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTNG",
+   "position": 271,
+   "caption": "Completion dialog showing compression results, file size savings, and a download button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp8t4849hp0wyq2vbj-sm-cb2cccd6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTNH",
+   "position": 272,
+   "caption": "Upload modal overlay in a video editor with file drag-and-drop and link import options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pphn7rgy59e0qnvkcg-sm-0e7c0c19.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTNJ",
+   "position": 273,
+   "caption": "Modal dialog for adding a video by URL with an empty input field and submission button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppn40bp1d34t36jqz4-sm-5ba45015.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTNK",
+   "position": 274,
+   "caption": "Modal dialog with a YouTube URL pasted into the text input field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppvnsdsjk10reck45a-sm-1cbe0b27.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTNM",
+   "position": 275,
+   "caption": "Import modal displaying an inline error message for an unsupported video link.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppsfhy5htr93v527ee-sm-5b4a7281.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTNN",
+   "position": 276,
+   "caption": "Import modal displaying an error notice under an empty text field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppf35rb29cwgx016m6-sm-cc63b5da.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTNV",
+   "position": 277,
+   "caption": "Recording mode selection with options for screen, camera, screen and camera, and audio.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppb7rpx08ks0gxk1jt-sm-e7ecc316.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTNW",
+   "position": 278,
+   "caption": "Screen recording preview confirming screen sharing is ready.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp8v0j13rwzr8hyz6y-sm-197d3929.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTNX",
+   "position": 279,
+   "caption": "Recording countdown overlay showing a large number two before starting.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppw2xxh97z83zm48y4-sm-91cbe52a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSG3",
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTNY",
+   "position": 280,
+   "caption": "Active screen recording view displaying timer, pause, retake, and stop options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppsfqtz12pvh5zxkpc-sm-e5492b27.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTNZ",
+   "position": 281,
+   "caption": "Recorded video preview player with scenes panel and editing toolbar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppd20mkhnvr1fqscee-sm-686ba821.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTP0",
+   "position": 282,
+   "caption": "Video player interface showing upload progress percentage in top navigation bar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppkztvjtacmbe8y3ar-sm-d924ab05.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTP1",
+   "position": 283,
+   "caption": "Export modal overlay offering quality selection and export button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp3vfwkvn38vd2fdrh-sm-c06dc825.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTP2",
+   "position": 284,
+   "caption": "Screen recording dashboard with teleprompter overlay modal in dark floating window.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppzw3t5x78w2akjqc9-sm-7dddf9ae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTP3",
+   "position": 285,
+   "caption": "Typing initial script into floating teleprompter window during screen recording.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp9j30hx133vpet2pt-sm-92f607d9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTP4",
+   "position": 286,
+   "caption": "Full script loaded into teleprompter window with playback controls and timer.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp6zxq1b9djg781x3e-sm-dcf545e4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ4",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTP5",
+   "position": 287,
+   "caption": "Teleprompter text settings and bounding box alignment tools.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppvc0k45cz4az04x0b-sm-8129b20f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTP6",
+   "position": 288,
+   "caption": "Adjusting scroll speed slider on teleprompter overlay.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppxhnbybx16x7tja6s-sm-fb4fd57b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTP7",
+   "position": 289,
+   "caption": "Teleprompter overlay with text styling and contrast options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pps4hhma2hxxsnbr6y-sm-d5fe6b20.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTP8",
+   "position": 290,
+   "caption": "Teleprompter with transparent overlay theme option selected.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp6z3zcnb6zf4qsq6g-sm-8f49dada.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTP9",
+   "position": 291,
+   "caption": "Active light-mode teleprompter running during video recording.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp4sxjxhshg2mwbm56-sm-f7f33793.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTPA",
+   "position": 292,
+   "caption": "Teleprompter widget overlay with an AI script prompt input during screen recording.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppeqr7edvnq27ez5eg-sm-4755e2cc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTPB",
+   "position": 293,
+   "caption": "Teleprompter widget overlay with script topic entered during screen recording.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp93krmwqmmqe35qf0-sm-16697bc3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTPC",
+   "position": 294,
+   "caption": "Script tone dropdown menu open on the teleprompter overlay during screen recording.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppd36gkszyze8x3drm-sm-01db3110.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJ4",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8A64DR1B9R4PCESDB01WTPD",
+   "position": 295,
+   "caption": "Teleprompter widget overlay with tone selected as professional before script generation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppx0kepk8e4cx4q8m3-sm-a5996678.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRMK",
+   "position": 296,
+   "caption": "Teleprompter overlay generating a script with a stop button during screen recording.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp6bven6hp66nqj7ed-sm-15454b45.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRMM",
+   "position": 297,
+   "caption": "AI-generated teleprompter script displayed in an overlay during screen recording.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppjd379ypmav4832yp-sm-e47e6153.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRMN",
+   "position": 298,
+   "caption": "Teleprompter overlay moved to the right side of the screen during screen recording.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppewg35a1rmgm7v270-sm-fbd5943a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHV",
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRMP",
+   "position": 299,
+   "caption": "Screen recorder canvas with a Layouts selection popover overlay.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppqgdmbnv7whgvs880-sm-1a3d4318.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJ4",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRMQ",
+   "position": 300,
+   "caption": "Screen recorder canvas with the Fit to Screen layout option selected in a popover.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp440c9myq5vq1zz8c-sm-4121bfc7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJ4",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRMR",
+   "position": 301,
+   "caption": "Video recorder workspace with a Background picker popover displaying gradient image options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp1tvxx4cffad4x7q6-sm-fb78f0a1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJ4",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRMS",
+   "position": 302,
+   "caption": "Video recording preview with an applied pastel gradient background and open background selector.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppjs7899kqs0ezv7z0-sm-8784a820.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJ4",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRMT",
+   "position": 303,
+   "caption": "Screen recorder settings popover displaying video quality, countdown, and camera toggles.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppzwrxcex0jq4c0c3g-sm-15a7cce1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJ4",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRMV",
+   "position": 304,
+   "caption": "Recording settings popover with standard quality selected and countdown disabled.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppvb6fmht4gw72xfaw-sm-68385959.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJ4",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRMW",
+   "position": 305,
+   "caption": "Video recording preview with a popover showing a toggle for clean audio magic effect.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp63e86cf8qn14ffcr-sm-41cf39cc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRMX",
+   "position": 306,
+   "caption": "Video recording preview with a processing spinner on the clean audio toggle option.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppker7zv4ywrhjm7nq-sm-ecad1855.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRMY",
+   "position": 307,
+   "caption": "Video recording editor showing a top error alert banner after a failed effect application.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppa6tnvs67x4ng8gbq-sm-310d67b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRMZ",
+   "position": 308,
+   "caption": "Recording mode selection screen presenting cards for screen, camera, audio, or combined capture.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppr0ft6pj9y0da39hr-sm-5327a5c5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRN0",
+   "position": 309,
+   "caption": "Delete scene confirmation modal warning that recorded content will be lost.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppv85b20s6jy2mnm7e-sm-2eaee81e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRN1",
+   "position": 310,
+   "caption": "Video recording interface displaying the remaining scene after one was removed.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppx96827ta8g00e9ba-sm-7c667f82.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRN2",
+   "position": 311,
+   "caption": "Export overlay displaying video resolution settings and an active exporting button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp2kb7xsjfypg70znc-sm-cc9c6eea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRN3",
+   "position": 312,
+   "caption": "Video details screen with a player and a sharing card offering link copy and social actions.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppn5e0rbsabdvnjpzr-sm-aa713c4d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHZ",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRN4",
+   "position": 313,
+   "caption": "Camera video recorder view with recording controls, layout options, and a top record button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppc3g2yrak9z3x0p1c-sm-0d0f9e94.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRN5",
+   "position": 314,
+   "caption": "Active video recording screen showing timer, pause and stop controls, and toolbar options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp2d6f5gs628ppp14m-sm-160c944f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRN6",
+   "position": 315,
+   "caption": "Active video recorder with muted microphone indicator and recording controls.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp71v8tksm38wgg6gy-sm-f4fdb204.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRN7",
+   "position": 316,
+   "caption": "Screen share preparation view with confirmation message, camera preview, and record button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp8fb5perr77v7gw2x-sm-a450c4ad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRN8",
+   "position": 317,
+   "caption": "Active screen recording with picture-in-picture webcam, timer, and playback controls.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp0d7j1khvk52ty5yy-sm-9b39b88e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRN9",
+   "position": 318,
+   "caption": "Audio recorder interface featuring an audio waveform visualization and recording controls.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppy2kh9nqv7rpjqyed-sm-ed0d8704.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRNA",
+   "position": 319,
+   "caption": "Active audio recording screen with live timer, waveform graphic, and pause and stop options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp4skp7j1fenvj1400-sm-2eaf4d01.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRNB",
+   "position": 320,
+   "caption": "Workspace dashboard displaying quick creation tools, navigation sidebar, and recent video cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppx8hsgnx3tb3bb8f1-sm-0823ad18.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRNC",
+   "position": 321,
+   "caption": "Video templates page with a grid of video cards and a sidebar navigation menu.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp8774n0kewqqakr10-sm-9be6f8f4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRND",
+   "position": 322,
+   "caption": "Video templates overview with a hovered template card displaying its title.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp1d164td7bmkrhfdp-sm-62b3b68e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRNE",
+   "position": 323,
+   "caption": "Brand Kits library view showing existing brand kits and a create card option.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pptbyf5vvr0ce8w1pe-sm-d2666642.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRNF",
+   "position": 324,
+   "caption": "Brand kit design assets page with invite teammate banner and file upload dropzones.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppkq9raqy6vzbp4nph-sm-5205a6ec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRNG",
+   "position": 325,
+   "caption": "Brand kit asset editor with drag-and-drop zones for fonts and images.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppdmm0fk06hsv8rfa5-sm-bdd058d6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRNH",
+   "position": 326,
+   "caption": "Brand kit detail screen displaying uploaded fonts, color swatches, and images in rows.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppt8mdxc6b6ywk28cv-sm-1a409726.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M6B04309G4BRAMZKSNX27AGG"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRNJ",
+   "position": 327,
+   "caption": "Brand kit media view displaying saved images, video clips, and an audio preview item.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp4rc6t3815hxwzwet-sm-8790f0d6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRNK",
+   "position": 328,
+   "caption": "Design assets brand kit view with an open dropdown menu for uploading files or adding a color.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppbd74453ashvrendh-sm-aa4768eb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRNM",
+   "position": 329,
+   "caption": "Color picker dialog modal with a spectrum gradient, hue slider, hex field, and color swatches.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppdx4zbv4qz1x9k3ag-sm-70cfb539.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRNN",
+   "position": 330,
+   "caption": "Color picker dialog with a dark purple color selected via the spectrum area and hex code.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppp0ebbrrj22kjm25c-sm-20e49935.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRNP",
+   "position": 331,
+   "caption": "Design assets page displaying a toast confirmation and a newly created brand color card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pptsxjm239r4y0sj3a-sm-c2f3d159.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRNQ",
+   "position": 332,
+   "caption": "Design assets page showing three saved brand color cards under the colors section.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppx730waavc8a8x829-sm-ff6b1eb4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRNR",
+   "position": 333,
+   "caption": "File upload dialog showing one font file uploaded with a drag and drop zone.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp6sr8ecd622m322dt-sm-a18175ef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRNS",
+   "position": 334,
+   "caption": "File upload dialog displaying three uploaded font files ready to be confirmed.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppaeawd9a8zxmxtag6-sm-8b8fd3e5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRNT",
+   "position": 335,
+   "caption": "Design assets brand kit screen displaying uploaded custom font cards alongside brand colors.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppb9h0hb1eee6ttjp8-sm-3d9f8c7a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRNV",
+   "position": 336,
+   "caption": "Brand kit asset upload page with drag-and-drop dropzones for images, videos, and audio files.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppsahbh0dgyy3t6hb7-sm-f5d4516f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRNW",
+   "position": 337,
+   "caption": "Asset library recent tab displaying a masonry grid of uploaded images, portraits, and videos.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppy497sc0g6tz9mpe2-sm-6824fd4e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRNX",
+   "position": 338,
+   "caption": "Asset library videos tab displaying uploaded video thumbnails with duration badges.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp0xnzyhjrvb46r5d9-sm-34f728f1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRNY",
+   "position": 339,
+   "caption": "Asset library images tab showing uploaded brand logos and image graphics.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp0wkgrd0my5xyp103-sm-cc5ffc5f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRNZ",
+   "position": 340,
+   "caption": "Asset library audio tab showing an uploaded audio file item with a play button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppnat754s1xp4tx52t-sm-327a796d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRP0",
+   "position": 341,
+   "caption": "Asset library generated media tab displaying AI-generated images with model labels.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp70wnzhja164mx9ge-sm-75bb0d2d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRP1",
+   "position": 342,
+   "caption": "Asset templates tab with template category cards and a grid of video template previews.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppsbdjv749nz0ger8s-sm-8860f76d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRP2",
+   "position": 343,
+   "caption": "Asset library screen displaying a grid of uploaded logo images and media category tabs.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppkxeqj0nktkfnzr3x-sm-d523582d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRP3",
+   "position": 344,
+   "caption": "Context menu opened over an image asset displaying preview, rename, download, and delete actions.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp6bwd1x7nd7ejsm8c-sm-2eadc22c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRP4",
+   "position": 345,
+   "caption": "Full-screen modal preview of an image asset with action buttons for download, share, and edit.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp513415ykkw60xnmb-sm-a91ff781.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRP5",
+   "position": 346,
+   "caption": "Asset library screen with one image selected and a floating delete button visible at the bottom.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp9ejfqcp7ttw94z24-sm-4728492f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRP6",
+   "position": 347,
+   "caption": "Asset library showing multiple selected image cards ready for bulk deletion.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppkhbezm7v9wj3xeje-sm-ded1b519.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRP7",
+   "position": 348,
+   "caption": "Confirmation dialog prompting the user to confirm deleting selected assets from the library.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppv8e5maw4k59h1cz0-sm-642bf531.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRP8",
+   "position": 349,
+   "caption": "Asset library screen with a top notification toast confirming assets were successfully deleted.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp3na0zydkahy0k9cj-sm-67f407cd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRP9",
+   "position": 350,
+   "caption": "Asset templates catalog with filter controls, category preview tiles, and an image grid.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppq4cr83sv8wn56nq9-sm-21721537.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRPA",
+   "position": 351,
+   "caption": "Asset templates library with an open category filter dropdown menu.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppkp3gd32tb22p37bx-sm-c2139dde.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRPB",
+   "position": 352,
+   "caption": "Asset templates catalog filtered by clothing category with an active filter chip.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppzgr71ca60eewbj19-sm-bb3f9c1f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRPC",
+   "position": 353,
+   "caption": "Asset templates catalog filtered by clothing category and modern style.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppd1dm32013ttxgs7t-sm-bd967945.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRPD",
+   "position": 354,
+   "caption": "Enterprise feature dialog prompting contact with sales to create private or team spaces.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppjps17pz1f55my0jp-sm-4a5134ca.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRPE",
+   "position": 355,
+   "caption": "Trash page displaying deleted project drafts with a 30-day retention notice banner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppwp1nz60rzh30h7re-sm-98980a7a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ2"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRPF",
+   "position": 356,
+   "caption": "Trash view with an open sorting dropdown menu showing sorting options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pprk3pjc9r33ytffyz-sm-982dc582.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJ2",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRPG",
+   "position": 357,
+   "caption": "Trash view with deleted projects sorted alphabetically by name.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppy23wbhpqzhdqhb83-sm-05cecdd0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSJ2"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRPH",
+   "position": 358,
+   "caption": "Video creation dashboard with quick action cards and a grid of recent video projects.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppzt7hf9e8a74ebk68-sm-6023d843.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRPJ",
+   "position": 359,
+   "caption": "Pricing modal displaying Creator, Pro, and Studio yearly subscription tiers with feature lists.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppcfnrpyrvcz24p4wn-sm-38cdf3ab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRPK",
+   "position": 360,
+   "caption": "Pricing modal with monthly billing selected, showing Creator, Pro, and Studio plan options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppw1tgat1dnsjb4s7v-sm-02271e54.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRPM",
+   "position": 361,
+   "caption": "Billing period selection modal for the Pro subscription plan with annual and monthly options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp5f2wdjqnc36tv0x8-sm-d2022970.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRPN",
+   "position": 362,
+   "caption": "Payment method selection modal showing Google Pay, Card, and PayPal options with order summary.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp2071ca8wsnr56y91-sm-14cf844d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRPP",
+   "position": 363,
+   "caption": "Credit card payment form modal for Pro subscription checkout.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppp24e3knfyv663mfx-sm-28162c50.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRPQ",
+   "position": 364,
+   "caption": "Completed credit card checkout form modal ready for submission.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp638qhr0b6v8m1d8g-sm-746b82d3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRPR",
+   "position": 365,
+   "caption": "Checkout modal displaying a green checkmark button confirming payment processing.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppnwg9fw62a5qaez8q-sm-744891e3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRPS",
+   "position": 366,
+   "caption": "Video editor workspace dashboard with creation action cards and team invite banner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppskbpp8tm9jn8jbk6-sm-1775f135.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRPT",
+   "position": 367,
+   "caption": "Dashboard view with an active search bar in the top navigation bar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp26gqeat2mzphk0cc-sm-419209d7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRPV",
+   "position": 368,
+   "caption": "Search results dropdown overlay displaying matching videos.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppsmw59qfqvd96a64e-sm-8d6ac184.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRPW",
+   "position": 369,
+   "caption": "Profile dropdown menu open with options for workspace, support, and account settings.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp6stfxnsh26x46vfb-sm-6ec4be89.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRPX",
+   "position": 370,
+   "caption": "Help and support widget open over the dashboard offering messages and knowledge base.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppzrz9erdw2ewwqe6j-sm-4b78d52d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSED"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRPY",
+   "position": 371,
+   "caption": "Customer support chat widget displaying an empty messages view over a video dashboard.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp3htzk1d3qafjfqsb-sm-a313a195.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSED"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRPZ",
+   "position": 372,
+   "caption": "Support chat widget open with a greeting message from an AI support agent.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp98nh08yr3jp2wy9r-sm-77d4edfe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRQ0",
+   "position": 373,
+   "caption": "Prompt entered into the text field of an AI customer support chat widget.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pptbx8t5hmnz77x3a5-sm-ac01ca5c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRQ1",
+   "position": 374,
+   "caption": "Chat widget displaying a sent user question and an AI typing indicator.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppdefry7qxqh67kb71-sm-61771d17.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRQ2",
+   "position": 375,
+   "caption": "AI support agent response detailing screen recording steps in a chat widget.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pppem63z4368v52s4y-sm-a900b877.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRQ3",
+   "position": 376,
+   "caption": "AI support chat widget open over dashboard, recording audio prompt with live waveform display.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppt4r6sjj8b8qbgx5q-sm-abe59ee2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRQ4",
+   "position": 377,
+   "caption": "AI support chat widget displaying a transcribing indicator while processing recorded voice input.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp944j09yqe9q0eata-sm-2313bb38.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRQ5",
+   "position": 378,
+   "caption": "AI support chat widget showing transcribed text in input field ready to be sent.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppnvn8bmsqh0ea8bec-sm-2e0277f3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRQ6",
+   "position": 379,
+   "caption": "AI support chat showing sent reply and rating prompt with emoji reaction options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp2byvmvc8gm2jc2ny-sm-f6c9e70f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRQ7",
+   "position": 380,
+   "caption": "AI support chat with selected emoji rating and an open feedback text box.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppznda4tm5m3tmk1nh-sm-63c20925.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRQ8",
+   "position": 381,
+   "caption": "AI support chat showing entered text feedback ready to submit alongside emoji rating.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppgbpgpp6rtwyq445y-sm-c5d441c1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRQ9",
+   "position": 382,
+   "caption": "AI support chat displaying confirmation of submitted feedback and rating.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp2eazf0mr2z8ewzw9-sm-a17f02e4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRQA",
+   "position": 383,
+   "caption": "Dashboard with an open AI support chat widget showing an options dropdown menu.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp90nhff789k60g673-sm-1bb8ac83.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRQB",
+   "position": 384,
+   "caption": "Dashboard displaying an expanded AI customer support chat window overlay.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp7n8amgrddvmqmrpq-sm-7914dde1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRQC",
+   "position": 385,
+   "caption": "Dashboard displaying profile menu with an opened language selection flyout list.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppbtmp75myk2bbcdyt-sm-bc32fa00.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRQD",
+   "position": 386,
+   "caption": "Dashboard localized in French showing recent video projects and creation options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppg97dhcva0rntnc0h-sm-be623197.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRQE",
+   "position": 387,
+   "caption": "Video editor interface in French showing AI tools sidebar, timeline, and mobile preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp1v6c9t0qycmrjzsk-sm-b1ed7eb1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRQF",
+   "position": 388,
+   "caption": "Recording mode selection screen with options for screen, camera, both, or audio.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppep9e7yg9ybq9bycx-sm-ac0987c3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRQG",
+   "position": 389,
+   "caption": "Centered login screen with third-party SSO authentication buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppj4b98r869mq0qww5-sm-c7846725.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRQH",
+   "position": 390,
+   "caption": "Dashboard view with an opened workspace menu listing settings, plan limits, and collaborators.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp1jg505dhagvzswkr-sm-b14a1b5a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRQJ",
+   "position": 391,
+   "caption": "Workspace settings modal showing team name, current subscription plan, and upgrade option.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pphtkf21vbkmx6m3ct-sm-e509cf49.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEH"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRQK",
+   "position": 392,
+   "caption": "Plan limits modal displaying remaining AI credits and dubbing time counters.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp4f3mdp84f39cf8p3-sm-88e52613.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRQM",
+   "position": 393,
+   "caption": "Collaborators settings modal with an email input field to invite members and a list of existing members.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppnntx5h48w78wfhhh-sm-a102a699.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRQN",
+   "position": 394,
+   "caption": "Dictionary settings modal for configuring custom vocabulary and find-and-replace rules for transcriptions.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp5c3cc0mqp6p65ch7-sm-38c54e3e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8A6FH2XAY08KWFTB2KPSRQP",
+   "position": 395,
+   "caption": "Privacy and security settings modal with toggles for workspace permissions and dropdowns for project privacy.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppea5w50a4tm0svrxq-sm-24c990ec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8A6J4ZEVJTECGZFVPKD1PGZ",
+   "position": 396,
+   "caption": "Billing overview tab in workspace settings modal with plan details, upgrade button, and renewal settings.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppkvwz6zsdbbf5ga2n-sm-9573a57c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEH"
+   ]
+  },
+  {
+   "id": "01M8A6J4ZEVJTECGZFVPKD1PH0",
+   "position": 397,
+   "caption": "Payment method tab in workspace settings modal detailing price, renewal date, card, and billing info.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp77x1yc6xjdc4s4cp-sm-d8fd2508.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M8A6J4ZEVJTECGZFVPKD1PH1",
+   "position": 398,
+   "caption": "Workspace settings dialog with a promo code entry field to redeem rewards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pppd6dsezswwje6ca8-sm-abbb549e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M8A6J4ZEVJTECGZFVPKD1PH2",
+   "position": 399,
+   "caption": "Workspace settings dialog with an editable text field for updating team name.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppdq1ce8smpxrzwfvz-sm-a3c235e0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8A6J4ZEVJTECGZFVPKD1PH3",
+   "position": 400,
+   "caption": "Workspace settings dialog with an updated team name and a success banner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppkwj0kyhswxj1awnb-sm-d3bf269a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M8A6J4ZEVJTECGZFVPKD1PH4",
+   "position": 401,
+   "caption": "Workspace settings dialog displaying custom transcription dictionary entries.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppcx6gbyq2vf2faamm-sm-2f673d56.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8A6J4ZEVJTECGZFVPKD1PH5",
+   "position": 402,
+   "caption": "Custom transcription vocabulary list with an added word pair in settings.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppjwwjmaqqjay75rjs-sm-44791a5b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M8A6J4ZEVJTECGZFVPKD1PH6",
+   "position": 403,
+   "caption": "Workspace settings dialog with a saved custom dictionary and success notification.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp44f76n7df5abpxfb-sm-966ec9b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M8A6J4ZEVJTECGZFVPKD1PH7",
+   "position": 404,
+   "caption": "Confirmation modal prompting to allow access to people with a link.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp11gsjnsfqpxdgbaf-sm-30604423.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M8A6J4ZEVJTECGZFVPKD1PH8",
+   "position": 405,
+   "caption": "Privacy settings page with access controls and a link sharing success toast.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp24knne90xdw254n7-sm-2e0b292a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M8A6J4ZEVJTECGZFVPKD1PH9",
+   "position": 406,
+   "caption": "Modal dialog offering a discounted rate to retain the user during subscription cancellation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pppydp3avabhm9qwt5-sm-75fd24c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M8A6J4ZEVJTECGZFVPKD1PHA",
+   "position": 407,
+   "caption": "Survey dialog presenting multiple-choice reasons for canceling the subscription.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppwaa44b6rr5fderfn-sm-150111a3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M8A6J4ZEVJTECGZFVPKD1PHB",
+   "position": 408,
+   "caption": "Survey dialog with a cancellation reason selected to continue the exit flow.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppck5bykm558zxn62y-sm-36a45d0c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M8A6J4ZEVJTECGZFVPKD1PHC",
+   "position": 409,
+   "caption": "Modal dialog prompting to pause the subscription instead of completing cancellation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppn87a63gpg37vxd59-sm-908526b7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M8A6J4ZEVJTECGZFVPKD1PHD",
+   "position": 410,
+   "caption": "Warning confirmation modal detailing loss of premium features before canceling.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppbpyndt4adateardt-sm-deb37daf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M8A6J4ZEVJTECGZFVPKD1PHE",
+   "position": 411,
+   "caption": "Confirmation dialog notifying that the subscription cancellation has been completed.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppr73y13rxxtwyzsjq-sm-29311f53.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M8A6J4ZEVJTECGZFVPKD1PHF",
+   "position": 412,
+   "caption": "Settings modal with a text field to enter and redeem a promotional reward code.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppbrqas95fyqnhbptn-sm-af8c0be2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M8A6J4ZEVJTECGZFVPKD1PHG",
+   "position": 413,
+   "caption": "Settings modal with an invalid reward code error toast notification at the top.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppww5ngmc323sj3pj7-sm-edb35579.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M8A6J4ZEVJTECGZFVPKD1PHH",
+   "position": 414,
+   "caption": "Account settings modal with user profile info, email preferences toggles, and delete account option.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppmx7mty0tdq0jcjtw-sm-ceef6b7f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8A6J4ZEVJTECGZFVPKD1PHJ",
+   "position": 415,
+   "caption": "Pop-up dialog informing that the pro plan is still active before deleting an account.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppkwv44qqz4dxvf9ab-sm-e413834c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M8A6J4ZEVJTECGZFVPKD1PHK",
+   "position": 416,
+   "caption": "Email input screen with a work email text field and continue button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/pp8en1fbtydpaj0h5y-sm-a7342afe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M8A6J4ZEVJTECGZFVPKD1PHM",
+   "position": 417,
+   "caption": "Email input screen showing filled email address with validation checkmark.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppcrt3hkcbzvcj3m68-sm-772caf97.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M8A6J4ZEVJTECGZFVPKD1PHN",
+   "position": 418,
+   "caption": "One-time code entry screen with five empty verification input boxes.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppbys6gwnwtsbb7ypd-sm-17d467e3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M8A6J4ZEVJTECGZFVPKD1PHP",
+   "position": 419,
+   "caption": "One-time code entry screen showing partially entered code digits.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppps0hyd855gwwe95m-sm-5c3d0e29.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M8A6J4ZEVJTECGZFVPKD1PHQ",
+   "position": 420,
+   "caption": "Dashboard home showing quick creation actions and a grid of recent video projects.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHFX0VJAQYE9RSSJ0SP87W/ppyevpvp07d0mmt6r7-sm-c9b76dcd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  }
+ ]
+}

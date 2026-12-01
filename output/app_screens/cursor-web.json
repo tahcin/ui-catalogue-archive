@@ -1,0 +1,4019 @@
+{
+ "slug": "cursor-web",
+ "name": "Cursor",
+ "platform": "web",
+ "pixlpin_url": "https://pixlpin.com/apps/cursor-web",
+ "screen_count": 293,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HRX",
+   "position": 1,
+   "caption": "Product landing page with headline, download button, navigation header, and editor preview.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp88rbzp0nx7v49v5h-sm-eefa5817.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HRY",
+   "position": 2,
+   "caption": "Sign-in screen featuring social login options and an email address text field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppm3n0mrsxph8v7he6-sm-3714bb30.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HRZ",
+   "position": 3,
+   "caption": "Account creation screen with social login buttons and input fields for name and email.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pprmb65s2vxz647yvv-sm-0f289ccb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HS0",
+   "position": 4,
+   "caption": "Sign-up form filled with user first name, last name, and email address.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppgvyfjbqchkwsd9at-sm-a6df1a9c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HS1",
+   "position": 5,
+   "caption": "Password creation step with an empty password field and an email code alternative button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pph7yp3mjcfp36thtv-sm-07331572.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HS2",
+   "position": 6,
+   "caption": "Password setup step showing masked characters in the password text field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppstn33t2yzrqh9phc-sm-fe2ab3db.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HS3",
+   "position": 7,
+   "caption": "Email verification screen featuring six empty boxes for entering a one-time code.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppk1tzxd6dr42zpacz-sm-d289f827.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HS4",
+   "position": 8,
+   "caption": "Email verification screen displaying a six-digit verification code entered in boxes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp8e4y1fsm9ecysawk-sm-44a4c33e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HS5",
+   "position": 9,
+   "caption": "Prompt to start a Pro plan subscription with options to continue or skip.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp990d03scdrzd3v2p-sm-cc9077b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HS6",
+   "position": 10,
+   "caption": "Data sharing onboarding step with a toggle switch to improve AI models.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp4ewbg3rd9nzb0zcn-sm-4865fdb8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HS7",
+   "position": 11,
+   "caption": "Review settings screen with options to connect third-party developer integrations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppvjeytcfc6kyxxvtj-sm-1f54409a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HS8",
+   "position": 12,
+   "caption": "Onboarding completion screen with a button to download the desktop application.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp5hnehb0d906r4zt5-sm-0c4557b0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HS9",
+   "position": 13,
+   "caption": "Account overview dashboard showing subscription plans, an edit activity chart, and integrations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pps7r6nem1m84jv5hv-sm-ab107cd7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HSA",
+   "position": 14,
+   "caption": "Overview dashboard displaying active Pro plan details, streak metrics, and an AI edit heatmap.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppe3hfqnxfkrjeg0nf-sm-2db25b2f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HSB",
+   "position": 15,
+   "caption": "Overview dashboard with an active tooltip displaying edit count on the activity heatmap.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp3b645rtywtc12qd5-sm-e0b7981f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HSC",
+   "position": 16,
+   "caption": "Scrolled dashboard view displaying connected integrations and a prompt to invite team members.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppmxgkjnf2vzzthma6-sm-c8bac774.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HSD",
+   "position": 17,
+   "caption": "Account dashboard displaying upgrade options, activity graph, and third-party integrations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp4n117hdeze1ej14v-sm-1a20da9a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HSE",
+   "position": 18,
+   "caption": "Account overview displaying active Pro tier, on-demand usage toggle, and contribution heatmap.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppk7t9mh6c93qwpamq-sm-0637db13.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HSF",
+   "position": 19,
+   "caption": "Modal dialog comparing subscription plans with monthly and annual billing options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp3h5d5pa0a0hwda10-sm-df95cd4e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M6B04309G4BRAMZKSNX27AGJ"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HSG",
+   "position": 20,
+   "caption": "Dashboard showing spend limit presets to enable on-demand usage.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppbfr5feq1k719g5ph-sm-0e24dfc7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HSH",
+   "position": 21,
+   "caption": "Dashboard with a custom monthly spend limit input field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pphf5m4xr4s9z2kvx1-sm-686ec200.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HSJ",
+   "position": 22,
+   "caption": "Dashboard displaying active on-demand spending and current month limit.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppp4wsdg1jx9dmpvm0-sm-94258829.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HSK",
+   "position": 23,
+   "caption": "GitHub authorization prompt requesting access to verify identity and repositories.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppt0fq0gw7xra6p1j4-sm-6834590f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HSM",
+   "position": 24,
+   "caption": "Loading screen displaying connection progress while linking GitHub.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppyqrbd74sk0mqwr8c-sm-d2b1748f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HSN",
+   "position": 25,
+   "caption": "Settings dashboard with usage heatmap, integrations list, and navigation sidebar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppaddmxtr6yv6v3p1v-sm-a3dd8178.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HSP",
+   "position": 26,
+   "caption": "Team setup form with fields for team name, member seat count, and billing plan choice.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp1em94neadyw384nw-sm-94dfb04d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HSQ",
+   "position": 27,
+   "caption": "Cloud agent settings with Git connection options, a Pro upgrade prompt, and security configurations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp46tgv18f3dk0ftzt-sm-cdc670f2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HSR",
+   "position": 28,
+   "caption": "Settings form to configure cloud agent defaults, branch rules, PR behavior, and notification toggles.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppknftfrxaxs2zjexb-sm-6a638c33.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HSS",
+   "position": 29,
+   "caption": "Cloud agent settings overview with an active personal environment and repository defaults.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppks9hpq8r16h7ahg6-sm-c21295bc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HST",
+   "position": 30,
+   "caption": "Cloud agent environment setup showing snapshot ID, update script details, and run history table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp6bn80yb79j05zh1s-sm-de4adb56.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HSV",
+   "position": 31,
+   "caption": "Completed setup run record, self-hosted agent toggle, and default GPT model configuration.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp8a3cmx29xegre96p-sm-c033875d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HSW",
+   "position": 32,
+   "caption": "Cloud agent settings with empty states for repository routing rules, user API keys, and secrets.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppjzaeavbwjdbcbpgd-sm-86da2db2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HSX",
+   "position": 33,
+   "caption": "Configured repository routing, generated API keys, and environment secrets list in agent settings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppfbnd4qbxxchem0st-sm-5c476b4d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HSY",
+   "position": 34,
+   "caption": "Environment setup form to select a repository and enter variables alongside feature overview slides.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppczm87f95z2g7qtwp-sm-5c8bc198.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HSZ",
+   "position": 35,
+   "caption": "Repository selection dropdown open over the cloud agent environment setup page.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppmw9yeskthdqf29fb-sm-bf91f710.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGH"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HT0",
+   "position": 36,
+   "caption": "Environment setup form with repository chosen and advanced settings toggle visible.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppnvdcs0aft904aea3-sm-dc66a146.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HT1",
+   "position": 37,
+   "caption": "Expanded advanced settings showing branch, base environment, and network access options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppbz730wjdvbwxbxy2-sm-1f02807a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HT2",
+   "position": 38,
+   "caption": "Advanced settings form displaying an info tooltip on starting from an existing environment.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppjdjwgjkg1e1f69hn-sm-40c264b9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HT3",
+   "position": 39,
+   "caption": "Three-pane workspace showing agent progress logs and an environment setup checklist.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp9a9vmg0egxr6tkfw-sm-72c1662c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HT4",
+   "position": 40,
+   "caption": "Agent setup review with test execution status and an editable bash update script.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp599jbgh934sheccc-sm-5c226d10.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M6B04309G4BRAMZKSNX27AGR"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HT5",
+   "position": 41,
+   "caption": "Completed setup screen showing demo walkthrough video, screenshot previews, and starter templates.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp36cbmz9g0sqh579a-sm-8d02b56d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HT6",
+   "position": 42,
+   "caption": "Cloud agent workspace showing setup summary, test results, and a completion checklist with next step cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp9d4k2y0qyxg05dxs-sm-c5fd6359.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HT7",
+   "position": 43,
+   "caption": "Environment setup details with logs, test results, and setup checklist in a multi-column agent workspace.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppgemvqhr6v2astjjf-sm-96e83923.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HT8",
+   "position": 44,
+   "caption": "Cloud agent interface displaying walkthrough video recordings and a secrets management panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp07vpjwfzynnj07e9-sm-1789f4b6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HT9",
+   "position": 45,
+   "caption": "Remote desktop view running inside the agent workspace alongside session walkthrough and chat history.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppdkcvq77g9jnaxqkx-sm-80335720.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HTA",
+   "position": 46,
+   "caption": "Cloud agent workspace showing chat interaction history and an embedded terminal shell tab.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppn2c8dgj6cvqd042n-sm-7496da90.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGR"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HTB",
+   "position": 47,
+   "caption": "Setup checklist pane offering an option to enable browser notifications when the cloud setup completes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppbh2qn8n2keqdyndt-sm-74ca27f6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HTC",
+   "position": 48,
+   "caption": "Setup checklist with a loading state button while enabling notifications for completion alerts.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppwcnc393jgnqymzeh-sm-fb45f00f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HTD",
+   "position": 49,
+   "caption": "Setup checklist displaying confirmed notification status alongside the agent conversation logs.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppek0nv04anwvakjye-sm-dafdb35b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HTE",
+   "position": 50,
+   "caption": "Environment walkthrough screen with video, previews, and setup checklist showing a Slack connect option.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppjc5kjwkqjajjfg1t-sm-f58383fe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HTF",
+   "position": 51,
+   "caption": "Slack OAuth permission screen to allow the application access to a selected workspace.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppzbhxvx5x6tsqph0k-sm-65dfe171.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HTG",
+   "position": 52,
+   "caption": "Slack OAuth permission screen displaying expanded permission details with an app agent checkbox.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppj86ekw621489wb37-sm-d06dc5d9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HTH",
+   "position": 53,
+   "caption": "Centered modal card to confirm and link the Slack workspace account.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp76q5txfkgvp2twjs-sm-dc68ab9a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HTJ",
+   "position": 54,
+   "caption": "Loading state box with a spinner indicating the Slack account is being linked.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pps7fadjmjc4341sfs-sm-700f5cdd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HTK",
+   "position": 55,
+   "caption": "Setup checklist screen configuring default repository and repository connections.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppr1tm3dmfsd593fyd-sm-07f6b33a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HTM",
+   "position": 56,
+   "caption": "Completed setup checklist with all steps verified and a primary button to start using cloud agents.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppshhkc4w3te3s0tz2-sm-dc509357.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HTN",
+   "position": 57,
+   "caption": "Environment setup overview showing the Slack connection step marked as completed in the sidebar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pps5sfph3ap9d59fmz-sm-89cc25d8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HTP",
+   "position": 58,
+   "caption": "AI agent environment setup with video walkthrough, output screenshots, and an update script to save.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppt165hqsx0c6n6rw8-sm-ecdb9413.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGR"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HTQ",
+   "position": 59,
+   "caption": "AI agent environment panel displaying an active saving indicator after submitting the update script.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pprnq1dfayv2ayvfaz-sm-7d9165ae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HTR",
+   "position": 60,
+   "caption": "AI agent environment setup confirmation showing saved snapshot status and ready state for new agents.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp35rymwtthck0h7gm-sm-359aad99.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HTS",
+   "position": 61,
+   "caption": "Agent environment walkthrough with an add secrets form panel open on the right.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp1f4rafe6qy3yrc09-sm-d364d786.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HTT",
+   "position": 62,
+   "caption": "Secrets panel with a masked password value entered into the value field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppb71t349k4d5g5737-sm-bf69bf2e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HTV",
+   "position": 63,
+   "caption": "Secrets form with an eye toggle icon to reveal the masked secret password.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pppredcxd9jkznznbb-sm-e08d1d08.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HTW",
+   "position": 64,
+   "caption": "Secrets form displaying the unmasked password text before saving.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppcmvmbqq6jkpqws5y-sm-bdb13ea8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HTX",
+   "position": 65,
+   "caption": "Confirmation message indicating secrets were successfully saved and synced.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppkpexggxf78tytm09-sm-55ad252e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HTY",
+   "position": 66,
+   "caption": "Existing secrets list showing the newly added repository secret.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppjxrjzp9j42k6h2hm-sm-323972e1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HTZ",
+   "position": 67,
+   "caption": "Agent environment setup workspace with a walkthrough video, execution log, and code diff pane.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppkf4vhzy3wqkx68z6-sm-4ad425f3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M6B04309G4BRAMZKSNX27AGR",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HV0",
+   "position": 68,
+   "caption": "Git pull request review tab displaying draft status and CI check summary.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppykz4jbw3kp52h9s3-sm-ceea717d.webp",
+   "large": null,
+   "terms": [
+    "01M6B04309G4BRAMZKSNX27AGW",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HV1",
+   "position": 69,
+   "caption": "Pull request review panel with an expanded section detailing missing CI checks.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pprj0yn2e357scnsd6-sm-d5ca8441.webp",
+   "large": null,
+   "terms": [
+    "01M6B04309G4BRAMZKSNX27AGW",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HV2",
+   "position": 70,
+   "caption": "Git commits tab displaying a chronological list of agent-created commits.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppq27zgcnm0th2j0zc-sm-f69530bb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HV3",
+   "position": 71,
+   "caption": "Open pull request ready for merging alongside terminal verification steps and code diffs.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pprv6jqbx9350xw3cn-sm-9b6c27b7.webp",
+   "large": null,
+   "terms": [
+    "01M6B04309G4BRAMZKSNX27AGR",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HV4",
+   "position": 72,
+   "caption": "Dropdown menu open showing merge strategies for the active pull request.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppadtm464mhpanzk7y-sm-d65737f1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGR"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HV5",
+   "position": 73,
+   "caption": "Workspace panel showing an in-progress merge operation with a loading button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pprt0jrwprye2zh58v-sm-ab4c7299.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M6B04309G4BRAMZKSNX27AGR"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HV6",
+   "position": 74,
+   "caption": "Workspace displaying merged pull request status and a prompt to finish environment setup.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp6e27ph2c0s9ms3mb-sm-ef70b992.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M6B04309G4BRAMZKSNX27AGR"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HV7",
+   "position": 75,
+   "caption": "Virtual desktop view displaying a local web app template with a release control button in the header.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp18k6n4fzkge6gmws-sm-2989d0fc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M6B04309G4BRAMZKSNX27AGW"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HV8",
+   "position": 76,
+   "caption": "Environment setup completion view with a checklist status and prompt cards to launch a first agent.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pps0atzn0taxxbedn2-sm-0cd02211.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HV9",
+   "position": 77,
+   "caption": "Agent chat transcript with an interactive video walkthrough, preview screenshots, and action summary.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppgat2ggepk5fxwqx0-sm-61fe3a18.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HVA",
+   "position": 78,
+   "caption": "Modal dialog to edit personal environment details including snapshot ID, shell script, and testing toggle.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppc1gfqf03858p2y07-sm-327b226a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HVB",
+   "position": 79,
+   "caption": "Personal environment edit dialog displaying an updated snapshot name inside the text field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp8y85qaeq3ja5z6dd-sm-ea450e81.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HVC",
+   "position": 80,
+   "caption": "Cloud agents settings page showing personal environment config, script details, and setup runs history.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp25hrq08mn6gar64t-sm-36f4d3b2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HVD",
+   "position": 81,
+   "caption": "Environment management settings page with setup runs table and toggle for self-hosted cloud agent workers.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp14erwws79as16j04-sm-89e2f1be.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HVE",
+   "position": 82,
+   "caption": "Cloud agent settings page with self-hosted agent worker tabs and default configuration dropdowns.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppmfq1m1nnmp3ba3be-sm-eaa7b5c0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HVF",
+   "position": 83,
+   "caption": "Cloud agent settings page with an expanded dropdown menu showing available AI models.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp4fj38p5c7r8wxe5y-sm-d8e7b82d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HVG",
+   "position": 84,
+   "caption": "Cloud agent defaults settings form with model selected and input fields for branch settings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp7mmkb056qf0q288r-sm-dbf823c8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HVH",
+   "position": 85,
+   "caption": "Cloud agent defaults settings page with a custom base branch name entered.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp51zcw6tvhgxbntax-sm-9c665029.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HVJ",
+   "position": 86,
+   "caption": "Repository routing configuration section with inline input fields for description and repository.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp8r88nmy1dzv1rjvt-sm-429c8030.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HVK",
+   "position": 87,
+   "caption": "Repository routing inline form with description text entered and add rule button ready.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppv4g0v152mbbnbxmn-sm-ce881aa9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HVM",
+   "position": 88,
+   "caption": "Settings page showing the newly created repository routing rule and a success toast notification.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppc67wwmr0ycbjgpas-sm-28773abf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HVN",
+   "position": 89,
+   "caption": "Settings page displaying the configured repository routing rule in a table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppk9kvz0dsdeychmq5-sm-0845c1c1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HVP",
+   "position": 90,
+   "caption": "Cloud agent settings page with an inline text input to name a new user API key.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp9e62qdxvccdrhh9r-sm-91f426e4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HVQ",
+   "position": 91,
+   "caption": "Inline API key creation row with a key name entered and an active Save button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp2h3bj8f329q5eqtj-sm-2f843100.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HVR",
+   "position": 92,
+   "caption": "Dialog modal displaying a newly generated API key with a copy button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppdf7ghcg6kxt4ktd6-sm-bf450aac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HVS",
+   "position": 93,
+   "caption": "API key dialog showing copied confirmation state after clicking copy.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppjxamytwjbyhyk93b-sm-46330805.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HVT",
+   "position": 94,
+   "caption": "Settings page displaying the newly created API key in a table list.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp1ysvmzyxyhrbt0p5-sm-43ceb0a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HVV",
+   "position": 95,
+   "caption": "Settings page with an inline form for adding a new secret environment variable.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppykbphf7ajk5m35z8-sm-942efc28.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HVW",
+   "position": 96,
+   "caption": "Settings page with inline secret creation form showing entered secret name and configuration.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppwn81ksnb50qg8dmq-sm-e79e8564.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HVX",
+   "position": 97,
+   "caption": "Inline secret creation form with masked value input ready to save.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pptz4w9h490majv7dt-sm-41132406.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HVY",
+   "position": 98,
+   "caption": "Settings page displaying the newly added secret row in the secrets table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppr17y8n972axr2wdw-sm-bb2478e2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HVZ",
+   "position": 99,
+   "caption": "Confirmation dialog prompting to delete a user API key.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppspm9bpkg3xmce5q8-sm-df16b2ba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M7WC7Y6CRZCVP4ZX1DHJ1HW0",
+   "position": 100,
+   "caption": "Settings page showing an empty state under User API Keys after deletion.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp1495jdkj1wghthc7-sm-cba325ec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WKA",
+   "position": 101,
+   "caption": "Settings page with sections for Slack notifications, repository routing, security, API keys, and secrets.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppa37at90b9tnq7kk5-sm-f32ec8ff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WKB",
+   "position": 102,
+   "caption": "Secrets table with a row selected and action options to delete or change repositories.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppe5hf513688sfpcce-sm-3befb62b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WKC",
+   "position": 103,
+   "caption": "Modal dialog to update the repository scope for a selected secret.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp709mfv07eemk9gcj-sm-1c111036.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WKD",
+   "position": 104,
+   "caption": "Repository scope modal showing an open dropdown menu with an All Repositories toggle.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppf6hspwy7a130w2py-sm-5e75b5f4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WKE",
+   "position": 105,
+   "caption": "Repository scope dialog with an expanded dropdown containing a search field and repository options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppnhtj0k6w3w1w8jf7-sm-5dcc9149.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WKF",
+   "position": 106,
+   "caption": "Repository selection menu within a dialog showing two selected items and a clear option.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppsgmfnwxq354am1ay-sm-5a559c31.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WKG",
+   "position": 107,
+   "caption": "Modal dialog ready to apply the updated repository scope for the selected secret.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppdx43erdj5mh13jmv-sm-ea9af794.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WKH",
+   "position": 108,
+   "caption": "Secrets table showing updated repository access for the selected secret.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pptykrsbad3jd0p5d9-sm-0509bff6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WKJ",
+   "position": 109,
+   "caption": "Modal dialog for editing a secret variable with fields for name, repositories, type, and new value.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp7pzj7arxw5z51fec-sm-255d20ff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WKK",
+   "position": 110,
+   "caption": "Modal dialog for editing a secret with a masked new value entered.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp7y3m8b3sb09vecj8-sm-bce74f0e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WKM",
+   "position": 111,
+   "caption": "Cloud agent settings page displaying notification toggles, routing rules, user API keys, and secrets.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp4bv2yty96anfakkt-sm-3947d331.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WKN",
+   "position": 112,
+   "caption": "Feature paywall with an upgrade card prompting users to upgrade to Pro to unlock automated PR reviews.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp08kn2t2bvr96710g-sm-1822e55f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WKP",
+   "position": 113,
+   "caption": "Bugbot dashboard with an empty chart state, date range filters, and repository connection settings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pppj1d8pf1wgnyxfac-sm-c82ab5e5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WKQ",
+   "position": 114,
+   "caption": "PR review analytics dashboard displaying summary statistics, a line chart, and a table of reviews.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppg49cpezfwh9estr2-sm-711079e2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WKR",
+   "position": 115,
+   "caption": "PR review analytics chart displaying a data tooltip on hover alongside summary metrics and a review table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp91h4xdftgjb23phg-sm-0f50cc44.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WKS",
+   "position": 116,
+   "caption": "PR reviews table and repository configuration options including automated triggers and review settings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp40gm0b6jwthd6my2-sm-cd9f1e63.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M6B04309G4BRAMZKSNX27AH3"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WKT",
+   "position": 117,
+   "caption": "Bugbot configuration list with automation toggles, severity thresholds, and connected Git providers.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp8aba7tw3g79x6vra-sm-61b1b1c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WKV",
+   "position": 118,
+   "caption": "Bugbot settings dashboard with connection options and an upgrade banner.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp8g0vkn35qm2rbqkh-sm-bf9b39b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WKW",
+   "position": 119,
+   "caption": "GitHub permission request screen for updating Cursor app permissions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppxct3vc29dhpjsb58-sm-a9be527d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WKX",
+   "position": 120,
+   "caption": "GitHub settings for configuring repository access permissions for Cursor.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp4ej8v6383y5jcgh2-sm-c2ca6d9d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WKY",
+   "position": 121,
+   "caption": "Bugbot Pro trial confirmation dialog with pricing and feature details.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp83nxka84d65htvy0-sm-0c01ebc2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WKZ",
+   "position": 122,
+   "caption": "Repository rules overview displaying empty states for learned and manual rules.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pppr8wyqefk1zm5e4z-sm-6b78c574.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WM0",
+   "position": 123,
+   "caption": "Repository management list with toggle switches to enable Bugbot per repo.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp7rstzgpc532mfzen-sm-b79d3278.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WM1",
+   "position": 124,
+   "caption": "Repository list showing active Bugbot toggles for enabled repositories.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppgc2c5jh0x8963ns1-sm-6331cdaa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WM2",
+   "position": 125,
+   "caption": "Repository rules page showing options to manage learning and add manual rules.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pppfwkazp6xwv7qgxj-sm-3f4434bd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WM3",
+   "position": 126,
+   "caption": "Dialog modal to generate learned rules for a repository based on PR activity.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppp2vp12c6pbaytq4a-sm-91d78e3c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WM4",
+   "position": 127,
+   "caption": "Dialog modal with an open repository dropdown menu and search input.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp3vz7ry553snyhxj2-sm-fe6354cb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WM5",
+   "position": 128,
+   "caption": "Dialog modal with a selected repository ready to generate learned rules.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp5zjnp0cce4mtc453-sm-7f3d5f0f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WM6",
+   "position": 129,
+   "caption": "Repository rules settings page showing a bottom toast notice that rule generation is in progress.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp6xfjrgpvtgz6tsex-sm-e329c499.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WM7",
+   "position": 130,
+   "caption": "Modal dialog to add a manual repository rule with repository picker and rule content field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppat5n8yvr174f61ec-sm-1050436a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WM8",
+   "position": 131,
+   "caption": "Filled form modal dialog for creating a manual rule with instructions and selected repository.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppqy8h8g7s2j3x8kcm-sm-d8caf574.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WM9",
+   "position": 132,
+   "caption": "Repository rules list displaying a success toast notification after creating a new rule.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppf5k1f2dmvk9j4mbz-sm-859d41e4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WMA",
+   "position": 133,
+   "caption": "Repository rules management page showing learned rules section and manual rules table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp8vp6h06jz4r71rez-sm-776d7d5f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M6B04309G4BRAMZKSNX27AGW"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WMB",
+   "position": 134,
+   "caption": "Rule details page with editable fields for rule name, content guidelines, and action buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp1b2a00atysrn85n0-sm-3aa33b0e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGG"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WMC",
+   "position": 135,
+   "caption": "Plugins directory featuring an empty state for installed plugins and suggested plugins list.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppehd4s3yf9tq30rja-sm-6780aeab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WMD",
+   "position": 136,
+   "caption": "Plugins page displaying an installed Slack plugin card alongside suggested integrations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pprmkgrc64hy48wbkv-sm-608f4c2a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WME",
+   "position": 137,
+   "caption": "Plugin search results showing filtered cards for matching extensions like PlanetScale and Plain.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pps8d9zs12ctdce40p-sm-728d14cf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WMF",
+   "position": 138,
+   "caption": "Slack plugin details with description, MCP list, and button to add to Cursor.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppcw5vamfd8ed1ve3b-sm-92de2398.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WMG",
+   "position": 139,
+   "caption": "Confirmation dialog overlay to add Slack plugin to Cursor.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp3p3mzaqs2weymrkn-sm-a3c61eac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WMH",
+   "position": 140,
+   "caption": "Plugin details view showing installed state with uninstall and visibility options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp28s61ggmah47yqgg-sm-3cf2fe5a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WMJ",
+   "position": 141,
+   "caption": "Third-party integrations list and User API Keys section with empty state.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppgdzvnsbecr2wtw1q-sm-af43b4c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WMK",
+   "position": 142,
+   "caption": "Integrations list with connected accounts and active user API key table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp7jcf00asthqs9t2j-sm-70622644.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WMM",
+   "position": 143,
+   "caption": "Upgrade to Teams prompt explaining collaborative features and enterprise options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp7bfhw6mvqy95n6na-sm-e5cbef2b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WMN",
+   "position": 144,
+   "caption": "Empty usage dashboard with a flat spend chart and a no events found message.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppxk2tff6zt7vfe4p9-sm-ec1899bc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WMP",
+   "position": 145,
+   "caption": "Usage dashboard displaying an area chart of cumulative spend and an event history table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppxaz5g017mmcvh7hr-sm-ca2d0fd2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WMQ",
+   "position": 146,
+   "caption": "Usage dashboard with a hover tooltip displaying daily spend breakdown on an area chart.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppmgfd96ygwgp4j4e3-sm-2f6694ff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WMR",
+   "position": 147,
+   "caption": "Usage dashboard with an open dropdown menu to filter chart metrics by model or usage type.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppmwwhgj3wa1xbakmv-sm-87f01d26.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WMS",
+   "position": 148,
+   "caption": "Usage dashboard showing cumulative spend filtered by usage type with an event log table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pphqrbdk2y91f0rqk9-sm-b93b2248.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WMT",
+   "position": 149,
+   "caption": "Usage dashboard displaying an open calendar date picker popover to filter events.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp8enva4fzfeea7cta-sm-f32d6581.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WMV",
+   "position": 150,
+   "caption": "Usage dashboard showing a calendar picker with a selected date range to filter event records.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pppjt4ze5q2bnf4wec-sm-2c14224b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFV"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WMW",
+   "position": 151,
+   "caption": "Usage dashboard displaying event history filtered by the custom selected date range.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp4x0hsdv3rt3069b3-sm-31a56df1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WMX",
+   "position": 152,
+   "caption": "Usage dashboard with an area chart of cumulative spend and a prompt with a CSV download link.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppkkp376y06q1rtvhx-sm-d2235dfc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WMY",
+   "position": 153,
+   "caption": "Usage dashboard showing a copied confirmation for the CSV download link above a token log table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp6102s0jv5kgfptp7-sm-ec8d3c56.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WMZ",
+   "position": 154,
+   "caption": "Spending overview displaying current plan, upgrade option, overall usage bar, and monthly spending limit.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppr5chtpw4zd91t20s-sm-f2ac95d5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEH"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WN0",
+   "position": 155,
+   "caption": "Spending page with an expanded accordion detailing Auto, Composer, and API quota usage.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppz59e147m38y93sjg-sm-3b59448a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WN1",
+   "position": 156,
+   "caption": "Billing and invoices section for a free account showing empty on-demand usage and no invoices.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pph7rfj5enqtwvqz58-sm-a8f3e42b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEH"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WN2",
+   "position": 157,
+   "caption": "Billing and invoices management with an upgrade discount banner, plan card, and included usage table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppfpnk3qf7at2hgh2p-sm-e3c258da.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WN3",
+   "position": 158,
+   "caption": "Lower section of billing settings showing usage tables, paid invoices history, and a cancel plan link.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp2yk8cpc4cbccatsp-sm-2e66fc73.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WN4",
+   "position": 159,
+   "caption": "Confirmation dialog modal prompting the user to confirm canceling their subscription.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppa6ffct96k9wdp97p-sm-f9623a80.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WN5",
+   "position": 160,
+   "caption": "Billing overview with included token usage breakdown, on-demand usage, invoices, and cancel button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pppg8g78adytbs7sw1-sm-3e0896e6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WN6",
+   "position": 161,
+   "caption": "Account settings dashboard with an open user menu displaying appearance and navigation options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp8mab1tvzfd447esq-sm-4903012a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WN7",
+   "position": 162,
+   "caption": "Account settings with an appearance submenu open to select between Light, Dark, and System themes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppj0trcf7qrn8hedaj-sm-0dd7654a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WN8",
+   "position": 163,
+   "caption": "Settings dashboard in dark mode showing subscription plan tiers and AI usage activity heatmap.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pphhw0mnadng2m033b-sm-0b8ef77e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WN9",
+   "position": 164,
+   "caption": "Usage metrics dashboard in dark mode showing a cumulative spend area chart and daily token log table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppcx0xtx6edak20zjn-sm-3de1475a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WNA",
+   "position": 165,
+   "caption": "AI agent workspace in dark mode with a prompt input field, suggestion chips, and recent session cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppk97jkzq58haqrm5q-sm-1b92c9ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WNB",
+   "position": 166,
+   "caption": "Automations dashboard in dark mode displaying run statistics, an automations list, and suggested templates.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pphv6qertnbarny6cp-sm-97d2fa85.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJD",
+    "01M6B04309G4BRAMZKSNX27AGW"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WNC",
+   "position": 167,
+   "caption": "Agent run details in dark mode showing an execution summary, demo walkthrough, and environment setup tabs.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp4qwezn7gmnqp59qm-sm-d13b4b99.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSJD",
+    "01M6B04309G4BRAMZKSNX27AGW"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WND",
+   "position": 168,
+   "caption": "Public homepage featuring a headline, download call-to-action button, and desktop interface mockup.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppgq4kvsrzs3kwxdr2-sm-96478876.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WNE",
+   "position": 169,
+   "caption": "AI agent prompt interface with suggestion chips, side navigation, and an upgrade notification.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppagknremtw3931v5f-sm-12af2b61.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WNF",
+   "position": 170,
+   "caption": "Dashboard featuring an AI coding prompt box, suggested prompts, and a list of recent agent tasks.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp0khxrvb6hm55p9q5-sm-72239596.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WNG",
+   "position": 171,
+   "caption": "Agent prompt box with a repository dropdown and quick action suggestion chips.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pptjf6kykwp9qda0pk-sm-e3e06de1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WNH",
+   "position": 172,
+   "caption": "Prompt input card with a chosen repository branch and test environment tag.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp79f1f80gmtnmx3ae-sm-fbbd686d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WNJ",
+   "position": 173,
+   "caption": "Tooltip popover offering setup instructions for repository computer-use testing.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp0jypbdzk0qehbwn4-sm-6d78c83b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WNK",
+   "position": 174,
+   "caption": "Empty agent prompt card configured with repository branch and model controls.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pphfs7eb9jbzfkngny-sm-44c21547.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WNM",
+   "position": 175,
+   "caption": "Prompt input field with repository overview request entered and submit button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppwhppchj70yc3t6pq-sm-eefe4c01.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WNN",
+   "position": 176,
+   "caption": "Agent configuration box showing multiple selected language models.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp82qss2hncveabvcd-sm-f76c1077.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WNP",
+   "position": 177,
+   "caption": "Dropdown menu to search and toggle Model Context Protocol servers.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppmxh1y1n0rn3k91n0-sm-c006142c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WNQ",
+   "position": 178,
+   "caption": "MCP server tools dropdown menu with Slack icon and search filter.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppww3qrc0zsmbs6wf4-sm-dc6b1988.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WNR",
+   "position": 179,
+   "caption": "Agent chat interface with a prompt typed into the input field and suggested action chips below.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp5jznsph85shbgv69-sm-c0a9f1c0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WNS",
+   "position": 180,
+   "caption": "Dashboard with an empty input bar and a card showing an active agent task running across models.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppe1tme7vqrdkmaqwh-sm-4a5891e8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WNT",
+   "position": 181,
+   "caption": "Detailed bug findings report from an AI coding agent with model tabs and a follow-up input bar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppqvsy59anbfjtzvrt-sm-c719e596.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGR"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WNV",
+   "position": 182,
+   "caption": "Repository overview and flow explanation with runtime evidence and model switcher tabs.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pparcvx4b0mrga7484-sm-60489438.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WNW",
+   "position": 183,
+   "caption": "Agent analysis view showing git status checks and rationale before committing changes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp705fjjypdpkyx8q1-sm-5ad67869.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WNX",
+   "position": 184,
+   "caption": "Agent response displaying a syntax-highlighted code block alongside identified issues.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppqb0tdydczgf8e8pd-sm-c915b507.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGR"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WNY",
+   "position": 185,
+   "caption": "AI agent chat prompt with a model selection dropdown menu open.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp51msmq2y8t8ehcdg-sm-5fed0458.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WNZ",
+   "position": 186,
+   "caption": "Model selection dropdown menu with multiple models toggle enabled and checkboxes visible.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppkyx1jhrn0xqmyc47-sm-ee3b3d5c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WP0",
+   "position": 187,
+   "caption": "Model dropdown menu showing multiple checked AI models for concurrent querying.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppf4jy27x3ng0q7npe-sm-477dd61c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WP1",
+   "position": 188,
+   "caption": "Dropdown submenu open allowing multiplier configuration for a selected model.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppbn90m9ch2bft1g0r-sm-03601b4d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WP2",
+   "position": 189,
+   "caption": "Model selection menu showing configured multiplier applied to an AI model.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp0pfss6zxaj48c6xe-sm-b070d04d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WP3",
+   "position": 190,
+   "caption": "Agent chat prompt input with an open dropdown menu to search or add MCP servers.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppvvx5bbahkk6s94d8-sm-009e9b32.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WP4",
+   "position": 191,
+   "caption": "Browse MCPs modal dialog displaying a grid of available integrations and tools.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppbqnsddn21hg3ypw3-sm-917a9af9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WP5",
+   "position": 192,
+   "caption": "Add a Custom MCP modal with form fields for server name, connection type, URL, and headers.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp22q1jzmxxpbtawxr-sm-0bf7f937.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WP6",
+   "position": 193,
+   "caption": "Completed custom MCP configuration dialog with endpoint URL and authentication header.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp7gzc9w17cadt2rnk-sm-a5f00c80.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WP7",
+   "position": 194,
+   "caption": "Agent workspace showing active execution and an open MCP menu with server toggle and status.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp1mkban130necddjq-sm-0d18ea7d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WP8",
+   "position": 195,
+   "caption": "Add Slack MCP modal explaining capabilities with an action button to install.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp962783kw6rzcs0ah-sm-b160ae9e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WP9",
+   "position": 196,
+   "caption": "Permission dialog asking to enable desktop notifications when the agent task finishes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppzt38etq1pffmrw04-sm-82474f75.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WPA",
+   "position": 197,
+   "caption": "Modal dialog with form fields to edit MCP server details like name, URL, and headers.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp17pkp12e5b176z1j-sm-c756cedf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WPB",
+   "position": 198,
+   "caption": "Modal dialog displaying MCP server configuration in JSON format.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppkhgwm4jjtk4rdy58-sm-f803d9ef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGR"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WPC",
+   "position": 199,
+   "caption": "Modal dialog showing edited JSON configuration with an API key for the MCP server.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppf0jc67x4snaapqc2-sm-3162d0b3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGR"
+   ]
+  },
+  {
+   "id": "01M7WCN9Z8JNYE6VP0Q0CA3WPD",
+   "position": 200,
+   "caption": "Agent prompt input with an open dropdown menu to search and toggle MCP servers.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppc1artgee2s3nqy2q-sm-b19286f0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ2Z5",
+   "position": 201,
+   "caption": "AI agent conversation view showing completed task analysis and a follow-up prompt input field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp7xza8v6q68f8meq6-sm-83390cb4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ2Z6",
+   "position": 202,
+   "caption": "AI agent interface showing real-time thinking process and status for a follow-up query.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppxbd2phghdyzqcwkd-sm-ab524b29.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ2Z7",
+   "position": 203,
+   "caption": "AI agent chat displaying detailed test case recommendations generated in response to the user query.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pphpgbdx3k06jmzkzb-sm-6f1b2582.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ2Z8",
+   "position": 204,
+   "caption": "Agent prompt box with prompt suggestions, model picker, and recent agent tasks below.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp7kryffjpexy7qey5-sm-fe295103.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ2Z9",
+   "position": 205,
+   "caption": "Agent prompt box with an attached image thumbnail, model selector, and suggestion chips.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pprxbtywgzr8dh7pj7-sm-83a6362c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ2ZA",
+   "position": 206,
+   "caption": "Agent prompt box with an attached image and entered request instructions ready to send.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppcr9v67mhd3kcjaga-sm-96dad823.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ2ZB",
+   "position": 207,
+   "caption": "Agent dashboard showing a newly initiated cloud agent task setting up its environment.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppzwegdcnp4bqz73db-sm-215593dc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ2ZC",
+   "position": 208,
+   "caption": "Agent dashboard listing completed and draft tasks with code changes and branch stats.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp6gjdfj70a2xannhw-sm-9bf9b5b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ2ZD",
+   "position": 209,
+   "caption": "Split view workspace with agent walkthrough video and summary on the left and diff on the right.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppvgynejkvyc488k3j-sm-d1499667.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YKVVYY90TWSRWF1MZYC5YC",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ2ZE",
+   "position": 210,
+   "caption": "Agent workspace displaying test execution logs, changed files accordion, and preview panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp2r3cgekv0azg67cc-sm-79f3282c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ2ZF",
+   "position": 211,
+   "caption": "Agent dashboard with an active voice recording waveform and timer inside the prompt input field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp573050ct4pg0y9p4-sm-f4d9bd22.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ4",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ2ZG",
+   "position": 212,
+   "caption": "Agent dashboard with model configuration dropdowns beneath the prompt input box.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppw0wc6abynf2ej5vr-sm-a146df90.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ2ZH",
+   "position": 213,
+   "caption": "Agent dashboard showing transcribed voice text in the prompt input field ready to send.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp31sq43cypw0k4jtp-sm-2e0f15ef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ2ZJ",
+   "position": 214,
+   "caption": "Agent dashboard sidebar displaying an archive option on a hovered project thread.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppg3x6w4b7gzcjp3we-sm-5772681d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ2ZK",
+   "position": 215,
+   "caption": "Agent dashboard with updated sidebar and recent task list after archiving a project.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppdat0s5vb8ykc88yz-sm-d1e4d712.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ2ZM",
+   "position": 216,
+   "caption": "Agents workspace with a sidebar menu open to configure grouping and filtering.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pppzaqpjzk5k7fgw1z-sm-f8412321.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ2ZN",
+   "position": 217,
+   "caption": "Sidebar menu expanded to show agent categories and filter options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppd6fjdz0w70jv40ec-sm-b61034f8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ2ZP",
+   "position": 218,
+   "caption": "Status filter submenu open showing selectable states like Running, Finished, and Merged.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp3pegfch6z6hp2hg0-sm-ac74b4fb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ2ZQ",
+   "position": 219,
+   "caption": "Agents list filtered by Error status with an empty state displayed in the sidebar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppcg8wbq5jze252g2s-sm-d2b1278f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ2ZR",
+   "position": 220,
+   "caption": "Sidebar list showing a single agent filtered by Merged status with the filter menu open.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppzhrgn9ejj7x9y90m-sm-c0fb2cf2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ2ZS",
+   "position": 221,
+   "caption": "Agents dashboard displaying the sidebar list filtered down to a single merged task.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pptbe2qbgtyh468f3f-sm-63f55f3c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ2ZT",
+   "position": 222,
+   "caption": "Agents sidebar showing expanded, detailed entries with timestamps and repositories.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppd3sje9y0cr0ep5zb-sm-c7adcdb2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ2ZV",
+   "position": 223,
+   "caption": "Main workspace view with a collapsed sidebar, prompt box, and recent task cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppn4mekqxzw5bbk0rk-sm-de32b438.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ2ZW",
+   "position": 224,
+   "caption": "Agent search dropdown overlay displaying recent actions and past coding tasks.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppaz4rpr16e3ws0ztr-sm-49cfeb02.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M6B04309G4BRAMZKSNX27AH0"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ2ZX",
+   "position": 225,
+   "caption": "Search input dropdown showing an empty state with no agents found.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppss3eypwb294kpna1-sm-1fc06c41.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ2ZY",
+   "position": 226,
+   "caption": "Search input dropdown displaying filtered results for a bug-related agent task.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp7rtpqbh68sq20s8v-sm-48ffc444.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M6B04309G4BRAMZKSNX27AH0"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ2ZZ",
+   "position": 227,
+   "caption": "Automations dashboard with metric cards, prompt input, empty state, and suggested templates.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppd00kj1rcga3zdzer-sm-d0814210.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ300",
+   "position": 228,
+   "caption": "Automations management page with run statistics, active automations table, and suggestions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp7d8dd5y0j601gjyk-sm-6629fbb3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ301",
+   "position": 229,
+   "caption": "Grid of suggested automation templates for code security, reviews, and test coverage.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppexary95h2zjcvv44-sm-d1a80cb7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ302",
+   "position": 230,
+   "caption": "Automations dashboard showing summary stats, a prompt input box, empty state, and suggested automations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppnfp8my3y24f9882f-sm-846505b2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ303",
+   "position": 231,
+   "caption": "Skeleton loading screen for creating a new automation with placeholder rows for triggers and instructions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppf45mrk7jk4xk4z7m-sm-191f0189.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDC",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ304",
+   "position": 232,
+   "caption": "Automation creation form showing an editable name field, trigger section, and prompt instruction box.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pppt28hd6x7k690xt6-sm-0a68e729.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ305",
+   "position": 233,
+   "caption": "Automation configuration view with a customized automation name and empty trigger and instruction blocks.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp7y2t0y22jcc00aq2-sm-2651c337.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ306",
+   "position": 234,
+   "caption": "Automation creation form with an open trigger dropdown menu displaying schedule and Git event options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp3rzqph8zvh37yame-sm-dcb61ed5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ307",
+   "position": 235,
+   "caption": "Automation builder with an open nested dropdown menu selecting a pull request trigger event.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppt919g61x6ytwdx7t-sm-60670fa0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ308",
+   "position": 236,
+   "caption": "Automation editor with an added pull request push trigger showing dropdowns for repos and authors.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppt6d08hq3ah9mq29r-sm-1875329a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ309",
+   "position": 237,
+   "caption": "Automation configuration screen with a selected repository and specific author criteria in the trigger row.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppzs2eq9a0vdqxrvs3-sm-d1a95f3c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ30A",
+   "position": 238,
+   "caption": "Automation setup form with an open popover to filter triggers by GitHub username.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pphecydj9z1t5weetn-sm-6910a426.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ30B",
+   "position": 239,
+   "caption": "Automation trigger popover with an added GitHub username filter chip.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppe644bbedmncrqy5y-sm-09111b68.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ30C",
+   "position": 240,
+   "caption": "Trigger configuration popover displaying multiple selected GitHub usernames.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppp5tq21vyts84yw9y-sm-b1b353e5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ30D",
+   "position": 241,
+   "caption": "Automation creation form showing a configured pull request push trigger.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppbqkd3ve7q4f8bmdm-sm-14a9fb60.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ30E",
+   "position": 242,
+   "caption": "Automation configuration view listing multiple schedule and repository triggers.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppeqza4dj7h7kegmvc-sm-1c46fe7c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ30F",
+   "position": 243,
+   "caption": "Automation builder with detailed review instructions entered into the prompt field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppt1gc30z8me6tckdv-sm-bb41e2d0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M6B04309G4BRAMZKSNX27AGG"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ30G",
+   "position": 244,
+   "caption": "Automation configuration screen showing configured tools for pull request actions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp3kqztj70q47ff7gj-sm-9959c214.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ30H",
+   "position": 245,
+   "caption": "Completed automation setup form ready for creation with triggers, prompt, and tools.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppjn3xb2rh6ztywm26-sm-39e916cc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ30J",
+   "position": 246,
+   "caption": "Automation editor with trigger configuration, instructions text area, and tool settings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppesjhn8v3rr9hqnfn-sm-92dea930.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ30K",
+   "position": 247,
+   "caption": "Automation settings page displaying trigger parameters and an agent created confirmation toast.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppr24renef2pnbv496-sm-320f223d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ30M",
+   "position": 248,
+   "caption": "Automation settings page showing scheduled triggers, instructions, and configured tools.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp0sm7p8d7h1zb1g25-sm-f4dc149d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ30N",
+   "position": 249,
+   "caption": "Automation run history tab showing metric cards and an empty state message.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppmy5k4adxzzvd7yyy-sm-715fb268.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ30P",
+   "position": 250,
+   "caption": "Automation run history view displaying success statistics and a table of execution logs.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppm3bqr965j7ge581c-sm-71369137.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ30Q",
+   "position": 251,
+   "caption": "Modal dialog prompting for a pull request URL to run a test of the automation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppewnhwbyce2few8hy-sm-82297c99.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ30R",
+   "position": 252,
+   "caption": "Test Run dialog with input field for a pull request or merge request URL.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppz8qjqar601wsf2cn-sm-beb2063a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ30S",
+   "position": 253,
+   "caption": "Run history table showing an active test run in running status.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppzrv9gdf7p77skh70-sm-d45fd026.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ30T",
+   "position": 254,
+   "caption": "Automation run history table with an open context menu for an active run.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp553ser3zwh2axkyj-sm-98c1f6f8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AH5"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ30V",
+   "position": 255,
+   "caption": "Automation run history table displaying updated failed status after cancellation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp188w3mm0phpx0v0t-sm-93b3ed05.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ30W",
+   "position": 256,
+   "caption": "Automation run history table with an active search input field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp6jadpy9rsv1rc8mv-sm-0b925afa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ30X",
+   "position": 257,
+   "caption": "Filtered automation runs table showing matching pull request trigger results.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppxhkc4789sd5senzn-sm-a2eff00e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ30Y",
+   "position": 258,
+   "caption": "Automation runs table with a filter category dropdown menu open.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppq5khg81m6gaamcrq-sm-ab4f7de0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ30Z",
+   "position": 259,
+   "caption": "Filter submenu open displaying checkboxes for run statuses.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp9jx0m3ygexyrq8s6-sm-415e734e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ310",
+   "position": 260,
+   "caption": "Filter submenu with the Failed option selected and updated run results.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp1dw3y2wx1k0wrdqc-sm-e4cb4a1d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ311",
+   "position": 261,
+   "caption": "Filtered automation runs table showing failed runs and an active filter badge.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppjkm6bsks5pp1d33a-sm-78085770.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ312",
+   "position": 262,
+   "caption": "Modal previewing an automation template with trigger, prompt, and tool details.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppst16gtktn5m9amts-sm-7a1c75d2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ313",
+   "position": 263,
+   "caption": "Automation creation form with triggers, instructions, and tools configuration.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp8qwc9b9spvb4kzzr-sm-dfb857ad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ314",
+   "position": 264,
+   "caption": "Automation configuration form with selected repositories and a warning banner.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppy6618desttawvbps-sm-0c84505f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ315",
+   "position": 265,
+   "caption": "Confirmation dialog prompting to review integration warnings before saving.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp1t8d0y4bwr5q7xwc-sm-9cd889d6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ316",
+   "position": 266,
+   "caption": "Automation settings screen with an active status toggle and a success toast.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp14h6d5wqjs27h73p-sm-7d81c217.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ317",
+   "position": 267,
+   "caption": "Automations dashboard with an open context menu for managing an automation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppkzqhpmvwq0614dbt-sm-cc78c924.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M6B04309G4BRAMZKSNX27AH5"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ318",
+   "position": 268,
+   "caption": "Configuration form for a duplicated automation titled Copy of Find vulnerabilities.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppfevt7na7wvar0wd8-sm-ed28a7ce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ319",
+   "position": 269,
+   "caption": "Confirmation dialog overlay asking to delete an automation in the dashboard.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp2rczjahtyvbrzqwq-sm-e2965000.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ31A",
+   "position": 270,
+   "caption": "Automations dashboard showing a success toast confirming an agent was deleted.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppx6gj7sjyqqxs5rt3-sm-e41e5f94.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ31B",
+   "position": 271,
+   "caption": "Account settings page with privacy, student verification, profile, and appearance sections.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pphqstrz09ynkf9n8h-sm-5410dc7c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ31C",
+   "position": 272,
+   "caption": "Lower section of settings showing active sessions, log out, and delete account options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppk28wvq4cjff6h4bg-sm-2bc52c7d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ31D",
+   "position": 273,
+   "caption": "Privacy settings dialog with options for privacy mode and data sharing.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pppqjkrm0z73qzcf7z-sm-7d8367a0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ31E",
+   "position": 274,
+   "caption": "Privacy settings dialog with expanded options showing legacy privacy mode.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp7jv7ma2jq6e26wsv-sm-9283c953.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ31F",
+   "position": 275,
+   "caption": "Privacy settings dialog with a confirmation warning and text verification prompt.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppb75v8wj04sp68r49-sm-1cde541c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ31G",
+   "position": 276,
+   "caption": "Privacy settings dialog with required confirmation text entered in an input field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppe98g8nfmx3bybw9f-sm-5aa2d00d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ31H",
+   "position": 277,
+   "caption": "Account settings page showing active legacy privacy mode and profile details.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp02pjx0pex4dec5s7-sm-84641c59.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ31J",
+   "position": 278,
+   "caption": "Settings screen with editable profile fields, appearance options, and active sessions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppr08zsthz18r9d7r8-sm-e910e926.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ31K",
+   "position": 279,
+   "caption": "Settings screen showing account details and updated avatar in the sidebar navigation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppmvcz850grpw0pxpw-sm-fad2c37a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ31M",
+   "position": 280,
+   "caption": "Account deletion confirmation modal dialog over user settings with an empty confirmation text field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppzscnz8nc0akgnwsw-sm-e9398b88.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ31N",
+   "position": 281,
+   "caption": "Account deletion confirmation modal with 'Delete' typed into the input field to enable confirmation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp1szrbp6ex7vqe35g-sm-95c8fe18.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ31P",
+   "position": 282,
+   "caption": "Homepage marketing landing page showcasing features with a hero headline and product screenshot preview.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppycfae069tvwh2582-sm-1f29325a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ31Q",
+   "position": 283,
+   "caption": "Sign-in screen with social login options and an email entry field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp270eey1athn347cz-sm-da2cba2e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ31R",
+   "position": 284,
+   "caption": "Sign-in screen with an email address entered into the input field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/pp30av9tmd1dwmht15-sm-a879c309.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ31S",
+   "position": 285,
+   "caption": "Password entry step for login with options for sign-in code or reset.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppd75khshwxzjj5cn8-sm-36fdd5e1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ31T",
+   "position": 286,
+   "caption": "Password entry step with filled password field and sign-in button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppdadq8nmm35aav5jd-sm-37d97e6a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ31V",
+   "position": 287,
+   "caption": "Login screen displaying an invalid email or password error alert.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppfqcqy4e5whnryagf-sm-7b44506d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ31W",
+   "position": 288,
+   "caption": "Login screen with password re-entered and ready to submit.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppgpnmbxpa0jbq9e2k-sm-d0adeaa6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ31X",
+   "position": 289,
+   "caption": "Account overview dashboard with subscription plans, usage stats, and integrations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppas45g2zsx897bmkc-sm-a9fc15c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ31Y",
+   "position": 290,
+   "caption": "Password reset request form with an email input and a send instructions button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppe3gq32xqd5x5bcne-sm-ddc81722.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ31Z",
+   "position": 291,
+   "caption": "Password reset form with fields to create and confirm a new password.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppmm4vkveabp70w3nr-sm-fbea6754.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ320",
+   "position": 292,
+   "caption": "Password reset form showing a validation error indicating passwords do not match.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppdy25zxce406ct8cy-sm-c8844c2e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M7WD23R4QF7X51AH7A0EQ321",
+   "position": 293,
+   "caption": "Filled password reset form with matching masked passwords ready to submit.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7WBPJWSA2M0657WW4JC43FE/ppxserajqe3w34edfp-sm-6891d53c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  }
+ ]
+}

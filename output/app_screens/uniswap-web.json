@@ -1,0 +1,2018 @@
+{
+ "slug": "uniswap-web",
+ "name": "Uniswap",
+ "platform": "web",
+ "pixlpin_url": "https://pixlpin.com/apps/uniswap-web",
+ "screen_count": 142,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K972",
+   "position": 1,
+   "caption": "Cryptocurrency swap homepage with Sell and Buy inputs, navigation bar, and Connect button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp9qm3qa831enw0ps1-sm-b909f532.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K973",
+   "position": 2,
+   "caption": "Swap homepage with an open modal panel displaying available crypto wallet connection options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppr0x9tzpedhhns9bg-sm-a7c00bcc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K974",
+   "position": 3,
+   "caption": "Token swap trading form displaying Sell and Buy inputs with a connected wallet address in the header.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppkqqks0pba0qbdd2v-sm-0c8b1b87.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K975",
+   "position": 4,
+   "caption": "Modal dialog displaying a QR code to connect using the Uniswap mobile app wallet.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppyss12dnmemrqtv1j-sm-02261729.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M6B04309G4BRAMZKSNX27AGV"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K976",
+   "position": 5,
+   "caption": "Token swap trading interface with a floating network warning notification in the bottom right.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp7brp0qjwk3d7jn1t-sm-aa1354a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K977",
+   "position": 6,
+   "caption": "Cryptocurrency swap form with input sell amount and an insufficient balance alert button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp0a9j00zkm7k0psz5-sm-b20dd390.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K978",
+   "position": 7,
+   "caption": "Token selection modal dialog displaying a search input and a list of available crypto tokens.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppmxxbfym0y65g32r0-sm-234f24e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K979",
+   "position": 8,
+   "caption": "Swap interface showing a network notification toast in the upper right corner.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppwexwnjr5453zf9z7-sm-1394d6e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K97A",
+   "position": 9,
+   "caption": "Crypto swap widget with a specified sell amount and a prompt to choose a target token.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pph9vrvqwb078vktew-sm-383a3bfe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K97B",
+   "position": 10,
+   "caption": "Select token dialog with skeleton placeholder rows indicating data loading.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppktcx9wxvjpz04zkg-sm-09546240.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDC",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K97C",
+   "position": 11,
+   "caption": "Token selection modal showing quick-pick chips, cross-network options, and a token list.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppznjtwndjxp5wy2n2-sm-267b961f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K97D",
+   "position": 12,
+   "caption": "Swap form showing calculated exchange rate between ETH and USDC with a review button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppkc6whnrr5cvyy0kw-sm-5054dc0a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K97E",
+   "position": 13,
+   "caption": "Confirmation modal detailing swap amounts, transaction fee, network cost, and a confirm button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppebyykqnqg34hd6h2-sm-5ff2829f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFH",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K97F",
+   "position": 14,
+   "caption": "Swap confirmation dialog displaying token amounts, estimated fees, and a confirmation button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppzf2h5fahmj1vq8tk-sm-4982a296.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K97G",
+   "position": 15,
+   "caption": "Swap confirmation modal prompting the user to confirm the transaction in their connected wallet.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppmqxd1291w1nmdq2b-sm-98ed4cbc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K97H",
+   "position": 16,
+   "caption": "Expanded swap modal showing transaction breakdown details such as exchange rate and slippage.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp67j5axk5q9newt56-sm-8089ed4b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K97J",
+   "position": 17,
+   "caption": "Swap confirmation modal with an active wallet menu overlay in the upper corner.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp0c315hrg091mw32n-sm-d436a476.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K97K",
+   "position": 18,
+   "caption": "Token swap form with a pending transaction notification banner in the top right corner.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppg801zgkvg5v0gckk-sm-6ca6ffa0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K97M",
+   "position": 19,
+   "caption": "Token swap interface with sell and buy fields and a connected crypto wallet address.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppjj0mqrjmwg7ear34-sm-c0c02c5a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K97N",
+   "position": 20,
+   "caption": "Cryptocurrency swap form with token selection and an announcement banner for Unichain.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp7gemc9ybcrc1r0xw-sm-51a62af4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K97P",
+   "position": 21,
+   "caption": "Modal dialog introducing Unichain features with an illustration and call-to-action button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppp3xw7938x0ze22z0-sm-94d241d4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K97Q",
+   "position": 22,
+   "caption": "Token selection modal dialog with a search input and list of available cryptocurrencies.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppnj0x17n72pfr54xf-sm-2f0fcc69.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K97R",
+   "position": 23,
+   "caption": "Token picker dialog displaying a popover callout highlighting the option to swap to Unichain.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp2xecerkzpbew7fyv-sm-a7ec6c70.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K97S",
+   "position": 24,
+   "caption": "Token swap widget with ETH and Unichain ETH configured ready for amount entry.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp17a6mg0hb0hzvdqg-sm-16c929dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K97T",
+   "position": 25,
+   "caption": "Crypto swap widget calculating a conversion quote for an entered amount of Ethereum.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp73hyv1zfs2hsz9c5-sm-59126dd2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K97V",
+   "position": 26,
+   "caption": "Swap form showing conversion quote and an inactive button due to insufficient balance.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppzxfymh0eexq10357-sm-ab0153f3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K97W",
+   "position": 27,
+   "caption": "Swap breakdown displaying network cost and routing details with an explanatory popover.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp7f45395yd5xbn40a-sm-197240fc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K97X",
+   "position": 28,
+   "caption": "Cryptocurrency swap interface displaying input and output token amounts with network cost and routing details.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppep5hzmrry006yetd-sm-284c0378.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K97Y",
+   "position": 29,
+   "caption": "Swap settings popover menu with options for maximum slippage, transaction deadline, and trade options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pptkjnf8ewj3aq4j9c-sm-1017d353.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K97Z",
+   "position": 30,
+   "caption": "Trade options popover displaying a toggle switch to enable default routing.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp2w49bf2ppj7zhsrj-sm-dd3a6b5b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K980",
+   "position": 31,
+   "caption": "Expanded trade options menu with toggle switches for UniswapX and liquidity pool versions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppp7gpzx556wdzawg0-sm-d88ba635.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K981",
+   "position": 32,
+   "caption": "Default swap card with empty sell and buy token amount inputs.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp95xjdg6zv2rc1wym-sm-8c5eaee0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K982",
+   "position": 33,
+   "caption": "Limit order interface to swap ETH for USDC with target price and expiry options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp8gmj9xkage7h6699-sm-93c7725b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K983",
+   "position": 34,
+   "caption": "Limit order form with updated target price before entering token amounts.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppbwchg174c5kbpkmg-sm-1fc4b9df.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K984",
+   "position": 35,
+   "caption": "Limit order setup with entered ETH and USDC amounts ready for confirmation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp6p4y5rfmnv4gzdzz-sm-6bbb58fb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K985",
+   "position": 36,
+   "caption": "Order review modal displaying exchange details, fees, and a place order button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp9qpfnd8d0geh130f-sm-e88b57c4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K986",
+   "position": 37,
+   "caption": "Modal prompt asking user to wrap ETH in their wallet to proceed with the limit order.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp92pjkb7egkxrccz9-sm-4f4d343c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K987",
+   "position": 38,
+   "caption": "Modal showing the progress of wrapping ETH before placing the limit order.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppp8gkczckmkt8hrxx-sm-0542f3e7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K988",
+   "position": 39,
+   "caption": "Error modal stating limit order failed with an option to try again.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppvkpr1bp568tc00wt-sm-555bde02.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K989",
+   "position": 40,
+   "caption": "Success modal confirming that the limit order has been submitted.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppxqmbvykfkke4q214-sm-3a2e0557.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K98A",
+   "position": 41,
+   "caption": "Limit order form for swapping WETH to USDC with a token approval toast notification.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppdshqzsnmae6d68qf-sm-162bd19f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K98B",
+   "position": 42,
+   "caption": "Limit order swap interface with price inputs, preset chips, and confirmation button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppz2zc0eny1gb8a42r-sm-98c5170f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K98C",
+   "position": 43,
+   "caption": "Trading interface with a side drawer displaying open limit orders.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp4rzv4terc8tmk799-sm-a33bc79f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFN",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSH9",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K98D",
+   "position": 44,
+   "caption": "Transaction details dialog displaying pending limit order information and cancel button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppfdmbay0ep7gksgqq-sm-eac1965c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K98E",
+   "position": 45,
+   "caption": "Crypto limit trading form with an open limits sidebar displaying active orders.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppxqgm3h5nbcjmmmad-sm-3d4410d9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFN",
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K98F",
+   "position": 46,
+   "caption": "Open limits sidebar with a selected limit order and an active cancel limit button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp6fb5s2g5xf5fxdkw-sm-12ff612f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF9",
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K98G",
+   "position": 47,
+   "caption": "Confirmation dialog warning about non-refundable network fees before canceling a limit.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp72r1j2d3yx5pxvsf-sm-954b2f23.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K98H",
+   "position": 48,
+   "caption": "Loading dialog requesting the user to confirm the transaction in their wallet.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppvm0r62g238g6k70v-sm-2f6354c2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K98J",
+   "position": 49,
+   "caption": "Success modal confirming that the order cancellation has been submitted to the network.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pphrmw9yxp4jrtwv9t-sm-7a6b2590.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K98K",
+   "position": 50,
+   "caption": "Send crypto form with amount input, token selector, recipient field, and action button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppgmt4vzydwewsvy6a-sm-8fc26c23.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K98M",
+   "position": 51,
+   "caption": "Crypto send form with USDC selected as the sending token.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppdc9tefqbb148he27-sm-69606ea5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K98N",
+   "position": 52,
+   "caption": "Send crypto form with one dollar entered in USDC and disabled recipient selection button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pprgz1esqv7pbanqzn-sm-e7ae9794.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K98P",
+   "position": 53,
+   "caption": "Send crypto form with wallet address input and recipient dropdown suggestion.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp8aqck67ba0mwsp12-sm-560c24d3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFN",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGH"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K98Q",
+   "position": 54,
+   "caption": "Send crypto form populated with amount and recipient address, ready to send.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppcykcvmjp4wd97hmz-sm-61c292a0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFN",
+    "01M6B04309G4BRAMZKSNX27AGN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K98R",
+   "position": 55,
+   "caption": "Warning dialog alerting user about transacting with a new wallet address.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp9ym7c10nadp1zrb7-sm-c164abce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K98S",
+   "position": 56,
+   "caption": "Review send dialog showing transaction summary, recipient address, and network cost.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppg6w5r9awhm6a3n3r-sm-4d9d8f84.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K98T",
+   "position": 57,
+   "caption": "Send crypto form reset with default inputs for sending USDC.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppe82y5xn87zkd27j9-sm-ff54dd30.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K98V",
+   "position": 58,
+   "caption": "Crypto purchase form with currency input, preset amount chips, and token selection prompt.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppf1rs406a928m96qg-sm-61677f97.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K98W",
+   "position": 59,
+   "caption": "Crypto purchase card with one dollar entered and token selector prompt.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pphk1xydkbm7yp71m2-sm-153228a1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K98X",
+   "position": 60,
+   "caption": "Token selection modal listing available cryptocurrencies with icons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppr6k2xf9c98e78shb-sm-ffcd5488.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K98Y",
+   "position": 61,
+   "caption": "Crypto purchase form with amount entered, selected token conversion, and continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppwvjnq2ghgy2qb23v-sm-bd099113.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K98Z",
+   "position": 62,
+   "caption": "Modal dialog showing MoonPay payment method options to complete purchase.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp9q9hnf4va2q7jtt3-sm-058071cd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K990",
+   "position": 63,
+   "caption": "Token swap widget with sell and buy inputs, and an open navigation menu under Explore.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppdaapwyyn0435v3w9-sm-767aa468.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFN",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K991",
+   "position": 64,
+   "caption": "Explore overview with TVL and volume charts above a table of top cryptocurrency tokens.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pppamwd8k7nqzpghwa-sm-6f3afa68.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K992",
+   "position": 65,
+   "caption": "Total value locked chart with tooltip inspection over historical dates and versions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp3vkgx3qgqs3p1tnd-sm-32a5f10a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K993",
+   "position": 66,
+   "caption": "Trading volume bar chart with tooltip hover showing protocol version metrics.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp3y7qyyn87sjcw3jd-sm-01a6eb09.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K994",
+   "position": 67,
+   "caption": "Top cryptocurrency tokens ranking table with prices, changes, and mini volume sparklines.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pptjt073aes66meg6q-sm-8bc6a14b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCS",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K995",
+   "position": 68,
+   "caption": "Scrolled token table view displaying lower-ranked tokens with market cap and volume.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppgpz9njbj28zy9rfj-sm-74817679.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K996",
+   "position": 69,
+   "caption": "Token list table with an active in-table search field on the top right.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppq87a2e7t2cnk15bp-sm-1454df54.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K997",
+   "position": 70,
+   "caption": "Search results table filtered by USD tokens showing prices and market volumes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppgrrg6jynbwphsraq-sm-365566ff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K998",
+   "position": 71,
+   "caption": "Token price table with an open network selection dropdown menu.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp82spr4wrs8gvbxdd-sm-678f1af0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K999",
+   "position": 72,
+   "caption": "Skeleton loading table showing error notifications and data availability alerts.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppqjjb0qdmwe7p76xh-sm-6e832920.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDC",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K99A",
+   "position": 73,
+   "caption": "Cryptocurrency tokens list displaying live prices, 24-hour volume, and mini sparkline charts.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp6sgx7gt5gf5x63tc-sm-4b23f3e6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K99B",
+   "position": 74,
+   "caption": "Live transaction activity feed showing token swaps, values, and wallet addresses.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp847edejw4mea8t9j-sm-811ef406.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K99C",
+   "position": 75,
+   "caption": "Transaction table with a filter dropdown showing checkboxes for swap, add, and remove types.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp38qne3xfs883dw6e-sm-75aadad3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K99D",
+   "position": 76,
+   "caption": "Protocol TVL and volume charts above an empty transactions table displaying no data found.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppw905rvj663m997ne-sm-fba6fc7c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K99E",
+   "position": 77,
+   "caption": "Token detail view for Ethereum showing placeholder states and missing chart data message.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppy9rw00kd4swspsd2-sm-858a9f04.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K99F",
+   "position": 78,
+   "caption": "Ethereum token detail view displaying price chart, market statistics, wallet balance, and swap panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pphky6pjnwdcn7mhd3-sm-1143a3f7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M6B04309G4BRAMZKSNX27AGG"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K99G",
+   "position": 79,
+   "caption": "Lower section of token detail view featuring a table of recent transactions and token description.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp56ry4g6df7f2vrr4-sm-13ab1e01.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K99H",
+   "position": 80,
+   "caption": "Token detail view with an open dropdown menu showing share and link copying options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppz2ekf7sa2xy3je0d-sm-30d7e645.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSHZ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K99J",
+   "position": 81,
+   "caption": "Token detail view with share menu indicating link has been copied with a checkmark.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp0hadxazd6x85d9tz-sm-e1fa7278.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHZ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K99K",
+   "position": 82,
+   "caption": "Ethereum token detail view with one-day price timeframe and hovered price point.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppj8cjhsx8erp9gm62-sm-63ff3986.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K99M",
+   "position": 83,
+   "caption": "Ethereum token detail view displaying historical price graph filtered to a one-month timeframe.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppvy0p5pm3p2fmfhwx-sm-8f0ed458.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K99N",
+   "position": 84,
+   "caption": "Cryptocurrency detail page with a line chart, stats, swap module, and a chart type selector menu open.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppaap0wkxs0rv2snk4-sm-8fad0473.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K99P",
+   "position": 85,
+   "caption": "Token detail view displaying a candlestick price chart, volume stats, and a token exchange panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppmgjav7peattccvk6-sm-14b81079.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K99Q",
+   "position": 86,
+   "caption": "Token page showing a candlestick chart with OHLC tooltip details on hover and a swap widget on the right.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp2pdbfr5074rqzk01-sm-60e12603.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K99R",
+   "position": 87,
+   "caption": "Token detail screen showing a candlestick chart with time intervals and a swap interface.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppedqnr48aswnddfph-sm-287bde47.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K99S",
+   "position": 88,
+   "caption": "Liquidity pool dashboard showing user positions, education cards, and a ranked list of top pools by TVL.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppxd7nzxf0cham02wr-sm-9b80c486.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K99T",
+   "position": 89,
+   "caption": "Scrolled list of liquidity pools with rankings, TVL, and APR metrics, alongside an import notice.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppb91sfnvz8rkstz7z-sm-8c8a0f94.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K99V",
+   "position": 90,
+   "caption": "Liquidity pool position setup showing token pair selection and fee tier configuration.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pphhb941bfm416gnnn-sm-143717eb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K99W",
+   "position": 91,
+   "caption": "Token pair selection confirmed with a loading spinner on the continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp6agbgc4z2ptgsbfh-sm-490256f5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K99X",
+   "position": 92,
+   "caption": "Selected crypto token pair and fee tier ready to proceed to the next step.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppcws933gpzrex9n67-sm-41f09870.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K99Y",
+   "position": 93,
+   "caption": "Fee tier selection options displayed as a grid of selectable percentage cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppbwc0tmebtysbxmx0-sm-93d8a61a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K99Z",
+   "position": 94,
+   "caption": "Price range setup screen showing full range liquidity and a historical price chart.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp6gxgkdx631wne8sg-sm-ed9e7a31.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K9A0",
+   "position": 95,
+   "caption": "Full price range configuration with active continue button and market chart.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppgpz3v9kftpxx2fzm-sm-c7d406c4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K9A1",
+   "position": 96,
+   "caption": "Custom price range inputs with plus and minus steppers and concentrated bounds.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp6htvqjp7h23ja74x-sm-ba704b60.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K9A2",
+   "position": 97,
+   "caption": "Deposit amount entry fields for each token in the created liquidity position.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppvvs35rzhbcynznns-sm-67c17baf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K9A3",
+   "position": 98,
+   "caption": "Multi-step form for creating a liquidity position showing insufficient balance validation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp05kbrcj7s6y8rs20-sm-27fea65d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K9A4",
+   "position": 99,
+   "caption": "Deposit amount inputs with review button ready to proceed with pool creation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppjkjqmerc5d4z8fgf-sm-2d629b18.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFN",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6FS8TFE9531SQX8M1V4K9A5",
+   "position": 100,
+   "caption": "Confirmation modal showing deposit summary, price range, and estimated network cost.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppq6tszys4efkpze4r-sm-dc14dc46.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2G8",
+   "position": 101,
+   "caption": "Transaction confirmation modal with checklist steps waiting for wallet approval.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pprpq2f4arga281ddz-sm-1ff5a0df.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2G9",
+   "position": 102,
+   "caption": "Pool positions page with an open dropdown menu showing status filter checkboxes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppe7n02mn8s8bd4bdj-sm-a16138dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2GA",
+   "position": 103,
+   "caption": "Filter dropdown menu with in-range status selected above a table of top liquidity pools.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppz0hsr147tb7gkv7t-sm-7f01d5e1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2GB",
+   "position": 104,
+   "caption": "Ranked list of top liquidity pools filtered by protocol displayed in a data table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppj2tf9xw30cvbtdbt-sm-8c071905.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2GC",
+   "position": 105,
+   "caption": "Liquidity pool analytics detail page with volume charts, stats, and transaction history.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppgph7cwx7t4k0fswg-sm-18611330.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2GD",
+   "position": 106,
+   "caption": "Dropdown search bar showing recent searches and popular tokens with current prices.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppk0bx4m9gq6nag5gn-sm-129cba23.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2GE",
+   "position": 107,
+   "caption": "Search field with typed query displaying filtered cryptocurrency token results.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppj5g1h9k7jv9174ds-sm-d19068b6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2GF",
+   "position": 108,
+   "caption": "Token swap widget alongside an account wallet drawer displaying token balances.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppyqjd2fha4smbyfzy-sm-8b819c7a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFN",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2GG",
+   "position": 109,
+   "caption": "Account drawer showing empty state for NFTs tab with an Explore NFTs button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppw79cd9f132f0as6m-sm-1c8e6be5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2GH",
+   "position": 110,
+   "caption": "Account drawer displaying transaction activity history with transaction statuses.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppt3m2j6t8ehp2mh52-sm-11f7f139.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2GJ",
+   "position": 111,
+   "caption": "Modal dialog for receiving crypto with wallet address copy option and Coinbase link.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp3wpa0r0cca1wasyg-sm-3d64ee90.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2GK",
+   "position": 112,
+   "caption": "Modal instructing to complete transaction with Coinbase in another browser tab.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp4vr9szmsjx1b77v9-sm-c68759af.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2GM",
+   "position": 113,
+   "caption": "Account drawer displaying token holdings with expanded hidden tokens section.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppjhswd82nxb9jckgm-sm-ece43624.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2GN",
+   "position": 114,
+   "caption": "Settings panel overlay on a crypto swap interface with theme options and preference toggles.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp6tq1c9f3ge7b9ywv-sm-fc005b00.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2GP",
+   "position": 115,
+   "caption": "Settings panel with preference toggles turned off on a crypto swap interface.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp3ps0gxcdqxka03hd-sm-49290502.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2GQ",
+   "position": 116,
+   "caption": "Dark mode settings drawer with dark theme selected on a crypto swap interface.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppc932pd9r9jxyxd9y-sm-caa065f0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2GR",
+   "position": 117,
+   "caption": "Wallet balance drawer in dark mode displaying tokens, NFTs, and transaction activity.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppp7vc49gdmkspjaqa-sm-68aeb272.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSJD",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2GS",
+   "position": 118,
+   "caption": "Market analytics dashboard in dark mode showing protocol volume, TVL charts, and top tokens.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppb5b4mvr9bk569w5f-sm-42e5bd66.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2GT",
+   "position": 119,
+   "caption": "Ethereum token detail page with price chart, market stats, and quick swap widget in dark mode.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppfjx336whq6b8ar8q-sm-c8fd067f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2GV",
+   "position": 120,
+   "caption": "Language selection drawer listing available languages with English selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppv4wp98bv084psmg2-sm-f756bba3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2GW",
+   "position": 121,
+   "caption": "Language selection drawer with Greek selected, updating the interface language.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pps3a4f78mc4fnw2jk-sm-184cac3a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2GX",
+   "position": 122,
+   "caption": "NFT explore overview featuring a spotlight collection carousel and a trending collections leaderboard table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppydjtn1h6srjb52sw-sm-b8e5cf13.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2GY",
+   "position": 123,
+   "caption": "Table of trending NFT collections ranked by trading volume with time range and currency selectors.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppz4vyxnqz414j7n2d-sm-66ee400f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSHE",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2GZ",
+   "position": 124,
+   "caption": "NFT collection profile with banner artwork, key statistics, filter controls, and listed item cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp7qc2v8shdsexx09p-sm-803caf50.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEW",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2H0",
+   "position": 125,
+   "caption": "Grid of listed NFT item cards with individual prices, filter options, and sorting dropdown.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp43zyx5ga1et42dk8-sm-4d9ea970.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2H1",
+   "position": 126,
+   "caption": "Gallery view of NFT cards displaying token names, illustrations, and asking prices.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppdy3bgn3cbb4xn9jx-sm-063351c0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2H2",
+   "position": 127,
+   "caption": "NFT collection items in a grid layout with sidebar filters and sort controls.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppz58rk3zf6xjr7ndp-sm-70dddb98.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2H3",
+   "position": 128,
+   "caption": "NFT browse view with expanded marketplace checklist and price range slider in the sidebar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppqhhsr4fx915e3mkk-sm-0f9b7bd1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2H4",
+   "position": 129,
+   "caption": "Filtered NFT collection displaying an active marketplace chip tag above the item grid.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp313z46dkde699sk2-sm-890c6a3e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2H5",
+   "position": 130,
+   "caption": "NFT catalog showing applied marketplace and max price filter chips.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppk0653nttfdyegs4v-sm-bcbae5d0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2H6",
+   "position": 131,
+   "caption": "NFT collection page with an expanded sorting dropdown menu displaying price and rarity options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppgkyrhz80eemagw23-sm-fae16040.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2H7",
+   "position": 132,
+   "caption": "NFT grid reordered by rarity from rare to common with active filter chips visible.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppexch27sqgh9ak692-sm-c42288f1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2H8",
+   "position": 133,
+   "caption": "NFT sweep mode showing a quantity slider and an empty side drawer bag.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pprx6xwj5mtrj322jd-sm-ebe731b9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSH6",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2H9",
+   "position": 134,
+   "caption": "NFT sweep view with four items selected via slider and displayed in the shopping bag drawer.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp71p1mqq6qryr9s4z-sm-89a87aae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSH6",
+    "01M4YAQY86RV15AGB8FWMYRSJN",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2HA",
+   "position": 135,
+   "caption": "Grid of pixel art NFT cards with prices, search, and sorting controls.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppnc5ecawabwjkpdq8-sm-1151ee5d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2HB",
+   "position": 136,
+   "caption": "NFT collection gallery displaying an Add to bag hover button on an item card.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppnhnc5qy8sysk7skq-sm-6592f4ef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2HC",
+   "position": 137,
+   "caption": "NFT product page with pixel artwork, purchase price, Add to Bag action, and activity history.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppma4cp9k5gscpf9nw-sm-221fb212.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2HD",
+   "position": 138,
+   "caption": "NFT detail view scrolled down to reveal activity log, description, and contract details.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppwba9w000jqatmp17-sm-5b12f18d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M6B04309G4BRAMZKSNX27AGJ"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2HE",
+   "position": 139,
+   "caption": "Shopping bag side drawer displaying selected NFT, payment token selector, and pay button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppn8pe6x57r9g019ce-sm-66d10855.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSH6",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2HF",
+   "position": 140,
+   "caption": "Empty shopping bag side panel with a shopping bag icon illustration.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/pp5zedbjq2tqvgffq8-sm-7408b562.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSH6",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2HG",
+   "position": 141,
+   "caption": "Token swap view with an open wallet side panel showing balances and a disconnect option.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppfvza098ws1ag2ab2-sm-48314ca3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6FSBAXW59P90JDH7RBWA2HH",
+   "position": 142,
+   "caption": "Swap screen with a wallet connection dialog listing available Web3 wallet providers.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E58MC48N5CW808KBFKZ413/ppwrtx01bgd8dkr027-sm-5368a999.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  }
+ ]
+}

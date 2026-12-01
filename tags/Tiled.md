@@ -1,0 +1,25 @@
+# Tag: Tiled
+
+19 designs, newest first. [All tags](README.md)
+
+| Design | Section › Category | Type | Creator | Files |
+|---|---|---|---|---|
+| **máre Portuguese Tinned Seafood Brand Motion** | Motion › Brand Animation | video | [Michelle \| Brand & Graphic designer · Illustration](https://www.instagram.com/miichellesdesign/) | [video](../media/designs/01M6RPB3F8WG82ZCVW1ZC5BDPR/mp4-406204d4.mp4) · [meta](../media/designs/01M6RPB3F8WG82ZCVW1ZC5BDPR/meta.json) |
+| **Looping 3D Gradient Spheres Grid Animation** | Motion › Abstract and Generative | video | [Teknosis](https://www.instagram.com/teknosis_sis/) | [video](../media/designs/01M62322WS7VKW4FNQYZ1V9EKT/mp4-5b73a6c1.mp4) · [meta](../media/designs/01M62322WS7VKW4FNQYZ1V9EKT/meta.json) |
+| **Isometric May Typography Pattern** | Graphic › Typography and Lettering | image | [Jasmina Zornic](https://www.instagram.com/jasminazornic_design/) | [image](../media/designs/01M5R1KK40MDA80T58E9S35V58/imagemd-03804459.webp) · [meta](../media/designs/01M5R1KK40MDA80T58E9S35V58/meta.json) |
+| **Kinetic Gradient 3D Floating Pill Animation** | Motion › 3D Motion | video | [Teknosis](https://www.instagram.com/teknosis_sis/) | [video](../media/designs/01M5QXN2BDD6YEEMX1WYS9AXBQ/mp4-86e4219d.mp4) · [meta](../media/designs/01M5QXN2BDD6YEEMX1WYS9AXBQ/meta.json) |
+| **Vibrant Brand Sprint Color Palette Spec** | Graphic › Brand Guidelines | image | [Ab studio \| Brand Designer](https://x.com/Abstudiobrand) | [image](../media/designs/01M508P8PKNZCMTNXN24MNE1DB/imagemd-7e47c66d.webp) · [meta](../media/designs/01M508P8PKNZCMTNXN24MNE1DB/meta.json) |
+| **Brand Identity Color Palette Guide** | Graphic › Brand Guidelines | image | [Ab studio \| Brand Designer](https://x.com/Abstudiobrand) | [image](../media/designs/01M508NZDXG9ATN7TH4N3CETRE/imagemd-29bb9928.webp) · [meta](../media/designs/01M508NZDXG9ATN7TH4N3CETRE/meta.json) |
+| **Interactive CRT Raster Pulse Shader Grid** | UI Elements › Cursor and Hover Effects | video | [Cuvii](https://x.com/thecuvii) | [video](../media/designs/01M4X0EETK2R2HMJ8EZ4N20GR7/mp4-056e0516.mp4) · [meta](../media/designs/01M4X0EETK2R2HMJ8EZ4N20GR7/meta.json) |
+| **Gradient Explorations for Lovable** | Graphic › Abstract and Generative Art | image | [Fons Mans](https://x.com/fonsmans) | [image](../media/designs/01M4G9MFQH4JMR1N5F9PP1VGQ5/imagemd-f4fe3d53.webp) · [meta](../media/designs/01M4G9MFQH4JMR1N5F9PP1VGQ5/meta.json) |
+| **Sona Music Protocol Identity** | Graphic › Brand Identity | image | [Wednesday Studio](https://x.com/wwwwednesday) | [image](../media/designs/01M4G7KBPCE73JYK0E6H2SVQB4/imagemd-c3c9ffe2.webp) · [meta](../media/designs/01M4G7KBPCE73JYK0E6H2SVQB4/meta.json) |
+| **Fragments in Motion** | Motion › 3D Motion | video | [Siddhant Jaokar](https://www.instagram.com/hyperthalamuscorp/) | [video](../media/designs/01M4G4QXKH3TSTYZZCPSWGDNRA/mp4-c1924b9b.mp4) · [meta](../media/designs/01M4G4QXKH3TSTYZZCPSWGDNRA/meta.json) |
+| **Typographic Poster Studies** | Graphic › Posters | image | [Tony](https://x.com/Tony_dsgn) | [image](../media/designs/01M4G12MKB5RHPEE75ETNXJVW8/imagemd-a35fd765.webp) · [meta](../media/designs/01M4G12MKB5RHPEE75ETNXJVW8/meta.json) |
+| **Stamp Owl Series** | Graphic › Illustration | image | [Jelly Owl](https://www.instagram.com/jellyowl.es/) | [image](../media/designs/01M4FPGBMRCDMX75HNYPP0AM94/imagemd-b158036d.webp) · [meta](../media/designs/01M4FPGBMRCDMX75HNYPP0AM94/meta.json) |
+| **Quartr x Meta Earnings Posters** | Motion › Animated Posters | video | [haris](https://x.com/haris_chc) | [video](../media/designs/01M4FNMZMSXJZYM549CT50HS7G/mp4-a506e3c9.mp4) · [meta](../media/designs/01M4FNMZMSXJZYM549CT50HS7G/meta.json) |
+| **Loaded Dice Grid** | Motion › 3D Motion | video | [Sheharyar](https://www.instagram.com/sherrryism/) | [video](../media/designs/01M4FNK3NYVQ7VNW4A27ZDHBYY/mp4-d50a156f.mp4) · [meta](../media/designs/01M4FNK3NYVQ7VNW4A27ZDHBYY/meta.json) |
+| **Pixel Art VFX Sprites** | Motion › 2D Animation | video | [Brandon G. Neri](https://x.com/nerijs) | [video](../media/designs/01M4FMJ355T03745NMWEC6PM1T/mp4-04a9d108.mp4) · [meta](../media/designs/01M4FMJ355T03745NMWEC6PM1T/meta.json) |
+| **App Icon Collection** | Graphic › App Icons | image | [Dmitri](https://x.com/dmiiiitrii) | [image](../media/designs/01M4FF9936R6SKX6GAJ90KZGS4/imagemd-a3f36aad.webp) · [meta](../media/designs/01M4FF9936R6SKX6GAJ90KZGS4/meta.json) |
+| **Glass Website** | Sites › Developer Tools and Docs | video | [Zsolt Kacso](https://x.com/kaolti) | [video](../media/designs/01M4ARMDF2CW2M1VHWY5NG285B/mp4-54bdd133.mp4) · [meta](../media/designs/01M4ARMDF2CW2M1VHWY5NG285B/meta.json) |
+| **Collaborative Eye Animation** | Motion › 2D Animation | video | [Jake Fried](https://x.com/jakejfried) | [video](../media/designs/01M49CH9JVQDGNDQC0WFMF0G6F/mp4-4c764f34.mp4) · [meta](../media/designs/01M49CH9JVQDGNDQC0WFMF0G6F/meta.json) |
+| **Apple Like Animation History** | UI Elements › Buttons | video | [Design](https://x.com/design) | [video](../media/designs/01M49CEH98T1YWKKQ5CXFG8EHK/mp4-091efa58.mp4) · [meta](../media/designs/01M49CEH98T1YWKKQ5CXFG8EHK/meta.json) |

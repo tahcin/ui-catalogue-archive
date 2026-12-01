@@ -1,0 +1,28 @@
+# Tag: Flat illustration
+
+22 designs, newest first. [All tags](README.md)
+
+| Design | Section › Category | Type | Creator | Files |
+|---|---|---|---|---|
+| **Geometric Form and Color Study Grid** | Graphic › Abstract and Generative Art | image | [Humble Beings](https://www.instagram.com/_humblebeings/) | [image](../media/designs/01M6GZCVC13TCPEJKBKH27C31S/imagemd-dfc806f3.webp) · [meta](../media/designs/01M6GZCVC13TCPEJKBKH27C31S/meta.json) |
+| **Animated Halloween Holographic Ticket Loop** | Motion › 2D Animation | video | [SHIROTA.](https://x.com/shirotatakajo) | [video](../media/designs/01M6BT8W6E18M5T6ZCPW6S93BA/mp4-922aad95.mp4) · [meta](../media/designs/01M6BT8W6E18M5T6ZCPW6S93BA/meta.json) |
+| **Looping Folk Art Botanical and Animal Animation** | Motion › 2D Animation | video | [Carmi Grau](https://www.instagram.com/superniceletters/) | [video](../media/designs/01M5QXKCV9Q9TZPRSR9EWYNJ1S/mp4-903e9095.mp4) · [meta](../media/designs/01M5QXKCV9Q9TZPRSR9EWYNJ1S/meta.json) |
+| **LinkedIn Connect Brand Logo Animation** | Motion › Logo Animation | video | [Azeez \| Kreatives](https://x.com/khrcreatives) | [video](../media/designs/01M50SR4XGMDZQB3VE9KJBJQ73/mp4-98d44c40.mp4) · [meta](../media/designs/01M50SR4XGMDZQB3VE9KJBJQ73/meta.json) |
+| **Playful Onboarding App Sticker Icons** | Graphic › Icon Sets | image | [Dmitri](https://x.com/dmiiiitrii) | [image](../media/designs/01M50P5F5Q87T2M3HJSQ3CT2ZT/imagemd-7d4c0661.webp) · [meta](../media/designs/01M50P5F5Q87T2M3HJSQ3CT2ZT/meta.json) |
+| **Hold to Delete Button Interaction** | UI Elements › Buttons | video | [Raul](https://x.com/raul_dronca) | [video](../media/designs/01M4ZMC4AN9SN4FMARYYE5XEHM/mp4-0760dc0b.mp4) · [meta](../media/designs/01M4ZMC4AN9SN4FMARYYE5XEHM/meta.json) |
+| **BEM Social Marketing Ad Cards** | Graphic › Social Media Graphics | image | [Daniel Adeeri](https://x.com/danieladeeri) | [image](../media/designs/01M4ZKK24M6ZVHNCB3GRX9PA74/imagemd-6d2f43e8.webp) · [meta](../media/designs/01M4ZKK24M6ZVHNCB3GRX9PA74/meta.json) |
+| **Minimal AI Crypto Protocol Feature Grid** | Sites › Crypto and Web3 | image | [kargul.studio](https://x.com/kargulstudio) | [image](../media/designs/01M4Y79KYW81AKW9YQVNVQVXV7/imagemd-49442677.webp) · [meta](../media/designs/01M4Y79KYW81AKW9YQVNVQVXV7/meta.json) |
+| **Canadian Tech Frontiers Postage Stamp Poster** | Graphic › Posters | image | [Kazden](https://x.com/kazdenc) | [image](../media/designs/01M4Y0589EG8VRQMRH59QQQBA7/imagemd-68546ca6.webp) · [meta](../media/designs/01M4Y0589EG8VRQMRH59QQQBA7/meta.json) |
+| **Duolingo** | Graphic › App Icons | image | [Duolingo: Learn Languages](https://apps.apple.com/app/id570060128) | [image](../media/designs/01M4GR82Y4A0YWHCCF6H4X45BX/imagemd-50bc77c0.webp) · [meta](../media/designs/01M4GR82Y4A0YWHCCF6H4X45BX/meta.json) |
+| **Remy** | Sites › AI | video | [Remy](https://www.withremy.com/) | [video](../media/designs/01M4RQQCR0CB5KB6FGJVNZKH5W/mp4-4d6eef5b.mp4) · [meta](../media/designs/01M4RQQCR0CB5KB6FGJVNZKH5W/meta.json) |
+| **Patrick T. Lo** | Sites › Portfolio | video | [Patrick T. Lo](https://www.patricklo.com/) | [video](../media/designs/01M4RKYJ8X6YPF99W7HH0WF06V/mp4-b1eb3ea8.mp4) · [meta](../media/designs/01M4RKYJ8X6YPF99W7HH0WF06V/meta.json) |
+| **Bebop** | Sites › Crypto and Web3 | video | [Bebop](https://bebop.xyz/) | [video](../media/designs/01M4QSNA2JX1NGGFK3ZSZ175PW/mp4-c4c1aaeb.mp4) · [meta](../media/designs/01M4QSNA2JX1NGGFK3ZSZ175PW/meta.json) |
+| **Daydream** | Sites › SaaS | video | [Daydream](https://www.withdaydream.com/) | [video](../media/designs/01M4H9SRCP8AD9Q9ZDB4NK072V/mp4-9a668e67.mp4) · [meta](../media/designs/01M4H9SRCP8AD9Q9ZDB4NK072V/meta.json) |
+| **Ahead** | Graphic › App Icons | image | [Ahead: Emotional Intelligence](https://apps.apple.com/app/id1570430177) | [image](../media/designs/01M4GPYE07JQX5YC2Y2YRM1XR6/imagemd-91ca2518.webp) · [meta](../media/designs/01M4GPYE07JQX5YC2Y2YRM1XR6/meta.json) |
+| **Unwind** | Graphic › App Icons | image | [Unwind: Breathing Exercises](https://apps.apple.com/app/id1470613384) | [image](../media/designs/01M4GPYB91B2311G52AG4SKD49/imagemd-f7959ea3.webp) · [meta](../media/designs/01M4GPYB91B2311G52AG4SKD49/meta.json) |
+| **Skillsta** | Graphic › Characters and Mascots | image | [Skillsta: Life Skills Trainer](https://apps.apple.com/app/id6504999353) | [image](../media/designs/01M4GPY5AZEQ7AJT244J2Z7VJH/imagemd-d17320d6.webp) · [meta](../media/designs/01M4GPY5AZEQ7AJT244J2Z7VJH/meta.json) |
+| **Alto's Odyssey** | Graphic › App Icons | image | [Alto's Odyssey](https://apps.apple.com/app/id1182456409) | [image](../media/designs/01M4GNNQK7J3YQK16NSXD57AXG/imagemd-f9b41a66.webp) · [meta](../media/designs/01M4GNNQK7J3YQK16NSXD57AXG/meta.json) |
+| **Alto's Adventure** | Graphic › App Icons | image | [Alto's Adventure](https://apps.apple.com/app/id950812012) | [image](../media/designs/01M4GNNMMACGWGHGPN0ARGRPM0/imagemd-7d233722.webp) · [meta](../media/designs/01M4GNNMMACGWGHGPN0ARGRPM0/meta.json) |
+| **Seksy Planety** | Sites › Portfolio | video | — | [video](../media/designs/01M4GGCGHWGVJZZA6W1MMZEHAZ/mp4-a13ae8a6.mp4) · [meta](../media/designs/01M4GGCGHWGVJZZA6W1MMZEHAZ/meta.json) |
+| **Heraldic Lion Mark** | Graphic › Logos | image | [Koen](https://x.com/koendesigns) | [image](../media/designs/01M4FJ4NK26SN1H32Y1EK9HQXV/imagemd-6e962ad3.webp) · [meta](../media/designs/01M4FJ4NK26SN1H32Y1EK9HQXV/meta.json) |
+| **Animated Avatar States** | UI Elements › Avatars | video | [Steven Gaan](https://x.com/stevegaan) | [video](../media/designs/01M4AR89JFCQ06VYB2Y3NR82RE/mp4-af2e2f8d.mp4) · [meta](../media/designs/01M4AR89JFCQ06VYB2Y3NR82RE/meta.json) |

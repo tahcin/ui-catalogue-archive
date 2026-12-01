@@ -1,0 +1,4727 @@
+{
+ "slug": "lovable-ucht",
+ "name": "Lovable",
+ "platform": "web",
+ "pixlpin_url": "https://pixlpin.com/apps/lovable-ucht",
+ "screen_count": 339,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW996",
+   "position": 1,
+   "caption": "Landing page with an AI prompt input bar, action buttons, and template suggestions.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppk128jaacpyram6w2-sm-30008c6b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW997",
+   "position": 2,
+   "caption": "Sign-up dialog overlay with social login buttons and an email option.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp6xkbbyrq38p2awz9-sm-343868e7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW998",
+   "position": 3,
+   "caption": "Split screen sign-up page with social auth options and an email text field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppc7vz91tjs5vm900g-sm-e256f406.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW999",
+   "position": 4,
+   "caption": "Registration form with an email entered into the text field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp1hztxav0df3e5jfm-sm-828f3452.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW99A",
+   "position": 5,
+   "caption": "Account registration form with email confirmed and a password field showing requirements.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppmap00mshfe2vaha9-sm-4555415d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW99B",
+   "position": 6,
+   "caption": "Account creation form with valid password entered and requirements met.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppctq68xs1vhxn2269-sm-73d5afa1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW99C",
+   "position": 7,
+   "caption": "Sign-up form in a loading state after submitting account credentials.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppmrrmvvqw9k3a8nmz-sm-b2469e94.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW99D",
+   "position": 8,
+   "caption": "Email verification prompt card with a button to open Gmail and resend options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppn803rfr96dfphf38-sm-91a93952.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW99E",
+   "position": 9,
+   "caption": "Email verification message with a redirect notice and toast notification in the corner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppvn0bbbzpybh2hxv5-sm-e66aaecf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW99F",
+   "position": 10,
+   "caption": "Personalization step with a name input field and light or dark theme selector tiles.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppz2rz16eq63fd7kcj-sm-06b5c85a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW99G",
+   "position": 11,
+   "caption": "Personalization form showing an entered name and theme preview options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppv19hz9kjn662n9m4-sm-2882c39f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW99H",
+   "position": 12,
+   "caption": "Grid of job role tiles for choosing professional background during onboarding.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp33ft01rxv9aq8zx2-sm-0546b86a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW99J",
+   "position": 13,
+   "caption": "Company size options presented as selectable tiles in onboarding.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppm35swn24fsx4yyjv-sm-684e2bf3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW99K",
+   "position": 14,
+   "caption": "Workspace dashboard featuring a central prompt input bar, side menu, and templates.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppz4m61zze27yjk2pa-sm-7a23e8a5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW99M",
+   "position": 15,
+   "caption": "Central AI creation prompt input box over a colorful background with recent projects below.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp4kyy9qq6zz7efba0-sm-06664d05.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW99N",
+   "position": 16,
+   "caption": "Recently viewed tab displaying user project cards with previews and timestamps.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp7zwbgq3j628ewmng-sm-7fdd5186.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW99P",
+   "position": 17,
+   "caption": "Shared with me tab showing collaborative projects on a minimal canvas.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppa6cstrfc4phw2gag-sm-b29e12cd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW99Q",
+   "position": 18,
+   "caption": "Templates tab featuring a grid of starter app and website templates with thumbnails.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp80685f9tbs6p1yp9-sm-a7a37404.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW99R",
+   "position": 19,
+   "caption": "Home screen featuring a central prompt input card to generate an app, with sidebar navigation and templates.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppdgrnymrd2sc9phm5-sm-6a5eae76.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW99S",
+   "position": 20,
+   "caption": "Dual-pane AI builder workspace showing an active generation request with live preview loading.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppt8w70datw12n2da2-sm-ee9dc1ca.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEF",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW99T",
+   "position": 21,
+   "caption": "Workspace split view showing AI planning the design direction alongside a carousel in the preview pane.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppvbfqbt1c9pwkm1k4-sm-eabf8388.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCS",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW99V",
+   "position": 22,
+   "caption": "AI generation in progress with reasoning output in the chat panel and feature slides in the preview pane.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppkyskwbxbqsxyqqm9-sm-455c536b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW99W",
+   "position": 23,
+   "caption": "Workspace view showing file generation progress in the chat panel and live preview preparing to render.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppts6e81k385drpaqs-sm-d356f23e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW99X",
+   "position": 24,
+   "caption": "Chat panel displaying edited component files and quick prompt chips alongside a loading preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp1k85cd7tzhd66kh4-sm-04077266.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW99Y",
+   "position": 25,
+   "caption": "Builder workspace showing a generated website hero section in the preview pane and AI assistant instructions.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppzkffy3csq05w54c5-sm-a7b567f6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW99Z",
+   "position": 26,
+   "caption": "Live website preview scrolled to the about section alongside the AI conversation panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppb7y8ewz1f20j1ps6-sm-f9a2ed4a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9A0",
+   "position": 27,
+   "caption": "Split workspace with an AI chat assistant on the left and a live portfolio preview on the right.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppfwadrzwtm6mmx3tt-sm-5f11f771.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9A1",
+   "position": 28,
+   "caption": "AI web editor showing live preview of skills and expertise section with feature cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppdtnj00tehyyqxv2a-sm-1821602a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9A2",
+   "position": 29,
+   "caption": "AI web editor previewing contact details and footer of the generated portfolio website.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppyat4t29xackg0dm3-sm-a21f6e21.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9A3",
+   "position": 30,
+   "caption": "AI website editor previewing hero header with a confirmation toast for enabled notifications.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp72w8fb9rje3zj1x1-sm-7fd8496e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9A4",
+   "position": 31,
+   "caption": "AI prompt input filled with instructions to generate project hero images alongside site preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppwf60n3saytf9ww92-sm-2e1ca413.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9A5",
+   "position": 32,
+   "caption": "AI chat sidebar showing execution progress and generated image steps next to preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pppj345971xt3msvty-sm-20119bf0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9A6",
+   "position": 33,
+   "caption": "Split view showing completed AI image generation in chat and updated project preview with mockup.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppsaphgaae59hvfwyh-sm-f22c3e24.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9A7",
+   "position": 34,
+   "caption": "Portfolio preview displaying newly generated application mockup images in project cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppqzx5t59crq1a37zv-sm-f829f22e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9A8",
+   "position": 35,
+   "caption": "Live preview loading screen with a side design panel and webpage preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pprnnz688v2j6nagxn-sm-a3d4eacb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9A9",
+   "position": 36,
+   "caption": "Visual editing mode prompting to select an element on the webpage preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppb8m1e7sh1hr1fnr8-sm-062197c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9AA",
+   "position": 37,
+   "caption": "Visual editing panel displaying CSS styling controls for a selected webpage section.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppvz584dey8082sycy-sm-5c2aa43b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9AB",
+   "position": 38,
+   "caption": "Visual property inspector with an AI prompt entered in the chat input.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppjjq324jxzwds9j7j-sm-07a3294e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9AC",
+   "position": 39,
+   "caption": "Visual editor displaying an open menu with project settings and attachment options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppap5r7km9z3rjzw5g-sm-31eb4f91.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9AD",
+   "position": 40,
+   "caption": "Visual editor with a loading indicator while uploading an image into the AI prompt.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp5y40cysvjx93c79s-sm-b4bd1847.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9AE",
+   "position": 41,
+   "caption": "Visual editor with an attached reference image thumbnail in the AI prompt input.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppeev4p2pzpaepv8y4-sm-3e8b635e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGW"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9AF",
+   "position": 42,
+   "caption": "AI chat sidebar showing completed changes applied to the website preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppwvzxmbhfmvj0ckjr-sm-11308d54.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9AG",
+   "position": 43,
+   "caption": "Split screen showing an AI chat assistant sidebar and a live website preview with a tooltip over chat mode.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp9rmhgzwwj81da19z-sm-e99af600.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9AH",
+   "position": 44,
+   "caption": "Split-view workspace showing an AI chat history sidebar alongside a live portfolio website preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pps0d7zs24tbzm9n62-sm-7482c84f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9AJ",
+   "position": 45,
+   "caption": "Website builder with a user typing a review query into the chat input bar beside the live website.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppkp8m1kw388ktm9zj-sm-d8eb69c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9AK",
+   "position": 46,
+   "caption": "AI chat sidebar presenting an overall rating and critique of the live portfolio website preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppsvvsx3cbty6qra3y-sm-9703d528.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHF",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9AM",
+   "position": 47,
+   "caption": "AI chat interface showing a structured table breakdown of website design scores and improvements.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp6c6k3526yge8gmgv-sm-36c4e376.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHF",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9AN",
+   "position": 48,
+   "caption": "AI assistant panel displaying star ratings, improvement suggestions, and follow-up prompt chips.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp9e63vnwk5f6jr5d9-sm-ff81223a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHF",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9AP",
+   "position": 49,
+   "caption": "Website builder workspace with an AI chat assistant panel on the left and a live preview on the right.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppa09kbw4j858fejzx-sm-ecea1660.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9AQ",
+   "position": 50,
+   "caption": "AI web editor with a prompt typed into the chat box requesting a dark mode toggle button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pppxrjjgvtv77emyx2-sm-c9aec689.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9AR",
+   "position": 51,
+   "caption": "AI website builder displaying an active voice transcription indicator above the prompt input.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pppr5h0m4jxcp2r18h-sm-b40e7821.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ4",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9AS",
+   "position": 52,
+   "caption": "AI builder showing completed change details in the chat and an updated navigation bar in the preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppvknsjqh564ea0esv-sm-de1a4402.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9AT",
+   "position": 53,
+   "caption": "Website builder preview switched to dark mode alongside the AI chat conversation panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp7qga3c0d5yamvey8-sm-effa39f2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9AV",
+   "position": 54,
+   "caption": "Project portfolio section displayed in dark mode inside the website builder live preview frame.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp4p3yx96yrb70qjry-sm-895117e4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9AW",
+   "position": 55,
+   "caption": "Split screen showing an AI generation chat on the left and component code on the right.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pph04tc80mv3ywxhhh-sm-59598ea1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGR"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9AX",
+   "position": 56,
+   "caption": "Code editor pane showing ContactSection code beside an AI chat sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppr029ebhwmbaexq3y-sm-b2dc180d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGR"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9AY",
+   "position": 57,
+   "caption": "Code workspace with a loading spinner in the file search sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppxqgey65vqsx8vtyk-sm-c7f0584d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M6B04309G4BRAMZKSNX27AGR"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9AZ",
+   "position": 58,
+   "caption": "Code editor with an expanded project file tree and React source code.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp21scbde3qadafkq3-sm-ecc11789.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGP",
+    "01M6B04309G4BRAMZKSNX27AGR",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9B0",
+   "position": 59,
+   "caption": "Live website preview with a bookmark confirmation toast at the bottom right.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppcp52543hs587kev4-sm-978cf268.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFD",
+    "01M4YAQY86RV15AGB8FWMYRSHX",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9B1",
+   "position": 60,
+   "caption": "Live website preview with a feedback confirmation toast at the bottom right.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp9ebnw57zts2a943f-sm-8b8bfabc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9B2",
+   "position": 61,
+   "caption": "AI chat panel showing a copy message tooltip beside a live web preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp2sz0zewznqnzt3cp-sm-48773e3f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9B3",
+   "position": 62,
+   "caption": "Split view of an AI builder chat panel and an interactive website preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppsfbtmbnbhxty7xct-sm-16b658b6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9B4",
+   "position": 63,
+   "caption": "Split workspace view with an AI chat assistant panel on the left and a live website preview on the right.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppsfab1j34q11v0x4v-sm-4bed5b1b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9B5",
+   "position": 64,
+   "caption": "Full screen preview of a hero section for a designer portfolio website.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppc75xkc1tbj6wxby9-sm-f87f20d5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9B6",
+   "position": 65,
+   "caption": "Project gallery section of a portfolio website displaying featured work cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppkdf2nnbjs9pn1v87-sm-6ac7fc93.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9B7",
+   "position": 66,
+   "caption": "Version history sidebar showing timestamps of past edits next to the live site preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp07wqqd1kbajda1b3-sm-e222382d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9B8",
+   "position": 67,
+   "caption": "Version history list with a hover action to restore a specific edit.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppn2gmk9f6w0b8bqxr-sm-818fba1e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9B9",
+   "position": 68,
+   "caption": "Revert confirmation banner and dialog prompt while previewing an earlier project version.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppqz1991zyyzdqx3hx-sm-dca68c1c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9BA",
+   "position": 69,
+   "caption": "Success notification displayed in the bottom corner after reverting project to an earlier message.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp8hh72zzwty4eebj0-sm-c1e58cf4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9BB",
+   "position": 70,
+   "caption": "Workspace with the AI sidebar collapsed, expanding the website preview canvas across the screen.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp35e37qvn8vs2qhwc-sm-91783527.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9BC",
+   "position": 71,
+   "caption": "AI web editor with project chat on the left and a Lovable Cloud feature promotion card on the right.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppm5qb2a1p2t03kqwq-sm-445a6c90.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9BD",
+   "position": 72,
+   "caption": "Collaboration modal dialog prompting to invite teammates via email over the editor workspace.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp9am4j22dc45rmvvj-sm-adfb3a17.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9BE",
+   "position": 73,
+   "caption": "Publish modal dialog asking for a custom project subdomain URL before going live.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp3gs74d2vtjv1m6zn-sm-0ac4761a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9BF",
+   "position": 74,
+   "caption": "AI chat interface showing a permission request card to allow enabling Cloud backend services.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp1dhhj6drp81snz8j-sm-36a43640.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEF",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9BG",
+   "position": 75,
+   "caption": "Dropdown menu showing Allow and Decline options on a cloud enablement permission action.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppqrwc1atvsxt80zgf-sm-7b9cd9b7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEF",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9BH",
+   "position": 76,
+   "caption": "Backend dashboard overview displaying database, users, storage, and edge functions sections.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppsmxfsysdp7bxnj61-sm-ad4bf469.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9BJ",
+   "position": 77,
+   "caption": "Scrolled view of the Cloud backend dashboard showing edge functions, AI, secrets, and logs.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp0gten7y6sgzgbrkd-sm-0d895027.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9BK",
+   "position": 78,
+   "caption": "User management screen with a signups analytics chart and an empty list of registered users.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppfwpzp82kd2cnjj47-sm-2e3a1d20.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9BM",
+   "position": 79,
+   "caption": "Design sidebar with Themes and Visual edits navigation alongside a live portfolio website preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppkcp0tq470ekqa6ys-sm-0a97ba47.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9BN",
+   "position": 80,
+   "caption": "Themes panel listing color palette presets next to a website preview in the design editor.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppjt8wdqggzfpmqw2t-sm-9c7d1fbe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9BP",
+   "position": 81,
+   "caption": "Theme list with Orchid theme selected and an Apply button visible next to live website preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppwtw754n1yfs41e31-sm-47e2484a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9BQ",
+   "position": 82,
+   "caption": "Confirmation dialog prompting to apply the Orchid theme to the project over a dimmed workspace.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pph22vf99px57d79t1-sm-e01831fe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9BR",
+   "position": 83,
+   "caption": "Sidebar displaying an Applying theme loading status with spinner beside the live website canvas.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppbh7k08fphyzp278r-sm-cecfa65d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9BS",
+   "position": 84,
+   "caption": "Updated website preview reflecting applied Orchid theme styles and pink accent colors.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppmzgma4d929hzsckp-sm-0e26a330.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AGG"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9BT",
+   "position": 85,
+   "caption": "Scrolled website canvas displaying Skills & Expertise feature cards styled with the new theme.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp950z5sak802nafxj-sm-b426981c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9BV",
+   "position": 86,
+   "caption": "Website builder with a sidebar listing preset themes and an open context menu on an item.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppfawe0fwy1sph9m5m-sm-fcd2c698.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9BW",
+   "position": 87,
+   "caption": "Theme manager dialog with color tokens configuration and live UI preview cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppg832ryeea80z859j-sm-0343c17e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9BX",
+   "position": 88,
+   "caption": "Theme manager dialog with an open dropdown menu showing available themes.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppe61e1z3rycxs818w-sm-c126fb30.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9BY",
+   "position": 89,
+   "caption": "Theme customizer previewing a monochrome palette across UI sample components.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppb67q8w8w3d5chrqc-sm-1b48e472.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9BZ",
+   "position": 90,
+   "caption": "Theme manager dialog with randomized colors previewed and a success toast notification.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp7568wfvm7ng6htjr-sm-43983ab0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9C0",
+   "position": 91,
+   "caption": "Theme manager dialog with an open color picker popover listing slate color shades.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppypfbqdscgva59n3j-sm-efc366c8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9C1",
+   "position": 92,
+   "caption": "Theme editor showing expanded base, card, and border color settings in light mode.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp81qw46vayhz1q9a2-sm-82525482.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9C2",
+   "position": 93,
+   "caption": "Theme manager previewing dark mode styles on UI dashboard cards and forms.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppqrgmfaf51j2fjw80-sm-9c948461.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9C3",
+   "position": 94,
+   "caption": "Modal dialog prompting for a theme name with an empty text input over theme customization settings.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppg9drps4hggch8t8r-sm-5ae8ac48.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9C4",
+   "position": 95,
+   "caption": "Modal dialog with a theme name entered into a text field over theme customization settings.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pphwhb1a8r9vp6smn9-sm-7817fd30.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9C5",
+   "position": 96,
+   "caption": "Website editor with a themes sidebar, portfolio preview, and a theme created confirmation toast.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppnzhntz3z8jp9fef2-sm-f640369e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9C6",
+   "position": 97,
+   "caption": "Theme manager showing an open dropdown menu with options to import, export, or delete the theme.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppgagnsc7yz88ehq1g-sm-3932c0ae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9C7",
+   "position": 98,
+   "caption": "Modal dialog displaying exported theme CSS variables in HSL format with a copy button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppnv3p56g3hs16msk6-sm-e6277e2d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M6B04309G4BRAMZKSNX27AGR",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9C8",
+   "position": 99,
+   "caption": "Export CSS modal dialog with a copied confirmation button and a toast notification.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp10xbwm0d2fwkans1-sm-09fe62bc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M81HBBT7D7ZTN6R4F74WW9C9",
+   "position": 100,
+   "caption": "Visual editor interface with an empty state sidebar and a live website preview on the right.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp3aaxzpvsmczv24mc-sm-93865941.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZEE",
+   "position": 101,
+   "caption": "Visual inspector sidebar showing typography, color, and spacing properties for a selected button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pptqkaks3c831e1jk7-sm-c8bd843a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZEF",
+   "position": 102,
+   "caption": "Inspector panel with updated text content and an unsaved changes alert bar at the bottom.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pppenqrv6gz9jccy8q-sm-1806dedd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZEG",
+   "position": 103,
+   "caption": "Color picker dropdown menu open over the inspector panel showing theme color tokens.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppes880f5gy17wy3m4-sm-1f4bf25a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGH"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZEH",
+   "position": 104,
+   "caption": "Component inspector with updated margins, padding, and font styling applied to selected text.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp7j5g66rkqvc0hkhw-sm-48b17549.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZEJ",
+   "position": 105,
+   "caption": "Visual editor view displaying a green toast notification confirming changes saved successfully.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppb28zd456wh5krspd-sm-1ee7ad79.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZEK",
+   "position": 106,
+   "caption": "Canvas showing the updated portfolio webpage after deleting the logo button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppddx1zmrj4fg6d2z5-sm-45fbdf00.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZEM",
+   "position": 107,
+   "caption": "Visual editor showing a selected button element with an inline AI prompt bar for styling updates.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp10170m3z15v37qdw-sm-8328e449.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZEN",
+   "position": 108,
+   "caption": "Visual editor with a text prompt entered to reset the selected button's color to default.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppsmys1dp0fsf1hb1j-sm-c0ca788f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZEP",
+   "position": 109,
+   "caption": "Visual editing canvas with an instruction prompt to select an element to begin editing.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppx3k70e4t16gxa6x9-sm-2cbec32d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZEQ",
+   "position": 110,
+   "caption": "Empty analytics screen indicating that the project must be published to track visitor data.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp5eh49tvv5jevhkjs-sm-369929f5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZER",
+   "position": 111,
+   "caption": "Analytics dashboard with visitor stat cards, a line graph, and breakdown tables for source and country.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppcc6c5bvfcy7qwgfd-sm-3ee6c0b2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZES",
+   "position": 112,
+   "caption": "Analytics chart showing a hover tooltip with visitor numbers on a specific date.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp24aj6732zd4e6yp4-sm-39608ce9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZET",
+   "position": 113,
+   "caption": "Analytics overview featuring a dark tooltip explaining the views per visit metric card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppnhbhgzv8fwnjhket-sm-21065104.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZEV",
+   "position": 114,
+   "caption": "Analytics dashboard displaying the views per visit trend chart and visitor demographic data.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppe3q2rp5ewd49d9dv-sm-6cf1af99.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZEW",
+   "position": 115,
+   "caption": "AI web builder workspace with chat panel, preview canvas, and an open tools dropdown menu.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp625sprkghbsh1yct-sm-cb4fe910.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFD",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZEX",
+   "position": 116,
+   "caption": "AI website builder with preview canvas and open dropdown menu displaying pinned tool items.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp63hcekgn2ymkjcby-sm-0f3b6cfb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZEY",
+   "position": 117,
+   "caption": "Security scan report with detected issues table alongside AI assistant project summary scores.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppdqta82hygrxvn2ym-sm-7989e459.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZEZ",
+   "position": 118,
+   "caption": "Expanded security finding details with row-level security explanation and inline fix prompt input.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppn1bw1t8rwpvs50s5-sm-d7345634.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZF0",
+   "position": 119,
+   "caption": "Speed audit dashboard displaying performance metrics, issues cards, and a website screenshot.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp4q2tatepth9as1ey-sm-49439aed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZF1",
+   "position": 120,
+   "caption": "Speed dashboard showing lighthouse scores and expanded list of performance issues with action buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp2k8cfxy7phw8tbqp-sm-6f1192ab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZF2",
+   "position": 121,
+   "caption": "Performance report scrolled to mobile viewport screenshot with resolved issue cards above.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pphq1gbmyhr68mn97n-sm-f4c3f17f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZF3",
+   "position": 122,
+   "caption": "AI web builder with a chat sidebar and a desktop preview of a generated portfolio website.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp613r4t5fsed4vd73-sm-efc11809.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZF4",
+   "position": 123,
+   "caption": "AI website editor with a chat assistant sidebar and a mobile viewport preview of the generated site.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppg9rxf5yergp7z4hq-sm-a4fe01fb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZF5",
+   "position": 124,
+   "caption": "Share popover displaying project access list, invite link options, and publish controls.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp799wf3h0w17vxz6q-sm-1c6eb9ed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSHZ",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZF6",
+   "position": 125,
+   "caption": "Share project panel with an input field to invite collaborators by email.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppfm4g2vq13f7jw6t2-sm-cd992e9c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSHZ",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZF7",
+   "position": 126,
+   "caption": "Collaborator invite form with an entered email, role selector dropdown, and invite button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppdwc2c7vx7669ahj4-sm-6548f376.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSHZ",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZF8",
+   "position": 127,
+   "caption": "Share panel showing a pending collaborator invite sent via email.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppf87126j000exxmwq-sm-affaf055.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSHZ",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZF9",
+   "position": 128,
+   "caption": "Project sharing popover with an open dropdown menu for invite link permissions over the website preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pptx4s2f4779vvf4fq-sm-5ce56f3e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSHZ",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZFA",
+   "position": 129,
+   "caption": "Share project popover with access settings and a Copy invite link button over the generated website preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppxhzc1ej6bd79cmp3-sm-ac7f9bb9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSHZ",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZFB",
+   "position": 130,
+   "caption": "Share project popover showing Copied confirmation on the invite link button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppdnw66m9dazn06s5e-sm-8aaa474b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHZ",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZFC",
+   "position": 131,
+   "caption": "Share preview popover displaying a thumbnail preview of the site and a Copy preview link button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppjg1k2vyhajqr9mye-sm-be123563.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHZ",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZFD",
+   "position": 132,
+   "caption": "Share preview popover with a Copied confirmation state on the link button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp3xpcjwpgrxsmwb9f-sm-18b02c82.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHZ",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZFE",
+   "position": 133,
+   "caption": "AI web builder workspace with a live site preview and an open publish app settings popover.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppr8sxnkmb1typmd11-sm-84610588.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M6B04309G4BRAMZKSNX27AGQ",
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZFF",
+   "position": 134,
+   "caption": "Publish settings popover showing an editable project URL field with discard and save buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppy4j3qgvhk0hktjah-sm-976977f6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGQ",
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZFG",
+   "position": 135,
+   "caption": "Publish popover displaying updated URL and custom domain options alongside a success toast.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppqwcp3rqp4avkcds2-sm-d9b178b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M6B04309G4BRAMZKSNX27AGQ",
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZFH",
+   "position": 136,
+   "caption": "Publish panel with expanded website info inputs for site title, description, and share image.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppzyemaxjt8vc4jgwf-sm-7b93a0cf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAX04RW04A8TMKRKYJ2JRW",
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZFJ",
+   "position": 137,
+   "caption": "Publish panel with edited website description and a loading spinner on the image upload box.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pptmxyh93jw0g6rcw9-sm-f2e43abd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZFK",
+   "position": 138,
+   "caption": "Publish panel displaying uploaded social preview image alongside an image uploaded toast.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppp7gw07v57vscjy1n-sm-ad5453e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZFM",
+   "position": 139,
+   "caption": "Publish panel ready for deployment with a site info updated successfully toast notification.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp4xqd7tc64eagge5m-sm-61dba419.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZFN",
+   "position": 140,
+   "caption": "Publish panel showing a building loading state on the deployment action button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppzc2kk2hj7j0sbx8v-sm-477e864b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZFP",
+   "position": 141,
+   "caption": "Website builder with AI chat assistant, live preview canvas, and a publish settings popover panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp55qjsf7m3aptykv6-sm-438b1e5e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGQ",
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZFQ",
+   "position": 142,
+   "caption": "Website builder workspace with an open project menu and an AI prompt panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp5epgsncsdyn77b1f-sm-be93d361.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZFR",
+   "position": 143,
+   "caption": "Discovery profile introduction modal explaining the benefits of showcasing a project.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppmep04sv2s45em0n6-sm-27afeb9d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZFS",
+   "position": 144,
+   "caption": "Modal form for entering project details such as logo, name, tagline, and category.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppwf14zc28qn9ffggh-sm-348b3a55.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZFT",
+   "position": 145,
+   "caption": "Completed project details form showing filled metadata and an updated preview card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppe2v0hn37vbmpy8sz-sm-10baedda.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZFV",
+   "position": 146,
+   "caption": "Modal step for uploading media images and toggling live preview for the project profile.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp0bz640hw00q5r782-sm-3d1b1fd4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZFW",
+   "position": 147,
+   "caption": "Media upload step displaying uploaded project screenshots and an upload success toast notification.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp6689z57yvwmkad1g-sm-64dd449d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZFX",
+   "position": 148,
+   "caption": "Media step with live preview hidden and an enlarged image thumbnail displayed in the preview panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppfchc5jbr3s9tpw3s-sm-e63ec54f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZFY",
+   "position": 149,
+   "caption": "Final step of project profile creation with a rich text description editor and publisher radio options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppm8fv7jebe53tjxtm-sm-7ae65252.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZFZ",
+   "position": 150,
+   "caption": "Modal dialog prompting the user to set a permanent username over the discovery profile setup modal.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppxqkz11abe9gas3s2-sm-3be3c600.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZG0",
+   "position": 151,
+   "caption": "Username entry dialog with a name filled into the text input field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppyp243k9y5m8bxq6j-sm-d2452623.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZG1",
+   "position": 152,
+   "caption": "Discovery profile setup modal with about text area, publisher selection, and a success toast notification.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pptc4rb5h6j455dj7z-sm-45e51d37.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZG2",
+   "position": 153,
+   "caption": "Discovery profile modal displaying launching state with a success notification at the bottom.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppjbf5bcg0h42btnah-sm-5c419ab3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZG3",
+   "position": 154,
+   "caption": "Public project discovery page showing app preview, creator details, views count, and referral callout.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp0t7g9na46ey0xwnj-sm-43cb8a90.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZG4",
+   "position": 155,
+   "caption": "Lower section of a published project page featuring thumbnail gallery and creator info.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppv26gbxg9ffgpdrcb-sm-c1c427e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZG5",
+   "position": 156,
+   "caption": "Discovery profile media manager with context menu open to set an image as primary or remove it.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp4zdxkjv0ywb3hdrj-sm-36dcb44b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AH5"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZG6",
+   "position": 157,
+   "caption": "Media management tab in profile modal showing updated primary media with a star badge.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppkyrfzdng4kw1gg4c-sm-d943f574.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZG7",
+   "position": 158,
+   "caption": "Project settings modal displaying overview metrics, visibility options, and project customization settings.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pptjmmj4ja1f8zjzf2-sm-c477e63d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZG8",
+   "position": 159,
+   "caption": "Domains tab in project settings modal with options to connect or purchase custom domains.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp2hgqat038td1f5za-sm-d2c37531.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZG9",
+   "position": 160,
+   "caption": "Knowledge section in project settings with a text area for instructions and guidelines.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppmmx66dh6n605r57f-sm-664661e3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZGA",
+   "position": 161,
+   "caption": "Dialog prompt to edit the project's URL subdomain with an input field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp59gs2g879fqekt44-sm-dddadc5e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZGB",
+   "position": 162,
+   "caption": "Dialog prompt to edit the project URL subdomain with an update button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppg96vb683a5kt4b5s-sm-d03c05e0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZGC",
+   "position": 163,
+   "caption": "Project settings modal showing a success toast notification confirming the URL subdomain update.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp5v9w8d3633watm3f-sm-9f2c4e6a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZGD",
+   "position": 164,
+   "caption": "Project settings modal with workspace, domain, category, badge, and management options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppdg05hp12ffct2raa-sm-b3f32194.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZGE",
+   "position": 165,
+   "caption": "Transfer project dialog open over project settings showing source workspace and target selection.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppwheb77e80khw8v61-sm-3dc3cb84.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZGF",
+   "position": 166,
+   "caption": "Workspace dropdown menu open inside the transfer project dialog.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppmjvtwydwatnsg3be-sm-dd84fcba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZGG",
+   "position": 167,
+   "caption": "Transfer confirmation dialog showing a warning banner that the project will become private.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppmhza5d759tnwj5jn-sm-24f0d956.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZGH",
+   "position": 168,
+   "caption": "Project settings view displaying a success toast indicating the project moved to a new workspace.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppnmqyqrp79td8wq6n-sm-0afa114c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZGJ",
+   "position": 169,
+   "caption": "Project settings view with analytics disabled toggle and a confirmation toast message.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp8ym1n7w6kc6b5faq-sm-f172cda3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZGK",
+   "position": 170,
+   "caption": "Custom domain dialog with an input field to enter a domain name for the project.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppja678y6gm9p5j7wf-sm-81ae8600.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZGM",
+   "position": 171,
+   "caption": "Dialog prompt to enter a custom domain name to link to the project.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppekr6fdbeh8a6s1sg-sm-72e73264.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZGN",
+   "position": 172,
+   "caption": "Integration dialog explaining automated domain setup and security details.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppg9k3g376d8szysc4-sm-e72b3c1f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZGP",
+   "position": 173,
+   "caption": "Domains management panel displaying domain connection status and setup options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppm1zacrb7q1hwxa8s-sm-656a2db1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZGQ",
+   "position": 174,
+   "caption": "Project knowledge settings with an editable text area for custom AI guidelines.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp1rjs1y76ad1k4j1v-sm-493cde4f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZGR",
+   "position": 175,
+   "caption": "Project knowledge settings showing a toast confirming updated custom instructions.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppsa94xejbq5azqyvf-sm-739c16e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZGS",
+   "position": 176,
+   "caption": "Event platform template preview modal with a Use template action button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp9bxayvz6y3xrct92-sm-5e5091e3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZGT",
+   "position": 177,
+   "caption": "Remix project confirmation dialog with a project history toggle option.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppd0n0tdyvpgh7cnth-sm-61cc4166.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZGV",
+   "position": 178,
+   "caption": "Workspace with an AI assistant chat panel loading the remixed project preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppg5dm1qf01fn7yc07-sm-f167978b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGR"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZGW",
+   "position": 179,
+   "caption": "Split workspace showing an AI chat assistant on the left and a live web app preview on the right.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppj93zypy3kn2ca7ww-sm-e51e1689.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGR"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZGX",
+   "position": 180,
+   "caption": "Workspace with an AI chat side panel and an active sign-in drawer in the live preview canvas.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp8jjqs4654bgbk7eq-sm-d59cbb71.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJN",
+    "01M6B04309G4BRAMZKSNX27AGR"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZGY",
+   "position": 181,
+   "caption": "Gift card purchase form with card design selection, preset amounts, delivery methods, and recipient fields.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppwpkhcfmzz55ajp0q-sm-21051157.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEP"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZGZ",
+   "position": 182,
+   "caption": "Gift card configuration page with a selected card design, amount options, and delivery method radios.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp92c1mt89g6sm93t8-sm-ea499714.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZH0",
+   "position": 183,
+   "caption": "Gift card purchase form entering a custom amount with recipient details and card artwork.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppa9hs5x1cwa3hkthj-sm-02a2c094.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEP"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZH1",
+   "position": 184,
+   "caption": "Gift card purchase form with self-delivery option selected and an optional gift message text box.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppvxthfxhmvbrh493k-sm-44a5843f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEP"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZH2",
+   "position": 185,
+   "caption": "Gift card checkout form with billing workspace selector and a continue button at the bottom.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pphfr3wjacdsy51dx8-sm-d2970bb5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEP"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZH3",
+   "position": 186,
+   "caption": "Gift card order form showing an error notification toast and inline validation for minimum amount.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppke6592yfdaezen2s-sm-612a0fe4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSEP"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZH4",
+   "position": 187,
+   "caption": "AI prompt dashboard with collapsed icon sidebar and colorful gradient background.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppnjer3132ymgvtx7e-sm-1756342d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZH5",
+   "position": 188,
+   "caption": "Search modal dialog showing recent projects over a blurred background.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp0g3cc7htsatjdn39-sm-651b251c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M6B04309G4BRAMZKSNX27AH0"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZH6",
+   "position": 189,
+   "caption": "Command palette search input with an option to create a project from a prompt.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppr9yjca6j3nhjek1a-sm-4d3ef1fb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M6B04309G4BRAMZKSNX27AH0"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZH7",
+   "position": 190,
+   "caption": "Projects dashboard showing filter dropdowns and project cards in a grid.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppt75m6811z1a91rve-sm-842a1b5d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZH8",
+   "position": 191,
+   "caption": "Projects dashboard grid populated with multiple project preview cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp00q5s87w4an1ezky-sm-c5bbd932.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZH9",
+   "position": 192,
+   "caption": "Projects grid showing an outline star icon on hover over a project card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp2cw0m7s3wjyqj7xr-sm-eaae4e08.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFD",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZHA",
+   "position": 193,
+   "caption": "Projects grid displaying a filled gold star on a favorite project card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppvvndh0kzkqrxejwm-sm-9523b4f8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFD",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZHB",
+   "position": 194,
+   "caption": "Project dashboard with a grid of project cards, filter dropdowns, and a sidebar navigation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppfc5zd8a29ep3s2gp-sm-77f4fc3d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZHC",
+   "position": 195,
+   "caption": "Dropdown context menu open on a project card with options to select, rename, and delete.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp1sqzryeebgz4x1re-sm-d59511b7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AH5"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZHD",
+   "position": 196,
+   "caption": "Projects dashboard in multi-select mode with one project selected and a floating bottom action toolbar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppehgcz63kw6171v1q-sm-59f3912c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZHE",
+   "position": 197,
+   "caption": "Projects list with two items selected via checkboxes and bulk action buttons in a floating toolbar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppdz3jgyc2bga8waat-sm-8ff8adff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZHF",
+   "position": 198,
+   "caption": "Confirmation dialog to delete two projects requiring typing a confirmation phrase to proceed.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp655pedwm50mrq0hq-sm-542b39f9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZHG",
+   "position": 199,
+   "caption": "Delete confirmation modal with the required confirmation text filled in and the delete button enabled.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp23d1wjkdbh6x5mf8-sm-a5658ba0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M81HVJ3140G2BSN6BA282ZHH",
+   "position": 200,
+   "caption": "Projects dashboard showing a green toast notification acknowledging that two projects were deleted.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp0neje66h00tsm7q3-sm-0c31d53c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RYD",
+   "position": 201,
+   "caption": "Modal dialog to select or create a folder to move a project into.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppwh2p1vr8fe639pes-sm-891cac21.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSHV"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RYE",
+   "position": 202,
+   "caption": "Modal dialog with a text field to name and create a new folder.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppq3m4r5zveq3ca4vh-sm-c6c0fd13.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHV"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RYF",
+   "position": 203,
+   "caption": "Modal dialog with an entered folder name ready to be confirmed.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppvsmrdhc9190vaj9j-sm-21f3b7db.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHV"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RYG",
+   "position": 204,
+   "caption": "Modal dialog with the new folder selected and a success toast at the bottom.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppm7cp030mp1s32d9q-sm-81d48635.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHV"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RYH",
+   "position": 205,
+   "caption": "Projects dashboard showing project cards and a toast confirming move completion.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp5waj6n7hg9vm7apq-sm-ac182495.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RYJ",
+   "position": 206,
+   "caption": "Folder view displaying the moved project card and folder navigation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppc8e8qf0590yawjh0-sm-b8a1de9d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RYK",
+   "position": 207,
+   "caption": "Modal dialog to rename a project with a display name text field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppye5p9rv6w9tczv6g-sm-3b42d43e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RYM",
+   "position": 208,
+   "caption": "Modal dialog with a modified project name entered in the text field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppm0zc538jbdhj7qz3-sm-e17f2f40.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RYN",
+   "position": 209,
+   "caption": "Projects dashboard showing project cards and a success toast notification.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppmjgmy1qpzy9t9jrw-sm-0b5deaf3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RYP",
+   "position": 210,
+   "caption": "Projects grid with an open sorting dropdown menu.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp891pspka82kzja99-sm-c4a484c5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RYQ",
+   "position": 211,
+   "caption": "Projects grid showing sorting options with alphabetical selected.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp4p251q825apc2z69-sm-f58802a0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RYR",
+   "position": 212,
+   "caption": "Filtered projects view with visibility chips applied.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppnvv1fteyd4efbev9-sm-784cfa7d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RYS",
+   "position": 213,
+   "caption": "Creator filter dropdown menu open over the filtered projects view.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppz9agq9ep5a44ywz2-sm-568a2e63.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGH"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RYT",
+   "position": 214,
+   "caption": "Empty state encouraging the user to build their first project.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppzwv1sxgpt2cev6v0-sm-392343c2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RYV",
+   "position": 215,
+   "caption": "Projects list view with search, filter dropdowns, and project metadata in rows.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp1nnenh1zmt54t7gc-sm-e04e4636.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RYW",
+   "position": 216,
+   "caption": "Shared projects grid showing a single project card with search and filter controls.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppfww1r0tegpwf25mt-sm-d4013513.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RYX",
+   "position": 217,
+   "caption": "Discover feed showing featured apps and apps for builders in card grids.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppdd594427fxqt9ta2-sm-c9a34014.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RYY",
+   "position": 218,
+   "caption": "Discover page scrolled to show community favorites and entertainment apps.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppjw89tjdp5ed0am5s-sm-11f241c3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RYZ",
+   "position": 219,
+   "caption": "Discover feed displaying personal apps, entertainment, and marketing content cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppn9zzyym35nqc9rt0-sm-203dfe2e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZ0",
+   "position": 220,
+   "caption": "App detail page showcasing Narva with title, action buttons, and preview screen.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppj6dkkahebapyq174-sm-a764711f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZ1",
+   "position": 221,
+   "caption": "App preview screen with multiple thumbnail screenshots lined up at the bottom.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp17jajhdjdwmv1b47-sm-faf66d87.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZ2",
+   "position": 222,
+   "caption": "App detail section featuring an about description, feature list, and creator profile.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp49xypbzk09zznqnq-sm-7454c00a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZ3",
+   "position": 223,
+   "caption": "Showcase page for an architecture AI app with like count, share option, and a live web preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pphq2phx3p3d95962z-sm-d6ad4745.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFG",
+    "01M6B04309G4BRAMZKSNX27AGG"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZ4",
+   "position": 224,
+   "caption": "Grid of starter website templates displayed with image previews and category titles.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppwshcxbzh8zj7n638-sm-bd37e97f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZ5",
+   "position": 225,
+   "caption": "Scrolled view of website template cards for portfolios, blogs, and landing pages.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pprx9792dg302a3z0w-sm-4743b387.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZ6",
+   "position": 226,
+   "caption": "Preview modal showing the hero section of an event discovery template.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppksjt0mb6xskeq4s6-sm-e660355b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZ7",
+   "position": 227,
+   "caption": "Event template preview modal scrolled to featured event photo columns.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppd8pe5b8pwnqq5pzn-sm-9bba81a1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZ8",
+   "position": 228,
+   "caption": "Event template preview modal showing a mini calendar date picker alongside event listings.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppgk4fa0d6yqmhhj7r-sm-711ad2dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZ9",
+   "position": 229,
+   "caption": "Referral dialog with reward details and a shareable invitation link field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppvmnmvwxmtk8t71d8-sm-43d19e0c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZA",
+   "position": 230,
+   "caption": "Referral dialog showing link copied confirmation with floating heart confetti effects.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppss93g1bw2n5rzemn-sm-9eae337b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZB",
+   "position": 231,
+   "caption": "Modal displaying plan pricing options and credit status with upgrade buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pps5y4v3qdwpar47wg-sm-d817af50.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZC",
+   "position": 232,
+   "caption": "Blank page with a centered spinner and a referral promo banner in the corner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pppz7snxmzbv7j49v1-sm-068d27f7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZD",
+   "position": 233,
+   "caption": "Modal showing active Pro plan details, credit balances, and higher tier upgrades.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppq0g070f72jm04014-sm-36bc87b3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZE",
+   "position": 234,
+   "caption": "Confirmation dialog announcing successful subscription to Pro with an action button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp47qt0dwd7r71eczg-sm-0d206970.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZF",
+   "position": 235,
+   "caption": "Dashboard with a vibrant colorful background, prompt input bar, and template gallery.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp1vmp9xt5yqx058y6-sm-ec398d65.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZG",
+   "position": 236,
+   "caption": "Subscription management modal displaying the current plan with an option to downgrade to free.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp59mactk5ctvvfgxc-sm-c74c4646.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZH",
+   "position": 237,
+   "caption": "Modal offering a switch to a cheaper Lite plan instead of downgrading completely.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppdm6thb85s81pv9k1-sm-cf6f9b35.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZJ",
+   "position": 238,
+   "caption": "Cancellation survey modal asking why the user is downgrading with radio options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppqj4j1gq25rcc1jxz-sm-ce325408.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZK",
+   "position": 239,
+   "caption": "Cancellation survey modal with the 'It's too expensive' option selected.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp9pq4vrwa56shkmyv-sm-f6df9546.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZM",
+   "position": 240,
+   "caption": "Retention modal with an embedded video encouraging the user to keep their subscription.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppv6w7w1p7ezdxqvkd-sm-045a0040.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZN",
+   "position": 241,
+   "caption": "Confirmation dialog listing lost features before confirming the subscription downgrade.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp4p9z1jad5vfxkd7x-sm-2b6e6c4f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZP",
+   "position": 242,
+   "caption": "Plans page showing a pending downgrade banner and a subscription canceled toast notification.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppm4gmxdzhjtxmzdy9-sm-36af142b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZQ",
+   "position": 243,
+   "caption": "Dialog for redeeming a gift card code and selecting a workspace to apply credit.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppbfgezfcmz34k0pzc-sm-28c79507.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZR",
+   "position": 244,
+   "caption": "Gift card redemption modal with entered code and selected workspace.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pprd5hb36340avm52r-sm-ceafe050.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZS",
+   "position": 245,
+   "caption": "Gift card redemption dialog displaying an invalid code error message.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp12vvbh4rsh3jr8fr-sm-65fb357c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZT",
+   "position": 246,
+   "caption": "Home dashboard with an open workspace menu showing plans, credits, and workspaces.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp8q4gxpvcp3mtfc91-sm-35345b96.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZV",
+   "position": 247,
+   "caption": "Workspace settings modal open to the People section with a member list table and invite field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp1xmhsdscc9hn47mx-sm-da4d47a4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZW",
+   "position": 248,
+   "caption": "Workspace members modal with an email address typed into the invite field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppg06f05j7rpk8sz8z-sm-cd2b25a4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZX",
+   "position": 249,
+   "caption": "Role selector dropdown open in the workspace invite modal showing Admin, Editor, and Viewer options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppp3dt39zrmgj8z5y3-sm-33d6952b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZY",
+   "position": 250,
+   "caption": "Tooltip displayed over the Admin role option stating it is included in the Pro plan.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp6tjv6yj3sbtxjpf1-sm-15d762ad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7RZZ",
+   "position": 251,
+   "caption": "Workspace invite modal with the Admin role selected for the entered email address.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp7bhjn0jsw0552csx-sm-aa7b1d10.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S00",
+   "position": 252,
+   "caption": "Workspace members table displaying a newly invited member with pending status.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppsvj3np4pb1e2h113-sm-8dc1ac1d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S01",
+   "position": 253,
+   "caption": "Workspace home screen with left sidebar navigation, project categories, and an AI chat prompt box.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppthtb44by3tm759xn-sm-cf9ed14b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S02",
+   "position": 254,
+   "caption": "Workspace creation form with an empty text field for the workspace name.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp9b0easg1p7dcsham-sm-b2362789.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S03",
+   "position": 255,
+   "caption": "Workspace creation step with a name entered in the input field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp1zq1hvxvh0mv7xsf-sm-58c4d2c7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S04",
+   "position": 256,
+   "caption": "Subscription plan selection displaying Pro and Business plan cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp397gs49masppqn3c-sm-bdb01ecb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S05",
+   "position": 257,
+   "caption": "Dashboard with an open user profile dropdown menu highlighting the Appearance option.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppg27gg7fvq8zavt0y-sm-b6ff1cba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S06",
+   "position": 258,
+   "caption": "Dashboard showing an Appearance flyout menu with background themes and light or dark options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppwq8m5n9vtampt980-sm-87e8b747.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJD",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S07",
+   "position": 259,
+   "caption": "Dashboard showing the updated starry background theme alongside the Appearance menu.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppnyngw76d816dzsr7-sm-d08147f9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S08",
+   "position": 260,
+   "caption": "Home screen with an open profile popup showing an appearance submenu to select light, dark, or system mode.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppangy9snmqzbynpjm-sm-9820563d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M6B04309G4BRAMZKSNX27AH5"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S09",
+   "position": 261,
+   "caption": "Projects grid in dark mode displaying existing prototypes and an option to create a new project.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppkrzhr77nfws51y2q-sm-2ffbae3d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S0A",
+   "position": 262,
+   "caption": "Editor interface displaying an AI assistant chat sidebar alongside an interactive web portfolio preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp25tfqmggw9crkv2w-sm-841d24cb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJD",
+    "01M6B04309G4BRAMZKSNX27AGR"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S0B",
+   "position": 263,
+   "caption": "Templates gallery in dark mode showcasing diverse starter project designs.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppsr00rh0q4j66rw0s-sm-747b4b94.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJD",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S0C",
+   "position": 264,
+   "caption": "Home screen showing an open inbox popover with project collaboration invitations.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppesmy161gnwapjxx3-sm-0f3054df.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDE",
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S0D",
+   "position": 265,
+   "caption": "Home screen featuring an open inbox popover viewing the What's new changelog tab.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppx6ryr124h5mtkkqw-sm-93de1683.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S0E",
+   "position": 266,
+   "caption": "Blank canvas loading state displaying a toast confirmation for an accepted invitation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp1zdxapr4hrn2bcde-sm-ec566f8c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S0F",
+   "position": 267,
+   "caption": "Project builder displaying an AI assistant sidebar alongside an analytics dashboard preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppk8pqx6vw3zvbmhgz-sm-e50b02af.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M6B04309G4BRAMZKSNX27AGR"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S0G",
+   "position": 268,
+   "caption": "Account settings modal with edit activity stats and user profile form fields.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppwd8m7xazs4c8zqts-sm-d1527653.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M6B04309G4BRAMZKSNX27AGJ"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S0H",
+   "position": 269,
+   "caption": "Workspace settings modal with avatar, workspace name, description, and leave workspace button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp0945etzky05yb5m5-sm-2bc9000a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S0J",
+   "position": 270,
+   "caption": "Workspace people management modal displaying team members in a table with search and invite options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppncbkbhee0k908jys-sm-594785cf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S0K",
+   "position": 271,
+   "caption": "Plans and credits modal showing remaining credits, current subscription, and available pricing tiers.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp8s55enq25p8edjnk-sm-7dd6ab6d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S0M",
+   "position": 272,
+   "caption": "Cloud and AI balance modal detailing usage, top-up balances, and project breakdown.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppxnj0madev9rt5fv9-sm-d66edc12.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S0N",
+   "position": 273,
+   "caption": "Privacy and security settings modal with visibility options and toggle controls for workspace features.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppkwfhbfrrgq3xmbqr-sm-43180ddd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S0P",
+   "position": 274,
+   "caption": "Connectors settings modal listing shared and personal third-party integrations with setup buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppvgct2nnbtbszjqch-sm-ab2fee2b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S0Q",
+   "position": 275,
+   "caption": "GitHub integration settings modal with an option to connect an account to manage organizations.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pptjwqgq953jhypxn3-sm-67724a12.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S0R",
+   "position": 276,
+   "caption": "Account settings modal with edit activity heatmap, streak stats, and personal detail fields.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp2m1453xth35eh89r-sm-3eec99fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S0S",
+   "position": 277,
+   "caption": "Public profile page displaying username, avatar, and published projects.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp8fw386c4hrpqmf66-sm-79eb8633.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE4"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S0T",
+   "position": 278,
+   "caption": "Account settings dialog with profile form fields for name, description, location, and link.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp3j4ap4yh10w6dca7-sm-b3a54cd7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S0V",
+   "position": 279,
+   "caption": "Profile settings modal with updated input fields and active Cancel and Update buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp639etezvjcd3c94n-sm-8bb41630.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S0W",
+   "position": 280,
+   "caption": "Profile settings dialog displaying a success toast notification confirming updated settings.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppxr4nd6kx5ygm9wcc-sm-774e6c52.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S0X",
+   "position": 281,
+   "caption": "Account settings modal with user profile fields, preferences, and a delete account button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppmtpm80bp0vfrrepp-sm-9654553e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S0Y",
+   "position": 282,
+   "caption": "Confirmation dialog prompting to type the workspace name to confirm workspace deletion.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp668a37efq62vwcdk-sm-c0faf7bd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S0Z",
+   "position": 283,
+   "caption": "Workspace deletion confirmation dialog with the workspace name entered and continue button enabled.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp87b2w7mtq9e672r0-sm-562d356e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S10",
+   "position": 284,
+   "caption": "Email confirmation dialog asking to type the account email address to confirm deletion.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppe1mr2kcq1fmz177c-sm-0654b1c4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S11",
+   "position": 285,
+   "caption": "Email confirmation dialog with email address entered and continue button highlighted.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppf2hcr3k2p1mbntxh-sm-ab664108.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S12",
+   "position": 286,
+   "caption": "Account deletion dialog with warning message, deletion schedule, and exit survey radio buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp5bd90va1785yh073-sm-707452c8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S13",
+   "position": 287,
+   "caption": "Account deletion survey dialog with other option selected, showing an optional text field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp3kpggrsyavd7cmgc-sm-ce88584a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S14",
+   "position": 288,
+   "caption": "Account deletion survey dialog with feedback entered and delete account button enabled.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppemvnk5z6yqa1t1qq-sm-76fe7fbb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S15",
+   "position": 289,
+   "caption": "Public homepage with a chat prompt input and a toast confirming account deletion scheduled in 2 days.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp00ewfscw2fqakptq-sm-c29f6902.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S16",
+   "position": 290,
+   "caption": "Cloud and AI balance settings modal with cards showing balances and a skeleton project breakdown table.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp6xcaz9rzzwahxzjs-sm-bb986dc5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDC",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S17",
+   "position": 291,
+   "caption": "Cloud and AI balance management modal displaying balance metrics and a project breakdown list.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppxvztv66mzrhzshfv-sm-b1acf9d5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S18",
+   "position": 292,
+   "caption": "Modal dialog to add Cloud and AI balance with preset amount chips and balance summary.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp4ch2b2mvmgh427cf-sm-8d5b418a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S19",
+   "position": 293,
+   "caption": "Balance top-up dialog with $10 selected from preset chips and an updated order summary.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppbcsxxzhjpa3s7v8r-sm-149a56fe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S1A",
+   "position": 294,
+   "caption": "Cloud and AI balance page showing a toast confirmation that the top-up was initiated.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppd0vq8et97tb72z0g-sm-9c299cee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S1B",
+   "position": 295,
+   "caption": "Modal dialog to configure automatic balance top-up with disabled toggle.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppkbq0mqpwdwvkqca4-sm-4609c5b3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S1C",
+   "position": 296,
+   "caption": "Automatic top-up settings dialog with the toggle switched on.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppbrxw43n56bqffwmx-sm-0d73f285.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S1D",
+   "position": 297,
+   "caption": "Automatic top-up modal showing validation warning on the monthly charge limit field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp463r77pz4rfcpcp1-sm-b9121cf2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S1E",
+   "position": 298,
+   "caption": "Configured automatic top-up dialog with matching top-up amount and monthly limit.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppcvhacc82k6h67aa0-sm-fdd959d6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S1F",
+   "position": 299,
+   "caption": "Settings dialog displaying updated top-up details and a success toast notification.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppdmcawb56bym1wegp-sm-1b20b274.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M81J8ZTM16SBP2PMXDDQ7S1G",
+   "position": 300,
+   "caption": "Workspace settings modal with options to upload an avatar and edit workspace name and description.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppt7p30eqem084pf0a-sm-941bc1ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DVX",
+   "position": 301,
+   "caption": "Workspace settings modal showing team profile details and an upload button for the workspace icon.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppyys8jxw7aa0t1jq7-sm-150a3073.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DVY",
+   "position": 302,
+   "caption": "Workspace settings modal with a toast notification confirming successful avatar upload.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp7j3cwg1swjg5gmzm-sm-3b90ece8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DVZ",
+   "position": 303,
+   "caption": "Workspace settings form with action buttons to save or cancel modifications.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp8y1zqybsgkw14gfn-sm-63730fb9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DW0",
+   "position": 304,
+   "caption": "Workspace settings modal displaying a success toast confirming settings were updated.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppagh25e5zc4cb25bq-sm-046cca63.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DW1",
+   "position": 305,
+   "caption": "Plans and credits modal displaying current subscription details, credit usage, and pricing tiers.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppab8t0csp5hz7v00f-sm-b1dc7413.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DW2",
+   "position": 306,
+   "caption": "Scrolled plan comparison modal listing feature details, gift card options, and compliance badges.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppm57vv9r1shc8fkdz-sm-41d87310.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DW3",
+   "position": 307,
+   "caption": "Connectors settings page with lists of shared and personal connectors and a request button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppxe8qtbw85g1pqa1r-sm-1a5dff67.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DW4",
+   "position": 308,
+   "caption": "Integration request dialog over the connectors settings page with an empty input field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp0b97bxj4jvzy6wpv-sm-9fc493c1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DW5",
+   "position": 309,
+   "caption": "Integration request dialog with a tool name entered in the text field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppse9v1k2pjccerj20-sm-c072a4c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DW6",
+   "position": 310,
+   "caption": "Connectors settings page displaying a request submitted toast notification at bottom right.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppmmnemc1sr1yhtef7-sm-b052d154.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DW7",
+   "position": 311,
+   "caption": "GitHub OAuth authorization page requesting permissions for an external application.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppvjvhqhtw1c37h71y-sm-f3962717.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DW8",
+   "position": 312,
+   "caption": "GitHub connector settings page showing the connected account username.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp1jphvz984ma3jza9-sm-e400f9a4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DW9",
+   "position": 313,
+   "caption": "Login page with social authentication buttons, email text field, and an interactive prompt card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppxecj1ym1f15ajr9n-sm-82d535cd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DWA",
+   "position": 314,
+   "caption": "Login page with an entered email address and a continue button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppx6fahywd207aaphm-sm-77cf38b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DWB",
+   "position": 315,
+   "caption": "Account registration screen with prefilled email, social signup buttons, and terms agreement.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppqrr15gtw4p5xnj1q-sm-eb640df0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DWC",
+   "position": 316,
+   "caption": "Password creation step during signup showing required character criteria.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp7h49mg5j1pr3tvkz-sm-d9923104.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DWD",
+   "position": 317,
+   "caption": "Password field filled with validation confirmation and a create account button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppsm6px6kkx3q2v1am-sm-e1b5516e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DWE",
+   "position": 318,
+   "caption": "Email verification prompt with an Open Gmail shortcut and resend link.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppmpy0m5047pb667ae-sm-8c5f953c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DWF",
+   "position": 319,
+   "caption": "Email verified confirmation state showing a toast notification in the corner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppbmgtdcxj840xqyb3-sm-99c08b04.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DWG",
+   "position": 320,
+   "caption": "Onboarding step to pick light or dark mode theme with card preview selectors.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pptt2vdxdp6q4ccwzh-sm-515e4b5f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSJD",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DWH",
+   "position": 321,
+   "caption": "Name input field with a placeholder and a Next button on a dark gradient background.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp964a45ba2p3214kh-sm-4a5088b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DWJ",
+   "position": 322,
+   "caption": "Full name entered into the text field with an active Next button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp7ps0dxt5606h9wg1-sm-057825c3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DWK",
+   "position": 323,
+   "caption": "Grid of role options including Founder, Product, Designer, and Engineer.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppg9p3dp44rw9m79as-sm-41597ae8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DWM",
+   "position": 324,
+   "caption": "Dashboard with an open inbox dropdown showing pending workspace invitations.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppx4qdytvt076yzbd9-sm-cec043e1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DWN",
+   "position": 325,
+   "caption": "Dashboard with inbox dropdown and a toast confirmation indicating workspace joined.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppwtda3x7wn4kyn8cn-sm-5cfc8fb1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DWP",
+   "position": 326,
+   "caption": "Login dialog with Google, GitHub, and email options displayed over the landing page.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp5nw065fh2bjv2n4p-sm-04398a37.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DWQ",
+   "position": 327,
+   "caption": "Split-layout login page featuring social login buttons, an email input, and a prompt demo.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppypqj5axndfnnk6n2-sm-f938a0c9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DWR",
+   "position": 328,
+   "caption": "Login page with an email address typed into the input field and a continue button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppt19qcgbwhjx2x6e7-sm-81f26749.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DWS",
+   "position": 329,
+   "caption": "Password entry step with an empty password field, forgot password link, and edit email button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp5gvxwgesqty5mz37-sm-475cd5f2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DWT",
+   "position": 330,
+   "caption": "Password entry step with hidden characters entered into the password input field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppdxzvw7kv4880dp0q-sm-97a122b5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DWV",
+   "position": 331,
+   "caption": "New feature announcement modal highlighting dashboard enhancements over the app workspace.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppn073e29ybrxf4r4f-sm-ebcb6155.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DWW",
+   "position": 332,
+   "caption": "Dialog overlay to request a password reset link by entering an email address.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppe3k4yh8vtexxnpdr-sm-eef9de73.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DWX",
+   "position": 333,
+   "caption": "Dialog confirming that a password reset link has been sent to the email address.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp3b5r2chmfy4bgg0w-sm-bd910298.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DWY",
+   "position": 334,
+   "caption": "Password reset page with blank input fields for entering and confirming a new password.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppvdq6dt1bd710taap-sm-c41dad15.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DWZ",
+   "position": 335,
+   "caption": "Password reset form showing character length requirement helper text under the input.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp7gjdffs4grgnvnbq-sm-de39b5b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DX0",
+   "position": 336,
+   "caption": "Password reset form displaying validation confirmation that requirements are met.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp0033gqvraweq4zgw-sm-cbf83339.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DX1",
+   "position": 337,
+   "caption": "Password reset form displaying an error notice that the entered passwords do not match.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/pp24hryx1avr9wmprt-sm-612fb64b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DX2",
+   "position": 338,
+   "caption": "Completed password reset form with matching passwords ready for submission.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppqdk5xxtcx1s5y9zz-sm-97cf89ee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M81JCRF70TPCCZG206FA8DX3",
+   "position": 339,
+   "caption": "Password reset page with a toast notification confirming the password has been updated.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHG069Z3TG06PH2G4BW79V/ppvdxzcche7r751nw7-sm-78e6c96d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3300 @@
+{
+ "slug": "google-gemini-j8k7",
+ "name": "Google Gemini",
+ "platform": "web",
+ "pixlpin_url": "https://pixlpin.com/apps/google-gemini-j8k7",
+ "screen_count": 237,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVDT",
+   "position": 1,
+   "caption": "Gemini landing page featuring an AI prompt text box, quick prompt chips, and a top navigation bar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppvcfw2x6wx5281dq2-sm-45a79787.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVDV",
+   "position": 2,
+   "caption": "Google account sign-in card with an email or phone text field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppjhz8f2befrvb4r7d-sm-5a156989.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVDW",
+   "position": 3,
+   "caption": "Google account sign-in card with an email address typed into the input field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pph42es5eq74gsdtj9-sm-2b05e3fb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVDX",
+   "position": 4,
+   "caption": "Google account sign-in card with a horizontal progress loading bar across the top.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp27jk2zcfdzaqk149-sm-6fa56b9e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVDY",
+   "position": 5,
+   "caption": "Google password entry card displaying the user account greeting and an empty password field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp8gsmywd6smbvzpsy-sm-68ab75da.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVDZ",
+   "position": 6,
+   "caption": "Google password entry card with masked characters typed into the password input field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp68kcwjbmdym664hc-sm-40e415bf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVE0",
+   "position": 7,
+   "caption": "Google password entry card showing the revealed password with the show password checkbox selected.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppe72m3y9b9fv4gk61-sm-36ec5cc5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVE1",
+   "position": 8,
+   "caption": "Google password entry card with a full masked password entered.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp25fjxr39wsf8j879-sm-7da8f815.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVE2",
+   "position": 9,
+   "caption": "Two-step verification screen showing a number to tap on a mobile device to confirm sign-in.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppm00mf0z52ss711ve-sm-5c3d1198.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVE3",
+   "position": 10,
+   "caption": "AI chat assistant home page with a central prompt input bar greeting the user.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppkq9hga8t1gkasgqc-sm-4152d64f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVE4",
+   "position": 11,
+   "caption": "Centered prompt input bar with typed text and send button on an empty canvas.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppa90ft5403w0aexxa-sm-248957c8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVE5",
+   "position": 12,
+   "caption": "Dropdown menu displaying upload options and generative tools below the prompt bar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppt0qkd0j7znm6nrkp-sm-067082c8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVE6",
+   "position": 13,
+   "caption": "Prompt input card displaying an attached thumbnail image and text prompt.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppasxjx51jbfv86yme-sm-f5fb8d47.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVE7",
+   "position": 14,
+   "caption": "Expanded prompt card with attached image and active send button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp5npscq710y34y27j-sm-53fcc6a1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVE8",
+   "position": 15,
+   "caption": "Chat feed showing user prompt and a placeholder loading indicator for image generation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppbj0mgvdb40zekpf6-sm-8baadf37.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDC",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVE9",
+   "position": 16,
+   "caption": "Chat view rendering an AI-generated festive illustration response.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp5w88mvz4s7vcb7dq-sm-66d54c1a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVEA",
+   "position": 17,
+   "caption": "Detailed view of the generated illustration with action buttons below.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp3xk29xd1vabn7s4m-sm-2912dd94.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVEB",
+   "position": 18,
+   "caption": "Chat feed showing a stopped response status message.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pppdj442nvvscdgfk1-sm-963e9064.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF9",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVEC",
+   "position": 19,
+   "caption": "Image markup editor showing sketch tool options and a color selection palette.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pphapabcapr998w98g-sm-7def2e96.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVED",
+   "position": 20,
+   "caption": "Image editor with drawing tools and a brush size selector active over an illustration.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppc06vswgfk6xgcp5k-sm-75e8eb39.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVEE",
+   "position": 21,
+   "caption": "Image editor showing a green annotation stroke drawn across an illustration.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pphtsmm1g0q7zqxj0h-sm-6c363504.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVEF",
+   "position": 22,
+   "caption": "Image markup screen with the text insertion tool selected from the bottom toolbar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppz93ghh8cxecbrspq-sm-6ba824b2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVEG",
+   "position": 23,
+   "caption": "Image editor with custom green text placed directly onto the image canvas.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppvvh03nahb2j016y0-sm-c8171ce5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVEH",
+   "position": 24,
+   "caption": "Chat interface showing a prompt and the generated image response.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppa2a0cqkcp38rtda7-sm-8146c37e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVEJ",
+   "position": 25,
+   "caption": "Share modal dialog displaying link creation progress and third-party social share icons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppvsgtr84t958esrmb-sm-8a08be17.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVEK",
+   "position": 26,
+   "caption": "Share dialog showing a generated public link with a copied confirmation and social sharing options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppmbx58vb0mq77q7q2-sm-10949a62.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVEM",
+   "position": 27,
+   "caption": "Chat conversation showing an AI-generated illustration and a 'Copied to clipboard' toast notification.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppayrb4rp3esz5kpjh-sm-adaddbe7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVEN",
+   "position": 28,
+   "caption": "Chat view displaying an AI-generated illustration alongside an 'Image downloaded' toast notification.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp6677datd5a4ra4ax-sm-999f3ee0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVEP",
+   "position": 29,
+   "caption": "Feedback dialog asking 'What went wrong?' with selectable issue categories for an AI response.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppr7hdh187wfk7es7x-sm-fd0f7fa0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVEQ",
+   "position": 30,
+   "caption": "Chat conversation with a toast confirming feedback submission to help improve the assistant.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp5za3kaz01n34e7q9-sm-420c47a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVER",
+   "position": 31,
+   "caption": "Chat interface with a menu open showing response modification options like Shorter and Try again.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp5zbf4ev0vp5w1hdm-sm-c077ae55.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVES",
+   "position": 32,
+   "caption": "Chat view showing an AI-generated holiday illustration in response to an image prompt.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp1kae9xmbwq2x9mpn-sm-4af351c2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVET",
+   "position": 33,
+   "caption": "Chat window displaying a newly regenerated holiday food illustration from the user prompt.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppdfp7gtgq76fbb6k5-sm-5696df6b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVEV",
+   "position": 34,
+   "caption": "AI conversation thread displaying generated illustration with an open options menu in the top right.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppbvj71yg3adgtgkrp-sm-bdf03619.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVEW",
+   "position": 35,
+   "caption": "Chat window with an expanded side panel listing created and added image files.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppc16cfr8j0j1b0gqh-sm-2e2ac848.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVEX",
+   "position": 36,
+   "caption": "Central prompt input field with an open dropdown menu listing available AI models.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp50n94fmwmkhmzaty-sm-b914ff39.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVEY",
+   "position": 37,
+   "caption": "AI model selector showing nested submenu for thinking level options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppjbsbgh0gwv7pts84-sm-c87e3ad2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVEZ",
+   "position": 38,
+   "caption": "Clean greeting screen with centered prompt bar showing selected AI model and mode.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pptdbdxvjhzxvx1w7s-sm-afa43fbe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVF0",
+   "position": 39,
+   "caption": "AI prompt input bar with an expanded dropdown menu showing options to upload files and access tools.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppnf67nxs6sqnw7tpz-sm-6c13087a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVF1",
+   "position": 40,
+   "caption": "Permission dialog asking to connect Google Workspace items to the AI assistant.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppa080ees9v401hs2a-sm-c55b219b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVF2",
+   "position": 41,
+   "caption": "File selection modal displaying Google Drive documents in a grid layout with a search bar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp31kjpzwzm9gp7mse-sm-1f41778d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVF3",
+   "position": 42,
+   "caption": "File picker modal with a document highlighted and an insert button in the bottom bar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp9s5nejn2aq27wqkr-sm-d571a9ed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVF4",
+   "position": 43,
+   "caption": "AI prompt text field showing an attached Google Doc thumbnail ready for submission.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp2f6t6bqnfek27eaz-sm-f0fa12e7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVF5",
+   "position": 44,
+   "caption": "AI prompt input bar with an expanded tools and uploads dropdown menu.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppbj190zghst7g8bqg-sm-07c2e904.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVF6",
+   "position": 45,
+   "caption": "Feature intro screen explaining selfie video avatar creation with a Try now button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp5xybbcb00rnzm3t3-sm-3d0c7cd3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVF7",
+   "position": 46,
+   "caption": "QR code card with instructions to scan using a mobile device to record a selfie.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp8wtxjh9skgxff443-sm-95303034.webp",
+   "large": null,
+   "terms": [
+    "01M6B04309G4BRAMZKSNX27AGV"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVF8",
+   "position": 47,
+   "caption": "Avatar review screen showing the processed avatar with Use avatar and Retake buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppptas1bgpfb8d87b7-sm-c5ecbdcb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVF9",
+   "position": 48,
+   "caption": "Chat prompt input with an avatar attached and ready to generate responses.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp9thkhqv8563xzht1-sm-6414915d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVFA",
+   "position": 49,
+   "caption": "Chat prompt input with an attached GitHub repository preview card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppnh4mr1d3daw5tryk-sm-dd98dbff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVFB",
+   "position": 50,
+   "caption": "Entered coding instruction inside a chat input box with attached repository.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp679xhx3ma49nfjs7-sm-e8e0f649.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVFC",
+   "position": 51,
+   "caption": "Chat response displaying generated HTML code snippet in a dark syntax block.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppt28vxn3r0rwa0wry-sm-c137d4f6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDE",
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJH",
+    "01M6B04309G4BRAMZKSNX27AGR"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVFD",
+   "position": 52,
+   "caption": "Detailed explanation of code changes beneath a syntax-highlighted block.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppyf0rawd2g5cmmzyf-sm-59a0cabb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGR"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVFE",
+   "position": 53,
+   "caption": "Import code modal dialog with an input field for GitHub repository URL.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppyavgp2vx6kaav9pm-sm-09da35b4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVFF",
+   "position": 54,
+   "caption": "Import code dialog showing detected GitHub repository and branch details.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppjpykwm1ma88mx8tw-sm-2ead5edd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVFG",
+   "position": 55,
+   "caption": "Authorization modal requesting permission to connect a GitHub account.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp4whxyy0zs8qeads3-sm-b6ce6edd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVFH",
+   "position": 56,
+   "caption": "Loading state inside the import code modal after confirming connection.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppf6vq7dzbc0cmek5k-sm-5945b8e1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVFJ",
+   "position": 57,
+   "caption": "AI code response with an open action menu showing export and branch options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppteaj3xx2f154p319-sm-98850cc8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVFK",
+   "position": 58,
+   "caption": "AI code response view with a branched chat breadcrumb and prompt input at the bottom.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp08avg9ckg32y161k-sm-f86fa740.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVFM",
+   "position": 59,
+   "caption": "AI code response screen with audio playback controls active in the top navigation bar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppcgm8wnfc2t7wwfkx-sm-b6b02aa2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ3",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVFN",
+   "position": 60,
+   "caption": "AI response view with a thinking steps panel open on the right side.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppygpspeds0mtyp456-sm-ffdbd987.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVFP",
+   "position": 61,
+   "caption": "Greeting screen with a prompt input box and Canvas mode selected.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppeb8x9wphfvxkht9d-sm-6aa2bbc6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVFQ",
+   "position": 62,
+   "caption": "Text input box filled with a detailed prompt to create a plant watering app mockup.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp7975475hb5x50zrq-sm-a790f953.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVFR",
+   "position": 63,
+   "caption": "Split screen showing conversation history on the left and slides generation progress on the right.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppdxyrq2cwn3tk53ys-sm-c54194d5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVFS",
+   "position": 64,
+   "caption": "Canvas workspace displaying the generated first slide alongside the chat panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppg1kzpswf6h0398fw-sm-66ae1d8d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVFT",
+   "position": 65,
+   "caption": "Canvas showing plant profile cards on slide four of seven next to chat controls.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppf2xrs248yck10v7f-sm-c9dd660f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVFV",
+   "position": 66,
+   "caption": "Canvas area switched to dark mode while displaying slide cards and chat conversation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppmam9kjhg00q3vv07-sm-8f44fe39.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJD",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVFW",
+   "position": 67,
+   "caption": "Canvas panel in dark mode with a bottom toast notification indicating slides creation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pppq6xcj5h0jg9qr8w-sm-d8c6c4a4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVFX",
+   "position": 68,
+   "caption": "Canvas view with a bottom confirmation toast offering a link to open created slides.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppd25c636tdyskb3cb-sm-2288dfe6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVFY",
+   "position": 69,
+   "caption": "Centered prompt input card on an empty AI assistant home view.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppvqmhp49jjs619vjn-sm-8c9f507a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVFZ",
+   "position": 70,
+   "caption": "Entered research prompt inside the centered query box with send button active.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppzrz8w5qdfkfkzad9-sm-4e164939.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVG0",
+   "position": 71,
+   "caption": "Prompt input view showing deep research mode selected with source options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp9zm9a0ezwqxhv8e4-sm-edda2c7d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVG1",
+   "position": 72,
+   "caption": "Proposed research plan card with steps and an action button to start research.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp0ffk030643n5c7qa-sm-04b4cf3f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVG2",
+   "position": 73,
+   "caption": "Split screen view showing initial thinking process and skeleton loading content.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp9rx0txg83hqbwkwh-sm-512ad1b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDC",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVG3",
+   "position": 74,
+   "caption": "Split screen displaying live research progress with cited source website chips.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pptmx2fbnack2jnar4-sm-c71d69b7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVG4",
+   "position": 75,
+   "caption": "Completed research report displayed with equations, headings, and export options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppra86fsrp4w0gttpr-sm-a7266378.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVG5",
+   "position": 76,
+   "caption": "AI prompt text field with an open dropdown menu showing source selection checkboxes.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pps09r2er8eceebf9f-sm-65d11946.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVG6",
+   "position": 77,
+   "caption": "Source selection popup showing options with Search checked under an AI prompt box.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppq82mntyysjg0s878-sm-7da120c0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVG7",
+   "position": 78,
+   "caption": "Prompt input with multiple sources selected in an open dropdown menu.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppbdvp5jkyt80v3dpe-sm-32d86abb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVG8",
+   "position": 79,
+   "caption": "Expanded full-height text entry area for composing a long research prompt.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp6jy7gq6s8q7a4qg1-sm-011cc9b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVG9",
+   "position": 80,
+   "caption": "Two-pane research workspace showing live thinking process and source links alongside a chat panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pphvk0vjjqsj4z1g7r-sm-c9f5233c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVGA",
+   "position": 81,
+   "caption": "Side panel displaying a detailed list of web sources browsed during research.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp64hcgz7ff06zrzpt-sm-bf604ce2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVGB",
+   "position": 82,
+   "caption": "Completed research document view with an open table of contents menu.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppmc251td6ys4m2sv0-sm-47c3a52d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVGC",
+   "position": 83,
+   "caption": "Generated scientific report panel featuring mathematical data in a formatted table.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppnjcvj17444vxyy6m-sm-07ee1090.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVGD",
+   "position": 84,
+   "caption": "Research document with a split view showing an AI chat on the left and a creation menu dropdown on the right.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppzhqvrjmf31en9c3d-sm-88168c18.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVGE",
+   "position": 85,
+   "caption": "Canvas interface with an app creation loading placeholder and chat conversation on the side.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppd0hvfanw4cbrcnv4-sm-4843418f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVGF",
+   "position": 86,
+   "caption": "Generated infographic preview displayed in an interactive canvas alongside an AI chat explanation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppwy9jt0vjd3wqkfx7-sm-78fb65c1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVGG",
+   "position": 87,
+   "caption": "Scrollable infographic showing breakthrough cards and data points inside the canvas view.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp7e6xzjdge6dsg6m4-sm-4e313e35.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVGH",
+   "position": 88,
+   "caption": "Data charts section of the generated infographic showing bar and line plots within canvas.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp1zew4w2p7z826g92-sm-2474ab99.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVGJ",
+   "position": 89,
+   "caption": "Canvas view displaying a repositioned floating action toolbar over an interactive infographic.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppefhw2xbnx5dp51xd-sm-fb7da543.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVGK",
+   "position": 90,
+   "caption": "Code editor view showing generated HTML and CSS code for the infographic next to the AI chat.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp4ddt625wpdhtdz70-sm-3a7979f3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGR"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVGM",
+   "position": 91,
+   "caption": "Code view with an open console drawer panel at the bottom of the canvas pane.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppn4xzre2rfcderp3r-sm-e744a5b0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGR"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVGN",
+   "position": 92,
+   "caption": "Music generation dashboard with style preset tiles and a text prompt input field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppvtx8ga6vhfzykw5g-sm-ce06a734.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVGP",
+   "position": 93,
+   "caption": "Text prompt input active with suggested music description prompts above the field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppz8mjbn0p1xbx1qeq-sm-ffa46651.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVGQ",
+   "position": 94,
+   "caption": "Chat response outlining style options and concept variations for a requested music track.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp32z1yb2sx5q4ze6y-sm-e81fc706.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVGR",
+   "position": 95,
+   "caption": "Generated audio track card with cover art and a play button within a conversation feed.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppb7m1rxa0yfjv8fe7-sm-ddac8d97.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ3",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVGS",
+   "position": 96,
+   "caption": "Music creation grid playing an 8-bit audio preview tile with an active pause icon.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppvdgcmarmys7fegt9-sm-4db73468.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVGT",
+   "position": 97,
+   "caption": "Playing audio card displaying playback controls, timecode, and playback options overlay.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppsqv01hbrqvcztgvv-sm-d500981f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ3",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVGV",
+   "position": 98,
+   "caption": "Playing audio track card displaying synchronized lyric subtitles over the cover image.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppz7xz87ebph1rrdke-sm-a82d7687.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ3",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVGW",
+   "position": 99,
+   "caption": "Chat input field displaying an active listening voice dictation state.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppx4x2scg03xafrd2r-sm-704631b2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M829MEFCK6DB4PVYS7V9ZVGX",
+   "position": 100,
+   "caption": "Prompt input field displaying transcribed speech text while dictation is in progress.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp1p5zd45sv29xycmn-sm-bb9e67ed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP2729F",
+   "position": 101,
+   "caption": "Prompt input field containing complete transcribed speech, ready to send.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppfncbjd7ccjz3zr6x-sm-5f9fa0f7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP2729G",
+   "position": 102,
+   "caption": "Side-by-side comparison of two AI-generated responses asking user which is more helpful.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppvfgwbvrj5vn1p07k-sm-bb031853.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP2729H",
+   "position": 103,
+   "caption": "Side-by-side AI response comparison scrolled to feedback selection buttons at the bottom.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppew1xbkhvw61fvzx7-sm-3ee79cef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP2729J",
+   "position": 104,
+   "caption": "Chat thread showing the selected AI response with a confirmation toast notification.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp51x84n0xtsnr5scs-sm-fb1455eb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP2729K",
+   "position": 105,
+   "caption": "Chat conversation with user prompt and the selected AI answer containing follow-up topic chips.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp459r0qw90pkqxcmn-sm-cf4b6340.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP2729M",
+   "position": 106,
+   "caption": "Subscription comparison page displaying Google AI tier plans with monthly and annual toggle.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp4qp5s98hjkz0chj8-sm-c56fb6cc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M6B04309G4BRAMZKSNX27AGJ"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP2729N",
+   "position": 107,
+   "caption": "Detailed breakdown and feature comparison of Google AI subscription tiers.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppzzspxqbfx9c64c4b-sm-871a041a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP2729P",
+   "position": 108,
+   "caption": "Modal dialog displaying saved payment methods and options to add new ones.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp1tv5cmk0s4mdwgcw-sm-30ad40e1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP2729Q",
+   "position": 109,
+   "caption": "Modal form to add a credit or debit card with card number, expiration, and security code.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppsjre5a696mk3xhqs-sm-749bc8d7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP2729R",
+   "position": 110,
+   "caption": "Credit card form showing an error message for an invalid or unaccepted card number.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppy4cv2p4qfxjwgmdx-sm-c32f5016.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP2729S",
+   "position": 111,
+   "caption": "Filled credit card entry form with card details ready to be saved.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppmg45tj3hep692ftq-sm-b061a209.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP2729T",
+   "position": 112,
+   "caption": "Google Play subscription confirmation modal with selected plan details and payment method.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppe4t7ehgssg3c684p-sm-080009e3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP2729V",
+   "position": 113,
+   "caption": "Success modal with a checkmark confirming active subscription to the plan.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppk3bwy386749acvys-sm-e7c7710f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP2729W",
+   "position": 114,
+   "caption": "AI chat home screen with a central prompt input bar and collapsed navigation sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp8dvyc8d8rf3597nz-sm-bf01713c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP2729X",
+   "position": 115,
+   "caption": "Temporary chat interface explaining ephemeral privacy terms with a text input prompt.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pphttfcw17g711502e-sm-59c9fcb6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP2729Y",
+   "position": 116,
+   "caption": "AI assistant dashboard featuring an expanded sidebar listing recent chat history and navigation options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppjeqyw7pc5jy9af11-sm-b2a2935d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP2729Z",
+   "position": 117,
+   "caption": "Chat search overlay showing a search input bar and a chronological list of recent conversations.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppfe48f472659wmwt7-sm-0ea82127.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272A0",
+   "position": 118,
+   "caption": "Search results view displaying matching historical conversations for a typed query.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp1ac4fac33xpmya78-sm-78e4ac73.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272A1",
+   "position": 119,
+   "caption": "Image generation home with text prompt box, style templates carousel, and navigation sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp6hwn27tqf3g5ymjd-sm-e4bba5b7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272A2",
+   "position": 120,
+   "caption": "Modal dialog previewing a photo style template with an option to choose photo.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pppdysv6kxbvp58cpf-sm-5a4a825f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272A3",
+   "position": 121,
+   "caption": "Blurred background overlay during image selection or loading.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp7y8sta6n79esm9h8-sm-e3b57004.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272A4",
+   "position": 122,
+   "caption": "Chat view showing detailed prompt and image generation in progress.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppmberx1zd4nr1ywfm-sm-b24bfabc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272A5",
+   "position": 123,
+   "caption": "Completed AI-generated portrait of a man in a botanical conservatory with prompt input below.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppa3e1dwk4c6p9vvjx-sm-e16d56ed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272A6",
+   "position": 124,
+   "caption": "Video creation dashboard displaying a grid of template cards and a bottom prompt input bar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppg495ezvqb96sz158-sm-665059d0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272A7",
+   "position": 125,
+   "caption": "Video creation input box with a selected party invite template thumbnail and text prompt field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppth7ta7acq6seytq6-sm-cc3dc42c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272A8",
+   "position": 126,
+   "caption": "Expanded prompt text field with detailed description entered for party invitation video.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp59bwazc5xhzy1kk6-sm-1fbe342d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272A9",
+   "position": 127,
+   "caption": "Video creation prompt box showing two attached reference image thumbnails alongside the typed prompt.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp84p6hcw433szx53p-sm-b80debd9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272AA",
+   "position": 128,
+   "caption": "Aspect ratio popover menu opened showing Landscape and Portrait orientation options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppz3erg8y7taeehg8t-sm-ef48cd16.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272AB",
+   "position": 129,
+   "caption": "Video prompt editor with Portrait orientation selected and send button ready.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppr0k22cf1bq8jpb7e-sm-aaedbb35.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272AC",
+   "position": 130,
+   "caption": "Chat view showing generation progress card and status message while video is rendering.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppasq92jpy79gkf6qb-sm-2d64378f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272AD",
+   "position": 131,
+   "caption": "Completed AI video generation displayed in chat with preview video player ready to watch.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp5vw8ps20kzneje6j-sm-d800b03c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJB",
+    "01M4YKVVYY90TWSRWF1MZYC5YC"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272AE",
+   "position": 132,
+   "caption": "Generated AI video preview playing inside a chat interface with action controls and prompt input bar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppvhm2t90f8v488bbe-sm-1b0e2216.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJB",
+    "01M4YKVVYY90TWSRWF1MZYC5YC"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272AF",
+   "position": 133,
+   "caption": "Full vertical preview of an AI generated video with prompt input field at the bottom.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp6m51chrrvnjmzh43-sm-0b95bfd9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJB",
+    "01M4YKVVYY90TWSRWF1MZYC5YC"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272AG",
+   "position": 134,
+   "caption": "Chat response displaying prompt details alongside a generated video card with an unmuted audio icon.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppjfj7ppgvvh66kzqv-sm-cd42c134.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272AH",
+   "position": 135,
+   "caption": "Chat response showing a generated video card with the mute audio toggle active.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppevzzqkk9p0j5s5ma-sm-94baabb7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272AJ",
+   "position": 136,
+   "caption": "Library view displaying lists of saved documents and a horizontal row of media items.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppdnwj739c3e0szggf-sm-089546d7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272AK",
+   "position": 137,
+   "caption": "Full-screen media viewer displaying an illustration with bottom action toolbar controls.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp1bt4jv025eqz9vmp-sm-26336f29.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272AM",
+   "position": 138,
+   "caption": "Library page displaying lists of documents and generated media thumbnails.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppne4602nn2fp3yk0e-sm-60608204.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272AN",
+   "position": 139,
+   "caption": "Confirmation dialog asking to confirm deletion of a selected library item.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppjmmbd3r69hvvpcz2-sm-83f2d33c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272AP",
+   "position": 140,
+   "caption": "Library view with a confirmation toast notification reading item deleted.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppcaffp8k2a76332am-sm-2175d8f6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272AQ",
+   "position": 141,
+   "caption": "Directory of AI Gems featuring top banner and a grid of premade and custom bot cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppq6554sf61cndvxhs-sm-05c19a39.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272AR",
+   "position": 142,
+   "caption": "Gem manager view showing premade and personal AI assistant cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppxav0v453tjcpq2jd-sm-5b6fcba3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272AS",
+   "position": 143,
+   "caption": "Grid of premade AI mini-app cards with a banner promoting custom workflows.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp6s5snxk8k30g3pp4-sm-20ecf70a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272AT",
+   "position": 144,
+   "caption": "Loading state for an AI Gem builder with skeleton placeholders and a spinner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp0c995tzgvewef23b-sm-194754b9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDC",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272AV",
+   "position": 145,
+   "caption": "AI Gem editor with workflow steps on the left, app preview on the right, and a remixing notification.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppvgsww63kaj98k4ty-sm-25900d87.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272AW",
+   "position": 146,
+   "caption": "Remixed AI Gem workflow editor showing configured steps and an interactive preview canvas.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppc6dhs6x3dnegenw0-sm-038c3800.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272AX",
+   "position": 147,
+   "caption": "Expanded workflow steps showing prompt details and configurations alongside the Gem preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pper9sc7z24hmhn1rj-sm-43890104.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272AY",
+   "position": 148,
+   "caption": "Storybook experiment home showing prompt idea cards, recent creations, and a prompt input field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppn2czgqzntwtjzk0d-sm-a187146b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272AZ",
+   "position": 149,
+   "caption": "Chat log showing the user's submitted storybook generation prompt with a generating status indicator.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppjyqmyaxd1859v51n-sm-e5d25da1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272B0",
+   "position": 150,
+   "caption": "Split view with the bot response on the left and a generated storybook front cover on the right.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp79fav8607anbd0y4-sm-76798d2d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272B1",
+   "position": 151,
+   "caption": "Split view displaying page 1 of the generated storybook with text, an illustration, and pagination.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp404wxhhfqb8xdk6q-sm-06da26db.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX",
+    "01M6B04309G4BRAMZKSNX27AH3"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272B2",
+   "position": 152,
+   "caption": "Interactive storybook reader showing a corner curl animation when turning to the next page.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp2vva6tx325h07fbn-sm-9fcfcb85.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272B3",
+   "position": 153,
+   "caption": "Storybook reader on page 3 with an illustration and narrative text beside the chat history.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppfc8zbshqqpp8ar82-sm-11e7e761.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272B4",
+   "position": 154,
+   "caption": "Expanded storybook reader displaying page 3 while narration audio is loading in the top bar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppe6z0jebdrwbe2eny-sm-8e654a64.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272B5",
+   "position": 155,
+   "caption": "Expanded storybook reader displaying page 3 with active audio narration playback controls.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppymdhdphmg8tmt2td-sm-97c8532e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272B6",
+   "position": 156,
+   "caption": "Form for creating a new custom AI Gem with fields for name, description, instructions, and preview pane.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pppx5m2qcbjjsvkz3k-sm-5e3636cc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272B7",
+   "position": 157,
+   "caption": "Custom Gem editor with name and description filled in and live preview updated on the right side.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppktgn810bzrd7a2at-sm-7ed9a6c3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272B8",
+   "position": 158,
+   "caption": "Gem creation screen with detailed instructions typed into the multiline prompt input field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pphfxzjmgkgt5vj1nc-sm-1371e8e1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272B9",
+   "position": 159,
+   "caption": "Dropdown menu open showing available default tool options like Create image, Canvas, and Guided learning.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppnnc8bwah672c7ze4-sm-49f010e3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272BA",
+   "position": 160,
+   "caption": "Gem configuration page showing the selected Learn tool reflected in the interactive preview input bar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppdf15debdp69gwnjx-sm-f991dcb4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272BB",
+   "position": 161,
+   "caption": "Custom Gem editor displaying an uploaded reference text file in the Knowledge repository section.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp6kq54qzqjmmdm864-sm-3dfb560a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272BC",
+   "position": 162,
+   "caption": "Gem editor displaying a 'Saving Gem...' loading state in the top header bar before finalizing creation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppm2q5zsd1d4vz85x2-sm-1270a8f3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272BD",
+   "position": 163,
+   "caption": "Success modal confirming that the new Gem has been created, offering Share and Start Chat actions.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppvb2e31nhze1xytqy-sm-254efd64.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272BE",
+   "position": 164,
+   "caption": "Chat interface for a custom assistant with an input prompt bar and description.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppbba5d7vc16czb8bq-sm-8a4e201c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272BF",
+   "position": 165,
+   "caption": "Split-screen Gem editor showing AI instructions being generated with a preview pane.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppabmy9t3nb31p29vs-sm-b1bd6f2a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDC",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272BG",
+   "position": 166,
+   "caption": "Split-screen Gem builder displaying generated prompt instructions alongside a preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp21f8nmsjxjsrchj1-sm-66595031.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272BH",
+   "position": 167,
+   "caption": "Empty notebook interface with an add sources button and prompt input field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp5eqvwraswktmfff9-sm-a90b064c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272BJ",
+   "position": 168,
+   "caption": "Notebook workspace displaying an attached source chip above the prompt input field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppm7ne2frzgecxm5xq-sm-0ab67f94.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272BK",
+   "position": 169,
+   "caption": "Sources dialog with options to upload files, add from Drive, add websites, or paste copied text.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp486t15qgwfyarhqf-sm-6ef9e87e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272BM",
+   "position": 170,
+   "caption": "Website URLs dialog with a text area to paste links for notebook reference.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppq2s40jamed986egz-sm-e08df679.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272BN",
+   "position": 171,
+   "caption": "Website URLs dialog with an active Insert button to import entered links.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pptkfkwe0q7j2zt6j2-sm-fbee2eef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272BP",
+   "position": 172,
+   "caption": "Sources modal showing a web link source item being processed with a spinner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp10e8hvhnyjcgdv6p-sm-c3b456e2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272BQ",
+   "position": 173,
+   "caption": "Sources modal displaying an added website link card alongside upload options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp18svx9gj5qh7yfjp-sm-732d9044.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272BR",
+   "position": 174,
+   "caption": "AI assistant home dashboard with a sidebar listing recent chats and a centered prompt input bar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppw31syj598h4yw8xj-sm-2ed9f276.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272BS",
+   "position": 175,
+   "caption": "Open context menu options for a recent chat item in the sidebar navigation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppsaxdfbp6r8d2ky0y-sm-99114414.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AH5"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272BT",
+   "position": 176,
+   "caption": "Modal dialog displaying a text input field to confirm or rename a chat before pinning.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppc0bm5304j6xgfpxc-sm-9eda2773.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFD"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272BV",
+   "position": 177,
+   "caption": "AI assistant home screen with the newly pinned chat highlighted with a pin icon in the sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppj3kkm33nj3pyb0ep-sm-5f9f0007.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272BW",
+   "position": 178,
+   "caption": "Modal dialog with an input field displaying the current chat title to rename.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppstxt5tqvc5qyetv8-sm-3450995e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272BX",
+   "position": 179,
+   "caption": "Rename chat modal dialog with edited text inside the text input field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pptpvsaw2tcye94fk9-sm-936d9e13.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272BY",
+   "position": 180,
+   "caption": "AI chat home screen with a confirmation toast indicating the chat has been renamed.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppvfh5ht4tmvaqqw83-sm-206d49d3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272BZ",
+   "position": 181,
+   "caption": "Dialog overlay to move a chat into an existing notebook.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pppgnxk3s7g3f0g61g-sm-c335ae59.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSHV"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272C0",
+   "position": 182,
+   "caption": "Chat home screen with a prompt bar and a toast notification in the corner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppezkj75w3ercn8wp1-sm-bc4d457f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272C1",
+   "position": 183,
+   "caption": "Notebook workspace view displaying added source chats and prompt input.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pptmdw84d5xw1jj4zd-sm-de876767.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272C2",
+   "position": 184,
+   "caption": "Confirmation dialog asking to delete a chat session.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp3kwq988qyfmg6g6e-sm-49c64edb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272C3",
+   "position": 185,
+   "caption": "Main chat interface showing a confirmation toast for a deleted chat.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppm27ge5zrhc2ejze2-sm-36e0a913.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272C4",
+   "position": 186,
+   "caption": "Account popover menu displaying user details and sign out option.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppsfrw75cerbh1n3a2-sm-0cbb5282.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272C5",
+   "position": 187,
+   "caption": "Account chooser card showing signed-out status and options to switch account.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pph9r30gt1g2qkcdbg-sm-ed2e2007.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272C6",
+   "position": 188,
+   "caption": "Chat home page with a sidebar navigation and a central prompt input field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp780n9c3kgrqjbkac-sm-505ebcfb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272C7",
+   "position": 189,
+   "caption": "Main chat interface with an open settings popup menu extending from the bottom sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppexhxhdk09hg12rxe-sm-72a0633f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272C8",
+   "position": 190,
+   "caption": "Personal intelligence settings with toggles and options for memory and connected apps.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppncathkc709ryrd2c-sm-b4823021.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272C9",
+   "position": 191,
+   "caption": "Personal intelligence settings with the memory toggle switched off.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pppwxwrvn8947rfdwp-sm-1397d2f5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M6B04309G4BRAMZKSNX27AGJ"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272CA",
+   "position": 192,
+   "caption": "Connected apps settings displaying Google integration cards with toggle switches.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pprd5dhnpp55w8paxt-sm-615b1740.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272CB",
+   "position": 193,
+   "caption": "Connected apps settings showing third-party application cards with toggle controls.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pprfy4550g5kjww1k2-sm-64c9e576.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272CC",
+   "position": 194,
+   "caption": "Modal dialog prompting user confirmation to connect Google Workspace.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppzz494pdjy97b4s4s-sm-0e34f199.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272CD",
+   "position": 195,
+   "caption": "Connected apps settings showing Google Workspace successfully enabled with an active switch.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppnz5637y0qnzgpns4-sm-094b8324.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272CE",
+   "position": 196,
+   "caption": "Instruction settings page for AI responses with an add button and empty state.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppjakhjh9cw8q0rsd0-sm-a4201477.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272CF",
+   "position": 197,
+   "caption": "Dialog prompt asking what Gemini should remember, with a text input area.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppfw6k51y7cxqev4pq-sm-24624ba4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272CG",
+   "position": 198,
+   "caption": "Dialog with entered text instructions for the AI companion and a submit button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppzwb4kbqdwe2sjmhf-sm-ccf18383.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272CH",
+   "position": 199,
+   "caption": "Settings view displaying the saved AI instruction card with options to add or delete.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppcdq3444zp7swx1g3-sm-20b732d3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M82A07292E0ZWH97HXP272CJ",
+   "position": 200,
+   "caption": "Memory import interface with instructions to copy a prompt and paste the external AI response.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pprqvy1y3qxnkdm0vg-sm-6584204f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZ3",
+   "position": 201,
+   "caption": "Memory import page with pasted context text in the input box ready for submission.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp8xkhhdqg9e3g80vm-sm-3c00fadd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZ4",
+   "position": 202,
+   "caption": "Chat screen displaying Gemini's confirmation and structured breakdown of saved memories.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppkc28jpj4ek1tw2b7-sm-8ceb22eb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZ5",
+   "position": 203,
+   "caption": "Memory import screen displaying an uploaded chat archive file under import chats.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppfz06mmcq7vkwvxav-sm-e71edbf2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZ6",
+   "position": 204,
+   "caption": "Usage limits page displaying current and weekly usage progress bars alongside an upgrade banner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp5g9assz54zdd9g3z-sm-ccd56bc0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZ7",
+   "position": 205,
+   "caption": "Scheduled actions manager with template cards and an empty state for user actions.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppwx3f38hj0jmk4py1-sm-304187d1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZ8",
+   "position": 206,
+   "caption": "Create scheduled action dialog with name, instructions, frequency, and delivery time inputs.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppwm8zargzdcqz0p3q-sm-98a906ef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZ9",
+   "position": 207,
+   "caption": "Scheduled action dialog showing an open frequency dropdown with daily, weekly, and monthly options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppjf372ek1tvnwxxdt-sm-d6eec0fe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSHY",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZA",
+   "position": 208,
+   "caption": "Scheduled action creation dialog with weekly recurrence frequency selected.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pperz0zxrf264gh3rx-sm-98f60ca8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZB",
+   "position": 209,
+   "caption": "Scheduled action dialog displaying an open multiselect dropdown of days of the week.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp39p26dnz36fzr578-sm-0227743a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSHY",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZC",
+   "position": 210,
+   "caption": "Scheduled action dialog with multiple weekday checkboxes selected in an open dropdown.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp23hcprdc6zrq4w7j-sm-4fdaf487.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSHY",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZD",
+   "position": 211,
+   "caption": "Scheduled action dialog showing selected delivery days and an active create button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp8zefd7949dvrnm4s-sm-d245f038.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZE",
+   "position": 212,
+   "caption": "Scheduled action dialog with delivery time changed to 8:00 AM.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppykyymchpzkeyrxtv-sm-dba590b0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZF",
+   "position": 213,
+   "caption": "Scheduled actions manager with template cards, an active task, and a success confirmation toast.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppx7x4vyz0zcb3v20p-sm-b7e38552.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZG",
+   "position": 214,
+   "caption": "Scheduled actions manager showing action templates alongside a list of enabled recurring tasks.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pprsjhawc8yyfs4dmp-sm-875e52ea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZH",
+   "position": 215,
+   "caption": "Scheduled actions manager with prompt templates and a daily football news digest action listed.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp7v595v9063ee5qq0-sm-ea6eaa6d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZJ",
+   "position": 216,
+   "caption": "Expanded grid of scheduled action templates displaying inspiration and daily prompt suggestions.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp91m74xvcqe2sxqxt-sm-910b8b47.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZK",
+   "position": 217,
+   "caption": "Empty state view for public links management with explanatory text and a call to action button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pph3m0bcxv45vr4z9y-sm-ee314978.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZM",
+   "position": 218,
+   "caption": "Dashboard for managing scheduled actions with action templates and a list of active prompts.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppvyn18mk59dgrna2r-sm-37b99489.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZN",
+   "position": 219,
+   "caption": "Scheduled actions list with an open context menu showing Edit and Delete options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp6syey3r2dgv7emt7-sm-a7bcb289.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZP",
+   "position": 220,
+   "caption": "Confirmation dialog prompting to delete the scheduled action over the manager page.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppt4nz8w0cz1q9nw8g-sm-83abf98e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZQ",
+   "position": 221,
+   "caption": "Scheduled actions page displaying a toast confirmation that the action has been deleted.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp4a3yg4tfn3brksq3-sm-5cc5fb58.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZR",
+   "position": 222,
+   "caption": "Settings popover menu showing theme options with Light selected over an empty chat screen.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pphzf4t4yrw07h3dby-sm-4a78051b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZS",
+   "position": 223,
+   "caption": "Dark mode prompt homepage with a centered input bar asking where to start.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppsfx8bpmd6ywd7ysz-sm-8c461241.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZT",
+   "position": 224,
+   "caption": "Two-column research view with chat on the left and a generated report document on the right in dark mode.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppj0v60e0xnpez3yxv-sm-0c2f6227.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZV",
+   "position": 225,
+   "caption": "Conversation view showing an AI-generated video result and a video prompt input bar in dark mode.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp1s43m7en446zry49-sm-281d1b93.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJD",
+    "01M4YKVVYY90TWSRWF1MZYC5YC"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZW",
+   "position": 226,
+   "caption": "Scheduled actions manager featuring template cards and an active scheduled automation toggle in dark mode.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp591hwn67gnh6pw6k-sm-07988d42.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSHY",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZX",
+   "position": 227,
+   "caption": "Account management page with accordion options for membership plan, payment method, and cancellation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppsx23101gkc8q05hh-sm-00fb619a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEH"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZY",
+   "position": 228,
+   "caption": "Expanded membership cancellation accordion section displaying a cancel membership button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp9hh7p6wc7br83p8s-sm-de19c16f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEH"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRNZZ",
+   "position": 229,
+   "caption": "Warning dialog prompting confirmation before canceling membership and explaining storage loss.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppkz1sbk42j6xsr9vh-sm-1a1faba4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRP00",
+   "position": 230,
+   "caption": "Payments and subscriptions dashboard showing active subscription details with a manage option.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp184j0sc2dsq7q9j8-sm-a9faf49e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRP01",
+   "position": 231,
+   "caption": "Subscription details dialog displaying plan name, upcoming charges, payment method, and cancel link.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp7v8rgyxc18rsn04d-sm-c3a7d1c9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRP02",
+   "position": 232,
+   "caption": "Subscription cancellation confirmation dialog listing affected benefits and confirmation action buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp45znzqm0sc94cnbq-sm-8755887e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRP03",
+   "position": 233,
+   "caption": "Success dialog confirming that the subscription has been successfully canceled.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppdpqk621cghxtxz4n-sm-6fdfc2e0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRP04",
+   "position": 234,
+   "caption": "Feedback side drawer with an introductory tooltip explaining how to add a screenshot.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp5787xj3a1jfbd7w5-sm-4dd6c015.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSJM",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRP05",
+   "position": 235,
+   "caption": "Feedback side drawer with an empty description text field and screenshot capture option.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/ppqwbvmrx9md244jp5-sm-0cd12460.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRP06",
+   "position": 236,
+   "caption": "Feedback form filled with a feature suggestion text in a side drawer.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp64e68k729r5tv3hc-sm-3b0087db.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M82A5KM71XDMGNTMH0FRRP07",
+   "position": 237,
+   "caption": "Confirmation drawer confirming feedback submission with an illustration and close button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KHGDW7WCKW0N2ZS8PW6ZHK/pp3acssx08d60qr6ah-sm-e24a94cc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  }
+ ]
+}

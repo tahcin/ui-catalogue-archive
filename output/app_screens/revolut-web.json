@@ -1,0 +1,1512 @@
+{
+ "slug": "revolut-web",
+ "name": "Revolut",
+ "platform": "web",
+ "pixlpin_url": "https://pixlpin.com/apps/revolut-web",
+ "screen_count": 109,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1K1",
+   "position": 1,
+   "caption": "Marketing landing page with a bold headline over a large photo of a woman, a balance card and a log in link.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp7m2nd24qpdz9tfmc-sm-3e92d8ce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1K2",
+   "position": 2,
+   "caption": "Login form with a country code picker, phone number field, social sign-in options and a QR code.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppvp3thcw39z3pmtwb-sm-fdd330c4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M6B04309G4BRAMZKSNX27AGV"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1K3",
+   "position": 3,
+   "caption": "Login form with a phone number filled in, an active Continue button and a QR code for app login.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppx8zrmj1psmz92e29-sm-40477886.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1K4",
+   "position": 4,
+   "caption": "Error dialog saying the passcode or phone number is incorrect, with a Got it button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppg33bzw2q0tkxh6j4-sm-842b60e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1K5",
+   "position": 5,
+   "caption": "Empty six-digit passcode entry with a forgot passcode link beside a 3D padlock image.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp3z20vfjsrbwgh5dz-sm-5f9fae11.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1K6",
+   "position": 6,
+   "caption": "Passcode entry with five of six digits filled in, a back arrow and a 3D padlock image.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppz2qgm3w032nyprdj-sm-e7f092c0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1K7",
+   "position": 7,
+   "caption": "Dialog asking to approve the login in the mobile app, with a 3D phone image and two steps.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp06hd1j5bst86zdnw-sm-8667378d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1K8",
+   "position": 8,
+   "caption": "Blank light loading page with a faded logo mark in the centre.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pptp1g1m4vp54wm3wq-sm-db757e2d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1K9",
+   "position": 9,
+   "caption": "Cookie consent dialog over a dimmed home dashboard showing a zero SGD balance.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pps5ney3vgdn38q3s7-sm-ecb24ed7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEF",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1KA",
+   "position": 10,
+   "caption": "Story-style welcome modal with a 3D card and money bag illustration and an Explore button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppjvx443wezdfws3f0-sm-e2a585e1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1KB",
+   "position": 11,
+   "caption": "Home dashboard with a zero SGD account balance, quick actions and no transactions yet.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppkv0hy5wwvc8b7bv7-sm-220ffeec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1KC",
+   "position": 12,
+   "caption": "Home account view with SGD balance, quick actions and a list of recent transactions including a failed one.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppxdj1ys1wfdcm60e7-sm-76f69770.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1KD",
+   "position": 13,
+   "caption": "Cards tab listing two virtual cards, one disposable, with their expiry dates.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppmj9cfmd4hra977p4-sm-75648b2f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1KE",
+   "position": 14,
+   "caption": "Stocks tab with investment balance, invest and withdraw actions, and a grid of today's top movers.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppx1bkr0cge5cjae1r-sm-016565c2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1KF",
+   "position": 15,
+   "caption": "Side panel with details of a currency exchange transaction: status, fee, amount bought and rate.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppmaszs0es3rernjn6-sm-5727c7f1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSH8",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1KG",
+   "position": 16,
+   "caption": "Add note dialog with an empty note field and Save note button over a transaction detail panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppvyt5892qd2grz4rd-sm-14cf6cfe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1KH",
+   "position": 17,
+   "caption": "Add note dialog with a typed note in the field, ready to save, over transaction details.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp1y51ws70k4x0x3sj-sm-550e1461.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1KJ",
+   "position": 18,
+   "caption": "Account home with transactions list and a side panel showing a currency sale's details and saved note.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppm52zwk5891rgazsz-sm-921e3b82.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1KK",
+   "position": 19,
+   "caption": "Top-up form with a currency picker, an empty amount field, quick amount chips and a card payment method.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppcpeb2vry6mvx2s2g-sm-684c6f65.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1KM",
+   "position": 20,
+   "caption": "Top-up form with SGD 20 entered, quick amount chips, a card payment method and an enabled add button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppr7nqhsxgszc64dz4-sm-f6a54fe0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1KN",
+   "position": 21,
+   "caption": "Empty card details form with card number, expiry date and CVV fields and a disabled add button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppnqcks20211xm335b-sm-08aaf01b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1KP",
+   "position": 22,
+   "caption": "Card details form with an invalid card number highlighted in red and empty expiry and CVV fields.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppytwtzr649w8fh8rp-sm-444a1482.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1KQ",
+   "position": 23,
+   "caption": "Completed card details form with a Visa card number, masked expiry and CVV, and an Add SGD 20 button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp0znj7cnwxz0dpfmq-sm-47b82eea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1KR",
+   "position": 24,
+   "caption": "Failed deposit dialog with a red cross, a retry button and an option to try another method.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppttvjm6ancfqb17kp-sm-5cc5a4cb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1KS",
+   "position": 25,
+   "caption": "Modal listing ways to add money: debit or credit card, or a regular bank transfer.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppkadq3570p2jmwn71-sm-b49504ab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1KT",
+   "position": 26,
+   "caption": "Bank transfer details with copyable beneficiary, account and bank name, plus transfer limits and notes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppxbgccsgfmdhx6qab-sm-9ef03048.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1KV",
+   "position": 27,
+   "caption": "Accounts dialog listing all accounts, Singapore Dollar and US Dollar balances over a dimmed home page.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp18p23gm13vcy84b1-sm-4d218743.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1KW",
+   "position": 28,
+   "caption": "Home page showing a US Dollar account balance, quick actions and a currency exchange transaction.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pph00d3t2ftphvf1kx-sm-7f6a35e7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1KX",
+   "position": 29,
+   "caption": "Singapore Dollar account page with a zero balance, flag icon and a Statement button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp5q9heg1ae9fbgfge-sm-1fd1e3db.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1KY",
+   "position": 30,
+   "caption": "Statement form with PDF or Excel toggle, start and end month fields and a Generate button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppwjgs9k3fmnxwz4zq-sm-b58920a2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1KZ",
+   "position": 31,
+   "caption": "Month picker dialog for choosing a statement start month over the statement form.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppkh78z0d3sv4zrcv1-sm-44c59481.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1M0",
+   "position": 32,
+   "caption": "Dialog with a clock icon saying the statement is being generated and takes a few minutes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppyj4rfm92e8kwpd1j-sm-bd4df579.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1M1",
+   "position": 33,
+   "caption": "Statement form with a dark toast saying the statement is ready and a Download link.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp318w1k92ap94kfbv-sm-4ad3b411.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1M2",
+   "position": 34,
+   "caption": "Cards tab on the home page listing one virtual card with its last digits and expiry date.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppwbvsaqvhrzxg1h93-sm-2350798a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1M3",
+   "position": 35,
+   "caption": "Side panel with virtual card details and options to freeze it, unblock CVV, or open settings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppws8wxv5g6fmx5zgr-sm-32463527.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1M4",
+   "position": 36,
+   "caption": "Side panel showing a pink disposable virtual card with options to unblock CVV and open settings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp6gbcbamvxbkzhj7p-sm-adc1f20f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1M5",
+   "position": 37,
+   "caption": "Frozen virtual card shown faded in a side panel with an unfreeze option and a frozen label in the list.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pptxxg5w3v172za3k0-sm-a417dd29.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSFH",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1M6",
+   "position": 38,
+   "caption": "Dialog asking to unblock the card PIN and CVV for three more attempts, with confirm and cancel buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppykdaaqcxk8qqvk14-sm-3264ba78.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1M7",
+   "position": 39,
+   "caption": "Success dialog with a checkmark confirming the card PIN and CVV have been unblocked.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pppahba8244d8k6ep6-sm-c098819b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1M8",
+   "position": 40,
+   "caption": "Card settings page for a disposable Mastercard with a single red Terminate card option.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp8wbrkv6c0ehnphgw-sm-aae9a05e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1M9",
+   "position": 41,
+   "caption": "Terminate card confirmation dialog warning the action is irreversible, with Cancel and Confirm buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp3c13t1v56genn6ze-sm-928d09ca.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1MA",
+   "position": 42,
+   "caption": "Success modal with a checkmark confirming the card was terminated and permanently removed.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp632cv23ky1vdx2m0-sm-4145f90c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1MB",
+   "position": 43,
+   "caption": "Home page Cards tab listing one remaining virtual card with its expiry date, beside a side menu.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppebxf5ptrct684htn-sm-b91360f9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1MC",
+   "position": 44,
+   "caption": "Stocks home with a market news story, a grid of popular stock logos with price changes, and transactions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp636hhc976m9rmt45-sm-04eda6db.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1MD",
+   "position": 45,
+   "caption": "Stocks home scrolled to popular stock logos, recent buy and sell transactions and regulatory disclaimers.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppc7rgg5wf6h1adezb-sm-c39b1e2f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1ME",
+   "position": 46,
+   "caption": "Invest page with available balance, stock search, top movers grid and most traded stock cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppmqnytam0a8x9nmy7-sm-2f98552f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1MF",
+   "position": 47,
+   "caption": "Invest page with popular stocks grid and stock collection cards with 3D images for new and tech stocks.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppprt8adwwasp5235y-sm-2a069603.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1MG",
+   "position": 48,
+   "caption": "Invest search with an Apple stock query, available balance and a single matching result row with price.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp88c8a2jqde5rmhq5-sm-d5658757.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1MH",
+   "position": 49,
+   "caption": "Apple stock overview with buy and sell buttons, key stats, analyst rating bars and an intraday price chart.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp7zjj3ehyapbpzjrp-sm-d7a0d45d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1MJ",
+   "position": 50,
+   "caption": "Apple stock financials tab with annual income statement and balance sheet bar charts beside a price chart.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppmf64ze7pr6cezaaf-sm-242336ad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1MK",
+   "position": 51,
+   "caption": "Apple stock news tab listing dated headlines with ticker changes and thumbnails next to a price chart.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp04719axn2p1326tv-sm-86571026.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSF3",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1MM",
+   "position": 52,
+   "caption": "Apple stock orders tab showing no pending orders and trading disclosures beside a price chart.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppgfxea2n1mf4kp0dx-sm-68135fbd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1MN",
+   "position": 53,
+   "caption": "Apple stock transactions tab with dated buy and sell entries, share amounts and prices beside a price chart.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppzar300dnkyypq9qf-sm-a8027eb7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1MP",
+   "position": 54,
+   "caption": "Apple stock overview with analyst price targets in dollars beside a one-day line price chart.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppxyvwv6m8xsswr89e-sm-1a12c74a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1MQ",
+   "position": 55,
+   "caption": "Apple stock overview with analyst price targets switched to percentages next to a daily price chart.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppm4czv0crfttft6h5-sm-af9356ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1MR",
+   "position": 56,
+   "caption": "Apple stock price chart set to one month with a crosshair tooltip showing a date and price.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppbv9z8nrc88g3bygk-sm-5eecdd8f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1MS",
+   "position": 57,
+   "caption": "News article about Apple shareholders with headline, source details and a stock ticker photo.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp5fgt3c4h0a98xzpp-sm-b840faf8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1MT",
+   "position": 58,
+   "caption": "Scrolled news article body text with a sticky headline bar and regulatory disclaimer footer.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp7w48agvft3ycjsz2-sm-3484b37c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1MV",
+   "position": 59,
+   "caption": "Stock buy form with share and USD amount fields, live price and an order type toggle.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pppcg1mne0rhs6ncq0-sm-c4ce4819.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1MW",
+   "position": 60,
+   "caption": "Dialog for setting a limit price with an empty USD amount field over the stock buy form.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppr04wbx4jx1f13vv4-sm-de6ae024.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1MX",
+   "position": 61,
+   "caption": "Limit price dialog with a dollar amount entered and an active Continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp0cvjsnvfc29mhyby-sm-d177a3ef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1MY",
+   "position": 62,
+   "caption": "Limit order buy form showing the set limit price and a 90-day expiry with edit links.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppzd8wbhtryg6mzajp-sm-3703f66b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1MZ",
+   "position": 63,
+   "caption": "Limit order buy form with the expiry changed to a specific date and the limit price set.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppn3hcqrtvgmyp27qc-sm-21d55024.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1N0",
+   "position": 64,
+   "caption": "Completed limit order form buying one share with total cost, fee note and an active Buy button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp45hk9tj6dsm6yw9a-sm-e6dcf365.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1N1",
+   "position": 65,
+   "caption": "Order review summary listing shares, limit price, fees, total cost and expiry above a Submit button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp1qsw29nj277pzx1h-sm-663ca49a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSFN",
+    "01M6B04309G4BRAMZKSNX27AGJ"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1N2",
+   "position": 66,
+   "caption": "Success dialog with a checkmark saying the order was transferred, over the order summary.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppe9vn6f8234yn3swd-sm-c1fedc70.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSH7"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1N3",
+   "position": 67,
+   "caption": "Stock detail page with buy and sell buttons, orders tab showing a pending limit buy, and an intraday price chart.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppdct533akv4dfc4cr-sm-ec4de5ef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1N4",
+   "position": 68,
+   "caption": "Expiry date dialog with radio options for 90 days, today, 6 months or custom, over a limit buy order form.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppn5yf2cwsbgan0h70-sm-56abcb85.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1N5",
+   "position": 69,
+   "caption": "Expiry date dialog with custom option selected and an expiry date field showing 25 February 2025.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp7xxyw64nx5z614y0-sm-b559a173.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1N6",
+   "position": 70,
+   "caption": "Calendar dialog for picking an order expiry date in February 2025, with past days greyed out.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppr6r9dd6w6tp8n1tq-sm-60fefd54.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1N7",
+   "position": 71,
+   "caption": "Expiry date dialog with custom option chosen and 28 February 2025 filled in, ready to schedule.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppqbk7pcg7cbm4eesw-sm-35560340.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1N8",
+   "position": 72,
+   "caption": "Dialog warning that dollar-based and fractional share orders are unavailable for limit orders.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pphvza7cc79dkgb4pq-sm-bdbc2ec3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1N9",
+   "position": 73,
+   "caption": "Fee breakdown popup listing a stock fair usage fee over a limit buy order summary.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppn05x3465j7954wvv-sm-7a16d181.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1NA",
+   "position": 74,
+   "caption": "Fee breakdown popup expanded to explain the stock fair usage fee outside the free-trade allowance.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp1vqhnn2m1q69ge65-sm-c6e76961.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1NB",
+   "position": 75,
+   "caption": "Pending limit buy order for AAPL showing shares, limit price, estimated cost, expiry and a cancel chip.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp7syph5e0kce7f5gt-sm-4412a041.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1NC",
+   "position": 76,
+   "caption": "Dialog asking to confirm canceling a pending stock order with Yes, cancel and No buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppdcka5rmj6bdyns8z-sm-0222e464.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1ND",
+   "position": 77,
+   "caption": "Modal with a checkmark confirming the stock order has been cancelled over the order details.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp93d2ph48retcmm13-sm-bed011c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1NE",
+   "position": 78,
+   "caption": "Sell stock form converting one AAPL share to USD with fee note and a disabled sell button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppb6nct285bvtkk1hg-sm-ca81c7e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1NF",
+   "position": 79,
+   "caption": "Empty sell stock form with AAPL and USD amount fields showing owned shares and balance.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppc9e6zctbbxmq14zh-sm-99ae32c2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1NG",
+   "position": 80,
+   "caption": "Sell stock form filled with all owned fractional AAPL shares and a minimum order value warning.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp958hfsmbzkpqtrhe-sm-3ec8cb55.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1NH",
+   "position": 81,
+   "caption": "Sell order review listing shares, price, traded value, fees, total credit and settlement date.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppgnhanxe20dyjf6g5-sm-81cb7bd5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1NJ",
+   "position": 82,
+   "caption": "Success dialog saying the order has been transferred over a dimmed sell order review.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppy199mt9n062r8s1x-sm-8ead58b0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1NK",
+   "position": 83,
+   "caption": "Apple stock page with buy and sell buttons, pending sell order and a large intraday price chart.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppvpsqw25kdf9aeqcn-sm-c9ef26c9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1NM",
+   "position": 84,
+   "caption": "Hub page with a sidebar menu and an Essentials section holding a single Cards tile.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppn4fsf5ff33br9d3v-sm-4d9b791a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1NN",
+   "position": 85,
+   "caption": "Cards page listing one virtual card with its last digits and expiry date.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp78dwhmpjs48tfk56-sm-b5f384b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1NP",
+   "position": 86,
+   "caption": "Profile menu with help, language, security options, privacy, about us and log out rows.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppwhkpt2v0typ5z43f-sm-f8a023a0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1NQ",
+   "position": 87,
+   "caption": "Help center with a search field and a list of topic categories like cards, transfers and crypto.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppksz33pfas11vm4kt-sm-35f8042f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSED"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1NR",
+   "position": 88,
+   "caption": "Help search results listing matching articles for the query \"create\".",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppef2bq459vnyjk9f2-sm-1dc08402.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1NS",
+   "position": 89,
+   "caption": "Skeleton placeholders shown while a help article page loads.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppd2s2cgehhtf9d8cx-sm-728c19c2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDC",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1NT",
+   "position": 90,
+   "caption": "Help article about exchange rates with headings, bullet steps and inline links.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppj7tqcawxen6pz39s-sm-a17b4596.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1NV",
+   "position": 91,
+   "caption": "Language picker dialog listing languages with flag icons over the dimmed profile page.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppwzyk1sq9s3b765r4-sm-fcf7b374.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1NW",
+   "position": 92,
+   "caption": "Profile menu shown in Bulgarian after switching the app language.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp2xhr8hys9vf17jd2-sm-16713c55.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1NX",
+   "position": 93,
+   "caption": "Issue picker listing fraud-related problems like scams, lost phone and unrecognised payments.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pphzep999rp279pbaz-sm-170a46bf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSHS"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1NY",
+   "position": 94,
+   "caption": "Instructions to find a transaction to report, with a list illustration and a View transactions button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppp4530zr4x2v8ehs2-sm-43494b22.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSED"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1NZ",
+   "position": 95,
+   "caption": "Blank page with a centered 'Something went wrong' error heading and a back arrow.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp9fern0ckm6tmarvq-sm-5c19d4fb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1P0",
+   "position": 96,
+   "caption": "Lost or stolen device recovery intro listing three numbered steps with a Get started button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppxhzq20hn39rjry1b-sm-f76f29f6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSED"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1P1",
+   "position": 97,
+   "caption": "Secure account steps with collapsed sections to log out devices and freeze cards, plus a Confirm button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppzmk1gbj1phwrj88x-sm-3aba023a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1P2",
+   "position": 98,
+   "caption": "Expanded device list with checkboxes for choosing which devices to log out, above a freeze cards section.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppppstcxfw0ftj3dbt-sm-49acb2d7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1P3",
+   "position": 99,
+   "caption": "Identity verification page with a QR code to scan and finish a selfie check on a phone.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppe33s175w93ab9wmj-sm-1951df5f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M6B04309G4BRAMZKSNX27AGV"
+   ]
+  },
+  {
+   "id": "01M6B3RS3R5KVHSS73SDMYQ1P4",
+   "position": 100,
+   "caption": "Verification waiting page asking the user to keep the page open until the phone selfie check finishes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp17svwxp49c7mtq3s-sm-17b5748a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M6B3S5HVF0EE6CVAHA5TP2Q6",
+   "position": 101,
+   "caption": "Create new passcode step with six empty digit boxes split into two groups.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp1jf2ymcps2ctjqqg-sm-a404f945.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M6B3S5HVF0EE6CVAHA5TP2Q7",
+   "position": 102,
+   "caption": "Confirm new passcode step with digit boxes partly filled with masked dots.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp65nq3bzjfq4ndt4s-sm-476cca82.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M6B3S5HVF0EE6CVAHA5TP2Q8",
+   "position": 103,
+   "caption": "Device management list of mobile devices and web browsers with Remove access and Log out buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp1cw8cpgpy1q33xr6-sm-0125e837.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6B3S5HVF0EE6CVAHA5TP2Q9",
+   "position": 104,
+   "caption": "Device detail for an iPhone 14 Pro with a location map, last activity, login date and a remove access button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp88z4f627jkhkhhzf-sm-e5d4272a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M6B3S5HVF0EE6CVAHA5TP2QA",
+   "position": 105,
+   "caption": "Empty passkeys page with a 3D person-and-key icon and a note that passkeys will appear here.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp7tfh49h9z662j4wp-sm-fd5589be.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M6B3S5HVF0EE6CVAHA5TP2QB",
+   "position": 106,
+   "caption": "Privacy settings with marketing, promotions and messaging toggles, some switched on.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppc1brax1vmqr6ntxe-sm-0570dcf3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6B3S5HVF0EE6CVAHA5TP2QC",
+   "position": 107,
+   "caption": "Privacy settings with marketing and promotion toggles turned off and friend messaging still on.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp1qb8vgxrbem96b03-sm-6bcd618f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6B3S5HVF0EE6CVAHA5TP2QD",
+   "position": 108,
+   "caption": "About us page with links to the blog, the community and social media profiles.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/ppvbnzk5cdr22zbdqk-sm-90a3fd04.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M6B3S5HVF0EE6CVAHA5TP2QE",
+   "position": 109,
+   "caption": "Logged-out notice explaining the session ended due to inactivity, with a shield logo and log in link.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6AYYQ0830NHAZSE6MH7YBT9/pp1hnzv741h1mpc485-sm-f2775bd2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4054 @@
+{
+ "slug": "mindtrip",
+ "name": "Mindtrip",
+ "platform": "web",
+ "pixlpin_url": "https://pixlpin.com/apps/mindtrip",
+ "screen_count": 291,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403AV",
+   "position": 1,
+   "caption": "Landing page with bold headline, call-to-action buttons, and cloud-themed travel imagery.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp99ncxxc9bbezn4ge-sm-01ff6954.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403B4",
+   "position": 2,
+   "caption": "Onboarding introduction highlighting travel assistant benefits with a split image layout.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pps7vm9ka6dves8nrz-sm-98b17b49.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403B5",
+   "position": 3,
+   "caption": "Completion screen displaying prompt suggestions and action buttons with a city background photo.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp62yzbsmaypnx08f6-sm-429937f0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEG"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403B6",
+   "position": 4,
+   "caption": "Verification dialog overlay requesting a confirmation code sent via email.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppew3d4dvmyg3pqsea-sm-54a4a7a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403B7",
+   "position": 5,
+   "caption": "Verification dialog with a six-digit security code entered in the text field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppypgmam2sj4crear2-sm-48732ed7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403B8",
+   "position": 6,
+   "caption": "Success modal confirming email verification with a close button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp0vqx6jkwjpds2esx-sm-df643c69.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403B9",
+   "position": 7,
+   "caption": "AI travel planning interface with recommendations in a side feed and locations plotted on a map.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppjqwgvdpar08ged8f-sm-4f97e0c4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJG",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403BA",
+   "position": 8,
+   "caption": "Name and location input fields for travel assistant setup with an illustrative side photo.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppehcga5twa5wyb3rx-sm-3397ea07.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403BB",
+   "position": 9,
+   "caption": "Travel assistant onboarding form for entering name and location alongside a vibrant vacation photo.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppxxtqzrrh4dage4c8-sm-eb55e997.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403BC",
+   "position": 10,
+   "caption": "Profile setup form with filled details and optional home and work address fields.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp4sjjsk32z81gqff6-sm-131ad171.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403BD",
+   "position": 11,
+   "caption": "Voice and personality selection options for an AI assistant with Neutral tone selected.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp0yztpyb36rqbye3q-sm-5af64716.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403BE",
+   "position": 12,
+   "caption": "AI assistant voice and personality preferences with Casual tone selected.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppz5jb59hy2dxt95za-sm-5d6be7e4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403BF",
+   "position": 13,
+   "caption": "Travel history setup with Google Calendar sync option and buttons to add places.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp4rdstbd8qf2jkgv3-sm-eb8328b6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403BG",
+   "position": 14,
+   "caption": "Calendar connected confirmation with a search field to add favorite places visited.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppaaxyk7tbsn3rddwj-sm-49f04e5b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403BH",
+   "position": 15,
+   "caption": "Destination selection with added country tags and an evening cityscape photo panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppx1ak3wn65f8hm4sp-sm-4e5ec5ca.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403BJ",
+   "position": 16,
+   "caption": "Travel preference setup with favorite places chips and destination search field beside city photo.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppdh78mkk6e4mv2k9d-sm-1ac31615.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403BK",
+   "position": 17,
+   "caption": "Travel preference form showing selected places with shrine torii gate photo on right.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp3prvhrahgy1n4r2q-sm-6bdb98be.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403BM",
+   "position": 18,
+   "caption": "Voice interview intro step explaining conversational travel style discovery next to city photo.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppfswdc3pm92js41f2-sm-daa6c720.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403BN",
+   "position": 19,
+   "caption": "Interest selection screen with hobby chips and an optional open text note input beside city photo.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppdjya02acvzmv3x68-sm-f2c3a846.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403BP",
+   "position": 20,
+   "caption": "Completed preference checklist with selected weekend activities and custom notes.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp8txbc2pzqcvmj6r5-sm-dd554996.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403BQ",
+   "position": 21,
+   "caption": "Google account permission dialog requesting calendar access authorization.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppetykd2wkxty3cn9b-sm-9a68f23c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403BR",
+   "position": 22,
+   "caption": "Connected calendar confirmation and travel places setup with 3D travel illustration.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp55hkyr0ssa6t1mjj-sm-e6da2bac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403BS",
+   "position": 23,
+   "caption": "Active AI voice interview screen displaying spoken transcription and waveform audio indicator.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppn5bnrz32drr4bx1y-sm-49d3dccb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSJ3",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403BX",
+   "position": 24,
+   "caption": "AI assistant thinking status displayed beside an interactive map of Japan.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppkmg4a6n2sc3xrf8f-sm-a8c1093c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403BY",
+   "position": 25,
+   "caption": "Multi-day travel itinerary generated by AI shown beside an interactive regional map with pinned stops.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppf6wqqpy6bvvp449e-sm-d59b7da4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403BZ",
+   "position": 26,
+   "caption": "Flight itinerary options with pricing displayed next to an interactive regional travel map.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp64md008d9yqa30bj-sm-f113b2b5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403C0",
+   "position": 27,
+   "caption": "AI itinerary chat beside an interactive travel route map in a split view.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppqyjtv7g8z2jxcesj-sm-9ebf129c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403C1",
+   "position": 28,
+   "caption": "Chat input popover with file upload, link, and receipt options over an itinerary view.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppxw0q8qc3by7wzsn9-sm-a7e021ec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403C2",
+   "position": 29,
+   "caption": "Chat input showing an attached photo thumbnail with a prompt placeholder.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pptdqdhkq9s69dcyyc-sm-870fc189.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403C3",
+   "position": 30,
+   "caption": "Chat input with an attached image thumbnail and typed request to add the location.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp9xq9et6jrsqhr4mb-sm-7c05754f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403C4",
+   "position": 31,
+   "caption": "Sent photo message in conversation while AI generates the itinerary response.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp7ema9x3yfmdvmn0p-sm-9442558c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403C5",
+   "position": 32,
+   "caption": "AI response identifying beach from photo and updating itinerary next to map.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp62bqwkjm0gqpym83-sm-60619935.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403C6",
+   "position": 33,
+   "caption": "AI travel assistant split-screen with an open dialog to paste a video or article link.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp948yt84xj5g6ckdg-sm-ef75c4c4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403C7",
+   "position": 34,
+   "caption": "AI trip planner interface with a pasted YouTube link in the add link field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppr8fzvnb2j6zfgq5n-sm-ecff4ca6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403C8",
+   "position": 35,
+   "caption": "AI chat travel planner displaying an attached video thumbnail in the message input.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppwrz4b8fyke0whb7t-sm-63cd3074.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403C9",
+   "position": 36,
+   "caption": "AI trip chat with prompt to create a new day itinerary from the attached video.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp8pnqsgjf4xsmwtk3-sm-c5b60cbc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403CA",
+   "position": 37,
+   "caption": "AI itinerary chat response showing waterfall travel recommendations and updated map locations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppmnjwbyrg2fygrvm8-sm-c605ac35.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403CB",
+   "position": 38,
+   "caption": "Travel planning dashboard with an AI chat prompt on the left and recommended places and guides on the right.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp36pbshvz1xsgsv57-sm-e20d8a26.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403CC",
+   "position": 39,
+   "caption": "AI chat interface in voice listening mode with travel suggestions on the side panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppnxz2299nbw0dzwqf-sm-42201232.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403CF",
+   "position": 40,
+   "caption": "AI flight recommendations with price details, watch search toggle, and a destination map.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp2aw0d46rg9z9jgdp-sm-1fcbcbe8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403CG",
+   "position": 41,
+   "caption": "Split view of an AI trip planner conversation and an interactive map showing an attraction preview card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppdd8wcstdwhh0yajb-sm-010e3aa3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJG",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403CH",
+   "position": 42,
+   "caption": "AI chat itinerary beside an attraction overview panel with a photo gallery and description.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp10zvesx9359hnb2k-sm-34542369.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403CJ",
+   "position": 43,
+   "caption": "Trip planning chat next to suggested travel questions and related guide recommendations.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppb2r66nsq1nvb1c7a-sm-5ea7e3e2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403CK",
+   "position": 44,
+   "caption": "AI itinerary chat beside a grid of curated guides mentioning the selected destination.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppgbsrtbe46e6dzs2j-sm-288987fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403CM",
+   "position": 45,
+   "caption": "AI itinerary chat next to a list of bookable activities, day tours, and workshops.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp1sdb8hec9fh86xc0-sm-63a3a472.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403CN",
+   "position": 46,
+   "caption": "AI chat view beside attraction review statistics, external source ratings, and pros and cons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp9yjs8htxawjz7xqj-sm-e6e2aba0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHF",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403CP",
+   "position": 47,
+   "caption": "AI chat trip plan alongside a detailed pros and cons breakdown for visiting the landmark.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp36erxsvzfgnwt4vx-sm-48665c2b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHF",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403CQ",
+   "position": 48,
+   "caption": "AI trip chat next to community traveler mentions and an embedded location map.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppkx7b95s7res3rp9s-sm-de26d0f2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403CR",
+   "position": 49,
+   "caption": "Split view of an AI travel itinerary chat alongside an attraction detail panel with an interactive map.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppnbeh04c5sf77c70k-sm-93c4c161.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403CS",
+   "position": 50,
+   "caption": "Add review modal with emoji experience ratings, optional comment field, and photo upload option.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppsrmpb1yq3cdtmvdm-sm-66c02a6e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403CT",
+   "position": 51,
+   "caption": "Review modal showing tag chips for standout features after selecting a rating.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppf9sykmana7qbz59g-sm-3cdd59c8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403CV",
+   "position": 52,
+   "caption": "Review modal with selected standout attribute chips and an empty comment box.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppr8pjkjeddxnv4cx7-sm-e61bb43b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403CW",
+   "position": 53,
+   "caption": "Review modal filled out with selected tags and typed comments ready to submit.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppkbtyzgszee6tdzjs-sm-94ac25e1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHF",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403CX",
+   "position": 54,
+   "caption": "Attraction detail reviews panel with a toast notification confirming the published review.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppnnm04skr5mhqezvc-sm-9b0461b5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSHF",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403CY",
+   "position": 55,
+   "caption": "Dialog over chat and attraction detail to save a location to an existing or new collection.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppgyb7f80zy5yr6a31-sm-b5f06c00.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403CZ",
+   "position": 56,
+   "caption": "Dialog for creating a new collection with a name input field and public visibility toggle.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pphcxkdfcfrkxe3vy3-sm-afdcbca7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403D0",
+   "position": 57,
+   "caption": "Dialog to create a collection with the name Nature entered and an active Create button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp2p9m4janqnhfddka-sm-9566101e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403D1",
+   "position": 58,
+   "caption": "Split view of AI trip itinerary and attraction details with a toast confirming item saved.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppew9phtvwpr64c70t-sm-b63f57e1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403D2",
+   "position": 59,
+   "caption": "Itinerary chat and attraction details with a floating audio player playing overview audio.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pph7r79p2xaebacddt-sm-b82aabbc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ3",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403DE",
+   "position": 60,
+   "caption": "Interactive map showing a road trip route across East Java and Bali with pinned locations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppy72djq2837qb38zz-sm-6ecba4d1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403DF",
+   "position": 61,
+   "caption": "Split view of AI chat itinerary recommendations alongside an interactive map with filter dropdown menu.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppt6jec2sptmc3qen7-sm-e1463e9e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403DG",
+   "position": 62,
+   "caption": "Split view showing AI chat itinerary on the left and filtered road trip map route on the right.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppsppqx81qajdypd1w-sm-2c5cd64b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403DH",
+   "position": 63,
+   "caption": "Modal dialog to enter a trip destination with a text input field and road trip switch.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppg92x0m755knf910d-sm-999e2d75.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403DJ",
+   "position": 64,
+   "caption": "Destination search modal with autocomplete search results for Bali in a dropdown list.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp2xjx50n0dsb2q766-sm-0634335b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGH"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403DK",
+   "position": 65,
+   "caption": "Destination setup modal showing selected location Bali and an add location button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppjtk2kpztgnjvd5y5-sm-9db2bfc1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403DM",
+   "position": 66,
+   "caption": "Trip destination modal displaying multiple selected locations with reorder and delete options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppkx95pqvzewtnvfv1-sm-de43310c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403DN",
+   "position": 67,
+   "caption": "Destination configuration dialog with the road trip toggle switch enabled.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp0tfpmp9sbqnbf26j-sm-74feec1e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403DP",
+   "position": 68,
+   "caption": "Modal configuring stay duration in days for each destination on a road trip.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppsxvvafv3cqs75gvy-sm-26e1c613.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403DQ",
+   "position": 69,
+   "caption": "Split-view workspace with an AI chat assistant on the left and a world map on the right.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp9a8nj6rvrrwfegnt-sm-636850ec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403DR",
+   "position": 70,
+   "caption": "Location modal with a saved destination and an input field for adding another place.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppe9hdr6wpbwtb6ntc-sm-562d910e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403DS",
+   "position": 71,
+   "caption": "Location modal with an unrecognized place entered and an inline error message.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppgvaqmy5t0mqabj2e-sm-993a359a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403DT",
+   "position": 72,
+   "caption": "Modal showing two selected trip destinations with a button to add more locations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppjjsvbv3j1bv4hh0k-sm-17d25b0c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403DV",
+   "position": 73,
+   "caption": "Location modal with an open dropdown menu to select a destination role like Stay or Depart.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppvgn17q5j541hknzy-sm-51287c19.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403DW",
+   "position": 74,
+   "caption": "Modal displaying trip destinations with duration options enabled after activating road trip mode.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppx2wpmdt7607cd2nw-sm-5fd518dc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403DX",
+   "position": 75,
+   "caption": "Destination modal showing two days assigned to a location in road trip planning mode.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppspydsdxspsb0c232-sm-817b0f9e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8A96KFWTCXGTXPPNPX403DY",
+   "position": 76,
+   "caption": "Trip planning split view with an AI chat conversation, interactive map, and top dropdown menu open.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppa9re6777t8f173sy-sm-274b20bb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQ0",
+   "position": 77,
+   "caption": "Confirmation modal to delete a trip displayed over an itinerary chat and map view.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppe7xersjv1rbvw00a-sm-fe656d21.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQ2",
+   "position": 78,
+   "caption": "Date picker modal with calendar months displayed over the trip planner workspace.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp8405g4be60aw41b8-sm-a78acac1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQ3",
+   "position": 79,
+   "caption": "Calendar modal with selected August dates highlighted and an update button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp1gqknwskkppxrewz-sm-bbd214ec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQ4",
+   "position": 80,
+   "caption": "New AI chat prompt page alongside a regional map with updated trip travel dates.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppvvpaqnpk9vpyxeec-sm-f405ab3c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQ5",
+   "position": 81,
+   "caption": "Trip duration modal with day count stepper and month picker cards over a chat and map view.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pptwbbpsxm755j6wfg-sm-22ff2430.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQ6",
+   "position": 82,
+   "caption": "Trip duration popup with September selected and an update button over the main chat interface.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppqjq1nq1v1zdts45z-sm-bdd4e286.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQ7",
+   "position": 83,
+   "caption": "AI travel assistant chat interface with side navigation, chat greeting, and an interactive world map.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppwbqwnng21csqpc0m-sm-150cb3d0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQ8",
+   "position": 84,
+   "caption": "Traveler selection popup dialog with steppers for adults, children, infants, and pets.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppwq4bfvpnzymj86pz-sm-ba962a78.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQ9",
+   "position": 85,
+   "caption": "Traveler selection dialog with pet count adjusted to one and an update button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp5s94ng74xkw8v5h6-sm-89485c80.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQA",
+   "position": 86,
+   "caption": "Travel planning chat interface featuring an input field and a regional map view.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppns1995c8tcq3meeq-sm-f8b2bd76.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQB",
+   "position": 87,
+   "caption": "Modal dialog over travel planning chat to select a budget range using radio options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp6d2ay37f9nstcttt-sm-f82c882a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQC",
+   "position": 88,
+   "caption": "Modal dialog with sensibly priced budget selected, ready to update travel preferences.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp9mvazgcnmn7jnvkh-sm-212a8c00.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQD",
+   "position": 89,
+   "caption": "Split screen layout with an AI travel planning prompt and text box alongside an interactive map.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp5n0dg6nwe75a78xt-sm-daf2f011.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQE",
+   "position": 90,
+   "caption": "Invite people dialog overlay with an email input field and trip preview card.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppg3gjyk41jxfbh944-sm-2ecf921d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQF",
+   "position": 91,
+   "caption": "Invite modal with an entered email and an optional personal note input field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppvh8x68w1ds7mtzpx-sm-2998ce7f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQG",
+   "position": 92,
+   "caption": "Invite modal showing a recipient email and a typed message with a character counter.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp94akt6sqaa2b40bp-sm-09bec7ee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQH",
+   "position": 93,
+   "caption": "Invite dialog displaying the trip owner and the newly invited member in a list.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppp3q8r3hpz0a2k4d4-sm-2d0ccb4e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSHC"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQJ",
+   "position": 94,
+   "caption": "Itinerary chat guide pane with recommended stops alongside a synchronized route map.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppvkceet4j6v24150t-sm-e90e0fdf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQK",
+   "position": 95,
+   "caption": "Invite modal with email input, member list, and an open options menu showing Resend and Cancel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppyn6qst06r25fnxcd-sm-011c83c0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQM",
+   "position": 96,
+   "caption": "Invite people dialog displaying email input and invited owner status after canceling an invitation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppjnjwqcpk5gvffnv7-sm-c031685c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQN",
+   "position": 97,
+   "caption": "Invite modal with an invitation link copied confirmation toast at the bottom.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp6d7wb4nv6tsahs3x-sm-71a55acb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQP",
+   "position": 98,
+   "caption": "Group chat interface with a welcome message on the left and a map overview of Bali on the right.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppfq6phrgnja25xkaj-sm-7d18a837.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQQ",
+   "position": 99,
+   "caption": "Group chat thread showing sent messages alongside an interactive trip map on the right.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp3x1tkazt0d00jj50-sm-997584e0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQR",
+   "position": 100,
+   "caption": "Group chat interface for trip planning displayed alongside an interactive route map.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp6yht7b63hk74f45k-sm-c308da19.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQS",
+   "position": 101,
+   "caption": "Trip chat interface with an open emoji picker popover over the message input.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp4gr0sncjdw2nn3z2-sm-4ddacc4f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQT",
+   "position": 102,
+   "caption": "Group trip chat with an emoji added to the text input bar beside the destination map.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppm21t0aabqph2hk8t-sm-b55bf62c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQV",
+   "position": 103,
+   "caption": "Group chat input displaying an open mention suggestion dropdown menu.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp6mq8etfjj2tahwmh-sm-e7d1da57.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQW",
+   "position": 104,
+   "caption": "Group chat text input populated with a message, emoji, and mention tag next to the itinerary map.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppc9tahz3zy0dyytjm-sm-fb400bdb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQX",
+   "position": 105,
+   "caption": "AI travel planner chat split with a day one Tokyo trip itinerary and place recommendations.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppgzmb41efbakgfgyw-sm-028dbb38.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQY",
+   "position": 106,
+   "caption": "AI trip planning conversation alongside a detailed day two itinerary for Mount Fuji.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp2hhmxf3ymm3qs4r0-sm-ba81827c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NQZ",
+   "position": 107,
+   "caption": "AI chat assistant next to trip ideas featuring restaurant cards in Tokyo.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppk6bjdw1en6befzqq-sm-6b14ef0e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NR0",
+   "position": 108,
+   "caption": "AI conversation paired with an empty bookings tab prompting users to add travel receipts.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pphazdeb52h3ttk63j-sm-91420d9c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NR1",
+   "position": 109,
+   "caption": "AI travel assistant paired with a weekly calendar view of scheduled Japan trip events.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppgpwp0gxwzb2nt089-sm-289e1a42.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NR2",
+   "position": 110,
+   "caption": "AI trip chat interface displaying a side tab with conversation threads for the trip.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppyt2sjjaqcks6exnf-sm-f6aeac10.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NR3",
+   "position": 111,
+   "caption": "AI trip planner showing an empty media tab with an illustration and button to add inspiration.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppnmek87kqrz4gy77d-sm-a534ea65.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NR4",
+   "position": 112,
+   "caption": "AI travel assistant split-screen view with chat recommendations on the left and trip itinerary on the right.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppn1xfxt2a45fpe194-sm-a15df1a2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NR5",
+   "position": 113,
+   "caption": "Trip itinerary panel showing an editable trip title with an edit pencil icon in the itinerary view.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppszy4c5qf9th7kh9k-sm-6d6ae081.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NR6",
+   "position": 114,
+   "caption": "Inline editing of the trip title in the itinerary panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppmcctdcegbt9z35bk-sm-20173767.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AH2"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NR7",
+   "position": 115,
+   "caption": "Itinerary view displaying the updated trip title alongside the ongoing AI chat conversation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp7smdthn22akzfbmm-sm-f1c1cf39.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NR8",
+   "position": 116,
+   "caption": "Edit title dialog modal over the itinerary workspace with an input field to rename a day.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pppjva3ymy6swg3w61-sm-e548d896.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NR9",
+   "position": 117,
+   "caption": "Edit title modal with updated day title text typed in the input field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pps867bcyw31tm7ft6-sm-cce4cbfe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NRA",
+   "position": 118,
+   "caption": "Itinerary view showing the newly updated day header label in the schedule list.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppb6pm2jwp4y9hj7sa-sm-cb7babae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NRB",
+   "position": 119,
+   "caption": "Split-screen view with an AI travel chat conversation and an itinerary panel showing activities.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp527kthq6j1kj7ne6-sm-9ec206da.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NRC",
+   "position": 120,
+   "caption": "AI travel chat paired with an itinerary panel displaying an interactive map of Bali locations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp9080fvqnq2ncwwn8-sm-e96c3727.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NRD",
+   "position": 121,
+   "caption": "AI travel chat with an open dropdown menu showing options to add, remove, or edit an itinerary day.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppsfmfqd3ea601qn98-sm-2f33bccf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NRE",
+   "position": 122,
+   "caption": "AI travel chat alongside an itinerary panel with a newly added day ready for activities.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp73mgfpx6c31wd3pj-sm-1523f20b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NRF",
+   "position": 123,
+   "caption": "Trip itinerary pane with an open search dialog to find and add destinations or experiences.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pphzp9t2171gm676rj-sm-b39e16e2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NRG",
+   "position": 124,
+   "caption": "Custom activity tab inside an itinerary planning overlay with a category selection dropdown.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppdtdshkewmneywz9p-sm-733d0013.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NRH",
+   "position": 125,
+   "caption": "Custom activity form with café selected, showing date, time, duration, and time zone pickers.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppmwg5fcwvr6zhxc1z-sm-ff5c0f2a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NRJ",
+   "position": 126,
+   "caption": "Custom place form with Cafe Vespa entered into the place name search field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppcyey5vxn8p6dsbwa-sm-b14b4f54.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NRK",
+   "position": 127,
+   "caption": "Itinerary creation form displaying address, city, postal code, and guest count fields.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppsajcjfa5fdfezxyr-sm-ebf3cd8b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NRM",
+   "position": 128,
+   "caption": "Custom itinerary stop form showing confirmation number, phone number, and website inputs.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp8sngx0bm2pw9rwb6-sm-eae41817.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NRN",
+   "position": 129,
+   "caption": "Filled custom stop form with price and contact details entered, showing an active Add button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppyrrrxgyb1300dcy3-sm-5058ddee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NRP",
+   "position": 130,
+   "caption": "Itinerary schedule displaying the newly added café stop alongside a confirmation toast message.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp29yk6z15tq1xcgpd-sm-b14301c2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NRQ",
+   "position": 131,
+   "caption": "Split view featuring an AI trip planning chat alongside an editable daily itinerary with place cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pps51f37swcs324vk0-sm-7ce6abd7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHW",
+    "01M4YAQY86RV15AGB8FWMYRSHY",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NRR",
+   "position": 132,
+   "caption": "Trip planner view showing an AI chat and updated itinerary with a toast confirming an item was moved.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppqx76b5mbnp9625xx-sm-7099b7f8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSHY",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NRS",
+   "position": 133,
+   "caption": "AI travel chat screen paired with a destination overview displaying a prominent landscape photo.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppp5zx1rk0xbcmfwyp-sm-7bd7836c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NRT",
+   "position": 134,
+   "caption": "AI chat interface alongside travel advice, seasonal info, and suggested questions for a destination.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppjt320cx7zyqy97xc-sm-7126de52.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NRV",
+   "position": 135,
+   "caption": "AI travel planner screen displaying pros and cons and travel guides for a selected destination.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppe768tknk74pfdq6d-sm-f7b66896.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NRW",
+   "position": 136,
+   "caption": "AI travel chat paired with a grid of destination travel guide cards with cover photos.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp4m3p6da2tsqfrwgm-sm-766b9e16.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NRX",
+   "position": 137,
+   "caption": "Split view of an AI travel itinerary chat and a multi-day trip schedule with activity stops.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppy6dbnnegdr1bqfqc-sm-1d1123d5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NRY",
+   "position": 138,
+   "caption": "Trip itinerary panel with an inline comment input field expanded beneath a scheduled location stop.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppr2169de7yd7yhh5w-sm-853fc3fe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHB",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NRZ",
+   "position": 139,
+   "caption": "Trip itinerary showing entered text inside an inline comment field for a destination stop.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pppwcyr75kmgahnxd7-sm-b3a87583.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHB",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NS0",
+   "position": 140,
+   "caption": "Trip itinerary displaying a posted comment under an activity stop alongside an active AI chat panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppb9wf73f8payzkr9m-sm-34b6452c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHB",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NS1",
+   "position": 141,
+   "caption": "Split view with an AI travel assistant chat on the left and a detailed trip itinerary on the right.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppm7tdh8kj1d4br99f-sm-b5b5ac91.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSHB",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NS2",
+   "position": 142,
+   "caption": "Dropdown menu displaying edit and delete options for a comment inside a trip itinerary entry.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppne195m416dyyp567-sm-51217c5b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSHB",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NS3",
+   "position": 143,
+   "caption": "Inline text editing field with Save and Cancel buttons for modifying an itinerary destination comment.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppfyqetyf0pwffv438-sm-0c08ab23.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSHB"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NS4",
+   "position": 144,
+   "caption": "Edited comment text in an input box with Save and Cancel buttons under a destination card.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pppaj7p899ncjrqbrq-sm-485392d6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSHB"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NS5",
+   "position": 145,
+   "caption": "Updated comment displayed under an itinerary item next to the AI chat planning interface.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp27qv7jfwrdcs3aw7-sm-b0f04bf1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSHB"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NS6",
+   "position": 146,
+   "caption": "Itinerary list with an action dropdown menu open next to a location card beside an AI chat panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp0egxb11p0dytbd3b-sm-cd69ac03.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHJ",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NS7",
+   "position": 147,
+   "caption": "Itinerary card with time picker inputs and an 'All day' checkbox selected beside an AI chat panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp53b4wptrd1jn3ec5-sm-cd21548c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NS8",
+   "position": 148,
+   "caption": "Itinerary card showing start and end time fields with the all-day toggle unchecked.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppgtfmk0xksfw4qhnh-sm-41709b84.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NS9",
+   "position": 149,
+   "caption": "Dropdown list of time intervals open over an itinerary card beside the AI assistant panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp9y116n6dn0adds6f-sm-8e02e7ab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSHY",
+    "01M4YAQY86RV15AGB8FWMYRSJF",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NSA",
+   "position": 150,
+   "caption": "Itinerary card showing adjusted start and end time inputs ready to save.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppg4xa4bzbzqd67e7p-sm-2717e844.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NSB",
+   "position": 151,
+   "caption": "Itinerary list with updated item timing and a confirmation toast notification at the bottom.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp1zq2e28symyn7an4-sm-6bac2b10.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHJ"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NSC",
+   "position": 152,
+   "caption": "Itinerary list displaying a 'Booked' badge on a scheduled location card beside AI recommendations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pppcs746wf0x1rh0b6-sm-ce8d2a4c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHJ",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NSD",
+   "position": 153,
+   "caption": "Split view showing a multi-day trip itinerary on the left and an interactive map route on the right.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp9k7mvj9m6gsps7mf-sm-05432ce5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSHJ",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NSE",
+   "position": 154,
+   "caption": "Trip itinerary shown as a weekly calendar grid alongside an AI chat workspace.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pph3hck1ca7jsj21d0-sm-0f59fe9c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NSF",
+   "position": 155,
+   "caption": "Trip itinerary calendar displayed in a monthly view alongside the AI chat conversation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp2x2vr05f5393g3k6-sm-0d398c61.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NSG",
+   "position": 156,
+   "caption": "Modal dialog titled Add new event with a search bar overlaid on the trip planning screen.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppd7aspznch2ngjkex-sm-27b09714.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NSH",
+   "position": 157,
+   "caption": "Search modal with input and a list of cafe search results to add to the itinerary.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppes3zdk8567em6m1n-sm-6b426249.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NSJ",
+   "position": 158,
+   "caption": "Weekly itinerary calendar showing a newly added event with a confirmation toast notification.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp2r7qm3zppzy0ajw5-sm-7831da02.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFV"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NSK",
+   "position": 159,
+   "caption": "Bookings tab with a receipt drag-and-drop upload zone next to the AI chat interface.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppq0esjgqpgz542s2e-sm-275cb5ad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NSM",
+   "position": 160,
+   "caption": "Media tab displaying an illustration and an open menu to add files or links.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppz4sk49r4xhd5qw7y-sm-dd0fc7e5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NSN",
+   "position": 161,
+   "caption": "Media tab showing an uploaded image card and a confirmation toast notification.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp81f5z2cqjeh911t1-sm-f4daae14.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NSP",
+   "position": 162,
+   "caption": "AI chat and trip itinerary with an options menu open showing export and sharing actions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp8mj86k05d7x6qrbg-sm-7d29b52b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NSQ",
+   "position": 163,
+   "caption": "Modal dialog to send a trip itinerary with fields for email addresses and an optional note.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp96smcngbzzmey4cf-sm-20f44db7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NSR",
+   "position": 164,
+   "caption": "Trip sharing dialog with recipient email and custom note filled out.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppgnv20vvrg3qn0w5k-sm-a7325318.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NSS",
+   "position": 165,
+   "caption": "Confirmation dialog stating itinerary sent with a Done button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppg112f2f796d7t28b-sm-606568ee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NST",
+   "position": 166,
+   "caption": "Modal dialog for creating a trip with destination, dates, and traveler input fields.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp1q4233v0ywgfp8fj-sm-2769d607.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NSV",
+   "position": 167,
+   "caption": "Trip creation dialog with a prompt entered and parsed fields for destination and duration.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppbtqfseynkrzn2xyy-sm-412cd7f7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NSW",
+   "position": 168,
+   "caption": "Guest count selection dialog with steppers for adults, children, infants, and pets.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pprvtxetra5hch145h-sm-2cd8ea99.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NSX",
+   "position": 169,
+   "caption": "Travelers selection dialog with adult count updated to two.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppf2nq55fpssyk7wpm-sm-e788a515.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NSY",
+   "position": 170,
+   "caption": "Trip creation dialog showing populated destination, duration, and traveler counts.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp9fqqw6yg67rxt56x-sm-1ccbf713.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NSZ",
+   "position": 171,
+   "caption": "Split-view travel assistant chat with AI responses, city recommendation cards, and map.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppdq3b4ysz5y6j3ykm-sm-8b1f14dc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M8A9TPJH43PH1FFKMPGE7NT3",
+   "position": 172,
+   "caption": "Trips overview page displaying upcoming and unscheduled trip cards with navigation tabs.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppqfz55jkkwcjhh2d8-sm-00d94e45.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N1ZX",
+   "position": 173,
+   "caption": "Weekly travel calendar schedule showing daily activities and hotel bookings.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp4xdq2rx7srzcavqj-sm-5067d239.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N1ZY",
+   "position": 174,
+   "caption": "Receipts management screen with an empty state and an upload button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppe2k0j866nfgvjref-sm-f8d4fa5c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N1ZZ",
+   "position": 175,
+   "caption": "Travel stories section showing a card for the international explorer travel profile.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppshdf6vnz2vz48aw0-sm-a07700b5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSHQ"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N200",
+   "position": 176,
+   "caption": "Trips dashboard displaying upcoming and unscheduled travel itineraries with preview cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp6cwy0afa6e5yy98a-sm-07069505.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N201",
+   "position": 177,
+   "caption": "Modal dialog with input fields for trip name, destination, dates, travelers, and budget.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp6ryt4e0kz4g7ahaw-sm-f52b0fcc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N202",
+   "position": 178,
+   "caption": "Completed trip creation form modal with destination, dates, party size, and budget filled out.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppm8ztsbkvs9npc0cc-sm-1f6b2172.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N203",
+   "position": 179,
+   "caption": "Trip planning interface featuring an AI travel assistant alongside an empty day-by-day itinerary.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp3xjq8wek9cbcmh7e-sm-1b2bd018.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N204",
+   "position": 180,
+   "caption": "Modal dialog to select travel vibes and interests before generating an itinerary.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp97a5w7j294ymfmnz-sm-f6a0dacc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N205",
+   "position": 181,
+   "caption": "Travel vibe preference modal displaying selectable interest chips over the trip editor.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp15h2qc5eykx9zr2q-sm-77ba0f5b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N206",
+   "position": 182,
+   "caption": "Generated travel itinerary with an AI recommendation chat on the left and place schedule on the right.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppj74yp2935syw2s3c-sm-63251f0f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N207",
+   "position": 183,
+   "caption": "Trip detail dashboard with an AI chat briefing, planning category tiles, and an interactive map.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pph4hkw5p3g6n80f4e-sm-b9c38ba6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N208",
+   "position": 184,
+   "caption": "Trip planning overview with an AI chat assistant on the left and an empty Ideas panel on the right.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp2efhvbbmjfhrwh0n-sm-c212359b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSHJ",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N209",
+   "position": 185,
+   "caption": "Modal overlay showing location cards for Japan with Add buttons and search filters.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp1580cxzd6bms85z5-sm-7c69b687.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N20A",
+   "position": 186,
+   "caption": "Search input in a modal dialog with autocomplete suggestions dropdown for Shibuya locations.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppsskrkefkt7jjh26e-sm-5b59010b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N20B",
+   "position": 187,
+   "caption": "Search results modal displaying restaurant cards in Shibuya with photos, ratings, and Add buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppzzdd70hwbvct6dfx-sm-6ba02642.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N20C",
+   "position": 188,
+   "caption": "Restaurant recommendations modal with Added status checkmarks on selected venue cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppkbwv3jj73qqa892v-sm-ad30deb3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N20D",
+   "position": 189,
+   "caption": "Trip detail view showing added restaurant idea cards on the right and planning chat on the left.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppkrztgq5jdawdwjed-sm-b8fdcada.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHJ",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N20E",
+   "position": 190,
+   "caption": "Weekly calendar view of a trip itinerary with scheduled event blocks and an open view dropdown.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppb9vj5vnfygt2ww8k-sm-36ee183d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N20F",
+   "position": 191,
+   "caption": "Monthly calendar view of travel itinerary with scheduled daily activities and hotel bookings.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp2h074q1qt49mh3jt-sm-cf6b0041.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N20G",
+   "position": 192,
+   "caption": "Travel recap story intro slide displaying the user's travel profile title over a background photo.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppmqy1kwbyf94s83t7-sm-ee3c6bd8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHQ"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N20H",
+   "position": 193,
+   "caption": "Travel recap story slide highlighting travel rhythm stats for trips, countries, and cities visited.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppheakz8pfwwfakmtj-sm-2354b8dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHQ"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N20J",
+   "position": 194,
+   "caption": "Travel recap story slide showing taste and technique details with session and reservation stats.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppkf1mbff9twgzxnjr-sm-ff190d86.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHQ"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N20K",
+   "position": 195,
+   "caption": "Travel recap story concluding slide with destination recommendations and action buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp9c4k0hw5g7mmm6ke-sm-6b7c0aaa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSHQ"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N20M",
+   "position": 196,
+   "caption": "Travel explore page showing recommended destination cards alongside an interactive map of Japan.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp7xag6mjjgxt2t8ex-sm-c97b7fb8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N20N",
+   "position": 197,
+   "caption": "Locations tab listing popular Japanese cities and regions on cards with an interactive map view.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pptcj7qbbn0129p275-sm-48f62fe1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N20P",
+   "position": 198,
+   "caption": "Experiences tab showing tourist attractions and activities on cards paired with map markers.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppds3n7hzkh09vq87z-sm-7b4558e7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N20Q",
+   "position": 199,
+   "caption": "Stays tab displaying hotel listings with nightly pricing cards and rate badges on the map.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppxs9c7jezs32ynfvv-sm-a2239bef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N20R",
+   "position": 200,
+   "caption": "Guides tab displaying a grid of curated itinerary cards with creator attribution and trip length.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppdrakgge9kgjzmkrn-sm-cd5d88a0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N20S",
+   "position": 201,
+   "caption": "Modal dialog offering stay filter categories for vibes, rating, budget, type, and features.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp4bwdk560jajr1jep-sm-34893f6e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N20T",
+   "position": 202,
+   "caption": "Stay filters modal with selected options highlighted across vibes, rating, budget, and features.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp5st3s194fp2krks9-sm-0dbe151d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N20V",
+   "position": 203,
+   "caption": "Stays explore view showing filtered hotel listings and updated map pins according to filter criteria.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp9vb2gfzt2zcm2ay6-sm-0e209766.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N20W",
+   "position": 204,
+   "caption": "Grid of saved travel places with category filter chips and a search bar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppje7jw6pp2kp5azcq-sm-a86e08ab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N20X",
+   "position": 205,
+   "caption": "Empty state for saved collections tab with a button to create a collection.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pperba10x81s9cheey-sm-d9ac7bed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N20Y",
+   "position": 206,
+   "caption": "Grid view of saved collections showing a created collection card for Paris.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppm5snyt3nt1d70wpz-sm-20e50187.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N20Z",
+   "position": 207,
+   "caption": "Saved travel guides tab displaying itinerary cards with cover photos.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppwwsn75m6389deyge-sm-60b94799.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N210",
+   "position": 208,
+   "caption": "Modal dialog over the saved collections screen to create a new collection.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppd5rfpeb316j9wh05-sm-20bfd6e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N211",
+   "position": 209,
+   "caption": "Modal dialog for creating a collection with a name entered and private toggle enabled.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppy4jd1e3k73yy9td3-sm-845dc401.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N212",
+   "position": 210,
+   "caption": "Saved collections page displaying an empty newly created Paris collection tile.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppd0p8ad376w1fvz3f-sm-339b0932.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N213",
+   "position": 211,
+   "caption": "Empty collection view with an add a place tile and left sidebar navigation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppmvx7a7p8zeg98stt-sm-571c12f1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N214",
+   "position": 212,
+   "caption": "Search modal overlay to add a place to a collection.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp9q3xxgk67dngjc7f-sm-bd933691.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N215",
+   "position": 213,
+   "caption": "Search modal with populated dropdown search results for places.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp3czk08341bjwykk8-sm-4a62c629.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N216",
+   "position": 214,
+   "caption": "Saved collection page displaying one place card and a confirmation toast notification.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp9c0swm5da2smk484-sm-48a95a5a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N217",
+   "position": 215,
+   "caption": "Collection grid displaying multiple saved place cards and an add button tile.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pps3mck8dr046wj2t6-sm-e1e440f0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N218",
+   "position": 216,
+   "caption": "Multi-pane trip view showing updates list panel, AI chat panel, and interactive map.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp9x7jcseyfkbq42p2-sm-fec12768.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDE",
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJG",
+    "01M4YAQY86RV15AGB8FWMYRSJN",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N219",
+   "position": 217,
+   "caption": "Multi-column trip workspace with updates list filtered to recent receipts alongside chat and map.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppcf7aqx9wek6ndm4q-sm-c33a11a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N21A",
+   "position": 218,
+   "caption": "Empty state for mentions tab inside the updates panel of a trip planning workspace.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppnpqad3tkcxev2tcv-sm-0febdc9a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N21B",
+   "position": 219,
+   "caption": "Updates panel showing an unread notification alongside an itinerary chat and map view.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pph9gxrcefqs9z97q1-sm-439496f5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N21C",
+   "position": 220,
+   "caption": "Updates panel with notifications marked as read next to an itinerary chat and map view.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppyv1sxg11dx6h2mzx-sm-d7cb62ec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N21D",
+   "position": 221,
+   "caption": "Inspiration page with a search bar, filter tabs, and a grid of travel guide cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp0m19kk880qzpm2jc-sm-4638f050.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N21E",
+   "position": 222,
+   "caption": "Travel guide header with hero image, creator info, and split-screen interactive map.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pprkaxxhz5nvztp441-sm-fb21618a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N21F",
+   "position": 223,
+   "caption": "Travel guide overview section with place category counts and side-by-side map.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppve5g0x6vjagxnrkt-sm-d0ea962f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N21G",
+   "position": 224,
+   "caption": "Daily itinerary with recommended places in cards alongside an interactive map.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppsmb8exbn5zcxhvnf-sm-8b6797c9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N21H",
+   "position": 225,
+   "caption": "Travel consultant services and tipping section next to a map view.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppq0708hb01agf88qa-sm-93e2dd11.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N21J",
+   "position": 226,
+   "caption": "Tip creator card with preset amounts and custom input alongside the author bio.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppzd2eh4ks0qhk8snk-sm-2bd76096.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N21K",
+   "position": 227,
+   "caption": "Author profile card with bio, external link, and follow button next to a map.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppkgkjdkm6rwf9fh2y-sm-7a1c60ce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEW",
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N21M",
+   "position": 228,
+   "caption": "Selected tip amount of five dollars with action button to send payment.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pps63wq3xc4vrtcwyn-sm-87ab5f83.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N21N",
+   "position": 229,
+   "caption": "Creator hub dashboard with user profile info, guide creation prompt, and inspirational travel photos.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppgw4e0jvv8k478fyh-sm-64971f6a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N21Q",
+   "position": 230,
+   "caption": "Links tab in creator hub showing zero views and earnings metrics with a call to create a link.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppx5wjfp35d98bb6m8-sm-41c05928.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M6B04309G4BRAMZKSNX27AGJ"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N21R",
+   "position": 231,
+   "caption": "Links performance table listing a published YouTube travel link with engagement stats.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppk1reftcyqjqmehr3-sm-929adaef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N21S",
+   "position": 232,
+   "caption": "Earnings dashboard showing metric counters and a monthly breakdown table with zero earnings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppdwb2kdbdqys6472t-sm-372d9220.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N21T",
+   "position": 233,
+   "caption": "Creator earnings table reflecting updated link view metrics for the current month.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp122031ezftr5knjg-sm-92b3c4a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N21V",
+   "position": 234,
+   "caption": "Commissions tab showing zero bookings and earnings with a prompt to share guides.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp5pb5egxvv2rrsbqq-sm-a1e6cb45.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8AAN3R6YNQQ1ADZ5941N21W",
+   "position": 235,
+   "caption": "Creation method options to start a travel guide with a link, a file, or a blank template.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp3y5kamr0zxn7ryde-sm-3df8f120.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KHM",
+   "position": 236,
+   "caption": "Link input screen with an input field to generate a travel guide from social or web content.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppxz4p1mr87npa2ass-sm-d2b93976.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KHN",
+   "position": 237,
+   "caption": "Link input screen filled with a YouTube URL to generate a travel guide.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp9as4b05z9x715q2w-sm-d211385e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KHP",
+   "position": 238,
+   "caption": "Title input form with radio buttons to choose between a list or itinerary format.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppe8v161yvtrdvzz3z-sm-2b3e9f21.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KHQ",
+   "position": 239,
+   "caption": "Draft travel guide header featuring a large cover photo, title, and publishing controls.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp9ytf1s891ecsh9aw-sm-de789b8c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KHR",
+   "position": 240,
+   "caption": "Travel guide overview section with category statistics and attraction descriptions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppxxzkqsfewtbx4vk7-sm-d77ed7fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KHS",
+   "position": 241,
+   "caption": "Guide places view displaying Senso-ji Temple photo, attraction summary, and travel tips.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppxn39p3htztna11wb-sm-b9cd899b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KHT",
+   "position": 242,
+   "caption": "Creator program overview with value propositions, join button, and featured destination imagery.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppe2ctmd7tkmzx4dm4-sm-bbf6a311.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KHV",
+   "position": 243,
+   "caption": "Creator setup step to enter a full name, username, and accept program terms with a waterfall photo.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppgj6mar4aqm35cn53-sm-0c649b9f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KHW",
+   "position": 244,
+   "caption": "Username confirmation form with the terms and conditions checkbox selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp5k42rm36aajxcqy8-sm-707c11ce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KHX",
+   "position": 245,
+   "caption": "Social engagement form asking for location and social media handles alongside a resort pool image.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppndhmxsyj6h0p2b39-sm-e665524e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KHY",
+   "position": 246,
+   "caption": "Social profile entry completed with Instagram handle and follower tier selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppamf0nxdcc4hsjtzt-sm-ff6caca5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KHZ",
+   "position": 247,
+   "caption": "Payment method selection screen to connect PayPal or Venmo for earnings alongside a desert photo.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp9tjpt6gsbbh27bkq-sm-2cb890fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJ0",
+   "position": 248,
+   "caption": "Payment details form filled with PayPal email, username, and phone number.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppbqgjgrv6w9j2bg5v-sm-85283e38.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJ2",
+   "position": 249,
+   "caption": "Creation method selection with options to start with a link or file.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp187n9ff9jw78am9p-sm-70bdd6b9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJ3",
+   "position": 250,
+   "caption": "URL input screen to generate a magic link from social media content.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp1qq8x0vbnyhef35j-sm-625734e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJ4",
+   "position": 251,
+   "caption": "Input screen showing a pasted YouTube link ready to generate a magic link.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp2rzpy0a8rk3cjkxb-sm-41000869.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJ5",
+   "position": 252,
+   "caption": "Form to name the itinerary and choose between a list or itinerary type.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp8r39g2qvysj4jx5c-sm-22cb6d07.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJ6",
+   "position": 253,
+   "caption": "Generated magic link display with copy field, preview button, and referral info.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pptt93t3wzrr8jhw3z-sm-de0244bc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJ7",
+   "position": 254,
+   "caption": "Toast confirmation showing that the magic link has been copied.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppgp5csyxreh433ped-sm-8ab21bde.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJ8",
+   "position": 255,
+   "caption": "Travel AI assistant dashboard with expanded left navigation sidebar and recommendations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppn2g0skdwtq69hd0k-sm-e9501119.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJ9",
+   "position": 256,
+   "caption": "Travel AI assistant dashboard with collapsed left sidebar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppfrxvjf401bk8g132-sm-e04b5a45.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJA",
+   "position": 257,
+   "caption": "Itinerary chat screen with an interactive map route and a popup user profile navigation menu.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pphqsswrvgdvtrvwfc-sm-c731ac7a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJC",
+   "position": 258,
+   "caption": "User profile screen displaying saved collections with preview photos.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppwx1ds1v83ye17xhy-sm-c87543f5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJD",
+   "position": 259,
+   "caption": "Travel persona profile with personality summary, suggested destinations carousel, and recommended questions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppb5x6hsaekcftt23v-sm-5d9e634b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSEG"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJE",
+   "position": 260,
+   "caption": "Upcoming itinerary timeline view highlighting the next scheduled cafe stop with address details.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppxdny3qdkh5sw8k3h-sm-6602c50a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSHJ"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJF",
+   "position": 261,
+   "caption": "Chronological itinerary schedule showing upcoming stops and activities.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppbpbe990ysxxy4t11-sm-4175d793.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJG",
+   "position": 262,
+   "caption": "Empty state screen for receipts with an upload receipt prompt.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppsjj4jjffzdhw5eft-sm-86f83827.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJH",
+   "position": 263,
+   "caption": "Receipts list table displaying uploaded booking receipts with dates, prices, and status.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pptb10t45wpktbjbbz-sm-2fab1f2b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSH9",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJJ",
+   "position": 264,
+   "caption": "Empty receipts dashboard with an upload option and a confirmation toast banner.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp4xwqx27jfj55z40z-sm-43f03c49.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJK",
+   "position": 265,
+   "caption": "Receipts list view showing an uploaded restaurant transaction in a tabular format.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppar3kg4f1c3649pht-sm-3aa8101b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJM",
+   "position": 266,
+   "caption": "Receipt details panel displaying a scanned photo and extracted transaction metadata.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppnvtckwz2vdy121sv-sm-5693b839.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSH8",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJN",
+   "position": 267,
+   "caption": "Landing page with bold headline typography and 3D collage landmarks on a warm background.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppbr507qbg99eh0tgk-sm-f9ece1a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJP",
+   "position": 268,
+   "caption": "Edit profile settings form with fields for personal information and bio.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppsjmr9p7z58m0w8fh-sm-37140455.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJQ",
+   "position": 269,
+   "caption": "Account settings screen displaying email, password, address, and account deletion options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppwfhzrxtqn3ga2nb9-sm-a1882e3b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJR",
+   "position": 270,
+   "caption": "Notification settings page with toggles for collaboration and community updates.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppr7grd2zqyewcwagf-sm-608eb68e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJS",
+   "position": 271,
+   "caption": "Profile settings with an open modal dialog to upload a new profile photo.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp5xeensn76x5jwj69-sm-65b13b71.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJT",
+   "position": 272,
+   "caption": "Modal dialog showing a selected image file ready to upload as profile photo.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppkknb4hykptdcsss6-sm-5e700a39.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJV",
+   "position": 273,
+   "caption": "Edit profile page displaying updated profile avatar and form fields.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp2cyxcfqysp5cht4t-sm-b5d31456.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJW",
+   "position": 274,
+   "caption": "Edit profile form with bio and social media link fields.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppjvryaq6jkb1js4za-sm-7cddb9e6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJX",
+   "position": 275,
+   "caption": "Profile settings with a success toast notification confirming changes saved.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppebqm3517dahan2fq-sm-7c94f207.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJY",
+   "position": 276,
+   "caption": "Account settings page with address form fields open for editing.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp3btk7qmbxe9qq683-sm-fec22178.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KJZ",
+   "position": 277,
+   "caption": "Account settings showing populated street address fields.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp0xz6gjtv0dxsw8pd-sm-533bb155.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KK0",
+   "position": 278,
+   "caption": "Account settings overview displaying saved address, email, and phone details.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppmxc41mxk5s1pssdb-sm-fd2ae1a8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KK1",
+   "position": 279,
+   "caption": "Account settings page with a confirmation dialog to permanently delete the user account.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppfqtsd3ne76yp5f4p-sm-d3ed59fa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KK2",
+   "position": 280,
+   "caption": "Welcome authentication screen with an email input and third-party login buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppa4c7k3s2yax76qms-sm-02b3c423.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KK3",
+   "position": 281,
+   "caption": "Notification settings page with toggles for collaboration updates, community updates, and receipts.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppe2s67hkbvkxpa7ep-sm-6936b153.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KK4",
+   "position": 282,
+   "caption": "Landing page with an open modal offering email and social sign-in options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppgaj6ewhe4cf9gmpn-sm-15e031fc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KK5",
+   "position": 283,
+   "caption": "Sign-in dialog over landing page with an email address typed in.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp27ggejvzp9skykbv-sm-e468c031.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KK6",
+   "position": 284,
+   "caption": "Log in dialog displaying confirmed email and an empty password input field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppadaee6yr55nrq7ne-sm-8687a59f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KK7",
+   "position": 285,
+   "caption": "Log in dialog with filled password field ready for submission.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp36q3m1224ryy4n6f-sm-be708a16.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KK8",
+   "position": 286,
+   "caption": "Split-view travel itinerary showing an AI chat on the left and an interactive map on the right.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppkd6vkk7560qtppdp-sm-76a1a1ec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KK9",
+   "position": 287,
+   "caption": "Dialog modal prompting for an email address to reset a forgotten password.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp4n1sx49za81tqeaw-sm-6d4e8964.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KKA",
+   "position": 288,
+   "caption": "Dialog confirmation stating that a password reset link has been emailed.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppv52hcrbd3ekxg370-sm-ce632bd9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KKB",
+   "position": 289,
+   "caption": "Clean form with fields to set and confirm a new password.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/pp0jpp0p0bf1n42t4f-sm-1878da1a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KKC",
+   "position": 290,
+   "caption": "Form with filled, masked password inputs and a continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppt1343c2833yh2z2p-sm-30a66c86.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M8AB634CYE6N9HSNYWSW8KKD",
+   "position": 291,
+   "caption": "Split-view travel assistant showing an itinerary chat alongside an interactive map.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M4KFY7GXNZSCGAWS77VJQ859/ppbm6xzkvneddxw31m-sm-f8f80056.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJG",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  }
+ ]
+}

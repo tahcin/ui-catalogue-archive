@@ -1,0 +1,1529 @@
+{
+ "slug": "apple-games",
+ "name": "Apple Games",
+ "platform": "mobile",
+ "pixlpin_url": "https://pixlpin.com/apps/apple-games",
+ "screen_count": 109,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKE2",
+   "position": 1,
+   "caption": "Welcome screen explaining core features with icons and a continue button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp7ej85fdjxwx0zdaq-sm-46796203.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKE3",
+   "position": 2,
+   "caption": "Personalization and privacy explanation with service icons and a continue button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp8jadpfgz4pn306mc-sm-b6cf6cc9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSH3"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKE4",
+   "position": 3,
+   "caption": "Player profile setup with avatar preview, nickname field, and visibility dropdown.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp1cs7gb6tees6s5dg-sm-b570f9a4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE4"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKE5",
+   "position": 4,
+   "caption": "Player profile customization screen with an updated avatar and nickname text field.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppvf2wyzqmzs80v430-sm-49619f33.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE4"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKE6",
+   "position": 5,
+   "caption": "Home screen featuring a games hero carousel banner, continue playing row, and tab bar.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppekj5t561z4nt4cdv-sm-bbc08c34.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKE7",
+   "position": 6,
+   "caption": "Profile picture picker sheet showing preview, Memoji options, and monogram choices.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp5y0aexta97b36gc4-sm-4d0c4e05.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKE8",
+   "position": 7,
+   "caption": "Monogram selection sheet displaying a grid of color options for player avatar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp2wkp3d6810dvhpwq-sm-50784fe3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKE9",
+   "position": 8,
+   "caption": "Monogram color picker with green background theme matching the selected avatar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppgm7yr9rnkscev631-sm-f2c13e8a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKEA",
+   "position": 9,
+   "caption": "Profile avatar selection screen with a preview of an octopus Memoji, Memoji choices, and monogram options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppa45kf6xy0rk4wb0x-sm-7733f670.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKEB",
+   "position": 10,
+   "caption": "Avatar customization screen displaying style and pose suggestions for the selected character.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppyxy937cwzvd9kh4n-sm-56475e50.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKEC",
+   "position": 11,
+   "caption": "Grid of avatar style suggestions featuring color variations and poses for a character.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppv2nfhe5bjdzmdvve-sm-5efa7c05.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKED",
+   "position": 12,
+   "caption": "Avatar crop and adjustment screen with Move and Scale heading and circular framing preview.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppdejjvks5btke8s04-sm-4420813e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKEE",
+   "position": 13,
+   "caption": "Grid of avatar character variations showing different colors and lighting effects.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppc18qbn8t6cmxf6cm-sm-e4ed639a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKEF",
+   "position": 14,
+   "caption": "Profile picture picker displaying the updated octopus avatar alongside Memoji and monogram categories.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppe63dyyrnq5c3pk6f-sm-efae7133.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKEG",
+   "position": 15,
+   "caption": "Monogram avatar editor with letter preview and suggested color variations below.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp48ytnt890y8fpcyb-sm-fa9e54ed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKEH",
+   "position": 16,
+   "caption": "Monogram avatar customization with dual initials entered and color suggestion grid.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp8s08dehkex3pbhmh-sm-5c362b2b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKEJ",
+   "position": 17,
+   "caption": "Font selection popover with weight slider for customizing avatar monogram letters.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppkn6gxc2f16j6rk9n-sm-ca768266.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKEK",
+   "position": 18,
+   "caption": "Font selection popover highlighting a selected font style with slider control.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp0zyc3x4k9h2qn6f6-sm-f96221a0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKEM",
+   "position": 19,
+   "caption": "Background color palette popover with circular color swatches and gradients.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppenaaj7yraa4nw2sg-sm-88dc8e6b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKEN",
+   "position": 20,
+   "caption": "Customized monogram avatar preview in dark brown gradient with Cancel and Choose actions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppsch1wjfm54zxb1mz-sm-a755b776.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKEP",
+   "position": 21,
+   "caption": "Home tab featuring Game of the Day in a hero banner with page control and continue playing shortcuts.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pppfvvffg5c9r5yrs7-sm-19fae6a2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKEQ",
+   "position": 22,
+   "caption": "Home feed showing recently downloaded library games and a featured game spotlight card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppnrvmr2nz6t0tg6gv-sm-b9a1e7ec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKER",
+   "position": 23,
+   "caption": "Curated list of new recommended games with play buttons and descriptions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppwgp1bj7krkh5yp3p-sm-cc7447c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKES",
+   "position": 24,
+   "caption": "Social gaming section with friend suggestions and challenge recommendations.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pphpszm8wzsrvw2xd4-sm-6d178798.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKET",
+   "position": 25,
+   "caption": "Game category navigation tiles and recommended multiplayer challenge game card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp2nae2xfntmawa26x-sm-fa6295e5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKEV",
+   "position": 26,
+   "caption": "Numbered top played games ranking presented in colorful cards.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppt9y0h54dk01z85h1-sm-312441c4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSHE"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKEW",
+   "position": 27,
+   "caption": "Subscription banner for Apple Arcade alongside new releases showcase.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp71ads1nj8e8a7vsw-sm-3077015c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKEX",
+   "position": 28,
+   "caption": "Gaming home feed featuring an editorial picks carousel, continue playing, and bottom navigation.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp7t03n2zhfd4ank0r-sm-b24acb47.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKEY",
+   "position": 29,
+   "caption": "Editorial game collection overview featuring top game artwork and a list of recommended titles.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp21mjg3ahhh6y8c43-sm-a83e63e4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKEZ",
+   "position": 30,
+   "caption": "Curated collection list displaying various mobile games with thumbnails and view action buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp2jw9j65w739qgxe6-sm-78a592b0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKF0",
+   "position": 31,
+   "caption": "Game detail page with title, rating, download button, and screenshot previews.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppx56avxpxwjdy69e4-sm-797cd164.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKF1",
+   "position": 32,
+   "caption": "Game detail screen featuring an active challenge card and a download button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppj3gcnjs7cyqke0an-sm-919b33f6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSHJ"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKF2",
+   "position": 33,
+   "caption": "Gameplay screenshot previews on a game product page.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppzwf99838jpznqyzj-sm-2598252b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKF3",
+   "position": 34,
+   "caption": "Game information page showing updates, events, and developer details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppsrg5z3v6wwdwns85-sm-9c5d7b47.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSHJ"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKF4",
+   "position": 35,
+   "caption": "Leaderboards and achievements sections on a game detail page.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp4990v3zqm24rk4pk-sm-16f08f8c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSHA",
+    "01M4YAQY86RV15AGB8FWMYRSHE"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKF5",
+   "position": 36,
+   "caption": "Locked achievements list and game ratings on a game detail page.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp7nnsqecrt0xba9es-sm-1ec1ddd8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKF6",
+   "position": 37,
+   "caption": "Game specifications, age rating, and related developer titles.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pphbj5bvk72z5x21wt-sm-dcdc852a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKF7",
+   "position": 38,
+   "caption": "List of other games by the developer and recommended titles.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pptyvz9k7gmb50kgwp-sm-0e41499c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKF8",
+   "position": 39,
+   "caption": "Game detail page showing Temple Run download progress with screenshots below.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppfqx2wbg04p3c0cnp-sm-fc532843.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKF9",
+   "position": 40,
+   "caption": "Game detail page for Temple Run showing the Play button ready to launch.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppteh61578gp159vpf-sm-4f8b03da.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKFA",
+   "position": 41,
+   "caption": "Full-screen gameplay preview screenshots showing iPhone device dimensions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp752rp5jad0c0sd0f-sm-ca018e20.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKFB",
+   "position": 42,
+   "caption": "Device selection menu overlaid on gameplay screenshots to switch between iPhone and iPad.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp20wz9s83pq24hrnc-sm-6ee426a7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKFC",
+   "position": 43,
+   "caption": "Full-screen gameplay preview screenshots updated to display iPad device dimensions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppempfa0r2j6syx2mc-sm-1a61f73c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKFD",
+   "position": 44,
+   "caption": "Categories browse page displaying gaming genres in a two-column grid of colored tiles.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppssf6wq5bzd54gp6f-sm-ae49ea3d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKFE",
+   "position": 45,
+   "caption": "Action category screen displaying featured games with thumbnails and View buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppn4y0qw974zpfmq1r-sm-0aa4c6cc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKFF",
+   "position": 46,
+   "caption": "Action category page featuring Apple Arcade action games in card formats.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppqmcy226nnrc532n2-sm-49076c43.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKFG",
+   "position": 47,
+   "caption": "Home feed with a welcome card, continue playing section, and friend suggestions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp5186et9rw1q78d3x-sm-e018344a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDF",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKFH",
+   "position": 48,
+   "caption": "Apple Arcade subscription promotion screen with trial offer banner and category filter chips.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp1rt3d70vs7rxhtwf-sm-0afd14d1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKFJ",
+   "position": 49,
+   "caption": "Arcade subscription screen showing scrolled category filter chips and trial offer banner.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppggjggfqw1gxr65vq-sm-05a4622f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKFK",
+   "position": 50,
+   "caption": "Arcade feed displaying featured game cards with titles, descriptions, and view buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp8m30zmtc6c3s1303-sm-e0ee157d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKFM",
+   "position": 51,
+   "caption": "Top Arcade games leaderboard grid featuring ranked cards with badges and view buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppybagxh839tgax19v-sm-be92fe56.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSHE"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKFN",
+   "position": 52,
+   "caption": "Browse screen showing game cards, grid of game app icons, and a See All Games button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppzjxfsg943qewyk8d-sm-dc689d83.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKFP",
+   "position": 53,
+   "caption": "System purchase modal showing Apple Arcade trial details and a Subscribe button over the darkened tab view.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppnjk1nz7khc72516w-sm-428cd15d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKFQ",
+   "position": 54,
+   "caption": "Arcade tab with a spinning progress indicator on the subscription button beneath an illustrated hero graphic.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppjkc7hak1zbgtx0hn-sm-79d7cbf0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKFR",
+   "position": 55,
+   "caption": "Subscribed Arcade home feed showcasing a featured game banner carousel and game category filter chips.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp6jnkp9yj3xteh803-sm-205d0fde.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKFS",
+   "position": 56,
+   "caption": "All Games section displaying upcoming release cards and a top navigation bar with a filter button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppn7h0szvhsfy1bb2m-sm-eb1696dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKFT",
+   "position": 57,
+   "caption": "All Games list with horizontal swipe on the Coming Soon cards showing game artwork.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp9se4a2z4dgcsyhxb-sm-d6279f1e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKFV",
+   "position": 58,
+   "caption": "Chronological game releases listing cards organized by release dates.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppee16wx8zaz6bn0kk-sm-a08b380c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKFW",
+   "position": 59,
+   "caption": "Friends hub with options to challenge friends, recommended multiplayer games, and an add friends prompt.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppwd9cpk7z5ma9gggn-sm-54eea8c9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSHD"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKFX",
+   "position": 60,
+   "caption": "Friends screen showing an active challenge card for Subway Surfers and recommended multiplayer games.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp6dmcdh7pxdpr4jh7-sm-027231e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSHA",
+    "01M4YAQY86RV15AGB8FWMYRSHD"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKFY",
+   "position": 61,
+   "caption": "Friends and groups section showing ongoing challenge status and friend suggestions prompt.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppn99qqwkstd8hvgyc-sm-187bb0af.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSHD"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKFZ",
+   "position": 62,
+   "caption": "Friends and groups list with an active challenge card and a friend suggestions prompt to add friends.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppxg55jwqp3c3yemdy-sm-0f4737d8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSHD"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKG0",
+   "position": 63,
+   "caption": "Introductory sheet explaining game challenges with feature highlights and a continue button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pptagvmw4rksdxfk6j-sm-1a4bb6fc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKG1",
+   "position": 64,
+   "caption": "Challenges screen listing recommended games to start a challenge.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppbdyvhb125fh9b40t-sm-d168fa5b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKG2",
+   "position": 65,
+   "caption": "Challenge setup screen with game details, attempt limits, duration, and player selection.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppdkd8srjmgqdrktcx-sm-369f4bba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKG3",
+   "position": 66,
+   "caption": "Challenge configuration with an open context menu to select challenge duration.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppbyj701dze77w3ehm-sm-7aa2a16d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKG4",
+   "position": 67,
+   "caption": "Challenge details with duration set to 1 week and option to add players.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppdtz8tf297b87q1hf-sm-6f12c21c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKG5",
+   "position": 68,
+   "caption": "Sheet to add players showing a friend in a list with unselected radio button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppztv0j65n5tyjwvm6-sm-6dfc7e4c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKG6",
+   "position": 69,
+   "caption": "Sheet to add players with a friend selected and a continue button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pphxtkyer30mrvt7pv-sm-feb4e54e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKG7",
+   "position": 70,
+   "caption": "Completed challenge setup showing selected friends and an active start button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppgz6rx2kdgbpk1afe-sm-a4cc080d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKG8",
+   "position": 71,
+   "caption": "Challenge preview card showing Subway Surfers logo, game title, and challenge duration.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppbvs4m93gfr0cygje-sm-5c555794.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSHJ"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKG9",
+   "position": 72,
+   "caption": "Challenge overview with details, action buttons, game download banner, and participant list.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppdyb6e65gazhr0wts-sm-4c0500fe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSHD",
+    "01M4YAQY86RV15AGB8FWMYRSHJ"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKGA",
+   "position": 73,
+   "caption": "Challenge details screen displaying rules, game download prompt, and invited players.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp7fjhndx8kdk80yq7-sm-758c9567.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHD",
+    "01M4YAQY86RV15AGB8FWMYRSHJ"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKGB",
+   "position": 74,
+   "caption": "Active game challenge screen for Jetpack Joyride 2 with play button and participant details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppsr1rn27zxg37xfcj-sm-63a3c0fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHD",
+    "01M4YAQY86RV15AGB8FWMYRSHJ"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKGC",
+   "position": 75,
+   "caption": "Challenge details screen with an open contextual menu to leave the challenge.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pphwyz8sc7q6tbe5vk-sm-de503f10.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSHJ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKGD",
+   "position": 76,
+   "caption": "Confirmation alert asking the user to confirm leaving the challenge.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp87qbza1p75m652bf-sm-5011e3ed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKGE",
+   "position": 77,
+   "caption": "Friends screen featuring game challenges, suggested titles, and an invitation banner.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppdjaqbx78vp5azjhp-sm-cfd84225.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKGF",
+   "position": 78,
+   "caption": "Friends tab featuring shared game challenges and an add friends prompt.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppywx8vceqgb4nja9c-sm-212eef29.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSHD"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKGG",
+   "position": 79,
+   "caption": "Invite friends page with a search bar and an option to send invites via Messages.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp9xqrp15sbdkq6ekd-sm-7c3ec029.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKGH",
+   "position": 80,
+   "caption": "Contact search results displaying a contact card with an invite button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp3rmj6q12mgf605a3-sm-d11aaa4b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKGJ",
+   "position": 81,
+   "caption": "New Message composer displaying a Game Center friend invitation bubble.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppzacwa2xn10h1d0hp-sm-0b89dbbe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKGK",
+   "position": 82,
+   "caption": "Library tab with updates, achievements, and a tooltip introducing library filters.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pprazdrecjr7gzspe9-sm-90886527.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKGM",
+   "position": 83,
+   "caption": "Library screen listing updates, achievements, and installed games with action buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppfx5htqgzk4mwcgf4-sm-33a81f93.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKGN",
+   "position": 84,
+   "caption": "Game library overview with shortcuts to events and achievements, followed by recently played games.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppemb5082qhv1469nd-sm-c4c947ca.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKGP",
+   "position": 85,
+   "caption": "Feed of game events and major updates with promotional cards and play buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppggcrx2bm5ess8cvs-sm-ffab7a3a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF3"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKGQ",
+   "position": 86,
+   "caption": "Scrollable list of ongoing live events and collaborations for games in the library.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp1m6y5ex3khseevfb-sm-f516a58b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF3"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKGR",
+   "position": 87,
+   "caption": "Achievements section listing games to view unlocked milestones.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp078qcaz9derb6t0e-sm-835bc49b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKGS",
+   "position": 88,
+   "caption": "Game achievements progress overview showing total completed count and unlocked badges.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppwaq1ee1kxekc4fzr-sm-591e29b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKGT",
+   "position": 89,
+   "caption": "Locked achievements list displaying progress percentages for upcoming milestones.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp475xq6szre9s17pa-sm-3314141f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKGV",
+   "position": 90,
+   "caption": "Achievement detail view showing friends who unlocked it and global player statistics.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppxr4abetpkzhyh9ga-sm-348943cb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKGW",
+   "position": 91,
+   "caption": "Game library screen with a pop-up menu showing sort and filter options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp29ffqp8ngp2vx78n-sm-8c18e6f0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKGX",
+   "position": 92,
+   "caption": "Game library overview displaying user events, achievements, and installed games.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppgbhrf092zkfzc7rh-sm-445b7ece.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKGY",
+   "position": 93,
+   "caption": "Search screen showing a search bar and genre category tiles.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppp71x5nc5rp6880m4-sm-90be17c5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKGZ",
+   "position": 94,
+   "caption": "Search query input with autocomplete suggestions and an active keyboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppgv31mgayyy357akc-sm-050cd899.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKH0",
+   "position": 95,
+   "caption": "Search results displaying game preview cards and category filter chips.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp6kez9sdsge2z3xgm-sm-3fd948fa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKH1",
+   "position": 96,
+   "caption": "Search screen showing active voice dictation input above category tiles.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppp3dvpmya3tjhhr8j-sm-da62a4c0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKH2",
+   "position": 97,
+   "caption": "Search results showing featured event banners, filter chips, and game cards.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppepce728gzxm6bm1k-sm-1a11a4fc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKH3",
+   "position": 98,
+   "caption": "User profile with avatar, friends list options, and overview of challenges and achievements.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppmnc4rvb6vre5yrhq-sm-a0fa8894.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKH4",
+   "position": 99,
+   "caption": "User profile displaying player avatar, friends navigation, and gameplay statistics.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppy53rf2bwgpb7q5jz-sm-a297a2e5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4"
+   ]
+  },
+  {
+   "id": "01M885NNCXSVSNBTZV1A7QQKH5",
+   "position": 100,
+   "caption": "Profile customization sheet with player avatar and nickname input field.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppjee29b3m90x7qcv5-sm-d39a3593.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M885QHAT6DTMXGFFVGGB03NP",
+   "position": 101,
+   "caption": "Profile editing screen with keyboard open while typing a new nickname.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppjy9jvxxz130fa9t0-sm-7b0d2781.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M885QHAT6DTMXGFFVGGB03NQ",
+   "position": 102,
+   "caption": "Player profile menu with friends list count and gaming overview cards.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp8kv7j6x4ecdftcvz-sm-8746dd8d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4"
+   ]
+  },
+  {
+   "id": "01M885QHAT6DTMXGFFVGGB03NR",
+   "position": 103,
+   "caption": "Friends list showing current connections, friend suggestions card, and invite button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp6v2rpbdd88tqhdp4-sm-42af86b7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSHC"
+   ]
+  },
+  {
+   "id": "01M885QHAT6DTMXGFFVGGB03NS",
+   "position": 104,
+   "caption": "Friend profile detail with action buttons, active game challenge card, and statistics.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppwfhfvw4h4zc9rz3y-sm-1e767fa0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSEW"
+   ]
+  },
+  {
+   "id": "01M885QHAT6DTMXGFFVGGB03NT",
+   "position": 105,
+   "caption": "Friend's gaming profile view featuring active challenge card, action buttons, and history.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppa49acyectk2hyejf-sm-2483860c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEW"
+   ]
+  },
+  {
+   "id": "01M885QHAT6DTMXGFFVGGB03NV",
+   "position": 106,
+   "caption": "Friend requests screen with an off toggle for contacts only, an empty state, and friend suggestions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pph32ftdzaqr5m2var-sm-742225ea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSHC"
+   ]
+  },
+  {
+   "id": "01M885QHAT6DTMXGFFVGGB03NW",
+   "position": 107,
+   "caption": "Friend requests page with the contacts-only toggle enabled, empty requests notice, and suggestions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp2mqgqfvpkp7g3tz6-sm-e13fb0a5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSHC"
+   ]
+  },
+  {
+   "id": "01M885QHAT6DTMXGFFVGGB03NX",
+   "position": 108,
+   "caption": "Challenges dashboard showing challenge stats and an empty state prompt to create a challenge.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/ppha3h9v2kj3gfpr6v-sm-351bd6fa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M885QHAT6DTMXGFFVGGB03NY",
+   "position": 109,
+   "caption": "Challenges screen showing completion stats and an active game challenge card with remaining time.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M884ZSJ7G51XMHG15TWGVCTR/pp9f2xtp32qzq7g27n-sm-20bf4aa0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  }
+ ]
+}

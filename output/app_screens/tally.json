@@ -1,0 +1,3887 @@
+{
+ "slug": "tally",
+ "name": "Tally",
+ "platform": "web",
+ "pixlpin_url": "https://pixlpin.com/apps/tally",
+ "screen_count": 281,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M8ATM7PYATENYA771K4S38RG",
+   "position": 1,
+   "caption": "Product landing page featuring a headline, call-to-action button, and sample form preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppp3pz2pj42092x48z-sm-5f1b83ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38RH",
+   "position": 2,
+   "caption": "Account registration page with social sign-in options and an email input field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp07b87emxymdn55v0-sm-9f8c5253.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38RJ",
+   "position": 3,
+   "caption": "Registration form with an email address entered in the input field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppy5bvjp29qpz1kecp-sm-d4c3e77e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38RK",
+   "position": 4,
+   "caption": "Sign-up step showing an empty verification code input field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppk6413258pfn0y7q2-sm-4f42666f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38RM",
+   "position": 5,
+   "caption": "Sign-up step with a six-digit verification code entered.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp0v5jfgyd39ykvxjr-sm-e706233d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38RN",
+   "position": 6,
+   "caption": "Profile setup form with empty inputs for first name, last name, and password.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppfs4sbczj4fy4n7kd-sm-d06f6c81.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38RP",
+   "position": 7,
+   "caption": "Profile setup form with user name and password entered.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppfgfmp9ms8g1bka4x-sm-580c9403.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38RQ",
+   "position": 8,
+   "caption": "Welcome questionnaire with dropdown menus for job role and discovery source.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppm078wb5szzze930b-sm-318a0e8e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38RR",
+   "position": 9,
+   "caption": "Role selection dropdown menu during onboarding questionnaire.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pppb20ckezjmxbz06x-sm-07c0d834.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38RS",
+   "position": 10,
+   "caption": "Onboarding questionnaire asking about work type, role, and referral source.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppvm6hccmdr2aa6sga-sm-5813c484.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38RT",
+   "position": 11,
+   "caption": "Completed onboarding questionnaire with answers selected before continuing.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppt685efxr5nb88yg3-sm-68e7aa92.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38RV",
+   "position": 12,
+   "caption": "Empty home dashboard with an illustration and button to create the first form.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppdmb5r80vefk3hktp-sm-2de06702.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38RW",
+   "position": 13,
+   "caption": "Home dashboard listing created forms with submission counts and statuses.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp48kmmjsreygsxwsh-sm-47260b73.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38RX",
+   "position": 14,
+   "caption": "Empty state illustration on a dashboard with an invitation to create a form.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppdf68f0cw0kgsym4g-sm-07c97f1e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38RY",
+   "position": 15,
+   "caption": "Forms dashboard showing existing draft forms with an option to create a workspace.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppt23ghkqfz98rgchy-sm-ac383313.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38RZ",
+   "position": 16,
+   "caption": "Modal dialog prompt to enter a name for creating a new workspace.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppjj40w5gr20zbd54d-sm-19b513ea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38S0",
+   "position": 17,
+   "caption": "New workspace modal with the workspace title entered into the text field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppcq7fq1nz61ne8nsh-sm-bc9cead4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38S1",
+   "position": 18,
+   "caption": "Home dashboard displaying multiple workspaces including the newly created section.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppvwbzf0dzytt5v9jm-sm-f0c6d03c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38S2",
+   "position": 19,
+   "caption": "Reordering forms in a workspace list by dragging an item upward.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppq1qmm5rhy33wqda4-sm-39e4e728.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSHW"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38S3",
+   "position": 20,
+   "caption": "Workspace form list showing updated order after repositioning.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppjpb1859v1wnys2rz-sm-380ca9b9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSHW"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38S4",
+   "position": 21,
+   "caption": "Form dashboard listing workspace forms under sections with a left navigation sidebar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pprv5epnwxv4nx3hqx-sm-ac084834.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M6B04309G4BRAMZKSNX27AGP"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38S5",
+   "position": 22,
+   "caption": "Workspace forms dashboard with quick action buttons displayed on hover over a form item.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppqwa3x19b2qj72dwt-sm-817573f0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38S6",
+   "position": 23,
+   "caption": "Form item context menu showing options to edit, rename, copy link, move, duplicate, and delete.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppdktjpwkk0wgtbdc6-sm-2718d358.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38S7",
+   "position": 24,
+   "caption": "Move to workspace dialog modal with an unselected dropdown menu over a dimmed background.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppfedzh9jgbzqx0sxk-sm-b2e20841.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSHV"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38S8",
+   "position": 25,
+   "caption": "Move to workspace dialog modal with a chosen target workspace and a complete button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp9mvet5qn2fp1h3km-sm-8d87f11c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSHV"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38S9",
+   "position": 26,
+   "caption": "Dashboard displaying the form relocated under the second workspace section.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppjk80e3vbfpz96brd-sm-7dd14fcf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38SA",
+   "position": 27,
+   "caption": "Forms list displaying a newly duplicated form copy with a draft tag.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp48z9gwnc7vn9qqza-sm-4d874ba7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38SB",
+   "position": 28,
+   "caption": "Workspace overview after removing a form, showing an empty state under the bottom workspace.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppwckcfft3afqr0eaz-sm-e6046de6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38SC",
+   "position": 29,
+   "caption": "Blank form canvas with options to start from scratch, generate with AI, or pick a template.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp60n5hsm9ykt0m3bn-sm-c40034fe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38SD",
+   "position": 30,
+   "caption": "Form editor displaying the newly entered title Merch Pre-Order Form.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppbathg9j3ad8s1sjf-sm-3d07b8ea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38SE",
+   "position": 31,
+   "caption": "Form builder with a clothing rack cover image, logo, and text fields for customer details.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppw91v8ky67dm2qc11-sm-0b5a59f1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YKVVYY90TWSRWF1MZYC5YF",
+    "01M6B04309G4BRAMZKSNX27AGG",
+    "01M6B04309G4BRAMZKSNX27AGN",
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38SF",
+   "position": 32,
+   "caption": "Form editor with quantity input, delivery and payment method options, order notes, and a submit button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pppc1ep497rytmdvjt-sm-854f5279.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38SG",
+   "position": 33,
+   "caption": "Blank form editor canvas with an open AI assistant chat widget in the bottom right corner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppedzqzm4zzm5r4ddw-sm-2a69e91e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38SH",
+   "position": 34,
+   "caption": "Form editor with custom form requirements entered into the AI prompt input field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppmhvf24jq8enetyf9-sm-258e456c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38SJ",
+   "position": 35,
+   "caption": "Form builder with an AI assistant panel displaying a generation progress status indicator.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp5y6emqcqxnwz7fyk-sm-22430166.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38SK",
+   "position": 36,
+   "caption": "Form editor displaying generated input blocks next to an AI chat panel confirming creation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppky75fvk9nypz3ga1-sm-9ddf44fb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38SM",
+   "position": 37,
+   "caption": "Form editor showing generated quantity, delivery, payment, and notes fields ready to edit.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp42vye9ypr3w6m5rp-sm-ec0085a5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38SN",
+   "position": 38,
+   "caption": "Form settings modal open over the form editor, showing general options and an AI prompt window.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppzj9gern85wbm50e0-sm-3975f2f5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38SP",
+   "position": 39,
+   "caption": "Form settings modal with redirect on completion toggled on, displaying a URL input field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pptavfqgmgk08syp58-sm-04fcf71e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38SQ",
+   "position": 40,
+   "caption": "Form settings modal with a focused URL input field under redirect on completion.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppad1f5jm3m0d8wzea-sm-c62b5a9c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38SR",
+   "position": 41,
+   "caption": "Form settings modal after saving changes, showing configured redirect settings.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pprv9sk5f31hd7rtte-sm-a4917672.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38SS",
+   "position": 42,
+   "caption": "Blank form document editor with starter links, templates option, and workspace sidebar navigation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppmqq0v97ev02g46yd-sm-999162e2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38ST",
+   "position": 43,
+   "caption": "Template gallery dialog showcasing form and survey templates with category filter chips.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp1pmngqbrx47tzhgd-sm-96fcf18c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGJ",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38SV",
+   "position": 44,
+   "caption": "Template picker modal filtered by the Creators category displaying a grid of template cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppvenwwfv58k72n70x-sm-3b05dfea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38SW",
+   "position": 45,
+   "caption": "Scrolled view of template options in a modal dialog showing diverse form layouts.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppatn77fx8jy42hsrk-sm-931be39f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38SX",
+   "position": 46,
+   "caption": "Loading spinner inside an open modal window while loading template contents.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppj4g8j7dxc9j1h2dh-sm-23cb786f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38SY",
+   "position": 47,
+   "caption": "Template preview modal displaying a simple checkout form with a button to use the template.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pprjyh5f8nwxnj5jxe-sm-b7161f99.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38SZ",
+   "position": 48,
+   "caption": "Form editor loaded with the chosen preset template showing conditional logic and calculation rules.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp9sgtenecnka64d9z-sm-a24bdb32.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38T0",
+   "position": 49,
+   "caption": "Modal dialog offering form builder integrations and document file formats to import from.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp7f3n34087d8e79b4-sm-176e70a1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38T1",
+   "position": 50,
+   "caption": "File upload drop zone modal prompting to choose or drag a file to import forms.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppsgc8jcfd9yb0rg1e-sm-e84f1b75.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38T2",
+   "position": 51,
+   "caption": "File upload modal showing a selected questionnaire document ready to be imported.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp4tvk4ys0dm8ktac0-sm-ca71d556.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38T3",
+   "position": 52,
+   "caption": "Form editor displaying an imported feedback questionnaire draft with editable input fields.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pptby4gctb0vf4369r-sm-f4a1826e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38T4",
+   "position": 53,
+   "caption": "Form builder editor with title input, block prompt, submit button, and a collapsible sidebar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pptjmk0s8f797bpsvt-sm-2797c343.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38T5",
+   "position": 54,
+   "caption": "Form editor displaying a default placeholder logo above the form title.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppsv7n4s1f8qf0scrg-sm-3308823a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38T6",
+   "position": 55,
+   "caption": "Modal dialog for uploading a logo with drag-and-drop file upload area and tab options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp09xqzhwv31kav6w2-sm-6a07aba8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38T7",
+   "position": 56,
+   "caption": "Upload modal dialog displaying a loading spinner with uploading status text.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp2j82q3pja5tp35hc-sm-67d86125.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38T8",
+   "position": 57,
+   "caption": "Form editor showing the uploaded custom logo in the form header.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppjxkce0rnxqexp4v3-sm-c91b1c25.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38T9",
+   "position": 58,
+   "caption": "Form editor canvas with title, logo icon, submit button, and a solid pastel cover banner.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppa9g984k9yxf69f7s-sm-2506bf64.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38TA",
+   "position": 59,
+   "caption": "Form header showing hover action buttons to change cover or reposition the banner.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppnvcr0pbwjbsw30n6-sm-7d3141a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38TB",
+   "position": 60,
+   "caption": "Dialog modal for selecting a form cover with color swatch presets and upload tabs.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppqcjvvr5b8eyz77x3-sm-738139b5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38TC",
+   "position": 61,
+   "caption": "Unsplash image picker modal featuring a search bar and a grid of stock photos.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppfesrqdfz8wa2yd9w-sm-d683ad8e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38TD",
+   "position": 62,
+   "caption": "Unsplash image picker modal displaying search results for merchandise photos.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pph8nyydz88j2c3dsm-sm-b3f71071.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38TE",
+   "position": 63,
+   "caption": "Form editor displaying the newly applied photographic cover banner with action buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppyabyv4gkx8a4r860-sm-530922f0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38TF",
+   "position": 64,
+   "caption": "Form editor in cover repositioning mode with an instructional tooltip to drag the image.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppkf0waa8q6syqv9gc-sm-fa7f177c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38TG",
+   "position": 65,
+   "caption": "Form cover image repositioning view with options to save position or cancel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp2mpzfdgtpnr7x576-sm-144955a1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38TH",
+   "position": 66,
+   "caption": "Form editor displaying a customized header cover image, form title, and submit button with a sidebar menu.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppcn7ga3bngzzjswrx-sm-4ef808ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38TJ",
+   "position": 67,
+   "caption": "Form editor canvas with page title and options to add a logo, cover, and content blocks.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppcsyv85jyrptbbbhv-sm-1dcf039e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38TK",
+   "position": 68,
+   "caption": "Form customization sidebar with an open theme dropdown menu showing light, dark, and custom options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppa2mpgq9fkkrcw39a-sm-c461264a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38TM",
+   "position": 69,
+   "caption": "Custom theme settings drawer with controls for font, colors, inputs, and layout sizing.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppecsqrdqk8psnvgrr-sm-e2e83a7d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38TN",
+   "position": 70,
+   "caption": "Form builder previewing updated Poppins font with theme customization controls open on the right.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp3vkaapd6r11nban5-sm-42512341.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38TP",
+   "position": 71,
+   "caption": "Open color picker popover adjusting button background color in the form customization panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pptx4sf4ff620s651j-sm-a1a36dca.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38TQ",
+   "position": 72,
+   "caption": "Form canvas displaying applied background and button colors with the customization sidebar open.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppgaa7m56dpgtavmw2-sm-1bc1ec0b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38TR",
+   "position": 73,
+   "caption": "Form editor with an uploaded cover photo, logo, and advanced layout customization settings.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp0wzgqnaa6gp1qgxk-sm-73e26b9f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38TS",
+   "position": 74,
+   "caption": "Form editor canvas displaying the header cover image, brand logo, and submit button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppqymnn76g6qas4t9g-sm-39c45ba8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38TT",
+   "position": 75,
+   "caption": "Form builder canvas showing a pre-order form with a cover photo, title, and block prompt.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppzhkbhy220e63mbgj-sm-3030cd0c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38TV",
+   "position": 76,
+   "caption": "Form builder canvas with descriptive text typed beneath the pre-order form title.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppd0ey5x1wjtpr1f8g-sm-ff51ba7b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38TW",
+   "position": 77,
+   "caption": "Form editor with selected text and a floating rich text formatting toolbar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppx6gpbs8c6n52chs9-sm-a88ebe80.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38TX",
+   "position": 78,
+   "caption": "Form editor showing selected text and an inline text formatting toolbar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pphf8wen8qchh8nht7-sm-76f48a12.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38TY",
+   "position": 79,
+   "caption": "Form editor displaying an open color picker popover with swatches and hex input.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppgypvqt7x5w7dhkrt-sm-9f447a6e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38TZ",
+   "position": 80,
+   "caption": "Form editor with a blue color selected in the color picker popover to style text.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppq6chmrykd7znz6rx-sm-825790ae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38V0",
+   "position": 81,
+   "caption": "Form builder canvas displaying updated blue text in the form description.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppqdwm7t26p76d3pwx-sm-77529f60.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38V1",
+   "position": 82,
+   "caption": "Modal overlay over a form editor listing question and input block types to insert.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppzmh51z6y4nc5eax8-sm-c12e4866.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M6B04309G4BRAMZKSNX27AGN"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38V2",
+   "position": 83,
+   "caption": "Question block insertion modal showing short answer details and an insert button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppbctwd6qfwec74wpp-sm-a843d185.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38V3",
+   "position": 84,
+   "caption": "Form editor canvas with an empty short answer input question block added.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp0gfs8hcgmgvp67se-sm-e93f87d9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38V4",
+   "position": 85,
+   "caption": "Form builder editor with full name question label entered above a text field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pph6j2r30tkyh7cw8v-sm-90853f11.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38V5",
+   "position": 86,
+   "caption": "Question settings popover menu showing toggle options for a short answer field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppdy5ferxyr3xy5zpb-sm-80ff0163.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38V6",
+   "position": 87,
+   "caption": "Question settings menu with max characters toggled on and an empty number input.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp38366m4ybx7vyeaq-sm-361e83fc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJE",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38V7",
+   "position": 88,
+   "caption": "Question settings popover with fifty entered into the max characters limit field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppp50nqyj9ewwspm2a-sm-6007398f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38V8",
+   "position": 89,
+   "caption": "Form builder canvas with a cover photo, title, input field, and prompt to insert blocks.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pph138kx0zh6x0yeb3-sm-283caf92.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38V9",
+   "position": 90,
+   "caption": "Dropdown menu displaying available question types to insert into a form builder.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppzndtdmpx0g3dy3dd-sm-d174ca39.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38VA",
+   "position": 91,
+   "caption": "Form builder with an inserted multiple choice question block showing placeholder text.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppzf40ddng15m6mrt3-sm-61b837ee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38VB",
+   "position": 92,
+   "caption": "Form editor with a multiple choice question titled Shipping and default first option.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp3770k51ph82y291g-sm-5b2e2430.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38VC",
+   "position": 93,
+   "caption": "Form editor with the first choice labeled US and an add option prompt.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppvrf4qy7520z47hbe-sm-ee919180.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38VD",
+   "position": 94,
+   "caption": "Form editor displaying multiple choice options for US and International.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppmq39teax32f07y7g-sm-82185d40.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38VE",
+   "position": 95,
+   "caption": "Form editor showing a settings menu for a multiple-choice question block.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp2bd4yg5qhfvnqxsj-sm-9d50b7df.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38VF",
+   "position": 96,
+   "caption": "Form editor with an open dropdown menu to select a badge style for multiple-choice options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp9kwmvvkakqj30rpa-sm-0f224a79.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38VG",
+   "position": 97,
+   "caption": "Form editor displaying updated question settings with option badges turned off.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pprjj5pb8w0avsyc4c-sm-f87c582c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38VH",
+   "position": 98,
+   "caption": "Form canvas displaying a pre-order form with multiple-choice options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp1ps5g07pvm2fqak4-sm-6baa7d01.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38VJ",
+   "position": 99,
+   "caption": "Form builder canvas with a conditional logic block added below a multiple choice question.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp7p4vdx2pb3gx5tqe-sm-ac3dbff8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATM7PYATENYA771K4S38VK",
+   "position": 100,
+   "caption": "Option dropdown menu expanded within a conditional logic rule builder.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppce7q3b8g3zn7q41v-sm-07a5b4e8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QTT",
+   "position": 101,
+   "caption": "Dropdown menu in conditional logic rule with an option highlighted and selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppwt397q9247y0qdbj-sm-b58ea255.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QTV",
+   "position": 102,
+   "caption": "Conditional logic rule configured with a condition and ready for an action selection.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp20gpa48gxzj8g1ab-sm-7ada0989.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QTW",
+   "position": 103,
+   "caption": "Completed conditional logic rule setting an action to hide the submit button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp5v8m43v4gxhs517f-sm-dab28d55.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QTX",
+   "position": 104,
+   "caption": "Bulk insert options modal overlay with an empty text area in a form builder.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp13dd9cc5xr1pa7zd-sm-131aad2a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QTY",
+   "position": 105,
+   "caption": "Bulk insert modal dialog with entered country names ready to be inserted as options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppxe1q78xka4nd4yn9-sm-6b278f4d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QTZ",
+   "position": 106,
+   "caption": "Form builder canvas displaying updated multiple choice options added in bulk.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp7wv80akcyyz1htb4-sm-95ba8ecc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QV0",
+   "position": 107,
+   "caption": "Form builder canvas with a sidebar, form fields, and an empty question block with a checkbox.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppawamzcz0aqq693sx-sm-6714c296.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QV1",
+   "position": 108,
+   "caption": "Form builder editing a checkbox question titled Freebies option with one item added.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp1wwt9yqk7sxw4699-sm-ae571b72.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QV2",
+   "position": 109,
+   "caption": "Form editor with three checkbox options configured under the Freebies option section.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp6s6ny6j6ntf415p4-sm-268f4660.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QV3",
+   "position": 110,
+   "caption": "Form builder showing a tooltip for folding blocks beside a question heading.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppezf6qvwhcp70g25q-sm-2d1f479a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QV4",
+   "position": 111,
+   "caption": "Form builder showing a collapsed block containing three items under Freebies option.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pppv0hdt8ztndrfv0q-sm-9962cd2a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QV5",
+   "position": 112,
+   "caption": "Form editor view showing several questions, file upload, and a date picker field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp785rw8zeydtt63r0-sm-dd13f86e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QV6",
+   "position": 113,
+   "caption": "Field settings menu popover open for configuring date picker options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppr4ybjwk3p23cj34e-sm-9da1ce08.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QV7",
+   "position": 114,
+   "caption": "Dropdown menu displaying options to disable specific days in the date picker.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppq88jhaz8tbp5hthc-sm-42710a6f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QV8",
+   "position": 115,
+   "caption": "Dropdown menu with Saturdays and Sundays selected to be disabled.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp4vm5dn8hffyhpbmn-sm-db84eb34.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QV9",
+   "position": 116,
+   "caption": "Calendar popover displayed for selecting an allowed date range in the form field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppmvv00wgd9expk18j-sm-d39c03bf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QVA",
+   "position": 117,
+   "caption": "Calendar date picker showing an active range selection across December dates.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppaxqkbf7d9p72wmyg-sm-3cdb0f00.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QVB",
+   "position": 118,
+   "caption": "Field settings popover showing applied date restrictions and range limits.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppa5ztbnwpnb27jf5p-sm-83bb79e7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QVC",
+   "position": 119,
+   "caption": "Modal overlay presenting the Wallet Connect block with a description, preview, and insert button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp1kvbj3age8t2zavv-sm-b73d8f5f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QVD",
+   "position": 120,
+   "caption": "Form editor canvas displaying questions, payment block, signature, and an added wallet connect field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppfmnxghe71mz9cpsr-sm-e09042eb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QVE",
+   "position": 121,
+   "caption": "Connect wallet modal dialog listing WalletConnect, MetaMask, Trust Wallet, and all wallets option.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppc224m5cwdmgsb0nh-sm-49c70b1b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QVF",
+   "position": 122,
+   "caption": "All Wallets dialog overlay displaying skeleton loader placeholders while fetching wallet providers.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pph8258h5k4r3vag8v-sm-ff1be2ff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDC",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QVG",
+   "position": 123,
+   "caption": "All Wallets dialog presenting a searchable grid of supported crypto wallet apps.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp37zm26bearnj12w6-sm-73629866.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QVH",
+   "position": 124,
+   "caption": "WalletConnect dialog showing a QR code to scan with a mobile phone and a copy link button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp5dw8m7tr6zkeejxz-sm-c7fd49b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M6B04309G4BRAMZKSNX27AGV"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QVJ",
+   "position": 125,
+   "caption": "WalletConnect QR code dialog with a Link copied confirmation badge displayed at the top.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppmk52v1x7w2y64knb-sm-1ca9e14f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M6B04309G4BRAMZKSNX27AGV"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QVK",
+   "position": 126,
+   "caption": "Block picker modal to insert input fields and layout options on a form canvas.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp26yc9w7c1qa2a6gg-sm-4bffdab7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QVM",
+   "position": 127,
+   "caption": "Block preview modal showing details for adding a new multi-step form page.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppy3b5x349yfy8ndsp-sm-f72a383c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QVN",
+   "position": 128,
+   "caption": "Form builder canvas with a newly inserted page divider separating form blocks.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppf97g7xp3d61bm98g-sm-8002f3de.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QVP",
+   "position": 129,
+   "caption": "Form editor with an inline text input field to name the newly added page.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp2v91zqqpzv2dj2fq-sm-c7d12316.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QVQ",
+   "position": 130,
+   "caption": "Form editor with an entered title in the inline text field and an apply button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppm9gxp1jsgc3yej0g-sm-8bffdf83.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QVR",
+   "position": 131,
+   "caption": "Form builder canvas showing the confirmed custom title on the new page break.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppnd2mna64k1ppeyta-sm-c218d431.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QVS",
+   "position": 132,
+   "caption": "Modal displaying form block options with the Image embed block selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppt48bn00tweby2gq2-sm-3d9bac84.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QVT",
+   "position": 133,
+   "caption": "Upload modal with options to choose a file, insert a link, or search Unsplash.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppc7b47khe7ygcp4xb-sm-0b1e8458.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QVV",
+   "position": 134,
+   "caption": "Form editor canvas displaying an inserted image block.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp70hgcy5enz7ahkbv-sm-e5d6acd3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QVW",
+   "position": 135,
+   "caption": "Block selection modal highlighting the Video embed block option.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppm3k2n81mb8a7ame1-sm-0d279e95.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QVX",
+   "position": 136,
+   "caption": "Modal dialog with an input field to paste a video link.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppd0wvge9ysw20bb1s-sm-a621cbd6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QVY",
+   "position": 137,
+   "caption": "Modal dialog with a YouTube link pasted into the input field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppcnvr4059jsqqhw8r-sm-e072bb85.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QVZ",
+   "position": 138,
+   "caption": "Form editor canvas displaying an embedded YouTube video player.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppx63vg058dywghjfj-sm-61938c41.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QW0",
+   "position": 139,
+   "caption": "Form editor displaying embedded media, calculation fields, and navigation sidebar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppm74advs0sec56m8n-sm-5b8a9ed0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QW1",
+   "position": 140,
+   "caption": "Form editor with hover controls active on a media block.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp0s0dqn4h8dmm8w6t-sm-abe76445.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSHW"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QW2",
+   "position": 141,
+   "caption": "Dragging a media block downwards across other form inputs to change order.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppacac4vtqg2ypzvm3-sm-6da86805.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSHW"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QW3",
+   "position": 142,
+   "caption": "Form editor with drop line indicating new placement for the dragged block.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppnn1k0hs4nmscsfge-sm-417fe1b9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSHW"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QW4",
+   "position": 143,
+   "caption": "Form editor displaying the media block positioned below the number input.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp2ggz1f1xk7r8y6de-sm-d12f02ab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QW5",
+   "position": 144,
+   "caption": "Context menu open on a form block showing delete, duplicate, and hide options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp10zbmg7vp59qb7bc-sm-672c21e1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AH5"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QW6",
+   "position": 145,
+   "caption": "Form editor showing a duplicated media player block stacked below the original.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp6xbcwagft6xh9f8w-sm-6a5e0320.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QW7",
+   "position": 146,
+   "caption": "Form editor showing a hidden block rendered with reduced opacity.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppa46vjdf22bg21h57-sm-c1776534.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QW8",
+   "position": 147,
+   "caption": "Form builder canvas with an embedded video block, input fields, and sidebar navigation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp2j4mymcvh9v7pdby-sm-2a42559d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QW9",
+   "position": 148,
+   "caption": "Form editor screen with header cover photo, title, input fields, and conditional logic.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppjn9b7bv0f8w4g73c-sm-7a0a26f0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QWA",
+   "position": 149,
+   "caption": "Form general settings page with language selector and feature configuration toggles.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppxm525zdnw3m2r9bj-sm-b941bcd2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QWB",
+   "position": 150,
+   "caption": "Form access settings view with toggles for password protection and submission limits.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppza1qemx1wxm7943t-sm-91369a64.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QWC",
+   "position": 151,
+   "caption": "Form settings page with an expanded language selection dropdown menu.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pphhtpy84acc3jwaz0-sm-5de125cc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGH"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QWD",
+   "position": 152,
+   "caption": "Form settings page with Chinese selected and an active Save changes button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp31c8nf2neaefk3yk-sm-d0ed8afe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QWE",
+   "position": 153,
+   "caption": "Form settings page showing updated language setting with Save changes button disabled.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp70qknwr5d63sk4y6-sm-4a0fb4f2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QWF",
+   "position": 154,
+   "caption": "Form preview displaying order fields and a next button translated into Chinese.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pprpzn4p8vh24r8wq7-sm-882010c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QWG",
+   "position": 155,
+   "caption": "Form preview displaying inline validation error messages in Chinese below empty fields.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppemgrb2dbgh6ckr91-sm-404c3805.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QWH",
+   "position": 156,
+   "caption": "Form settings page with the progress bar toggle enabled and an active Save changes button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppthm7jj0h47d5zj1e-sm-d83c223c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QWJ",
+   "position": 157,
+   "caption": "Form settings page showing progress bar option enabled with Save changes button disabled.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp1n3ze7h42qr9pkk1-sm-687f7853.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QWK",
+   "position": 158,
+   "caption": "Form settings page with the password protection toggle enabled and an empty password input field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppwh6r3nfyv7yt9er6-sm-00b146c1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QWM",
+   "position": 159,
+   "caption": "Form settings screen displaying an entered password and an active Save changes button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppkv5ke9awzyxvpfed-sm-2b2d8cde.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QWN",
+   "position": 160,
+   "caption": "Form settings page showing saved password protection settings with a disabled Save changes button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp0mrjp7b712twjp46-sm-7a63e200.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QWP",
+   "position": 161,
+   "caption": "Form access settings with toggle enabled to close form on a scheduled date.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppgzyad686s76we6et-sm-36f3aab3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QWQ",
+   "position": 162,
+   "caption": "Form access settings showing entered timezone and scheduled close date.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppwswpzeavc1n776hq-sm-24667a4e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QWR",
+   "position": 163,
+   "caption": "Form scheduling settings with an open time picker selector.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppjsen18nj66xt7qmc-sm-0cc7162c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSHY",
+    "01M4YAQY86RV15AGB8FWMYRSJF"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QWS",
+   "position": 164,
+   "caption": "Form scheduling settings with selected closing hour and minutes in the dropdown.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppvdgs7vc1079xy250-sm-39321d3c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSHY",
+    "01M4YAQY86RV15AGB8FWMYRSJF"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QWT",
+   "position": 165,
+   "caption": "Form access settings with scheduled close date and time filled in, ready to save.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppvxmdp3tprm7463az-sm-dd12e3a3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QWV",
+   "position": 166,
+   "caption": "Form access settings after saving the scheduled close date and time.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pph8hcrbyxphnekk4k-sm-ed726021.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QWW",
+   "position": 167,
+   "caption": "Form settings with options to schedule closing date, set submission limits, and add a closed message.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppagdhe180nvp16gw3-sm-562b7e00.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QWX",
+   "position": 168,
+   "caption": "Form settings with custom title and description filled in for the closed form message.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppt744gg6hykpbsg9s-sm-7b42e5f2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QWY",
+   "position": 169,
+   "caption": "Form settings showing closed form message details alongside form behavior toggle options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppzgemzvjw6h1raasq-sm-32535b94.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QWZ",
+   "position": 170,
+   "caption": "Form settings with saved adjustments and a disabled save changes button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppw4j1rbzmkn5tzmq8-sm-8956122a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QX0",
+   "position": 171,
+   "caption": "Form analytics dashboard showing answer metrics, a donut chart, and response breakdowns.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppme1ae6te8t4nfvyz-sm-6bc40336.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QX1",
+   "position": 172,
+   "caption": "Form submissions list displaying responses in a table with respondent names, emails, and dates.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppa2072a1d02pw27wm-sm-5ee488f5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QX2",
+   "position": 173,
+   "caption": "Form sharing page with a copyable URL link, social preview box, and embed options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppetrx3sm73v256x19-sm-07eee6e5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QX3",
+   "position": 174,
+   "caption": "Integrations directory displaying connectable apps and services in a grid layout.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppb6w636d78mzerbdh-sm-2b7fb9fa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QX4",
+   "position": 175,
+   "caption": "Form settings page with language selection and toggle switches for branding and redirects.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppv50n3r8txymz9rvb-sm-7b496547.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QX5",
+   "position": 176,
+   "caption": "Form visit analytics dashboard displaying response numbers, bar charts, and traffic sources.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppbp9nn9r06z9ny044-sm-8bdadb8c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QX6",
+   "position": 177,
+   "caption": "Form visits chart showing a data point tooltip with timestamp and visit counts.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp9bjjcej6bv4mjdgs-sm-9813e4f2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QX7",
+   "position": 178,
+   "caption": "Drop-offs analytics page featuring a Pro upgrade prompt overlay with blurred background metrics.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp0hhc26zm3b901msg-sm-b3989fe8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QX8",
+   "position": 179,
+   "caption": "Form insights dashboard with metrics, answer charts, and an open time range dropdown menu.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppqf8z4zn7j4v84s4t-sm-6a6ed846.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QX9",
+   "position": 180,
+   "caption": "Form insights page showing empty data states after applying a time filter.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp5e0zj8sr8tfjb71q-sm-9a8d2d18.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QXA",
+   "position": 181,
+   "caption": "Table view of form submissions with participant names, emails, and delivery addresses.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppm2fndghsptjqqjgv-sm-771ae89b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QXB",
+   "position": 182,
+   "caption": "Submissions table scrolled horizontally to display uploaded files, signatures, and ratings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp0ybpc4vb1s4wcxdc-sm-113d9394.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QXC",
+   "position": 183,
+   "caption": "Minimal loading screen with a spinner indicating CSV file generation in progress.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppd1h1r79a1agqsxrq-sm-7ab3730a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QXD",
+   "position": 184,
+   "caption": "Completion confirmation screen indicating the download has finished.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppvf33sebat39w8ft6-sm-f54a7235.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QXE",
+   "position": 185,
+   "caption": "Form sharing settings page with shareable URL input and website embed options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppbnzwvg62tbw8ystt-sm-dbd6a034.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QXF",
+   "position": 186,
+   "caption": "Form share page showing the link copied confirmation button state.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppvxep00mzm7djpzbq-sm-7136eef8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QXG",
+   "position": 187,
+   "caption": "Form embed configuration sidebar with options alongside a live preview of the popup modal.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp5g2pab2zb8dj9yta-sm-064c6807.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QXH",
+   "position": 188,
+   "caption": "Embed options sidebar alongside HTML code snippets and instructions for adding a popup to a website.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppxn1rgkjft3d6d97n-sm-7d757d17.webp",
+   "large": null,
+   "terms": [
+    "01M6B04309G4BRAMZKSNX27AGR",
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QXJ",
+   "position": 189,
+   "caption": "JavaScript embed documentation with expanded code snippet accordion next to popup configuration settings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppwenrr79nnmdkz8dd-sm-8fc0ac89.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M6B04309G4BRAMZKSNX27AGR",
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QXK",
+   "position": 190,
+   "caption": "JavaScript embed code block showing an active copy button next to popup options settings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pps04ve40aw9jm3j9j-sm-456e118f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M6B04309G4BRAMZKSNX27AGR",
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QXM",
+   "position": 191,
+   "caption": "JavaScript code snippet showing a checkmark confirmation icon after copying the embed code to clipboard.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp5c65af346byw4vry-sm-6499c5fe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M6B04309G4BRAMZKSNX27AGR"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QXN",
+   "position": 192,
+   "caption": "Published form page with sharing link, website embed formats, and a template creation option.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp43d8ckhgg8h22mcy-sm-f6e418b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QXP",
+   "position": 193,
+   "caption": "Create a template modal with empty fields for name, privacy, category, and description.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp9rran4k9x354ve7g-sm-66a69197.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QXQ",
+   "position": 194,
+   "caption": "Create a template modal populated with name, category, screenshot preview, and description.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppc53yyccj4vcmt6fg-sm-138c11ae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QXR",
+   "position": 195,
+   "caption": "Share page updated with a template preview card and options to copy link, edit, or delete.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppbjnbz0rhe7cr9fn1-sm-edd14da5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QXS",
+   "position": 196,
+   "caption": "Form integrations directory listing third-party services like Google Sheets, Notion, and Airtable.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp5y3ejt8djezzmqrh-sm-459bc97f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QXT",
+   "position": 197,
+   "caption": "Google Sheets integration setup modal prompting the user to authenticate with Google.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp8pd3g5ttth6a0hg6-sm-56bc896e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QXV",
+   "position": 198,
+   "caption": "Google Sheets integration configuration form with connection name and spreadsheet link inputs.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppj991x4ty8s6bs0ky-sm-218e3929.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QXW",
+   "position": 199,
+   "caption": "Filled Google Sheets integration configuration form with connection name entered.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppaq2jf027aqgg3zqy-sm-57602221.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8ATVE7FT6J07YCDX7MP1QXX",
+   "position": 200,
+   "caption": "Form integrations page showing an active Google Sheets connection in the My Connections section.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppmte42n6znqfyc36y-sm-6f17b46e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYWV",
+   "position": 201,
+   "caption": "Password entry form to access a protected page.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pphft0qn43xybq85wf-sm-c6a4a6e5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYWW",
+   "position": 202,
+   "caption": "Password input with masked characters entered on a protected page.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppxp87g1h17q2ta6x2-sm-ae87745f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYWX",
+   "position": 203,
+   "caption": "Pre-order form with contact fields and shipping option selection.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppw9vb0d693av6tv9m-sm-27a86f57.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYWY",
+   "position": 204,
+   "caption": "Order form showing shipping address field after selecting US delivery.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp8zrm3bev7cfs06h1-sm-22930b5a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYWZ",
+   "position": 205,
+   "caption": "Order form showing pick up preference fields after selecting pick up option.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pprg7h9zw6kjyq9q68-sm-870491f3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYX0",
+   "position": 206,
+   "caption": "Order form displaying an open calendar date picker for scheduling pick up.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppk5pw0dy8w4d3cg42-sm-c045961b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSFV"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYX1",
+   "position": 207,
+   "caption": "Order form displaying selected pick up date in the input field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppqv307hjd21269z38-sm-76bed8e1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYX2",
+   "position": 208,
+   "caption": "Order form with an open time picker popover for selecting pick up hour and minutes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppx585528y8k32n0rh-sm-387d7fc3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJF"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYX3",
+   "position": 209,
+   "caption": "Merch pre-order form with contact fields, shipping options, and pick-up scheduling inputs.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppan52thrrj351g6j1-sm-971f917a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSFH"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYX4",
+   "position": 210,
+   "caption": "Form step offering freebie options with unselected checkboxes below a branded header banner.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp6sytnhrnb7rqxtz3-sm-ca170dea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSF6",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYX5",
+   "position": 211,
+   "caption": "Freebie options checklist with badge and sticker selections marked as checked.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pph75pv19hns5x3ymf-sm-79f9f20e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSF6",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYX6",
+   "position": 212,
+   "caption": "Merch order table with quantity radio buttons, payment method dropdown, file upload, and signature box.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pprahe6t74thvz3dg0-sm-e81d614b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYX7",
+   "position": 213,
+   "caption": "Merchandise selection matrix with selected quantities, calculated total, and payment method selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppprqaqwyg2tpqsxz4-sm-be5097c1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYX8",
+   "position": 214,
+   "caption": "Proof of payment section showing an uploaded PDF receipt alongside an empty signature input area.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppgaa38bpb0zf5bhr2-sm-3187a8d9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYX9",
+   "position": 215,
+   "caption": "Signature capture box completed with a handwritten digital signature and an option to clear.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppgsm62zb8zy965038-sm-54668ae5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYXA",
+   "position": 216,
+   "caption": "Feedback section featuring rankable merch preferences, a star rating scale, and an NPS recommendation score.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppcd3z5vf6435md2c8-sm-4c1982ae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYXB",
+   "position": 217,
+   "caption": "Survey form with ranking items, star rating, and a recommendation scale.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppc77973tzf0d4c3v9-sm-cd3ef55c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYXC",
+   "position": 218,
+   "caption": "Survey form showing ranked preferences, star rating, and recommendation score.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppb8p23qhrd9x5wkyw-sm-2c00e515.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYXD",
+   "position": 219,
+   "caption": "Survey form with ranking complete, four-star rating selected, and recommendation score.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppdgm10774911zvyck-sm-610f9189.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYXE",
+   "position": 220,
+   "caption": "Survey form with ranking, star rating, and recommendation score 4 selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppv314wymgm6czkxzt-sm-536ef4f0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYXF",
+   "position": 221,
+   "caption": "Form page with embedded YouTube video and Spotify audio player above a submit button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppanr7csm1m72yd1vq-sm-ee4ca334.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYXG",
+   "position": 222,
+   "caption": "Submission confirmation page with a checkmark icon thanking the respondent.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppavwhvvqg730pedte-sm-c87b6ad0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYXH",
+   "position": 223,
+   "caption": "Command palette search overlay with quick navigation and help links over the dashboard.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppmtmqxkpvxqgnfw1m-sm-607713b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M6B04309G4BRAMZKSNX27AH0"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYXJ",
+   "position": 224,
+   "caption": "Command palette search results for query 'order' showing forms, workspaces, and help articles.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pppseha7jftf05azz2-sm-c34c4bc6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M6B04309G4BRAMZKSNX27AH0"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYXK",
+   "position": 225,
+   "caption": "Modal dialog with a workspace selector and email input to invite team members.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp1jzpt9xvg135q3x0-sm-9862557a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYXM",
+   "position": 226,
+   "caption": "Modal dialog listing organization members and pending invitations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp3fy4cfv98kzkm8x2-sm-76284213.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEW"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYXN",
+   "position": 227,
+   "caption": "Modal dialog displaying members grouped under workspaces.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppdq6gncfk5gqkwy0z-sm-4e8040b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEW"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYXP",
+   "position": 228,
+   "caption": "Modal dialog with a workspace selected and an email address filled in.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppy9e0fg6jggrej9jz-sm-04897328.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYXQ",
+   "position": 229,
+   "caption": "Workspace members modal displaying a newly invited member with pending status.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp9ae5nad2r3c5w2mb-sm-0770cf58.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEW"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYXR",
+   "position": 230,
+   "caption": "Organization members list showing updated roles after an ownership transfer.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp3qfw62dq74qrvgmw-sm-b8239221.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEW"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYXS",
+   "position": 231,
+   "caption": "Workspace members modal displaying a tooltip to cancel a pending invitation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp0abxwb3k7625g31x-sm-ac76769b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEW"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYXT",
+   "position": 232,
+   "caption": "Workspace members list reflecting the removal of a canceled invitation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp29cscsbk3gdvsvqc-sm-b619a4a3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEW"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYXV",
+   "position": 233,
+   "caption": "Empty state for custom domains with an Add domain button and Pro badge.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp0mhdyv4ajbjpbx4f-sm-38af5f44.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYXW",
+   "position": 234,
+   "caption": "Custom domains list view showing DNS records verification status and an Add domain button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppj4d6s58pmbggka9x-sm-85aa5d0b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYXX",
+   "position": 235,
+   "caption": "Modal dialog for adding a custom domain with an input field and a continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppwmchbzpc4gf0pzaj-sm-8bf5dbaf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYXY",
+   "position": 236,
+   "caption": "Add domain modal dialog with a focused text entry field over a dimmed workspace.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppk2xbges2rb5kcdb7-sm-651af1fc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYXZ",
+   "position": 237,
+   "caption": "Domain settings tab with URL mapping configuration and social sharing metadata fields.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppe44rjd4vzezwdxet-sm-1b983c38.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYY0",
+   "position": 238,
+   "caption": "DNS configuration tab detailing CNAME setup instructions and SSL certificate info.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp9ewr4w26f33pan18-sm-4f71c501.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYY1",
+   "position": 239,
+   "caption": "Troubleshooting tab listing common DNS issues and guidance for domain resolution.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppdg09p2pvgpfqnm3p-sm-7309425c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSED"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYY2",
+   "position": 240,
+   "caption": "Domain settings with an open dropdown to select a form for custom URL mapping.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pppp1mpxktjt4jfcph-sm-c062e7c8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYY3",
+   "position": 241,
+   "caption": "Custom URL mapping settings with a selected form and URL path text field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppprzy17r3sztjbnzc-sm-c759aecb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYY4",
+   "position": 242,
+   "caption": "Domain configuration page for mapping forms and editing metadata.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppa164pjmwraansd8m-sm-328c357b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYY5",
+   "position": 243,
+   "caption": "Domain metadata configuration form with title, description, and social sharing settings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppyj7ghbex4p3wh86z-sm-75c35934.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYY6",
+   "position": 244,
+   "caption": "Domain settings showing an uploaded social share preview image.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppdy2sqays3cpvqka7-sm-70901ba0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYY7",
+   "position": 245,
+   "caption": "Domain settings page displaying the uploaded social share image preview.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppwa65tw6mzj5stkv9-sm-adef481a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYY8",
+   "position": 246,
+   "caption": "Account settings with profile details, email, password, and two-factor authentication options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp7f4fvyt8m77gff4w-sm-223375fb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYY9",
+   "position": 247,
+   "caption": "Account billing settings displaying active subscription plan and management actions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppm9zf5g4kpbke4rqk-sm-3db23251.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEH"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYYA",
+   "position": 248,
+   "caption": "Account settings page with photo upload, name fields, email, password, and two-factor authentication.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppnt5f2f9d8stvv42s-sm-d9f082c7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYYB",
+   "position": 249,
+   "caption": "Account settings page displaying personal details, email, password management, and security options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp79tgv8tefavakgew-sm-4992225c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYYC",
+   "position": 250,
+   "caption": "Account settings page showing input fields for user profile information and two-factor authentication.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppj5z93z3ybpne3v03-sm-7b91cf10.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYYD",
+   "position": 251,
+   "caption": "Account profile settings screen with name fields, change email and password actions, and 2FA status.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pph041531r7xz3x29z-sm-62f8e3ca.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYYE",
+   "position": 252,
+   "caption": "Account settings section showing two-factor authentication disabled with a setup button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp48ywkd2eh44skm7d-sm-29842494.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYYF",
+   "position": 253,
+   "caption": "Two-factor authentication setup with a QR code, code input field, and password field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pph2kns76nfqq450ab-sm-7d1bb8d8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M6B04309G4BRAMZKSNX27AGV"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYYG",
+   "position": 254,
+   "caption": "Two-factor authentication form with verification code and password entered.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppvmhd803bpe2e60c7-sm-08734176.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M6B04309G4BRAMZKSNX27AGV"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYYH",
+   "position": 255,
+   "caption": "Two-factor authentication confirmation displaying recovery backup codes in a grid.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pphbcjf2xcajzn3b5y-sm-23369acb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYYJ",
+   "position": 256,
+   "caption": "Account settings showing two-factor authentication enabled with options to disable or regenerate.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppqr058ft07na6tntb-sm-9d98f377.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYYK",
+   "position": 257,
+   "caption": "Confirmation dialog modal prompting for a password and acknowledgment to delete account.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp2axj6eygsw9dr2ty-sm-60fe5f69.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYYM",
+   "position": 258,
+   "caption": "Account deletion modal with password entered and the confirmation checkbox selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pphmdsxtfqs951dy1m-sm-7e159325.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYYN",
+   "position": 259,
+   "caption": "Account deletion confirmation screen with an exit feedback text field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppagp280h2wzv3mz0d-sm-f6299223.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYYP",
+   "position": 260,
+   "caption": "Account deletion feedback form with an open text area and a submit button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp3jt91mdbwzj6nrv0-sm-2c0be7a2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYYQ",
+   "position": 261,
+   "caption": "Thank you confirmation message acknowledging received feedback after account deletion.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppnv7ysq75rakv55av-sm-de0a3d86.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYYR",
+   "position": 262,
+   "caption": "Billing settings view showing active subscription details, cancellation date, and management options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pprs1tfjymajb0nzz8-sm-f90fb01e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEH"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYYS",
+   "position": 263,
+   "caption": "Upgrade pricing page comparing Pro and Business plans with monthly and annual billing toggles.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp2414nr4g9wrj3g9k-sm-f87d5d5d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYYT",
+   "position": 264,
+   "caption": "Detailed feature list comparing Pro and Business tier features side-by-side.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp3c5ckhqw0npbe9z5-sm-e7051559.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYYV",
+   "position": 265,
+   "caption": "Post-upgrade welcome screen with an illustration and a single-choice question on why the user upgraded.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp48a10aezm78j02ay-sm-dcc5a157.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYYW",
+   "position": 266,
+   "caption": "Post-upgrade survey with Team collaboration selected and an active submit button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppwgw4z5emvmwss0ky-sm-a36191ef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYYX",
+   "position": 267,
+   "caption": "Side drawer displaying product release notes and feature updates next to a dimmed workspace view.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppbw3h0xsvrxd1brc1-sm-0020394a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF3",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYYY",
+   "position": 268,
+   "caption": "Empty trash modal dialog overlaid on the workspace home view.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp8nvm2cqq6ax2b7c3-sm-79416e17.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSJ2"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYYZ",
+   "position": 269,
+   "caption": "Trash dialog displaying deleted forms with restore actions over the dashboard.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppze93jz8n0mh5b2w4-sm-518eca79.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSJ2"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYZ0",
+   "position": 270,
+   "caption": "Workspace dashboard displaying an open user profile dropdown menu.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppvjqz7yg6rma0y6rg-sm-7c2f8c90.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYZ1",
+   "position": 271,
+   "caption": "Marketing landing page promoting a form builder with an interactive form sample.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppaj2y6qt17c2mysz5-sm-318bad58.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYZ2",
+   "position": 272,
+   "caption": "Login form with social login options, email and password fields, and a continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppsq8cy2kmszyq8ckp-sm-73c5c28d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYZ3",
+   "position": 273,
+   "caption": "Completed login form with filled email and masked password fields.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp2kb1m9nh3903phnq-sm-81d1fc56.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYZ4",
+   "position": 274,
+   "caption": "Login screen displaying an incorrect email or password error message.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppzx1p3zet8h6kp7xg-sm-3cf66f8a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYZ5",
+   "position": 275,
+   "caption": "Login form showing an authentication error message while updating the password field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppwweqvr12w25aqk8a-sm-232d6a22.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYZ6",
+   "position": 276,
+   "caption": "Two-factor authentication screen with an input field for a security code.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppwx703kw7smg5t94b-sm-0191d9de.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYZ7",
+   "position": 277,
+   "caption": "Two-factor authentication screen with a six-digit verification code entered.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppbgdfcs8k70crztte-sm-45a26710.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYZ8",
+   "position": 278,
+   "caption": "Password reset form with an email input field and a send button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppkhwn5e46q3ywj4pn-sm-aeabf3d3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYZ9",
+   "position": 279,
+   "caption": "Password reset form with an entered email address and a send button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppt59h2c7wcawysn6w-sm-58db4b68.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYZA",
+   "position": 280,
+   "caption": "Password reset form with fields for verification code, new password, and confirmation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/pp50mnemt70kpwh067-sm-491ca3f3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M8AV3W3YG6VGHXZCWSQ2HYZB",
+   "position": 281,
+   "caption": "Filled password reset form with verification code and masked new password fields.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M8ANYDG7NN1FGB0HK27VGRHD/ppqg8hxxd434fyntnh-sm-1e86a68f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  }
+ ]
+}

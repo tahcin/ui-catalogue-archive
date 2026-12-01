@@ -1,0 +1,28 @@
+# Tag: Infographic
+
+22 designs, newest first. [All tags](README.md)
+
+| Design | Section › Category | Type | Creator | Files |
+|---|---|---|---|---|
+| **The Autumn Wardrobe Animated Data Visualization** | Motion › Data Visualization | video | [Brik.space](https://www.instagram.com/brik.space/) | [video](../media/designs/01M6239P86CXYBPW9A826674G8/mp4-8aca2a4d.mp4) · [meta](../media/designs/01M6239P86CXYBPW9A826674G8/meta.json) |
+| **Flint Local Coding Model** | Ads › Launch Film | video | [Recursive](https://x.com/recursive_si) | [video](../media/designs/01M5P6GM1FGX2JK1GDEVJSWTX2/mp4-705e61a1.mp4) · [meta](../media/designs/01M5P6GM1FGX2JK1GDEVJSWTX2/meta.json) |
+| **Arc Division Robotic Packaging Industrial Posters** | Graphic › Posters | image | [Kyle Anthony Miller](https://x.com/kyleanthony) | [image](../media/designs/01M50TAB0PYY73TCG9ZD4XJW4S/imagemd-81df5269.webp) · [meta](../media/designs/01M50TAB0PYY73TCG9ZD4XJW4S/meta.json) |
+| **Isometric 3D Data Visualization Animation** | Motion › Data Visualization | video | [Oguz B](https://x.com/moguzbulbul) | [video](../media/designs/01M50SCREV2RP6Y73BGE27V32Q/mp4-396ada53.mp4) · [meta](../media/designs/01M50SCREV2RP6Y73BGE27V32Q/meta.json) |
+| **AI Intelligence Feature Grid Section** | Sites › AI | image | elaya | [image](../media/designs/01M503STCFM7TXCQ0R9RTCF62E/imagemd-bcd29df1.webp) · [meta](../media/designs/01M503STCFM7TXCQ0R9RTCF62E/meta.json) |
+| **Gopher Blockchain Brand Identity and Graphic System** | Graphic › Brand Identity | image | [Marcel](https://x.com/marcelkargul) | [image](../media/designs/01M503SKS8F7H3B9G5JGSJ1RM8/imagemd-e19474ff.webp) · [meta](../media/designs/01M503SKS8F7H3B9G5JGSJ1RM8/meta.json) |
+| **Euronext Fintech Marketing Posters** | Graphic › Posters | image | [Rishav Kumar](https://x.com/rishavmotion) | [image](../media/designs/01M502NKGZYSMVN10V67FG3JRC/imagemd-28621dc7.webp) · [meta](../media/designs/01M502NKGZYSMVN10V67FG3JRC/meta.json) |
+| **Interactive DNS Architecture Scrollytelling Guide** | Sites › Education | video | [nanda](https://x.com/nandafyi) | [video](../media/designs/01M4ZHDYYMP9PD1NJNA9B94X62/mp4-afbcf732.mp4) · [meta](../media/designs/01M4ZHDYYMP9PD1NJNA9B94X62/meta.json) |
+| **Wanderword Etymology Map Visualizer** | Apps & Screenshots › Education | video | [Vamsi Batchu](https://x.com/vamsibatchuk) | [video](../media/designs/01M4ZAVFMJEE8EFT0CTN69EBG3/mp4-a9fc28a4.mp4) · [meta](../media/designs/01M4ZAVFMJEE8EFT0CTN69EBG3/meta.json) |
+| **Self-Correcting AI Agent Architecture Diagram** | Motion › Data Visualization | video | [Bruce Cao](https://x.com/bruce_CQT) | [video](../media/designs/01M4Z571D78VB5TA655445F1DN/mp4-755409f8.mp4) · [meta](../media/designs/01M4Z571D78VB5TA655445F1DN/meta.json) |
+| **Modal Backdrop Blur CSS Optimization Tip** | UI Elements › Modals and Dialogs | video | [Gabriel](https://x.com/gabriell_lab) | [video](../media/designs/01M4XSC611GW0QGBAK3HHY9DTH/mp4-003765f4.mp4) · [meta](../media/designs/01M4XSC611GW0QGBAK3HHY9DTH/meta.json) |
+| **Life in Weeks Interactive Data Visualization Widget** | UI Elements › Charts and Graphs | video | [Jeet](https://x.com/jeetnirnejak) | [video](../media/designs/01M4XE5NDSWBNSNSFZAXDFS9Q5/mp4-3307d8c1.mp4) · [meta](../media/designs/01M4XE5NDSWBNSNSFZAXDFS9Q5/meta.json) |
+| **Kinetic Swiss Grid Posters** | Motion › Animated Posters | video | [Sha](https://x.com/its_sslvr) | [video](../media/designs/01M4XE2XD39VHMX1S9726WH9XZ/mp4-9bb33fe1.mp4) · [meta](../media/designs/01M4XE2XD39VHMX1S9726WH9XZ/meta.json) |
+| **Biotech AI Brand Identity and Editorial Layouts** | Graphic › Brand Identity | video | [Ayush Soni](https://x.com/ayushsoni_io) | [video](../media/designs/01M4XB6VCTSQHR3CFT3MVTV9M6/mp4-c90317ce.mp4) · [meta](../media/designs/01M4XB6VCTSQHR3CFT3MVTV9M6/meta.json) |
+| **Concentric Corner Radius UI Animation** | UI Elements › Cards | video | [Steve Ruiz](https://x.com/steveruizok) | [video](../media/designs/01M4X63QGQBS2656BFYAG11MM5/mp4-218fe3a7.mp4) · [meta](../media/designs/01M4X63QGQBS2656BFYAG11MM5/meta.json) |
+| **Liquid Glass Smooth Union Technical Animation** | Motion › 2D Animation | video | [R](https://x.com/wheresryan22) | [video](../media/designs/01M4WRBV3B4EMKR2ZDBXMXKHPV/mp4-9d34acaf.mp4) · [meta](../media/designs/01M4WRBV3B4EMKR2ZDBXMXKHPV/meta.json) |
+| **Isometric Load Balancer Architecture Flow** | Motion › Data Visualization | video | [Elia](https://x.com/eliakuratli) | [video](../media/designs/01M4WR8D4EJA87JY5GCQ2HQ8XX/mp4-c370707b.mp4) · [meta](../media/designs/01M4WR8D4EJA87JY5GCQ2HQ8XX/meta.json) |
+| **Thinking Machines** | Sites › AI | video | [Thinking Machines](https://thinkingmachines.ai/) | [video](../media/designs/01M4RYJH8H619B4G4CSFZ61HR8/mp4-1fa25da3.mp4) · [meta](../media/designs/01M4RYJH8H619B4G4CSFZ61HR8/meta.json) |
+| **Sesame** | Sites › AI | video | [Sesame](https://www.sesame.com/) | [video](../media/designs/01M4RRTW31EKJ3MWDQ92TEC8VM/mp4-d1f655f6.mp4) · [meta](../media/designs/01M4RRTW31EKJ3MWDQ92TEC8VM/meta.json) |
+| **Art+Tech Report** | Sites › Media and Editorial | video | [Art+Tech Report](https://www.arttechreport.com/) | [video](../media/designs/01M4QRD6CDHTP89GF9V3Y7EWDB/mp4-86568222.mp4) · [meta](../media/designs/01M4QRD6CDHTP89GF9V3Y7EWDB/meta.json) |
+| **Anthrogen Labs Poster Series** | Graphic › Posters | video | [maz](https://x.com/miralizain) | [video](../media/designs/01M4FX6KWDY2HBD6ADTZVTRBC6/mp4-648e58ea.mp4) · [meta](../media/designs/01M4FX6KWDY2HBD6ADTZVTRBC6/meta.json) |
+| **Tensorlake Brand & Website** | Sites › AI | video | [Ayush Soni](https://x.com/ayushsoni_io) | [video](../media/designs/01M49CMPNDSCZXM9WV329R5MJF/mp4-c9ffb965.mp4) · [meta](../media/designs/01M49CMPNDSCZXM9WV329R5MJF/meta.json) |

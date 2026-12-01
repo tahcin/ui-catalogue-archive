@@ -1,0 +1,52 @@
+# Tag: 3D scroll
+
+46 designs, newest first. [All tags](README.md)
+
+| Design | Section › Category | Type | Creator | Files |
+|---|---|---|---|---|
+| **Minimal Portfolio with 3D Cylindrical Vertical Scroll** | Sites › Portfolio | video | [Mark Busch](https://x.com/Markbuschn) | [video](../media/designs/01M6GZC18NPDZ785H2N9T97DQN/mp4-98006911.mp4) · [meta](../media/designs/01M6GZC18NPDZ785H2N9T97DQN/meta.json) |
+| **Biotech Scrollytelling Landing Page** | Sites › Deep Tech | video | [Jim Raptis](https://x.com/d__raptis) | [video](../media/designs/01M50ZRYZ8QYQ9HJ97M9C3B79S/mp4-3aa3e03a.mp4) · [meta](../media/designs/01M50ZRYZ8QYQ9HJ97M9C3B79S/meta.json) |
+| **3D Cylindrical Kinetic Scroll Typography** | UI Elements › Scroll Effects | video | [Guri](https://x.com/Gur__vi) | [video](../media/designs/01M50BSH70PPZ9QZEMR00VSADX/mp4-f7e00408.mp4) · [meta](../media/designs/01M50BSH70PPZ9QZEMR00VSADX/meta.json) |
+| **Cozzy Corner 3D Landscape Landing Page** | Sites › SaaS | video | [OPM](https://x.com/mihirtwt) | [video](../media/designs/01M4Z5F7RWXJSHFZJVQ0T0VQQM/mp4-45ccde06.mp4) · [meta](../media/designs/01M4Z5F7RWXJSHFZJVQ0T0VQQM/meta.json) |
+| **Editorial Fashion Magazine Digital Interaction** | Sites › Media and Editorial | video | [Slava](https://x.com/slavakornilov) | [video](../media/designs/01M4Z4M5XXJ698S7F19A8YT0DM/mp4-829875c8.mp4) · [meta](../media/designs/01M4Z4M5XXJ698S7F19A8YT0DM/meta.json) |
+| **Calcuvate 3D Scrollytelling Product Landing Page** | Sites › Consumer Devices | video | [Aurelien](https://x.com/Aurelien_Gz) | [video](../media/designs/01M4YVAHXX3FEEH2HGEY1A2Y3W/mp4-2b3a93b7.mp4) · [meta](../media/designs/01M4YVAHXX3FEEH2HGEY1A2Y3W/meta.json) |
+| **WRK** | Sites › Fashion and Beauty | video | [WRK](https://www.wrk-timepieces.com/) | [video](../media/designs/01M4T8S86QT85NVP34ZC79R42V/mp4-b7c183c9.mp4) · [meta](../media/designs/01M4T8S86QT85NVP34ZC79R42V/meta.json) |
+| **Living House** | Sites › Real Estate and Architecture | video | [Living House](https://livinghouse.nz/) | [video](../media/designs/01M4T8RN29QNT5J97CESAZX8SN/mp4-d51a1cde.mp4) · [meta](../media/designs/01M4T8RN29QNT5J97CESAZX8SN/meta.json) |
+| **Unveil** | Sites › Agency and Studio | video | [Unveil](https://unveil.fr/) | [video](../media/designs/01M4S003ETRZQXW32396ACF8BP/mp4-70a3bd15.mp4) · [meta](../media/designs/01M4S003ETRZQXW32396ACF8BP/meta.json) |
+| **Topology** | Sites › Finance and Fintech | video | [Topology](https://www.topology.vc/) | [video](../media/designs/01M4RYPYR4Q2SRGW0F6ZSZYVH1/mp4-32000e44.mp4) · [meta](../media/designs/01M4RYPYR4Q2SRGW0F6ZSZYVH1/meta.json) |
+| **tinyPod** | Sites › Consumer Devices | video | [tinyPod](https://thetinypod.com/) | [video](../media/designs/01M4RYKXJEPX8NE0BAQTX6B01E/mp4-de58312b.mp4) · [meta](../media/designs/01M4RYKXJEPX8NE0BAQTX6B01E/meta.json) |
+| **The Other Glasses** | Sites › Fashion and Beauty | video | [The Other Glasses](https://theotherglasses.com/) | [video](../media/designs/01M4RX0JCMJM53QB56C7W3QXWM/mp4-dafd4a94.mp4) · [meta](../media/designs/01M4RX0JCMJM53QB56C7W3QXWM/meta.json) |
+| **Terafab** | Sites › Deep Tech | video | [Terafab](https://terafab.ai/) | [video](../media/designs/01M4RWYK443ZF1CXCYT5CP5EZM/mp4-8f1121f2.mp4) · [meta](../media/designs/01M4RWYK443ZF1CXCYT5CP5EZM/meta.json) |
+| **Stripe Press** | Sites › Media and Editorial | video | [Stripe Press](https://press.stripe.com/) | [video](../media/designs/01M4RVRT4YB443NXJRDKJYAJ29/mp4-12b8a532.mp4) · [meta](../media/designs/01M4RVRT4YB443NXJRDKJYAJ29/meta.json) |
+| **STARBOY** | Sites › AI | video | [STARBOY](https://lilguy.net/) | [video](../media/designs/01M4RTTX1STYFYNEYMSHCKV4ES/mp4-75d409c1.mp4) · [meta](../media/designs/01M4RTTX1STYFYNEYMSHCKV4ES/meta.json) |
+| **Standard Bots** | Sites › Deep Tech | video | [Standard Bots](https://standardbots.com/) | [video](../media/designs/01M4RTSJDVQ2QNQ40FF78RC4W0/mp4-a51f86c2.mp4) · [meta](../media/designs/01M4RTSJDVQ2QNQ40FF78RC4W0/meta.json) |
+| **Silo** | Sites › Ecommerce | video | [Silo](https://www.silosilosilo.com/) | [video](../media/designs/01M4RSM12QQ111QJFQEKHMM2NG/mp4-2cb0ac71.mp4) · [meta](../media/designs/01M4RSM12QQ111QJFQEKHMM2NG/meta.json) |
+| **Pelata Pieces 2024** | Sites › Ecommerce | video | [Pelata Pieces 2024](https://www.pelatapieces.com/) | [video](../media/designs/01M4RKZG4X7F8M85Y5AXNR7VBV/mp4-709e7fcd.mp4) · [meta](../media/designs/01M4RKZG4X7F8M85Y5AXNR7VBV/meta.json) |
+| **Igloo Inc.** | Sites › Crypto and Web3 | video | [Igloo Inc.](https://www.igloo.inc/) | [video](../media/designs/01M4R76WGZFEBGPSYHZ2FY1NQ2/mp4-ce319bb4.mp4) · [meta](../media/designs/01M4R76WGZFEBGPSYHZ2FY1NQ2/meta.json) |
+| **Hypercard** | Sites › Finance and Fintech | video | [Hypercard](https://www.hypercard.com/) | [video](../media/designs/01M4R76GC1MTK7J7K75SHT2DRP/mp4-cd2b89cc.mp4) · [meta](../media/designs/01M4R76GC1MTK7J7K75SHT2DRP/meta.json) |
+| **Friend** | Sites › AI | video | [Friend](https://friend.com/) | [video](../media/designs/01M4R3E06DEDTYYXSDXTHEPT8N/mp4-0e6fff81.mp4) · [meta](../media/designs/01M4R3E06DEDTYYXSDXTHEPT8N/meta.json) |
+| **Frame Glasses** | Sites › AI | video | [Frame Glasses](https://brilliant.xyz/) | [video](../media/designs/01M4R3BXGP6F31H6SQR022MPWE/mp4-94738689.mp4) · [meta](../media/designs/01M4R3BXGP6F31H6SQR022MPWE/meta.json) |
+| **Festina** | Sites › Finance and Fintech | video | [Festina](https://festina.vc/) | [video](../media/designs/01M4R2DN4HDS4KJ58JP8YTREGD/mp4-5f5272be.mp4) · [meta](../media/designs/01M4R2DN4HDS4KJ58JP8YTREGD/meta.json) |
+| **The Chronos** | Sites › Ecommerce | video | [The Chronos](https://thechronos.store/) | [video](../media/designs/01M4QWTNNBMF69Y6EGY01B74Q1/mp4-96408c8f.mp4) · [meta](../media/designs/01M4QWTNNBMF69Y6EGY01B74Q1/meta.json) |
+| **Burner** | Sites › Crypto and Web3 | video | [Burner](https://www.burner.pro/) | [video](../media/designs/01M4QVN6FP34ZBBB31F0MFE419/mp4-5cc8f360.mp4) · [meta](../media/designs/01M4QVN6FP34ZBBB31F0MFE419/meta.json) |
+| **Breethr** | Sites › Consumer Devices | video | [Breethr](https://www.breethrhq.com/) | [video](../media/designs/01M4QVE6B152K871F65C077TNP/mp4-1681dcb0.mp4) · [meta](../media/designs/01M4QVE6B152K871F65C077TNP/meta.json) |
+| **Anime.js** | Sites › Developer Tools and Docs | video | [Anime.js](https://animejs.com/) | [video](../media/designs/01M4QQCD95NJASM5QSZ8MNSA74/mp4-8e3430cf.mp4) · [meta](../media/designs/01M4QQCD95NJASM5QSZ8MNSA74/meta.json) |
+| **Airform** | Sites › Deep Tech | video | [Airform](https://airform.space/) | [video](../media/designs/01M4QP3R1A5RDTXTVZHBP8QDE0/mp4-c9225739.mp4) · [meta](../media/designs/01M4QP3R1A5RDTXTVZHBP8QDE0/meta.json) |
+| **The stack rolls a screen flat** | Sites › Portfolio | video | [Oğuz Bülbül](https://x.com/moguzbulbul) | [video](../media/designs/01M4QGFRMY8W506X7DTPJ6J5F5/mp4-31c315cd.mp4) · [meta](../media/designs/01M4QGFRMY8W506X7DTPJ6J5F5/meta.json) |
+| **Eat Hungry Tiger** | Sites › Food and Drink | video | [Eat Hungry Tiger](https://www.eathungrytiger.com/) | [video](../media/designs/01M4KSAAWCS6F68PCV2CAB8GRY/mp4-8104513b.mp4) · [meta](../media/designs/01M4KSAAWCS6F68PCV2CAB8GRY/meta.json) |
+| **Air** | Sites › SaaS | video | [Air](https://air.inc/) | [video](../media/designs/01M4HGFNF267N59EB1MS75HER8/mp4-64a04505.mp4) · [meta](../media/designs/01M4HGFNF267N59EB1MS75HER8/meta.json) |
+| **Structured** | Sites › Crypto and Web3 | video | [Structured](https://structured.money/) | [video](../media/designs/01M4HD4AZHQM5K37KGK9EMCQCW/mp4-33706e98.mp4) · [meta](../media/designs/01M4HD4AZHQM5K37KGK9EMCQCW/meta.json) |
+| **Superr** | Sites › AI | video | [Superr](https://www.superr.ai/) | [video](../media/designs/01M4HBZK55NP4PNVSQ20VRX30A/mp4-1cc59278.mp4) · [meta](../media/designs/01M4HBZK55NP4PNVSQ20VRX30A/meta.json) |
+| **FOLLOW.ART** | Sites › Social and Community | video | [FOLLOW.ART](https://follow.art/) | [video](../media/designs/01M4H8QY1GTXSN8CXAW470NCC6/mp4-8ab9227a.mp4) · [meta](../media/designs/01M4H8QY1GTXSN8CXAW470NCC6/meta.json) |
+| **Melius** | Sites › AI | video | [Melius](https://www.melius.com/) | [video](../media/designs/01M4H8EH7W62V49G2BE6D8QKZ6/mp4-eee51d82.mp4) · [meta](../media/designs/01M4H8EH7W62V49G2BE6D8QKZ6/meta.json) |
+| **Atlas** | Sites › Deep Tech | video | [Atlas](https://atlasmotion.com/) | [video](../media/designs/01M4H39FCET64JPZ0VMWGYSET6/mp4-9588ba50.mp4) · [meta](../media/designs/01M4H39FCET64JPZ0VMWGYSET6/meta.json) |
+| **Seasats** | Sites › Deep Tech | video | [Seasats](https://www.seasats.com/) | [video](../media/designs/01M4H35ZYYVNMK0KR0GPY9NRXE/mp4-275e2e11.mp4) · [meta](../media/designs/01M4H35ZYYVNMK0KR0GPY9NRXE/meta.json) |
+| **Stripe Press** | Sites › Media and Editorial | video | — | [video](../media/designs/01M4GH3B1YKQZMY26FJ3N00V2K/mp4-ec0190cf.mp4) · [meta](../media/designs/01M4GH3B1YKQZMY26FJ3N00V2K/meta.json) |
+| **MacBook Air: M2** | Sites › Consumer Devices | video | — | [video](../media/designs/01M4GD57NNMS2YWFS9D9DJC3CP/mp4-d7b78096.mp4) · [meta](../media/designs/01M4GD57NNMS2YWFS9D9DJC3CP/meta.json) |
+| **Postevand** | Sites › Food and Drink | video | — | [video](../media/designs/01M4GD075M5RGNX2NF8ND4CD8N/mp4-2f0becfe.mp4) · [meta](../media/designs/01M4GD075M5RGNX2NF8ND4CD8N/meta.json) |
+| **JP** | Sites › Portfolio | video | — | [video](../media/designs/01M4GCTQ5D369E06PZRP9QBJN2/mp4-66ae74b2.mp4) · [meta](../media/designs/01M4GCTQ5D369E06PZRP9QBJN2/meta.json) |
+| **Silo** | Sites › Ecommerce | video | — | [video](../media/designs/01M4GBJC1GFV204GMAFY7ACGJM/mp4-916fa105.mp4) · [meta](../media/designs/01M4GBJC1GFV204GMAFY7ACGJM/meta.json) |
+| **Topology** | Sites › Finance and Fintech | video | — | [video](../media/designs/01M4GBG97FVCWN4S8Z0HVQDANB/mp4-31d63d46.mp4) · [meta](../media/designs/01M4GBG97FVCWN4S8Z0HVQDANB/meta.json) |
+| **Creative Reference Library** | Sites › Media and Editorial | video | [Bimo Tri. P](https://x.com/bamojk) | [video](../media/designs/01M4G5EVZ1MM480YC1PGFZSENA/mp4-4116f126.mp4) · [meta](../media/designs/01M4G5EVZ1MM480YC1PGFZSENA/meta.json) |
+| **Designer Portfolio Website** | Sites › Portfolio | video | [Yousuf](https://x.com/yousufsoomrodev) | [video](../media/designs/01M4FX9A5VW1H9EM664MJ18HY0/mp4-35fdaa02.mp4) · [meta](../media/designs/01M4FX9A5VW1H9EM664MJ18HY0/meta.json) |
+| **BynarIO Website** | Sites › SaaS | video | [Kuba](https://x.com/kubadesign) | [video](../media/designs/01M4FTV4C08G8E9M0CW6W579VR/mp4-eb1787b0.mp4) · [meta](../media/designs/01M4FTV4C08G8E9M0CW6W579VR/meta.json) |

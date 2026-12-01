@@ -1,0 +1,35 @@
+# Tag: Biotech
+
+29 designs, newest first. [All tags](README.md)
+
+| Design | Section › Category | Type | Creator | Files |
+|---|---|---|---|---|
+| **OpenAI Science Productivity Study Motion Explainer** | Ads › Explainer | video | [OpenAI](https://x.com/OpenAI) | [video](../media/designs/01M7W8Y68MVRXESBXT7RJEMWPT/mp4-0bd181da.mp4) · [meta](../media/designs/01M7W8Y68MVRXESBXT7RJEMWPT/meta.json) |
+| **Thermal Specimen Motion Identity for Sixfold** | Motion › Brand Animation | video | [Sam Hox \| Second Eight](https://www.instagram.com/eight.seconds/) | [video](../media/designs/01M5QXPBJZQWE2NPWMYK40RT3M/mp4-dd4708a7.mp4) · [meta](../media/designs/01M5QXPBJZQWE2NPWMYK40RT3M/meta.json) |
+| **Biotech Scrollytelling Landing Page** | Sites › Deep Tech | video | [Jim Raptis](https://x.com/d__raptis) | [video](../media/designs/01M50ZRYZ8QYQ9HJ97M9C3B79S/mp4-3aa3e03a.mp4) · [meta](../media/designs/01M50ZRYZ8QYQ9HJ97M9C3B79S/meta.json) |
+| **Minimalist Geometric Lettermark Logo** | Graphic › Logos | image | [Kyle Anthony Miller](https://x.com/kyleanthony) | [image](../media/designs/01M50WG9RB5NHTAXE87YN3DG8H/imagemd-e8f1559c.webp) · [meta](../media/designs/01M50WG9RB5NHTAXE87YN3DG8H/meta.json) |
+| **Tactile Skeuomorphic 3D Dial Icons** | Graphic › 3D Renders | image | [Oğuz Yağız Kara](https://x.com/oguzyagizkara) | [image](../media/designs/01M50VCWQX6AMYCSAKFTQX5BJY/imagemd-a0a91a1a.webp) · [meta](../media/designs/01M50VCWQX6AMYCSAKFTQX5BJY/meta.json) |
+| **Axion Click Tech Brand Posters** | Graphic › Posters | image | [Kabir](https://x.com/Abdulkabirrr) | [image](../media/designs/01M50SEJAVT6H23V3PKAJ1C1C9/imagemd-fb0b7af9.webp) · [meta](../media/designs/01M50SEJAVT6H23V3PKAJ1C1C9/meta.json) |
+| **Neural Interface Website Landing Section** | Sites › Deep Tech | image | [Kabir](https://x.com/Abdulkabirrr) | [image](../media/designs/01M500NXJJHS27S2M1R2VVB1E4/imagemd-b1ff9cf3.webp) · [meta](../media/designs/01M500NXJJHS27S2M1R2VVB1E4/meta.json) |
+| **RAYE Peptides Visual Identity and Hoarding Mockup** | Graphic › Brand Identity | image | [Rishav Kumar](https://x.com/rishavmotion) | [image](../media/designs/01M4ZVVVVSE7DJWE1PSNGJ3YQD/imagemd-7f9de0a6.webp) · [meta](../media/designs/01M4ZVVVVSE7DJWE1PSNGJ3YQD/meta.json) |
+| **Radial Brand Identity and Design System** | Graphic › Brand Identity | image | [Sam Hox](https://x.com/secondeight_) | [image](../media/designs/01M4YEH7A9HSAA4BVSVTEV9Y46/imagemd-a1ba192a.webp) · [meta](../media/designs/01M4YEH7A9HSAA4BVSVTEV9Y46/meta.json) |
+| **Minimalist Morphing Dots Loading Animation** | UI Elements › Loaders and Spinners | video | [julien](https://x.com/idosomthingcool) | [video](../media/designs/01M4Y074XNF1WA4C7EFDRQSGVE/mp4-b1c9edc8.mp4) · [meta](../media/designs/01M4Y074XNF1WA4C7EFDRQSGVE/meta.json) |
+| **Bio Indicators Glowing Cellular Pattern Poster** | Motion › Animated Posters | video | [Sha](https://x.com/its_sslvr) | [video](../media/designs/01M4XFDMKXT9Y7ECMQMWW7RJ2E/mp4-72c42e2f.mp4) · [meta](../media/designs/01M4XFDMKXT9Y7ECMQMWW7RJ2E/meta.json) |
+| **Biotech AI Brand Identity and Editorial Layouts** | Graphic › Brand Identity | video | [Ayush Soni](https://x.com/ayushsoni_io) | [video](../media/designs/01M4XB6VCTSQHR3CFT3MVTV9M6/mp4-c90317ce.mp4) · [meta](../media/designs/01M4XB6VCTSQHR3CFT3MVTV9M6/meta.json) |
+| **Claude Science** | Ads › Launch Film | video | [Claude](https://x.com/claudeai) | [video](../media/designs/01M4SVPJ1YCQ2G2BQDSMDRE6JY/mp4-ce63cf37.mp4) · [meta](../media/designs/01M4SVPJ1YCQ2G2BQDSMDRE6JY/meta.json) |
+| **Sabi** | Sites › Deep Tech | video | [Sabi](https://sabi.com/) | [video](../media/designs/01M4RRP6BGTF793NB0V2DQ8DX1/mp4-0583c208.mp4) · [meta](../media/designs/01M4RRP6BGTF793NB0V2DQ8DX1/meta.json) |
+| **Reshape** | Sites › Deep Tech | video | [Reshape](https://www.reshapebiotech.com/) | [video](../media/designs/01M4RQR16N3Y10161DJCH50A6T/mp4-d9fdf855.mp4) · [meta](../media/designs/01M4RQR16N3Y10161DJCH50A6T/meta.json) |
+| **Profluent** | Sites › AI | video | [Profluent](https://www.profluent.bio/) | [video](../media/designs/01M4RN324FJE2K4XJ70TDGNFAP/mp4-55dddd4a.mp4) · [meta](../media/designs/01M4RN324FJE2K4XJ70TDGNFAP/meta.json) |
+| **Precision Neuroscience** | Sites › Deep Tech | video | [Precision Neuroscience](https://precisionneuro.io/) | [video](../media/designs/01M4RN0HMKVXRJSJ8EQ88CP5ZW/mp4-4de55023.mp4) · [meta](../media/designs/01M4RN0HMKVXRJSJ8EQ88CP5ZW/meta.json) |
+| **Nucleus** | Sites › Health and Wellness | video | [Nucleus](https://mynucleus.com/) | [video](../media/designs/01M4RG5DWS58ZDV1KYW6G92GTQ/mp4-64dd18a0.mp4) · [meta](../media/designs/01M4RG5DWS58ZDV1KYW6G92GTQ/meta.json) |
+| **humans&** | Sites › AI | video | [humans&](https://humansand.ai/) | [video](../media/designs/01M4R7666Q7XDGAQKF3KW4GW4B/mp4-918065f8.mp4) · [meta](../media/designs/01M4R7666Q7XDGAQKF3KW4GW4B/meta.json) |
+| **Cradle** | Sites › AI | video | [Cradle](https://www.cradle.bio/) | [video](../media/designs/01M4QYNAN7RVBGGEQRBHFPVCW7/mp4-0a98c0c1.mp4) · [meta](../media/designs/01M4QYNAN7RVBGGEQRBHFPVCW7/meta.json) |
+| **Bunsen Studio** | Sites › Agency and Studio | video | [Bunsen Studio](https://www.bunsenstudio.com/) | [video](../media/designs/01M4QVK3A4FXRGBZ75SG3G3A5Z/mp4-2584fad4.mp4) · [meta](../media/designs/01M4QVK3A4FXRGBZ75SG3G3A5Z/meta.json) |
+| **AiBion** | Sites › AI | video | [AiBion](https://aibion.ai/) | [video](../media/designs/01M4QP0SB688A67BTH0A93D4DV/mp4-3ce26681.mp4) · [meta](../media/designs/01M4QP0SB688A67BTH0A93D4DV/meta.json) |
+| **Farm Minerals** | Sites › Deep Tech | video | [Farm Minerals](https://www.farmminerals.com/) | [video](../media/designs/01M4KS7XYCQ0MER393CNFHBX0Y/mp4-1d7e0957.mp4) · [meta](../media/designs/01M4KS7XYCQ0MER393CNFHBX0Y/meta.json) |
+| **Savor** | Sites › Food and Drink | video | [Savor](https://www.savor.it/) | [video](../media/designs/01M4KS480K3NBQ4ZKXPZWSQAEC/mp4-2a3a993e.mp4) · [meta](../media/designs/01M4KS480K3NBQ4ZKXPZWSQAEC/meta.json) |
+| **IntegratedBio** | Sites › Deep Tech | video | [IntegratedBio](https://integratedbiosciences.com/) | [video](../media/designs/01M4KNNMHY7SV23ERJG6TAPJ7A/mp4-dc5e0946.mp4) · [meta](../media/designs/01M4KNNMHY7SV23ERJG6TAPJ7A/meta.json) |
+| **Anima** | Sites › Deep Tech | video | [Anima](https://www.anima.ai/) | [video](../media/designs/01M4H9S5R7DGT8AGBSWSVQM5S9/mp4-3966a373.mp4) · [meta](../media/designs/01M4H9S5R7DGT8AGBSWSVQM5S9/meta.json) |
+| **until** | Sites › Deep Tech | image | — | [image](../media/designs/01M4GK2N0C8ZFQG3CBEK7QE95W/imagemd-3930e300.webp) · [meta](../media/designs/01M4GK2N0C8ZFQG3CBEK7QE95W/meta.json) |
+| **Anthrogen Micrographics** | Graphic › Stationery and Merch | video | [Ayush Soni](https://x.com/ayushsoni_io) | [video](../media/designs/01M4FX7E3JK5T1Q4HJSB5BRTYY/mp4-b8e4be2b.mp4) · [meta](../media/designs/01M4FX7E3JK5T1Q4HJSB5BRTYY/meta.json) |
+| **Anthrogen Labs Poster Series** | Graphic › Posters | video | [maz](https://x.com/miralizain) | [video](../media/designs/01M4FX6KWDY2HBD6ADTZVTRBC6/mp4-648e58ea.mp4) · [meta](../media/designs/01M4FX6KWDY2HBD6ADTZVTRBC6/meta.json) |

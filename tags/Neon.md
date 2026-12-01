@@ -1,0 +1,26 @@
+# Tag: Neon
+
+20 designs, newest first. [All tags](README.md)
+
+| Design | Section › Category | Type | Creator | Files |
+|---|---|---|---|---|
+| **Psychedelic Neon Jukebox Typographic Poster** | Graphic › Posters | image | [Kris Andrew Small](https://www.instagram.com/krisandrewsmall/) | [image](../media/designs/01M8HB218687PMP4W6DHQJNWQP/imagemd-cbd7e99e.webp) · [meta](../media/designs/01M8HB218687PMP4W6DHQJNWQP/meta.json) |
+| **Designing for the AI Era Kinetic Poster** | Motion › Animated Posters | video | [Google Design](https://www.instagram.com/googledesign/) | [video](../media/designs/01M6V8MFFMJMBQGD5W0SR6GSW2/mp4-45d24732.mp4) · [meta](../media/designs/01M6V8MFFMJMBQGD5W0SR6GSW2/meta.json) |
+| **Cosmic Glowing Gradient Typography Loop** | Motion › Kinetic Typography | video | [Loophouse Plugins](https://www.instagram.com/loophouseplugins/) | [video](../media/designs/01M6KHFAD5DCN73RRMY6BERGT1/mp4-f6339848.mp4) · [meta](../media/designs/01M6KHFAD5DCN73RRMY6BERGT1/meta.json) |
+| **Omni-Science AI Automation Launch Promo** | Ads › Launch Film | video | [Editwhiz \| Motion Designer](https://x.com/Editwhiz_Editor) | [video](../media/designs/01M50VDGWRSB1PG212Z1YQAE90/mp4-800d1e9f.mp4) · [meta](../media/designs/01M50VDGWRSB1PG212Z1YQAE90/meta.json) |
+| **Deconstruct to Reconstruct Botanical Posters** | Graphic › Posters | image | [Lorenzo Cabra](https://x.com/cabralorenzo) | [image](../media/designs/01M50M5EZR6MVJ2W2SEDVVZK2G/imagemd-403ee2e4.webp) · [meta](../media/designs/01M50M5EZR6MVJ2W2SEDVVZK2G/meta.json) |
+| **Glowing Pink Smoke Like Button Interaction** | UI Elements › Buttons | video | [Voicu Apostol](https://x.com/cerpow) | [video](../media/designs/01M50H88N00E6VXYXAA0G6RX5X/mp4-0779a5d0.mp4) · [meta](../media/designs/01M50H88N00E6VXYXAA0G6RX5X/meta.json) |
+| **Animated Glowing Analytics Cards** | UI Elements › Charts and Graphs | video | Alex Socoloff | [video](../media/designs/01M50CS81Q0E4QMD274S8GTHXQ/mp4-dc9ed365.mp4) · [meta](../media/designs/01M50CS81Q0E4QMD274S8GTHXQ/meta.json) |
+| **Flux Agency Acid Green Halftone Brand Cards** | Graphic › Social Media Graphics | image | [Georgi](https://x.com/GotinGeorgiG) | [image](../media/designs/01M4ZYC139QAKYPCD9KABRS629/imagemd-6078d5f2.webp) · [meta](../media/designs/01M4ZYC139QAKYPCD9KABRS629/meta.json) |
+| **Interactive Neon Glow Loader Prototype** | UI Elements › Loaders and Spinners | video | [jhey](https://x.com/jh3yy) | [video](../media/designs/01M4Z83DZAZP5MHPYD26K3TY9B/mp4-31913402.mp4) · [meta](../media/designs/01M4Z83DZAZP5MHPYD26K3TY9B/meta.json) |
+| **Cinematic SaaS Revenue Dashboard Animation** | Ads › Product Demo | video | [Michael Nowak](https://x.com/mnowakdesign) | [video](../media/designs/01M4Y5RSGM76Q0AGWZSXJ7TJKH/mp4-6972dbbc.mp4) · [meta](../media/designs/01M4Y5RSGM76Q0AGWZSXJ7TJKH/meta.json) |
+| **Strands Luminous 3D Orb Animation** | UI Elements › Backgrounds and Shaders | video | [David Haz](https://x.com/davidhaz) | [video](../media/designs/01M4XX339Q2CX2Z7VAW8XY68XK/mp4-5fcc5ec2.mp4) · [meta](../media/designs/01M4XX339Q2CX2Z7VAW8XY68XK/meta.json) |
+| **Cash App** | Graphic › Social Media Graphics | image | — | [image](../media/designs/01M4GK23BQBXX1X2PHTB83PNZE/imagemd-c3419a1f.webp) · [meta](../media/designs/01M4GK23BQBXX1X2PHTB83PNZE/meta.json) |
+| **Bakken & Baeck** | Graphic › Illustration | image | — | [image](../media/designs/01M4GJG8HWDXZ3VADC07MB2B0D/imagemd-f1bf7191.webp) · [meta](../media/designs/01M4GJG8HWDXZ3VADC07MB2B0D/meta.json) |
+| **Micro II Controller** | Motion › 3D Motion | video | [Lee Black](https://x.com/mrblackstudio) | [video](../media/designs/01M4FPFEAWW5A3JTD26BARHQ3B/mp4-80c90009.mp4) · [meta](../media/designs/01M4FPFEAWW5A3JTD26BARHQ3B/meta.json) |
+| **Mythic Horse** | Motion › 2D Animation | video | [Marcelo Pinel](https://x.com/cybermistic) | [video](../media/designs/01M4FB2Y9RQFCDGQG2GGQ7W6VW/mp4-37c7d8d1.mp4) · [meta](../media/designs/01M4FB2Y9RQFCDGQG2GGQ7W6VW/meta.json) |
+| **3D Fashion Models** | Graphic › Characters and Mascots | video | [Ingi Erlingsson](https://x.com/ingi_erlingsson) | [video](../media/designs/01M4ATPE0G3NDZNMZ3TXZ0NC2D/mp4-ce2fe966.mp4) · [meta](../media/designs/01M4ATPE0G3NDZNMZ3TXZ0NC2D/meta.json) |
+| **North Sea Jazz Identity** | Motion › Brand Animation | video | [STUDIO DUMBAR/DEPT](https://www.instagram.com/studiodumbar/) | [video](../media/designs/01M4ATD5QACJE1ME1D95GAZ93H/mp4-f04546c7.mp4) · [meta](../media/designs/01M4ATD5QACJE1ME1D95GAZ93H/meta.json) |
+| **3D Neon Logos** | Motion › 3D Motion | video | [Dogan Ural](https://x.com/doganuraldesign) | [video](../media/designs/01M4AT4P1H1P6CE0Q0J462MSK4/mp4-a6c49411.mp4) · [meta](../media/designs/01M4AT4P1H1P6CE0Q0J462MSK4/meta.json) |
+| **The New Normal** | Motion › AI Video | video | [Ingi Erlingsson](https://x.com/ingi_erlingsson) | [video](../media/designs/01M49CKY7PRRQW57QXVZX09NGD/mp4-e8f11e38.mp4) · [meta](../media/designs/01M49CKY7PRRQW57QXVZX09NGD/meta.json) |
+| **Geometric Motion Study** | Motion › Logo Animation | video | [Ayush Soni](https://x.com/ayushsoni_io) | [video](../media/designs/01M47YK9HDTE8EWDY2JME0EVAR/mp4-c62ce727.mp4) · [meta](../media/designs/01M47YK9HDTE8EWDY2JME0EVAR/meta.json) |

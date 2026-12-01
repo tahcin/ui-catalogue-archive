@@ -1,0 +1,2914 @@
+{
+ "slug": "apple-health",
+ "name": "Apple Health",
+ "platform": "mobile",
+ "pixlpin_url": "https://pixlpin.com/apps/apple-health",
+ "screen_count": 214,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQQ6",
+   "position": 1,
+   "caption": "Introductory welcome screen introducing health data tracking with an illustration and continue button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp3gwgcr2e7j73b45j-sm-f52d5ef0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQQ7",
+   "position": 2,
+   "caption": "Privacy and security informational screen explaining encrypted health data with a lock illustration.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppzvvbrt3bt9hp9me5-sm-983caac1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSH3"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQQ8",
+   "position": 3,
+   "caption": "Profile setup form with personal health details and placeholder entries.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppwg3nc20m333wt3yn-sm-80c2b192.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQQ9",
+   "position": 4,
+   "caption": "Profile setup form with personal health detail fields.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp053dktm8fk5h0gkp-sm-16acaf8a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQQA",
+   "position": 5,
+   "caption": "Completed profile details form showing filled personal information fields.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppc2gvn56cyh7xwy1f-sm-bc0963bd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQQB",
+   "position": 6,
+   "caption": "Notification settings screen with toggle switches for walking steadiness and trends.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp78m8y8xz1rr1a12m-sm-1e640677.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQQC",
+   "position": 7,
+   "caption": "System permission dialog prompt asking to allow push notifications.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppmy2nsf6emed8gpa0-sm-df2a89cf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQQD",
+   "position": 8,
+   "caption": "Health summary dashboard displaying pinned step counts and health checklist card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppsk14qrd49srbcy05-sm-edc4e744.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQQE",
+   "position": 9,
+   "caption": "Health summary dashboard showing pinned metrics including steps and walking steadiness.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppc4wjfdb8pnrxtr02-sm-3d9c26c4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDF",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQQF",
+   "position": 10,
+   "caption": "Cards suggesting health features to set up like records, sleep tracking, and mood logging.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppep8w457ex4agdjb3-sm-931a0c43.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQQG",
+   "position": 11,
+   "caption": "Feed cards recommending features like blood pressure logging and emotions tracking.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppcd17swd39t3400es-sm-b09459cd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQQH",
+   "position": 12,
+   "caption": "Health articles section with illustrated article cards on hearing health and hypertension.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppgd0dkqmvt7gn5jam-sm-a7adf87e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQQJ",
+   "position": 13,
+   "caption": "Recommended third-party health apps list and featured article card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp2x8pfwqqwwqhf2a4-sm-8528ac74.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQQK",
+   "position": 14,
+   "caption": "Health checklist page showing inactive safety features such as Medical ID and Crash Detection.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pptnks4tzh5b3wfk4n-sm-7ffeffbb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQQM",
+   "position": 15,
+   "caption": "Health checklist listing notification features and active Emergency SOS.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppwszbfw0x8br4bkh0-sm-84d3bd8f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQQN",
+   "position": 16,
+   "caption": "Form fields for personal information including name, birthday, and primary language.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp0ahapcavtjv963ep-sm-48af5a02.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQQP",
+   "position": 17,
+   "caption": "Context menu options to take a photo or choose a photo for the profile.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppgaxy8rztwsky8kz7-sm-e73d722c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQQQ",
+   "position": 18,
+   "caption": "Full photo preview selection screen with cancel and choose buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppwm1ybhyd4yztq4gn-sm-f8feea2a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQQR",
+   "position": 19,
+   "caption": "Form displaying the chosen profile avatar with personal details fields.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppvcp9e4jx33x4bt89-sm-d4db83b6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQQS",
+   "position": 20,
+   "caption": "Filled personal information form with name, date of birth, and language.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppj3s6dpkgf1h156z2-sm-1e6977a7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQQT",
+   "position": 21,
+   "caption": "Medical ID overview showing emergency access toggle, user details, and health categories.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppaay49xxqas22q3wa-sm-1e5eaf78.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQQV",
+   "position": 22,
+   "caption": "Lower section of Medical ID settings showing medications, allergies, and delete option.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppk2es1y7jwqgwnfj8-sm-5b4bf4ab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQQW",
+   "position": 23,
+   "caption": "Health Checklist listing active emergency safety features with status cards.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppmfvjqn5zqfpynxcf-sm-4ae0585f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQQX",
+   "position": 24,
+   "caption": "Edit medications modal with an empty text input field.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppze448wvh13kfdh52-sm-f972dab5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQQY",
+   "position": 25,
+   "caption": "Edit medications modal with typed medication name and an active keyboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppf9wsvxrwv1tmsd6r-sm-9321f039.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQQZ",
+   "position": 26,
+   "caption": "Confirmation alert asking to delete Medical ID over details screen.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp407tvcgmv09kee40-sm-25a5e04f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQR0",
+   "position": 27,
+   "caption": "Empty Medical ID view with a prompt card to get started.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppkvv0rdvrxempm52p-sm-494c688f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQR1",
+   "position": 28,
+   "caption": "Crash Detection settings screen with an enabled toggle switch.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pppkta29nzrs5280ew-sm-dc526378.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQR2",
+   "position": 29,
+   "caption": "Intro sheet explaining Walking Steadiness Notifications with a walking illustration and Next button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppky52j4rrz6y4hvzs-sm-18fb9dd3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQR3",
+   "position": 30,
+   "caption": "Details confirmation sheet listing unset date of birth, weight, and height fields.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp03xx6j5h1fp2p3e1-sm-2045ebdc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQR4",
+   "position": 31,
+   "caption": "Form sheet showing populated date of birth, weight, and height with a Next button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppmgrja4w4n9bq5p7h-sm-03855b42.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQR5",
+   "position": 32,
+   "caption": "Educational sheet describing Walking Steadiness levels including OK, Low, and Very Low.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppqaq3fer1ynfv0jqr-sm-4010c8e7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQR6",
+   "position": 33,
+   "caption": "Permission prompt asking to turn on notifications with a notification banner illustration.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppt5dx73y2w87g394v-sm-9b5a30ca.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQR7",
+   "position": 34,
+   "caption": "Setup completion sheet with a checkmark badge and an option to unpin from summary.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp7tgnxw6g8gnt6esr-sm-f30045f8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQR8",
+   "position": 35,
+   "caption": "Health checklist screen showing active safety features such as Medical ID and Walking Steadiness.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppysjasesrgt0p43yq-sm-34a6b0ee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQR9",
+   "position": 36,
+   "caption": "Emergency SOS settings overview with status banner, hardware diagram, and gesture options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppkzbk91gbbkdm8a31-sm-f6295611.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQRA",
+   "position": 37,
+   "caption": "Emergency SOS configuration options with toggles and emergency contacts link.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp4vnrhwxp8dqykth1-sm-fbfc9317.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQRB",
+   "position": 38,
+   "caption": "Emergency contacts setup modal with an option to add an emergency contact.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppmfjrxvfhcy6jpjtz-sm-5ba759a3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQRC",
+   "position": 39,
+   "caption": "Contacts list for choosing an emergency contact with a search bar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp72tak377cqeh2es1-sm-4818d81c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQRD",
+   "position": 40,
+   "caption": "Relationship picker list for the selected emergency contact.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pptmtatytnrmayb328-sm-8bfd4b70.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQRE",
+   "position": 41,
+   "caption": "Edit emergency contacts screen showing an added contact with a delete option.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp3q5z1ck43zyt2557-sm-a7863c90.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQRF",
+   "position": 42,
+   "caption": "Emergency SOS settings showing the newly configured emergency contact.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp7vqdm7j5zzw92fp8-sm-b5910c5d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQRG",
+   "position": 43,
+   "caption": "Weekly step count bar chart with average stats and an explanatory about section.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp3pmd2tvsmtrqpgs9-sm-c715def5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQRH",
+   "position": 44,
+   "caption": "Step detail page displaying a weekly bar graph and daily progress highlights card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppkx7bwn0fvmtgwbte-sm-60ccf373.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQRJ",
+   "position": 45,
+   "caption": "Weekly step graph with a single day selected showing total count tooltip.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp47w4hg0c3cvxraah-sm-b094497e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQRK",
+   "position": 46,
+   "caption": "Monthly step history bar chart with average count and progress highlights.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppm9qqf8d3tx210g5m-sm-54ae5ab4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQRM",
+   "position": 47,
+   "caption": "Steps highlight card showing a daily trend line chart and educational information.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp5hakgq3atznxp22h-sm-6fbd59a0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQRN",
+   "position": 48,
+   "caption": "Educational summary about steps count followed by a list of compatible pedometer apps.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppxj861qr04erzf26d-sm-12606e9f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQRP",
+   "position": 49,
+   "caption": "List of connected step apps and data options with an unpin action.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp5819nn5z6yqk7qs9-sm-d113511d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQRQ",
+   "position": 50,
+   "caption": "Steps detail screen displaying daily highlights graph and educational text about step tracking.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppz4jdmbdw4kdn7e37-sm-51d4a55f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQRR",
+   "position": 51,
+   "caption": "Health highlights navigation list showing Activity and Hearing categories.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppfvcrw34ff299y47a-sm-f2dc1ce7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQRS",
+   "position": 52,
+   "caption": "Headphone audio levels weekly highlights screen with 7-day exposure limit details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppsydhttebw756e36g-sm-b742a56d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQRT",
+   "position": 53,
+   "caption": "Steps options screen showing connected apps and an option to pin to summary.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pphehjsap8td75vtqe-sm-10fd50b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFD"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQRV",
+   "position": 54,
+   "caption": "List of all recorded daily step count entries with dates and values.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppryd1ykm1ry1qwaaa-sm-fab55f00.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQRW",
+   "position": 55,
+   "caption": "Recorded steps entry for a single date displaying timestamp and value.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppwqbryspbxpmy2qwa-sm-823a90fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQRX",
+   "position": 56,
+   "caption": "Detailed view of a specific sample data record including source and entry date.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppepteygbewnn58sy8-sm-9fa0c182.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQRY",
+   "position": 57,
+   "caption": "Recorded steps entry list in edit mode showing a remove button next to a step count log.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppfapx7cb9cnxe6x86-sm-489d0e5d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFA",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQRZ",
+   "position": 58,
+   "caption": "Recorded steps entry list showing an active red delete button next to an entry.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppznj2a0vqn7tj701b-sm-0ed4047d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFA",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQS0",
+   "position": 59,
+   "caption": "Empty state screen displaying No Data for recorded steps.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp9wc673sab79eb185-sm-e663fbdf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQS1",
+   "position": 60,
+   "caption": "Steps data sources and access permissions list showing connected apps and devices.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppeg7rp6p0yhagj6a7-sm-8a6ef7dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQS2",
+   "position": 61,
+   "caption": "Data sources view for steps scrolled down to reveal device priority options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppvr65459dzj3ph6zd-sm-a4584947.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQS3",
+   "position": 62,
+   "caption": "Manual step entry modal with date, time, and numeric keypad ready for input.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppnh3jhp3tqn31jggb-sm-676ea13b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQS4",
+   "position": 63,
+   "caption": "Manual step entry form with step count entered and confirm button active.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppmkxnr7d2je3q8crz-sm-4ebbe8d8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQS5",
+   "position": 64,
+   "caption": "List of health metrics cards showing steps, height, weight, and active energy for today.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppyhbq3cxmkekyngb2-sm-104af1dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQS6",
+   "position": 65,
+   "caption": "Health data list showing resting energy, sleep score, and activity metrics over the past 12 months.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pppcv8bbvf88mct0pt-sm-7b223ae0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQS7",
+   "position": 66,
+   "caption": "List of mobility metrics cards including walking asymmetry, walking speed, and step length.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppmp04jh3eqdma0j9p-sm-48499cba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQS8",
+   "position": 67,
+   "caption": "Sheet for editing and reordering pinned health metrics list with drag handles and activity categories.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp6fhh4vb6trmxkf8f-sm-8236e78e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSHW"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQS9",
+   "position": 68,
+   "caption": "Dragging to reorder cycle tracking above state of mind in the pinned items list.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppfpts6f4zje096j0q-sm-d14d41d9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSHW"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQSA",
+   "position": 69,
+   "caption": "Updated pinned list showing cycle tracking placed above state of mind.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp7tn3xa1wecaax7pn-sm-55e7c7f5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSHW"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQSB",
+   "position": 70,
+   "caption": "Health summary dashboard showing the rearranged pinned cards including steps, sleep, and cycle tracking.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp69ev5zj09td3d6ab-sm-943d7b71.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQSC",
+   "position": 71,
+   "caption": "System dialog requesting location permission over a healthcare provider search screen.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppztp11k1hcv87g9tm-sm-d0cccd2c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQSD",
+   "position": 72,
+   "caption": "Healthcare provider search with suggested medical centers and hospital networks.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pps1kp1j3nqqcfh9rk-sm-682d1ae3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQSE",
+   "position": 73,
+   "caption": "Medical center details showing available patient portal connection option.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppabyzk59e447km796-sm-4c850a63.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQSF",
+   "position": 74,
+   "caption": "Active search input with on-screen keyboard filtering healthcare provider results.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppqt87n6898gvrs8b8-sm-2ddd7072.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQSG",
+   "position": 75,
+   "caption": "Introductory sheet explaining sleep protection features and bedtime reminders.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppsg17genp4952251z-sm-b38793ff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQSH",
+   "position": 76,
+   "caption": "Sleep schedule setup form showing sleep goal and bedtime wake-up times.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppsdfs4g4eqvjnpg9y-sm-a985ce37.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQSJ",
+   "position": 77,
+   "caption": "Confirmation screen showing sleep setup summary and schedule details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp23rb3rmrf2gx1bha-sm-d4ce59d5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQSK",
+   "position": 78,
+   "caption": "Sleep setup summary listing active features like Sleep Screen and Wind Down.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppqx7dp15m9vyggvgf-sm-69c688c7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQSM",
+   "position": 79,
+   "caption": "Sleep dashboard showing empty sleep stage chart and upcoming bedtime schedule.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppwe2mjpw990kxg7da-sm-d392542b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQSN",
+   "position": 80,
+   "caption": "Sleep tracking view with recorded time in bed chart and bedtime schedule card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppkfgwk4ced9t0fnxk-sm-6a6e383e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQSP",
+   "position": 81,
+   "caption": "Sleep highlights overview with average time asleep bar graph and schedule card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppqcftzky4eyy33wy4-sm-d58da554.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQSQ",
+   "position": 82,
+   "caption": "Sleep schedule detail page with schedule cards and educational info text.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppv5dvapj779e6d4n1-sm-7a84d32e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQSR",
+   "position": 83,
+   "caption": "Sleep schedule editor with active day selection and a circular dial for bedtime and wake up.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppje8p6684px06g0kd-sm-2f4cf775.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJF"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQSS",
+   "position": 84,
+   "caption": "Sleep schedule settings showing a circular dial, alarm switch, and delete schedule button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppt09f7g11qyb4qr9x-sm-7c494603.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJF"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQST",
+   "position": 85,
+   "caption": "Alarm options screen with alarm toggle, sound picker, volume slider, and snooze duration.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp11wrdsxrj1sgqvb1-sm-85822134.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQSV",
+   "position": 86,
+   "caption": "Sleep schedule summary displaying sleep goal, scheduled bedtime, and an option to add schedule.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppb6xvhgpzmzdthfad-sm-d1e85cc0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQSW",
+   "position": 87,
+   "caption": "Full schedule preferences with toggles for sleep schedule, sleep focus, wind down, and reminders.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppgqtc8274r0h67003-sm-3dbfc9e1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQSX",
+   "position": 88,
+   "caption": "Log sleep entry screen with sleep stage categories and start and end time inputs.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp2beh93p4qzqp0pjb-sm-d16c31da.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQSY",
+   "position": 89,
+   "caption": "Date and time wheel picker opened for selecting the start time of a sleep log.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppaqp1ek6nvc876vdf-sm-0bcbd835.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQSZ",
+   "position": 90,
+   "caption": "Sleep data logging form showing updated start and end dates and times.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppb27p9z04e7bewxps-sm-8a115f82.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQT0",
+   "position": 91,
+   "caption": "Introduction sheet for setting up blood pressure logging reminders.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp95pwchwvr23r31h5-sm-dc4e99b5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQT1",
+   "position": 92,
+   "caption": "Questionnaire sheet asking if the user has access to a blood pressure cuff.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pps2m03gn92vmcqq6w-sm-b7cd0b46.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQT2",
+   "position": 93,
+   "caption": "Selection list asking the user's goal for logging blood pressure.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppwe36g8jzt8vyj0qf-sm-dd87ff9b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQT3",
+   "position": 94,
+   "caption": "Selection sheet with hypertension risk chosen and the next button enabled.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppme40vqwsce5g0372-sm-8b6b394f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQT4",
+   "position": 95,
+   "caption": "Schedule settings sheet displaying wake-up and bedtime reminder times.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppzahb9t5v74tste9b-sm-3c8835bb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQT5",
+   "position": 96,
+   "caption": "Instructional sheet detailing steps for taking an accurate measurement.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppws1yscjmpzddpcfx-sm-3e0b7d9c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQT6",
+   "position": 97,
+   "caption": "Confirmation sheet stating that blood pressure reminders are configured.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppt7a1wcgfv2mm2rgb-sm-17269032.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQT7",
+   "position": 98,
+   "caption": "Blood pressure chart view showing no recorded data and upcoming schedule.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppg46s66ez6yxr9qkn-sm-94c0c6d7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQT8",
+   "position": 99,
+   "caption": "Blood pressure dashboard displaying a weekly scatter chart, systolic and diastolic values, and log options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppdnxdkb8bwe7r48nc-sm-c852fd82.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M506EWW80KTCMQ6NPET9BQT9",
+   "position": 100,
+   "caption": "Blood pressure log section showing weekly tracking goals for wake-up and bedtime measurements.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppf99w5rtb41qk5wcn-sm-511fe55c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYEV",
+   "position": 101,
+   "caption": "Blood pressure log view indicating completed wake-up and bedtime measurements with checkmarks.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppyhf1sxps7e7eq74d-sm-3c81c086.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYEW",
+   "position": 102,
+   "caption": "Blood pressure manual entry modal with systolic and diastolic fields and a numeric keypad.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pphzqf9ft2006afcax-sm-882bbb4f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYEX",
+   "position": 103,
+   "caption": "Blood pressure manual entry modal filled with systolic and diastolic values ready to save.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppgdktget5s523wc9t-sm-03d1027b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYEY",
+   "position": 104,
+   "caption": "Information sheet explaining the benefits and difference between logging emotions versus moods.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp3tecffg8mr15j1pe-sm-00065a89.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYEZ",
+   "position": 105,
+   "caption": "Selection modal to choose between logging an immediate emotion or an overall daily mood.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp7nh9qe7jp8zg28ck-sm-8c2f5188.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYF0",
+   "position": 106,
+   "caption": "Slider modal positioned on neutral with an interactive concentric shape for overall mood.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppdv38bk0bacdaydcv-sm-1df40ba5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYF1",
+   "position": 107,
+   "caption": "Mood rating screen set to slightly pleasant with an expanding green flower shape.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp4y24dztayh5adg9e-sm-e3763ea4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYF2",
+   "position": 108,
+   "caption": "Mood rating screen set to very pleasant with an animated golden floral visualization.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppc0mhp8vdv52fyfap-sm-8382111e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYF3",
+   "position": 109,
+   "caption": "Choice screen presenting multiple descriptive chips to characterize a very pleasant feeling.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp9762yept6yynbes3-sm-726793fc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYF4",
+   "position": 110,
+   "caption": "Emotion descriptors screen with an expanded info note explaining the benefits of narrowing feelings.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppgwn35bnb0666axtg-sm-dbd374b0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYF5",
+   "position": 111,
+   "caption": "Emotion selection screen with several descriptive tag chips highlighted in grey.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppvkmkd1mny884ww29-sm-8ec750ec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYF6",
+   "position": 112,
+   "caption": "Confirmation screen displaying a checkmark and the text Logged.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pphkyg2gw86b6d3da0-sm-33f36756.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYF7",
+   "position": 113,
+   "caption": "Reminder setup prompt for logging mood with options to turn on or skip.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppj6x28fd7ybqxvgpt-sm-7174441b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEF",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYF8",
+   "position": 114,
+   "caption": "State of Mind overview page displaying daily mood summary and logged emotions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppxv30drwzy878w4sv-sm-3212cc71.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYF9",
+   "position": 115,
+   "caption": "Calendar view showing logged daily mood entries represented by colorful flower icons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp4nnnx7agafb2s5sw-sm-0355e576.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYFA",
+   "position": 116,
+   "caption": "Modal displaying daily mood details and feeling tags for a selected date.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pps0pvwhyv4c32s1v1-sm-c272488b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSHK"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYFB",
+   "position": 117,
+   "caption": "Educational article explaining how hearing health matters with an illustrative header.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pph68c87866amkk8cb-sm-b0c3c51f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYFC",
+   "position": 118,
+   "caption": "Article screen showing sound exposure limits and tips on how to protect hearing.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp49zfqvd50jd6s1wj-sm-cd6bcb0e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYFD",
+   "position": 119,
+   "caption": "Health sharing overview card with feature descriptions and sharing buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppa965cs0e7ky0kpas-sm-9302f4ca.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYFE",
+   "position": 120,
+   "caption": "Sharing tab showing options to share with a doctor, view apps, and manage research studies.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp7mkkw83vkydey619-sm-df597fa7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYFF",
+   "position": 121,
+   "caption": "Bottom sheet to search for a contact to share health data with, showing a keyboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp3k4t9xchmewmhdn8-sm-772acf07.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYFG",
+   "position": 122,
+   "caption": "Search results list matching a typed contact name to share health data.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp56v851heyxgenx06-sm-fcfa974a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYFH",
+   "position": 123,
+   "caption": "Alert dialog indicating health data cannot be shared with the selected contact.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp0w3ky6swz8va2da4-sm-388923ff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYFJ",
+   "position": 124,
+   "caption": "Research studies list screen displaying an empty state with descriptive text.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pphjarwvtp204q3xw3-sm-0af03918.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYFK",
+   "position": 125,
+   "caption": "Search screen showing health categories in a vertical list with icons and a bottom search field.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppeeqp6rgtfn6703fj-sm-154d03bf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYFM",
+   "position": 126,
+   "caption": "Scrolled search screen showing additional health categories and a health records section.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppypvm329tk7s05s1j-sm-ff0856b3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYFN",
+   "position": 127,
+   "caption": "Search results displaying matching health metrics cards and highlights for step queries.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp1qdh4fn84k6526cz-sm-2221f182.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYFP",
+   "position": 128,
+   "caption": "Information sheet introducing cycle tracking features and privacy details with a Next button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppmpff5ysr5vm2n40e-sm-1c9639eb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYFQ",
+   "position": 129,
+   "caption": "Questionnaire asking about factors affecting menstrual cycle with radio options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp3fkawjn07xzy2t9h-sm-b3661084.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYFR",
+   "position": 130,
+   "caption": "Questionnaire with 'None of These' selected and an active blue Next button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pphkgb4qsdm1td91yt-sm-12bb507d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF6",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYFS",
+   "position": 131,
+   "caption": "Calendar view asking when the last period started with an unselected state.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppecrr8eyx12gxw6rr-sm-34b88591.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFV"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYFT",
+   "position": 132,
+   "caption": "Calendar view with a selected date highlighted and the Next button enabled.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pppzneg08dwma9t2ma-sm-30c8dfd7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFV"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYFV",
+   "position": 133,
+   "caption": "Wheel picker prompting for typical period length with 5 days selected.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppn9ss57yh8dky4d6j-sm-5e3e1d90.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYFW",
+   "position": 134,
+   "caption": "Wheel picker prompting for period length adjusted to 4 days.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppca5vq3cha9t8dmvd-sm-1ff77f58.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYFX",
+   "position": 135,
+   "caption": "Wheel picker asking for typical cycle length with 28 days selected.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppjym5ecnbjntyepjy-sm-f4642242.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYFY",
+   "position": 136,
+   "caption": "Period tracking notification and prediction settings with toggle switches.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppt58vq3r6webz7dy0-sm-a6b3d2e7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYFZ",
+   "position": 137,
+   "caption": "Fertility window and log options setup screen with toggles.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp5ky6k90mwv8rp700-sm-76334147.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYG0",
+   "position": 138,
+   "caption": "Tutorial screen explaining logged periods visualization on the cycle timeline.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppxva036dtwcjnd7n3-sm-fe7bd74d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYG1",
+   "position": 139,
+   "caption": "Tutorial screen explaining logged details indicators on the cycle timeline.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppm7szr6j5t0s167c9-sm-ffbbcb75.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYG2",
+   "position": 140,
+   "caption": "Tutorial screen explaining period predictions visualization on the timeline.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppmg4n2henw4qm5wj1-sm-29084efb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYG3",
+   "position": 141,
+   "caption": "Cycle tracking dashboard with logging options for period, symptoms, and spotting.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppeaq0cj75srvmtxae-sm-d4266d23.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYG4",
+   "position": 142,
+   "caption": "Cycle tracking dashboard showing logged flow and symptom details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppymqyhh6pzcxbdn8d-sm-8174434e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYG5",
+   "position": 143,
+   "caption": "Cycle tracking highlights screen displaying period predictions on a monthly calendar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp7pq0pzh53x12yn5y-sm-2e2c92eb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFV"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYG6",
+   "position": 144,
+   "caption": "Cycle tracking overview displaying current cycle status, factors, deviations, and summary statistics.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp8xx329q8n9n013xm-sm-e2657eca.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYG7",
+   "position": 145,
+   "caption": "Period flow logger showing options to select flow presence and intensity levels.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppbmzvbfjbr4h3bmzz-sm-2b826300.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYG8",
+   "position": 146,
+   "caption": "Period logging card with flow options selected for flow presence and light intensity.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp58v1ebs5gv1h0zak-sm-c369c7e1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYG9",
+   "position": 147,
+   "caption": "Symptom selection card displaying a checklist of symptoms with items checked.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pptm8dcjknkypf949p-sm-a43a7c4d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYGA",
+   "position": 148,
+   "caption": "Empty cycle factors view showing no active factors for the selected date.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppztgtjr17vbdq3tk4-sm-7f417170.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYGB",
+   "position": 149,
+   "caption": "Cycle factors list displaying pregnancy status and due date for the selected date.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppbt0abarthbq3st4e-sm-b993acc6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYGC",
+   "position": 150,
+   "caption": "Modal with options to add factors like pregnancy, lactation, or contraceptives.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppnfvw2tt0601cp6zm-sm-c18d21b7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYGD",
+   "position": 151,
+   "caption": "Intro screen explaining how adding a pregnancy helps track symptoms and weeks along.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp9b7r26j73zx8j898-sm-fb308bad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYGE",
+   "position": 152,
+   "caption": "List of estimation methods for current pregnancy with radio button options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppbsajmry2c11xngdj-sm-291a3b37.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYGF",
+   "position": 153,
+   "caption": "Selected estimated due date calculation method with an enabled Next button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppjv34j30785f6gfax-sm-f5fb5f74.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYGG",
+   "position": 154,
+   "caption": "Date selection prompt for estimated due date with an Add button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppa3975knavmb2hkdq-sm-d2f3af29.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYGH",
+   "position": 155,
+   "caption": "Selected estimated due date displayed in a form card with a Next button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pphsvnx0hw6tz6g1xk-sm-17195960.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYGJ",
+   "position": 156,
+   "caption": "Informational page explaining health feature customization during pregnancy.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppywx0nckwbcnjg4n2-sm-fa6864d0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYGK",
+   "position": 157,
+   "caption": "Information card and notification prompt for mental health questionnaires.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppnr6zgp7qab0tw121-sm-45526de8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYGM",
+   "position": 158,
+   "caption": "Explanation of logged pregnancy outline styling on the cycle timeline calendar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppa43k3hb27wsv9gt5-sm-2bc2faa1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYGN",
+   "position": 159,
+   "caption": "Explanation of ongoing pregnancy dashed outline styling on the cycle timeline.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppphn0v3wryx4xmcx4-sm-92ce67cf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYGP",
+   "position": 160,
+   "caption": "Setup complete confirmation screen with health icons and instructions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppm5y8zj6f8vy6gwak-sm-1cf3d338.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYGQ",
+   "position": 161,
+   "caption": "Cycle tracking overview showing pregnancy duration, trimester, and logging options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pppcs8v5tv6gmn5xg1-sm-b9ac4efd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYGR",
+   "position": 162,
+   "caption": "Cycle tracking highlights showing upcoming period predictions on monthly calendars.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppt4j0pzfhqm7a9wkh-sm-d181947c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFV"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYGS",
+   "position": 163,
+   "caption": "Cycle history list displaying the current tracked cycle duration.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppephn5bshes6305zs-sm-c538bdd8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYGT",
+   "position": 164,
+   "caption": "Detailed cycle chart grid tracking daily flow, pregnancy bleeding, and symptoms.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp2q4xkzmwf7x3179r-sm-0569f4aa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYGV",
+   "position": 165,
+   "caption": "Filter sheet for cycle tracking with options for flow levels and symptoms.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppghyms94n1aq0t3cn-sm-3ff41145.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYGW",
+   "position": 166,
+   "caption": "Filter sheet with Medium Flow selected under the period options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp1a6tfhwymm0day7c-sm-ccb44a0d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYGX",
+   "position": 167,
+   "caption": "Cycle history view showing current cycle logs filtered by medium period.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppn8hvngyf3dvwnr9p-sm-fd525ae7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYGY",
+   "position": 168,
+   "caption": "Introduction card to setting up medications with features outlined and an Add Medication button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppn4nw0dkpkf3xvm4p-sm-5f618ad5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYGZ",
+   "position": 169,
+   "caption": "Modal prompt to add a medication via typing in search or scanning with the camera.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppd0zvtn08svcnrdcg-sm-038c23a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYH0",
+   "position": 170,
+   "caption": "Search field with keyboard active showing list of possible medication matches.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppan7k049h0p13jckn-sm-084a1e3a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYH1",
+   "position": 171,
+   "caption": "List of medication types like capsule, chewable tablet, and liquid-filled capsule.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppanke2geznd0zr1j7-sm-cb93d837.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYH2",
+   "position": 172,
+   "caption": "Medication type list with Capsule selected and an active Next button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppkfe5njhmtfv78byp-sm-d823cc79.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYH3",
+   "position": 173,
+   "caption": "Selection list for medication strength options with 140 mg checked.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp704b3geg6kf4jazy-sm-d39fa3f0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYH4",
+   "position": 174,
+   "caption": "Schedule setup screen configuring dosage frequency, reminder time, and duration.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppx1k3hafe702ez7dv-sm-5d38d351.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHY",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYH5",
+   "position": 175,
+   "caption": "Medication schedule settings showing frequency, dosage time, and start date.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp0a8mza6nr396bzr7-sm-30402eee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHY",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYH6",
+   "position": 176,
+   "caption": "Grid of pill and medicine shapes to customize medication appearance.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppw5v97102nhr7e3kz-sm-f70c1330.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYH7",
+   "position": 177,
+   "caption": "Selected capsule pill shape with action button enabled.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppd9hffx595z2mj1wk-sm-d31a3fb1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYH8",
+   "position": 178,
+   "caption": "Color palette selection options for capsule halves and background.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp3hf6644c440p84d5-sm-f4a67feb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYH9",
+   "position": 179,
+   "caption": "Chosen two-tone color scheme for the medication pill graphic.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppaseya6rm51ks5qjy-sm-ce97b042.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYHA",
+   "position": 180,
+   "caption": "Summary of medication details, schedule, and optional fields before saving.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppqcj2k3ab36dnzqy9-sm-f4b8f938.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYHB",
+   "position": 181,
+   "caption": "Interaction preferences toggles for alcohol, cannabis, and tobacco.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp7bg3h1k5fgnpxn94-sm-641299a0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYHC",
+   "position": 182,
+   "caption": "Medications overview dashboard with a weekly calendar tracker and daily schedule log.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp0xsrjvv04tfayws0-sm-4c6d9d2a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYHD",
+   "position": 183,
+   "caption": "Medications tracker showing logged doses and weekly compliance dots.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppjmcgwzqv3snm68g6-sm-9cd6ec76.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYHE",
+   "position": 184,
+   "caption": "Medications overview showing active prescriptions and drug interaction info.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppy0gdbk29xxxxchq9-sm-783d3356.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYHF",
+   "position": 185,
+   "caption": "Camera guidance screen explaining how to scan medication packaging.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppdxcd0df76bd19v54-sm-03885ffe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYHG",
+   "position": 186,
+   "caption": "Camera viewfinder interface framed for scanning a medication label.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp5tyvd12tz4jpf2gf-sm-25121010.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYHH",
+   "position": 187,
+   "caption": "No results screen after failing to identify medication with the camera.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppmttvfynwjm9qv435-sm-d8d9cf66.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYHJ",
+   "position": 188,
+   "caption": "Medication logging modal with a prompt to mark a dose as taken.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp3dn85ksvfz1r3x5t-sm-05f29446.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYHK",
+   "position": 189,
+   "caption": "Medication logging modal with a dose marked as taken and a confirm button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppz0659e5kg0znaehm-sm-dd07c731.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYHM",
+   "position": 190,
+   "caption": "Daily medication schedule timeline showing logged and upcoming doses.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp6em38a6tqhxghmdn-sm-95ee5bc6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYHN",
+   "position": 191,
+   "caption": "Medication list edit modal showing current medications and an archive option.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp9pvap6g24xcwrv1j-sm-6c97fd16.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJ2"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYHP",
+   "position": 192,
+   "caption": "Confirmation dialog prompting to archive a medication over the edit medications list.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppza1beanf33e5r9x1-sm-8655a009.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSJ2"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYHQ",
+   "position": 193,
+   "caption": "Medication list modal showing an archived medication with an option to restore.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp5ktfh0tydqv20jfd-sm-4ec5fe95.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJ2"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYHR",
+   "position": 194,
+   "caption": "Mental wellbeing dashboard showing state of mind, sleep log, and health metrics.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppp4mth66r902jrs86-sm-70ceedba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYHS",
+   "position": 195,
+   "caption": "Mental wellbeing page showing questionnaire prompt card and related health articles.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pptg31kndp4aw524kp-sm-8d22ff01.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYHT",
+   "position": 196,
+   "caption": "Modal introducing a mental health assessment with an age confirmation radio button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp199md1dcxst9y9r9-sm-84684acc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYHV",
+   "position": 197,
+   "caption": "Modal for a mental health questionnaire with age confirmed and an active Begin button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppjwr22epxjnbf2s4g-sm-d53d7790.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYHW",
+   "position": 198,
+   "caption": "Mental health questionnaire with multiple-choice frequency options for anxiety symptoms.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp382ksj57jj9596g6-sm-beb5ee95.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYHX",
+   "position": 199,
+   "caption": "Final question of the mental health questionnaire with an option selected and an enabled Done button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp5z9zmv90ejcqb4af-sm-e5f5ff59.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506M1JYC2RAAPZEVBEWRYHY",
+   "position": 200,
+   "caption": "Assessment results page showing segmented risk scale bars for anxiety and depression.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppnm50yhkvna1msrgn-sm-df78c889.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M506MSNYZQYC5KD35QFN8KA8",
+   "position": 201,
+   "caption": "Next steps and educational resources on the results sheet with an Export PDF button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pphmwmzmpfbz6f3fhx-sm-65788fdb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M506MSNYZQYC5KD35QFN8KA9",
+   "position": 202,
+   "caption": "Resource links and external support website button at the bottom of the assessment results.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pps0yfggv8vtqsbbs5-sm-b2feda53.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M506MSNYZQYC5KD35QFN8KAA",
+   "position": 203,
+   "caption": "Sleep tracking overview with time asleep duration, sleep score badge, and an article preview.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pp7w8mkqydpgk64cww-sm-f3aa8982.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M506MSNYZQYC5KD35QFN8KAB",
+   "position": 204,
+   "caption": "Detailed sleep score breakdown showing metric points, vitals status, and recent highlights.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pphsfh4hmc7q8byy6f-sm-99b69932.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M506MSNYZQYC5KD35QFN8KAC",
+   "position": 205,
+   "caption": "Daily sleep score page displaying circular score indicator, component scores, and informational text.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppd712gx6kkadq7x8j-sm-0dbdfbb0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M506MSNYZQYC5KD35QFN8KAD",
+   "position": 206,
+   "caption": "Educational information detailing how sleep score is measured and classified.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pphxt7w84gt0wyv8h3-sm-0e948d3c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M506MSNYZQYC5KD35QFN8KAE",
+   "position": 207,
+   "caption": "User profile menu sheet with links to health details, medical ID, features, and privacy options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppskjwm92z5ta40ft2-sm-0fa95083.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M506MSNYZQYC5KD35QFN8KAF",
+   "position": 208,
+   "caption": "Scrolled user profile sheet showing privacy settings and an export health data action.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/pprr97ns1k1wacmgkf-sm-163f6a6f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M506MSNYZQYC5KD35QFN8KAG",
+   "position": 209,
+   "caption": "Health details screen showing profile attributes such as name, date of birth, sex, and blood type.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppjybv6f1nz8qbj6m9-sm-d525af9e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M506MSNYZQYC5KD35QFN8KAH",
+   "position": 210,
+   "caption": "Scrolled health details view showing wheelchair tracking setup and medications settings.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppd82yq971jszfrp5e-sm-a07e75e6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M506MSNYZQYC5KD35QFN8KAJ",
+   "position": 211,
+   "caption": "Notification settings page with toggle switches for health trends and records alongside feature categories.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppr3pt3x3m4gz8zeax-sm-9e3fdf79.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M506MSNYZQYC5KD35QFN8KAK",
+   "position": 212,
+   "caption": "Notification preferences with both trend and health record notification toggles turned on.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppj5wwkcv9egxnfa1r-sm-db611d10.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M506MSNYZQYC5KD35QFN8KAM",
+   "position": 213,
+   "caption": "List of health feature notification settings including sleep, medications, and blood pressure.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppntmgerxd0x91gfjw-sm-319c631d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M506MSNYZQYC5KD35QFN8KAN",
+   "position": 214,
+   "caption": "Home screen widgets showing health vitals and cycle tracking status.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYEAHYWXNTVP3M5X88B665/ppf9dvz3k10akn2k0m-sm-01707754.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  }
+ ]
+}

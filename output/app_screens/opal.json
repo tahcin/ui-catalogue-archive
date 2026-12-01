@@ -1,0 +1,2843 @@
+{
+ "slug": "opal",
+ "name": "Opal",
+ "platform": "mobile",
+ "pixlpin_url": "https://pixlpin.com/apps/opal",
+ "screen_count": 208,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSPD",
+   "position": 1,
+   "caption": "Minimalist splash screen featuring an organic white ring icon on a solid black background.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pps96dty2rvdcap0t4-sm-bfb3d03e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSDY"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSPE",
+   "position": 2,
+   "caption": "Splash screen with centered white brand text on a black backdrop.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pprg9yf0nsh2dw9jxq-sm-e30ee1e1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSDY"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSPF",
+   "position": 3,
+   "caption": "Intro screen displaying a 3D stone and introductory quote prompting to tap to continue.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppbeg3q2p10dmkb19a-sm-c4f4f41b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSPG",
+   "position": 4,
+   "caption": "Intro screen showing an opal beginning to break free from rough rock with a prompt to continue.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp4zywx5nm5wcy0f0f-sm-0f3831f1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE1"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSPH",
+   "position": 5,
+   "caption": "Intro screen displaying a revealed iridescent opal gemstone and storytelling text.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppp2vd9143xhk36gvr-sm-f79f5dff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSPJ",
+   "position": 6,
+   "caption": "Name entry screen asking what's your name with an active on-screen keyboard.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppemcm8w7dgxvx2rmq-sm-56a441a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSPK",
+   "position": 7,
+   "caption": "Name entry screen with the name entered into the text field and an illuminated continue button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp4d9ka7yc3p9f7d6h-sm-515495a5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSPM",
+   "position": 8,
+   "caption": "Welcome question asking if the user is new or returning, with two selection buttons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp2349v3a7c6dyt816-sm-7144fe4f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSPN",
+   "position": 9,
+   "caption": "Sign-up options sheet with buttons to continue with Apple, phone, or email.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppwk2j5bpkfwxnmwx0-sm-28526487.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE1"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSPP",
+   "position": 10,
+   "caption": "Sign-up form with input fields for email and password.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppycc58dxwckypdrgz-sm-6c8e2452.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSPQ",
+   "position": 11,
+   "caption": "Sign-up form with email entered and password hidden.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp01qv3pj3ga1ajq6w-sm-14bb02b3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSPR",
+   "position": 12,
+   "caption": "Sign-up screen with a loading spinner inside the continue button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp3msympg3dtrbenc6-sm-8bb1d401.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSPS",
+   "position": 13,
+   "caption": "Questionnaire screen asking what matters most, with goal selection buttons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppt7gj5p01nwxypndh-sm-77ebf0e6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSPT",
+   "position": 14,
+   "caption": "Age entry question with two digit placeholders, a continue button, and an on-screen numeric keypad.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppfqrrkj4qxr38w3va-sm-5fca4843.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSPV",
+   "position": 15,
+   "caption": "Age entry screen with numbers filled in and an active glowing continue button above the numeric keypad.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppnctgpgmq3ht1e806-sm-1fe441c7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSPW",
+   "position": 16,
+   "caption": "Question asking for profession or role with a list of selectable pill-shaped option buttons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppeha5g89zv793y9ay-sm-5028b893.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF6",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSPX",
+   "position": 17,
+   "caption": "Scrolled list of profession choices including retired, other, and prefer not to say.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp81vc1b5cndxwfsfh-sm-6082c624.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSPY",
+   "position": 18,
+   "caption": "Question asking for average daily screen time with selectable hour-range options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp9ayh5prhnhfn3bc5-sm-e2f42b1c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSPZ",
+   "position": 19,
+   "caption": "Loading screen showing selected screen time response with a progress bar and status message.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppv2sep9ta5spayvs1-sm-14287c9d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQ0",
+   "position": 20,
+   "caption": "Personalized assessment summary screen explaining habit changes with a call-to-action button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppcbk5sfbyk3hb4xef-sm-f9cd66d2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQ1",
+   "position": 21,
+   "caption": "System permission prompt to allow Screen Time access.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppygqxfhxjgd42j9yk-sm-8a033109.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQ2",
+   "position": 22,
+   "caption": "App category selection list for choosing distracting apps.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp61t7r9hn0ffr9r5f-sm-f6091b2b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQ3",
+   "position": 23,
+   "caption": "Expanded social app list with unselected checkboxes.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp7t05d5cee8vexe37-sm-d2ea2eee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQ4",
+   "position": 24,
+   "caption": "Social app list with three apps selected.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pps3q4fs2rhdbm5q20-sm-0ff729aa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQ5",
+   "position": 25,
+   "caption": "Projected lifetime screen time statistics display.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp12cf6qn1r1f95et9-sm-59c366e8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQ6",
+   "position": 26,
+   "caption": "Personalized focus plan breakdown and goals summary.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppz51tn3gqg73mvbj3-sm-5c342b9d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQ7",
+   "position": 27,
+   "caption": "Animated fist bump celebration with falling hourglasses and gems.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppsnynkge34s7v5sdh-sm-9c2fae79.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSG4"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQ8",
+   "position": 28,
+   "caption": "Paywall comparing screen time before and after the app with a trial offer.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp5hxc9dkhdycxb14t-sm-2bce3cf8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQ9",
+   "position": 29,
+   "caption": "Subscription promo comparing daily screen time before and after with feature bullet points.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppgcqf8taat72eqqxt-sm-bf92a36f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQA",
+   "position": 30,
+   "caption": "Home dashboard featuring a glowing gem visual, focus score, metric breakdown, and sleep card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pppna90werhbpprtf2-sm-91f927ff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCS",
+    "01M4YAQY86RV15AGB8FWMYRSDF",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQB",
+   "position": 31,
+   "caption": "App usage stats showing phone downtime and most used apps before bed.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppf6wd926yvqhqpg1s-sm-331f125a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQC",
+   "position": 32,
+   "caption": "Screen time comparison chart comparing user time with peer averages, and app blocking status.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppsb16dmmtgk5g1rap-sm-8b855112.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQD",
+   "position": 33,
+   "caption": "Home feed showing most used apps and a streak card celebrating five days of focus.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pppyncf0jw3qzhrdnv-sm-de6166dc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQE",
+   "position": 34,
+   "caption": "Feed section showing peer screen time comparison and a guided meditation recommendation card.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppmaqvx0smz7r689p3-sm-179354c4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQF",
+   "position": 35,
+   "caption": "Milestone achievement page displaying an unlocked First Gem reward with details and status.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp1prfb6s6whyh08fx-sm-49ddf5a0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQG",
+   "position": 36,
+   "caption": "Achievement milestone screen showing an uncracked rock with an Unlock button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppyvbzkywg43zek7gr-sm-f68653c1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQH",
+   "position": 37,
+   "caption": "Milestone screen presenting the unlocked Pride Gem with an Apply Theme action button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp78bbnzhzhdasg2e2-sm-e2891d60.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQJ",
+   "position": 38,
+   "caption": "Locked milestone screen displaying progress towards unlocking Radiant Gem.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pppvdsacmf6f2aybpa-sm-0777dab8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQK",
+   "position": 39,
+   "caption": "Interactive gem cracking screen prompting the user to tap again to reveal the reward.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp2a6gpb5w0f1cga0r-sm-82cacfe1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSFH",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQM",
+   "position": 40,
+   "caption": "Achievement revealed screen displaying the unlocked Motivated Gem and theme apply option.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pps7xs3rs77av4wrt2-sm-6ce448e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQN",
+   "position": 41,
+   "caption": "Pride Gem screen confirming it is currently applied as the active gem theme.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppzqx939xkynh7zp1c-sm-75d3b5f7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQP",
+   "position": 42,
+   "caption": "App home dashboard featuring daily focus score, gem pedestal, and sleep session widget.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppp7dz9cbcq30zn3wj-sm-e5be0aad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQQ",
+   "position": 43,
+   "caption": "Daily score breakdown with circular gauge, component scores, and sleep statistics.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp3fz8gqtjcb3mghba-sm-2daf186b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQR",
+   "position": 44,
+   "caption": "Sleep score detail view with score arc and daily sleep usage metrics.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppmyybd7cxxry69vge-sm-4ee89c73.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQS",
+   "position": 45,
+   "caption": "List of phone usage habits with comparative average meters and status tags.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppmatnjcnkpg0v4q33-sm-a8b3ee35.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQT",
+   "position": 46,
+   "caption": "Focus metrics overview showing app unblocks, offline time, and report preview card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppzw318werybsdnk6w-sm-9111f18b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQV",
+   "position": 47,
+   "caption": "Weekly focus report card banner with an open button overlay.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppzed2aqtgeswj0ck7-sm-4b1b4034.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQW",
+   "position": 48,
+   "caption": "Story card showing average daily phone time with a clock pie chart.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppgenyqma9ksspkhvt-sm-c504f5bc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSHQ"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQX",
+   "position": 49,
+   "caption": "Weekly bar chart showing most productive and distracting days.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp1pntqz64k7p94bn3-sm-1610b637.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSHQ"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQY",
+   "position": 50,
+   "caption": "Summary card showing comparative progress with a share invite button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp7j5d6r4wt4vkcb5y-sm-9dfaf25c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSHQ"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSQZ",
+   "position": 51,
+   "caption": "User profile with streak stats, worldwide rank, and unlocked gemstone achievements.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppe8e92mw394dyqxas-sm-b362a0b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSR0",
+   "position": 52,
+   "caption": "User profile carousel displaying locked and unlocked gemstones.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppp18zwvvn5wc38ydz-sm-c037efd6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSR1",
+   "position": 53,
+   "caption": "Average screen time chart showing daily trends alongside profile gemstone icons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppyykrj5y9syy3jnzx-sm-4b6f58fe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSR2",
+   "position": 54,
+   "caption": "Screen time progress chart above a referral banner card to view guest pass rewards.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppm8d1grdme6vedg8m-sm-419cd5d5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSR3",
+   "position": 55,
+   "caption": "Referral program invite screen with unique code and social share options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppnecv14gvd4b3dp0s-sm-7b9234f1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSR4",
+   "position": 56,
+   "caption": "Tiered referral reward milestones showing gemstone badges and subscription perks.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp6vf06mfjt4hdmza7-sm-413dc1b6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSR5",
+   "position": 57,
+   "caption": "High-tier referral reward list displaying lifetime subscription and merchandise unlocks.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp2k7c6a4xt4649xzb-sm-011611ab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSR6",
+   "position": 58,
+   "caption": "Dashboard displaying blocked apps, active rules cards, and app categories.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppg11zvrhsv59vtctf-sm-9d113157.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSR7",
+   "position": 59,
+   "caption": "Apps dashboard showing an active rule notification card alongside rule configuration tiles.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppyj2vx8sw9cz7fg00-sm-827c6d2e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSR8",
+   "position": 60,
+   "caption": "Apps screen showing a horizontal carousel of blocking rules and an option to add a new rule.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp6xqhq4p0kw67hx9j-sm-28057250.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSR9",
+   "position": 61,
+   "caption": "Apps dashboard scrolled down showing app category cards such as Distracting and Always Allowed.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp4m65rs748ksyssg2-sm-1cb366b6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSRA",
+   "position": 62,
+   "caption": "Apps dashboard showing categorized app groups and rule creation cards.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppns2k162pbrve0x3n-sm-956a7a96.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSRB",
+   "position": 63,
+   "caption": "Bottom sheet showing detailed rules for Messages with an Unblock button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppmy3b128wty8kmmtn-sm-a247c9e1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSRC",
+   "position": 64,
+   "caption": "Bottom sheet showing active rules for an app with a button to add a new rule and an unblock button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp80zfzf1ndptmgrwb-sm-88037ed2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSRD",
+   "position": 65,
+   "caption": "Time picker dialog to temporarily unblock an app with remaining allowance count.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pprs7vtb7yfyd6fv4w-sm-8a5a53dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSG3",
+    "01M4YAQY86RV15AGB8FWMYRSJF"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSRE",
+   "position": 66,
+   "caption": "Bottom sheet showing unblocked app status, remaining time, and option to block again.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppqx4gsabpjptervvj-sm-63c2ed74.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSRF",
+   "position": 67,
+   "caption": "Rules catalog with active focus presets and recommended blocking templates.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppf9qpk8vy4scyv5sw-sm-3c562dc2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSRG",
+   "position": 68,
+   "caption": "Rules overview showing active and scheduled app blocking routines.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pptnqysay3wyek3hnr-sm-1efa2d24.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSRH",
+   "position": 69,
+   "caption": "Templates section showcasing sleep, wind down, and habit building rules.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp9z4e43zkd25bvf77-sm-777fa1e4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSRJ",
+   "position": 70,
+   "caption": "Rules overview with a bottom sheet modal showing rule creation types and preset options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp2d43f4v0hv7frhh2-sm-1dd2698e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSRK",
+   "position": 71,
+   "caption": "Full sheet modal with rule types and recommended preset cards.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppfaqf0157z5se3gnp-sm-0f7b0984.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSRM",
+   "position": 72,
+   "caption": "Rule configuration modal with time range, days of week selector, and app blocking settings.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppzgxh7qvp0nvpe5tn-sm-771d24c0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSRN",
+   "position": 73,
+   "caption": "Rule setup overlay with an open wheel time picker for the start time.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp7y0554txrcxvscsd-sm-404ee6c4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJF"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSRP",
+   "position": 74,
+   "caption": "Time picker wheel scrolled to select a new start hour.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppjksm9rf5557g38hg-sm-daeed1a0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJF"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSRQ",
+   "position": 75,
+   "caption": "Rule configuration form with updated start time and weekday recurrence selected.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppef1vjrsdx7bhrrpz-sm-dea7ceda.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSRR",
+   "position": 76,
+   "caption": "Rule schedule sheet with Monday, Wednesday, and Friday custom days selected.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pptap7m9xf5zn0qvf0-sm-07dfffd7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSRS",
+   "position": 77,
+   "caption": "Rule details screen with toggle switched off and a warning notice on blocked apps.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppagrkyxnmax79rp2y-sm-6192e823.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSRT",
+   "position": 78,
+   "caption": "Rules dashboard showing cards for active and scheduled blocking sessions with an add button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppkqy9c0q08yy3sfss-sm-a51c7e88.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSRV",
+   "position": 79,
+   "caption": "Rule configuration overlay with options for apps, daily duration, active days, and unblock permissions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp1h5nkwx80zq1zdqb-sm-821d5ea5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSRW",
+   "position": 80,
+   "caption": "App selection screen displaying an option to add apps or websites along with suggested items.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp9df6agjk62s5r36k-sm-03d12b4b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSRX",
+   "position": 81,
+   "caption": "App selection screen showing FaceTime added to the list and a confirm checkmark button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp76m56jf5x7vgs3vt-sm-c24d9244.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSRY",
+   "position": 82,
+   "caption": "Rule setup bottom sheet updated to show one app selected for the time limit restriction.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppy0yynd65etva8mwr-sm-d2c4b531.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSRZ",
+   "position": 83,
+   "caption": "Rule configuration overlay with an active time duration picker dropdown showing minute intervals.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppjgh3cmhy0x9xecww-sm-0e1845ed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSS0",
+   "position": 84,
+   "caption": "Rule details sheet displaying the updated 1 hour daily duration setting and active days.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp3mgggsrtr0dg04a8-sm-063ea5c0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSS1",
+   "position": 85,
+   "caption": "Rule setup bottom sheet showing a committed confirmation state on the primary button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp8r1rrj8d6myxjx1x-sm-a40c67c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSS2",
+   "position": 86,
+   "caption": "Rules dashboard showing active and configured blocking rules presented as glowing cards.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppg9m5q1pysscbnwz7-sm-d67c87f7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSS3",
+   "position": 87,
+   "caption": "Rule selection menu showing rule types and productivity templates.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppxy0q2p430j1fvz97-sm-38bb2037.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSS4",
+   "position": 88,
+   "caption": "Rule selection screen with options to set schedules, time limits, or open limits.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppeh3ksapfychk77ds-sm-522723ec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSS5",
+   "position": 89,
+   "caption": "Bottom sheet modal for configuring an open limit rule with day and counter settings.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppa68t15yqb474kdy4-sm-723c40dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSS6",
+   "position": 90,
+   "caption": "Open limit rule editor showing adjusted opens per day and selected app count.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppe0py0bfsktkvyn04-sm-72a1201e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSS7",
+   "position": 91,
+   "caption": "Rules dashboard displaying active app blocking cards and presets.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppb7d4qwa4gfpz6dzc-sm-3008df21.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSS8",
+   "position": 92,
+   "caption": "Rule details bottom sheet showing unblock limits, scheduled days, and edit options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pprxseznzhj8j04rzh-sm-09262a36.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSS9",
+   "position": 93,
+   "caption": "Word search puzzle prompt to verify and delay unblocking an app.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp9z61f285cg3x906t-sm-1edbd799.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSSA",
+   "position": 94,
+   "caption": "Word search puzzle with the target word highlighted upon discovery.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppynse1241cd4brq57-sm-6fdfec4a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSSB",
+   "position": 95,
+   "caption": "Confirmation screen with a checkmark illustration offering options to continue or cancel.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppgcfkycbsn3dnx1jc-sm-7998551f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSSC",
+   "position": 96,
+   "caption": "Edit rule form with app open limits, duration, day picker, and switches.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp2rrz5wspmtrpzb6f-sm-31ccdf57.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSSD",
+   "position": 97,
+   "caption": "Rule rename overlay with a text field and virtual keyboard displayed.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppwfz4cwkx2yhgea6q-sm-6ad89088.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSSE",
+   "position": 98,
+   "caption": "Rule rename overlay showing the updated name in the text field.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pprkdhgnq86bqz73xk-sm-63bf2af5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSSF",
+   "position": 99,
+   "caption": "Rule configuration screen displaying updated title and configurable restrictions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppz0w6cfmnq3mw30ab-sm-ab112932.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M4YZB1CHMQ2MZ72J2MZNBSSG",
+   "position": 100,
+   "caption": "Math puzzle unlock screen showing multiplication equations with a numeric keypad.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp4cx83rdayvy1qjzg-sm-69ba3e1d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJSR",
+   "position": 101,
+   "caption": "Math puzzle screen with two completed answers and one remaining question with a keypad.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppjrz9jpcb90s20k3c-sm-7afe2b96.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJSS",
+   "position": 102,
+   "caption": "Breathing exercise screen with an illuminated ring over a dark waterfall background.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppqye5fkh2tq4f1nz1-sm-1977926f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSFH",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJST",
+   "position": 103,
+   "caption": "Completed breathing exercise screen showing a glowing ring and a continue button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppdeg4hrykrdwznr2k-sm-8c856fc3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJSV",
+   "position": 104,
+   "caption": "Rule disable prompt bottom sheet with duration choices and a streak warning.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppjs4cmkj9vwq1ydn4-sm-f79a7983.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJSW",
+   "position": 105,
+   "caption": "Disable rule confirmation bottom sheet with 24 hours selected.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppa1wa1xgy97nz28an-sm-2c88617e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJSX",
+   "position": 106,
+   "caption": "Rules dashboard displaying active and paused blocking rules with preset suggestions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp1fp78nntfpynyr2e-sm-b2f49297.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJSY",
+   "position": 107,
+   "caption": "Confirmation prompt to permanently remove a focus rule, overlaying the rules screen.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppdyhktp3734hzkzeh-sm-1c8b5f4f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJSZ",
+   "position": 108,
+   "caption": "Rules dashboard showing active and preset productivity schedules.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppr86xvpz0gsptmw9x-sm-899111d6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJT0",
+   "position": 109,
+   "caption": "Rule details sheet displaying time, active days, blocked apps, and edit controls for Weekend Zen.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp596er9g2chys148p-sm-599cd27a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJT1",
+   "position": 110,
+   "caption": "Rule details sheet for In the Zone showing schedule hours, days, and allowed app status.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp65dja6aswkq5faae-sm-05e1cfc3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJT2",
+   "position": 111,
+   "caption": "List of distracting apps with options to configure reminders and add new apps or websites.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppt3stkewytj8vxqp5-sm-131f7a28.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJT3",
+   "position": 112,
+   "caption": "List of strictly blocked apps and adult websites with toggles and options to add more.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppqxrhf3kz7yctt8dh-sm-5fc71eae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJT4",
+   "position": 113,
+   "caption": "Focus timer screen with digital clock display, duration stepper, and start button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp7qxgddad408s617x-sm-db43e0c3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSG3",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJT5",
+   "position": 114,
+   "caption": "Focus timer categories and presets feed with card carousels.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppsdsxs5hr843nt38p-sm-bdfede28.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJT6",
+   "position": 115,
+   "caption": "Presets carousel showcasing reading and workout timers.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp4mkfde453vt1gmy2-sm-545c5d18.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJT7",
+   "position": 116,
+   "caption": "Digital detox options and background soundscape mixes.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppn28jvwn4zcxncmwn-sm-4a3c4920.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJT8",
+   "position": 117,
+   "caption": "Sleep stories card collection to aid rest and relaxation.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppt8f57fa5kvfr81ev-sm-8236280d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJT9",
+   "position": 118,
+   "caption": "Sleep story selection featuring Gemstone Polisher track.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppv4cqp25211wnyg6g-sm-8fc37daa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJTA",
+   "position": 119,
+   "caption": "Guided meditations category with cards for daily mindfulness.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppj93z2fqwy1b0kyn4-sm-96b5933c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJTB",
+   "position": 120,
+   "caption": "Digital clock display with duration presets, custom slider, and a start button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppfza7v7kw69wanysp-sm-3e02a80f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJTC",
+   "position": 121,
+   "caption": "Digital timer set to 5 minutes with a horizontal adjustment ruler and start button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp8b7a95zce6002vjb-sm-c15635f6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJTD",
+   "position": 122,
+   "caption": "Timer set to 5 minutes with plus and minus stepper controls and a start button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp8htyr9vxxp2p89a5-sm-a46a80fb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG3",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJTE",
+   "position": 123,
+   "caption": "Full-screen active countdown timer showing 4 minutes and 59 seconds on a retro clock display.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp34nnd0wdh5ksw2ew-sm-dcf27c3f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJTF",
+   "position": 124,
+   "caption": "Full-screen finished countdown timer displaying 00:00 on a retro digital clock.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp9pqgqxn0v7w1vqb1-sm-b2322d83.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJTG",
+   "position": 125,
+   "caption": "Timer setup screen showing 5 minutes, block apps set to no, and recommended sessions.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp0m51zqhckk039b42-sm-4af5b592.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG3",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJTH",
+   "position": 126,
+   "caption": "Confirmation prompt asking to leave an active focus timer early with a hold-to-leave button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppgdqx8kwx6k3cjmza-sm-3b167cf5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJTJ",
+   "position": 127,
+   "caption": "Confirmation sheet with a completed hold-to-leave action showing a Done button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppeakqa3n74jzxgjsd-sm-bc617e46.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJTK",
+   "position": 128,
+   "caption": "Timer setup screen with digital clock display, duration stepper, and preset cards below.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppybba5hctvmkmb289-sm-b622f410.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSG3",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJTM",
+   "position": 129,
+   "caption": "Bottom sheet listing apps blocked during the active timer session.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppdm4atey4n1197kjc-sm-586810dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF8",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJTN",
+   "position": 130,
+   "caption": "Configuration sheet for a quiet hours digital detox session with a hold-to-start action.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp0rfenxh5q6s688ph-sm-85c9f7e8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJTP",
+   "position": 131,
+   "caption": "Countdown screen showing number three before initiating a focus session.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppthxp1p8ygj4w5amd-sm-1e5427b3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJTQ",
+   "position": 132,
+   "caption": "Full screen timer showing remaining quiet hours with scenic background.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp35ns3ts720bbwsvg-sm-7e3a98cb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJTR",
+   "position": 133,
+   "caption": "Sound library view with category filter tabs and ambient sound cards.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppdx9m4w22562gastg-sm-7563bdab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJTS",
+   "position": 134,
+   "caption": "Grid of nature and ambient sound cards filtered by Sounds category.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppbgm0ev1hkdht9tas-sm-0c7555ef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJTT",
+   "position": 135,
+   "caption": "Sound options grid showing the Ocean sound card selected with a checkmark.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppv2krw93hbbfc6vzw-sm-6c3cb422.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJTV",
+   "position": 136,
+   "caption": "Music category view displaying full-width cards of musical tracks.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp0m238mx0cedgncxf-sm-21871c24.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJTW",
+   "position": 137,
+   "caption": "Music tracks list with Lazy Afternoon track selected via a checkmark button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppksdqspnfygre578t-sm-78c9c8a3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJTX",
+   "position": 138,
+   "caption": "Modal sheet configuring sound mix session with duration stepper and start action.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppxb3zpdywr63w70h0-sm-00e65e64.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSG3",
+    "01M4YAQY86RV15AGB8FWMYRSG4",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJTY",
+   "position": 139,
+   "caption": "Active audio timer screen with countdown, pause control, and edit mix option.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppcfh0j47mzp4tqnyy-sm-233051a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSG3",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJTZ",
+   "position": 140,
+   "caption": "Sound mixer screen with vertical volume sliders and sound layer selectors.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp00c609bk6c6evcyj-sm-e2953fbf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJV0",
+   "position": 141,
+   "caption": "Sound mixer view with adjusted volume sliders for active audio tracks.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppn8cxc6yzy6m6b209-sm-785d47b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJV1",
+   "position": 142,
+   "caption": "Playing sound mix screen with pause control, edit mix button, and rename option.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppk9h45xwgn3vjescn-sm-1466da7b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG3",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJV2",
+   "position": 143,
+   "caption": "Renaming a sound mix with an on-screen keyboard.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppscp52qb2dvengcte-sm-c20dc581.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJV3",
+   "position": 144,
+   "caption": "Text entry screen showing updated title for the sound mix with keyboard active.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppvy5mnc1kjebxzv63-sm-ef502ad1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJV4",
+   "position": 145,
+   "caption": "Sound playback screen with updated track title, countdown timer, and pause button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppnh1d6b25qy5b361j-sm-b9322572.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG3",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJV5",
+   "position": 146,
+   "caption": "Sleep story audio playback screen with a glowing stone photo and voice-to-sound slider.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppjatrxyjftz1xt9jw-sm-7cdf6e24.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJV6",
+   "position": 147,
+   "caption": "Audio player screen showing narration and background audio balance slider adjusted.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp7xs03vstb3fxqmep-sm-713d8905.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJV7",
+   "position": 148,
+   "caption": "Audio player interface playing a sleep story with a download button at the top.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppdxqwe1yey5dsr25q-sm-72a4e8a7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJV8",
+   "position": 149,
+   "caption": "Download completion alert shown over an active audio player.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppat2qwhr98sxcfxbm-sm-d3c78e97.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJV9",
+   "position": 150,
+   "caption": "Settings menu showing Pro subscription status and customization options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppgq3cqnp9pftebng7-sm-967f4eea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJVA",
+   "position": 151,
+   "caption": "Settings list scrolled to personalization, support, and permission items.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppd79ejfjz7vs2g1jr-sm-86cf8cec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJVB",
+   "position": 152,
+   "caption": "Settings list showing permissions, advanced toggles, and other account actions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppxa2qbvfc5k4325w4-sm-8b2523e8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJVC",
+   "position": 153,
+   "caption": "Bottom of settings view showing social links, app version, and follow options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppyr4h00v5ccthpmzx-sm-d4bfad8b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSH2"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJVD",
+   "position": 154,
+   "caption": "Bottom sheet listing active Pro membership benefits and renewal dates.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppq6a7fhpvyx931wtk-sm-eced1157.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJVE",
+   "position": 155,
+   "caption": "Account details menu with profile info, username, occupation, and contact details list.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp0exscfkdmg4knyja-sm-2c097a1e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJVF",
+   "position": 156,
+   "caption": "Lower section of account settings displaying sign out and delete account options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp1n2d1hexx6ey0kz4-sm-a4a25102.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJVG",
+   "position": 157,
+   "caption": "Account page with a centered popup message confirming profile photo update.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp55d2swng6sdm7pwk-sm-45f2630d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJVH",
+   "position": 158,
+   "caption": "Account settings list showing updated profile details and phone number.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppvdfp0vmr0dbpmbed-sm-16ad2a92.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJVJ",
+   "position": 159,
+   "caption": "Name input screen with text field, explanation text, and continue button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppttr507bdmwwdyz2w-sm-36010e8f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJVK",
+   "position": 160,
+   "caption": "Editing name text field with keyboard open and continue button below.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp6k3w5q4s32526z1w-sm-fbdd005b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJVM",
+   "position": 161,
+   "caption": "Account details view displaying the updated user name in the list.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp7e48x9eapgpzdfv0-sm-9a91c180.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJVN",
+   "position": 162,
+   "caption": "List of occupation choices with emoji icons and an Art and Content option selected.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pphb2mtf0jszn66xt4-sm-a061b192.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJVP",
+   "position": 163,
+   "caption": "List of occupation options with the Other category selected with a green checkmark.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pphvkvy3hvk97j7vgg-sm-d9fd11b4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJVQ",
+   "position": 164,
+   "caption": "Account details menu displaying profile name, username, occupation, and age settings.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppn3j9ewdcaejh6w9s-sm-51d68240.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJVR",
+   "position": 165,
+   "caption": "Wheel picker bottom sheet for selecting user age over the account settings screen.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pprd81a71sa9kjew3e-sm-189100d9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJVS",
+   "position": 166,
+   "caption": "Account profile screen with updated age and list of personal preferences.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppdsd1gy4m845gb7eg-sm-1b096acf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJVT",
+   "position": 167,
+   "caption": "Selection list for original screen time range with less than one hour checked.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppe26445sb93dsk8sn-sm-3ccc697a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJVV",
+   "position": 168,
+   "caption": "List of screen time ranges with five to seven hours selected.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppn81bg7ds5x30e9xj-sm-162b47f8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJVW",
+   "position": 169,
+   "caption": "Bottom section of account page showing sign out button and delete account action.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp1n2d1hexx6ey0kz4-sm-a4a25102.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJVX",
+   "position": 170,
+   "caption": "Change email form with fields for new email and password above a virtual keyboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp1nmshwdr55bst2j5-sm-ec5c3f05.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJVY",
+   "position": 171,
+   "caption": "Change email form with entered email address and password field with confirm button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp05q6tq6yr7mfw494-sm-73c5a8ab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJVZ",
+   "position": 172,
+   "caption": "Add phone number entry field with country code and a numeric keypad.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp50qgn40prhfh3cnh-sm-2cfe143f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJW0",
+   "position": 173,
+   "caption": "Phone number entered in input field with continue button and numeric keypad.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppk95majsgpqxfk8ss-sm-b685bed4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJW1",
+   "position": 174,
+   "caption": "Verification code entry screen with six digit slots and a numeric keypad.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppp72n09s1y7gwj1s8-sm-79848e6b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJW2",
+   "position": 175,
+   "caption": "Five digits entered in the verification code slots above the verify button and keypad.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp2cgvswwn35y3qvda-sm-e7e98689.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJW3",
+   "position": 176,
+   "caption": "Account settings list showing personal info, contact details, sign out, and delete account.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppc7he9t2bmz7kh6cf-sm-83c68865.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJW4",
+   "position": 177,
+   "caption": "Link Apple prompt with explanation text and a Continue with Apple button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp5dxxz8kjmbp8br51-sm-a0011ddb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJW5",
+   "position": 178,
+   "caption": "Sign in screen with Apple, phone, and email authentication options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp3mwvmmwey7sv4185-sm-ec2cf07c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJW6",
+   "position": 179,
+   "caption": "Settings list displaying subscription upgrade promo, account access, and personalization preferences.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppdqjezb8h4qpe3pzv-sm-1c431cdf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJW7",
+   "position": 180,
+   "caption": "Guest home dashboard prompting to create an account, with blurred stats and achievements below.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp3xjh7g6ngymt6wvt-sm-913cbb0a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJW8",
+   "position": 181,
+   "caption": "Notification settings list with multiple toggles for reminders, service alerts, and reports enabled.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppphfgc4f13bxb6ez0-sm-419a46a7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJW9",
+   "position": 182,
+   "caption": "Notification preferences screen with reminders and service alerts toggled off.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pppszt6qf703bj8z0b-sm-199b5bc5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJWA",
+   "position": 183,
+   "caption": "Block screens selector with a phone preview at top and a list of screen themes with switches.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp1z03n4g9x8vm4kc2-sm-7aa30c57.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJWB",
+   "position": 184,
+   "caption": "List of block screen options with switches all set to off.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppj8k540xpxvwnj2m7-sm-3a820710.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJWC",
+   "position": 185,
+   "caption": "List of block screen themes with Space News option toggled on.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pps3qbnkqzhbkaqb59-sm-e96cf784.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJWD",
+   "position": 186,
+   "caption": "Waiting room settings menu with difficulty level, mindful moments, and brain games options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppkf6x5zsc9384c0kd-sm-500559eb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJWE",
+   "position": 187,
+   "caption": "Bottom sheet modal selecting difficulty level between Regular and Hard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppqd37rsw18qqpc0mq-sm-58ac58bb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJWF",
+   "position": 188,
+   "caption": "Waiting room settings list showing Hard difficulty selected.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppama5kg6g24p4s9nb-sm-e50867ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJWG",
+   "position": 189,
+   "caption": "Waiting room configuration showing breathing exercises and puzzle games toggled on.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppnpe3hdc8w6d5x3y7-sm-30c4d8d5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJWH",
+   "position": 190,
+   "caption": "Autofocus settings screen displaying notification preview, intervention frequency, and apps list.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppq1jg5899dek8nsym-sm-7d8d968b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJWJ",
+   "position": 191,
+   "caption": "Dropdown picker opened to select intervention frequency options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppc6adrv2ma4k2txxb-sm-7829ff7c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJWK",
+   "position": 192,
+   "caption": "Dropdown menu scrolling to select the High frequency option.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppa913b7ssyg9e4b02-sm-c88ad860.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJWM",
+   "position": 193,
+   "caption": "Autofocus preferences with High intervention frequency selected.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppnbgxczybvdgy6wg8-sm-35c9873b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJWN",
+   "position": 194,
+   "caption": "Support chat start screen with quick-question suggestion buttons and a message input bar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pptrdwgaayv4tv5arf-sm-bd826363.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJWP",
+   "position": 195,
+   "caption": "Support chat view showing a sent user query and an animated typing indicator.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppt5hzbcrzs5hgh3f8-sm-41b6e2db.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJWQ",
+   "position": 196,
+   "caption": "Support conversation displaying an automated reply with explanatory text and article links.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppdj336jm7scm5r21q-sm-f3346bb7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJWR",
+   "position": 197,
+   "caption": "Support chat screen scrolled down showing resource cards and feedback thumbs buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppdg8zdpbbd1khe22y-sm-7b5992b4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJWS",
+   "position": 198,
+   "caption": "Emergency pass status page with a stamped card illustration and countdown timer.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppc6d1w4qw0zm3z34t-sm-6d663992.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJWT",
+   "position": 199,
+   "caption": "About page with a team photo, mission statement letter, and founder signatures.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pph8pdzcsjecscnesa-sm-b70fdd85.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSH2"
+   ]
+  },
+  {
+   "id": "01M4YZF46N8BHKE94SH2GMMJWV",
+   "position": 200,
+   "caption": "Team appreciation screen displaying handwritten signatures of team members.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppn963xmrqtgv9qacr-sm-fe9c84b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSH2"
+   ]
+  },
+  {
+   "id": "01M4YZFA8PNBGJH5SE1R906T9A",
+   "position": 201,
+   "caption": "Sign-in screen prompting for a phone number with country code and alternative email option.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppxybt4fwftcgvw9cn-sm-59edf932.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M4YZFA8PNBGJH5SE1R906T9B",
+   "position": 202,
+   "caption": "Empty verification code entry screen with six input slots and resend timer.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pphy4zpcepwxvq407s-sm-974a1044.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M4YZFA8PNBGJH5SE1R906T9C",
+   "position": 203,
+   "caption": "Verification code input screen with partial code entered and active number pad.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp15qn4b4wzw5h6hjj-sm-8f56c0a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M4YZFA8PNBGJH5SE1R906T9D",
+   "position": 204,
+   "caption": "Settings menu displaying Pro membership status and account customization options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp7nppj6mpjk6v71rv-sm-307a6e81.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M4YZFA8PNBGJH5SE1R906T9E",
+   "position": 205,
+   "caption": "Lock screen Live Activity banner indicating an unblocked app and a block again button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pp104aaktxf999a8fp-sm-f4e2814a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ9"
+   ]
+  },
+  {
+   "id": "01M4YZFA8PNBGJH5SE1R906T9F",
+   "position": 206,
+   "caption": "Minimal Dynamic Island pill view showing a timer counter in the status area.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppqaza0613h3k7atbt-sm-a6876c4f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ8"
+   ]
+  },
+  {
+   "id": "01M4YZFA8PNBGJH5SE1R906T9G",
+   "position": 207,
+   "caption": "Expanded Dynamic Island overlay showing unblocked status and a block again option.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/ppmebmgfcgr2zp2180-sm-87c83ef2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ8"
+   ]
+  },
+  {
+   "id": "01M4YZFA8PNBGJH5SE1R906T9H",
+   "position": 208,
+   "caption": "Home screen widgets in medium and small sizes displaying active rules and crystal graphic.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4YA08ZXBVDG8RMPQND4AF6T/pphp2nv7jd1yjnrshb-sm-557006d9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  }
+ ]
+}

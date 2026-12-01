@@ -1,0 +1,26 @@
+# Tag: Wireframe
+
+20 designs, newest first. [All tags](README.md)
+
+| Design | Section › Category | Type | Creator | Files |
+|---|---|---|---|---|
+| **Dashboard Layout Spacing and Padding Demonstration** | Apps & Screenshots › Business and SaaS | video | [Michael · Design Partner](https://x.com/MichaelFilipiuk) | [video](../media/designs/01M5PH2ZFKK3AEXFFH5NZ5VCT2/mp4-01eb5217.mp4) · [meta](../media/designs/01M5PH2ZFKK3AEXFFH5NZ5VCT2/meta.json) |
+| **Monospace Terminal Design System and Blog Reader** | Sites › Developer Tools and Docs | image | [Jimmy Lee](https://x.com/wwwjim) | [image](../media/designs/01M50WACFF11E7S55PKEPG5PJW/imagemd-9c0c03cf.webp) · [meta](../media/designs/01M50WACFF11E7S55PKEPG5PJW/meta.json) |
+| **AI CAD Software Landing Page Hero** | Sites › AI | image | [Kabir](https://x.com/Abdulkabirrr) | [image](../media/designs/01M4ZG53G6DBHAK94TSYEK4QDD/imagemd-42812881.webp) · [meta](../media/designs/01M4ZG53G6DBHAK94TSYEK4QDD/meta.json) |
+| **Self-Correcting AI Agent Architecture Diagram** | Motion › Data Visualization | video | [Bruce Cao](https://x.com/bruce_CQT) | [video](../media/designs/01M4Z571D78VB5TA655445F1DN/mp4-755409f8.mp4) · [meta](../media/designs/01M4Z571D78VB5TA655445F1DN/meta.json) |
+| **Minimal Wireframe Tool Alignment Guides Interaction** | Apps & Screenshots › Design Tools | video | [Daniel Howells](https://x.com/howells) | [video](../media/designs/01M4YSG9C3CZXTN8FH6HWYYVAA/mp4-0fa68148.mp4) · [meta](../media/designs/01M4YSG9C3CZXTN8FH6HWYYVAA/meta.json) |
+| **Interactive View Transition Demo in Editorial Blog** | UI Elements › Page Transitions | video | [Nacho Gavilanes](https://x.com/Nacho_Gavilanes) | [video](../media/designs/01M4YJG7HZE1094MBK64V92C3K/mp4-65bfdd2a.mp4) · [meta](../media/designs/01M4YJG7HZE1094MBK64V92C3K/meta.json) |
+| **AI Agent Personal Wiki Desktop Animation** | Apps & Screenshots › AI | video | [Jeremy](https://x.com/jrmyphlmn) | [video](../media/designs/01M4YJA96Y9M6V02F4D4CKXGFW/mp4-02dbd3e0.mp4) · [meta](../media/designs/01M4YJA96Y9M6V02F4D4CKXGFW/meta.json) |
+| **UI Motion and Transition Patterns Guide** | UI Elements › Page Transitions | video | [Gabriel](https://x.com/gabriell_lab) | [video](../media/designs/01M4Y2FATT4N5BCDZDRDW5NG2Z/mp4-c4a65866.mp4) · [meta](../media/designs/01M4Y2FATT4N5BCDZDRDW5NG2Z/meta.json) |
+| **Precision UI Grid and Icon Craft Motion** | Motion › Brand Animation | video | [Michael Nowak](https://x.com/mnowakdesign) | [video](../media/designs/01M4WX3EADJDZZAP2PRRWN5ZH4/mp4-b8a88b43.mp4) · [meta](../media/designs/01M4WX3EADJDZZAP2PRRWN5ZH4/meta.json) |
+| **Cube Animation Library Launch Video** | Ads › Launch Film | video | [Daniel White](https://x.com/dwhitedesign) | [video](../media/designs/01M4WTPA7BDTTNWMDENTHTVG8Z/mp4-0c56bb7a.mp4) · [meta](../media/designs/01M4WTPA7BDTTNWMDENTHTVG8Z/meta.json) |
+| **Liquid Glass Smooth Union Technical Animation** | Motion › 2D Animation | video | [R](https://x.com/wheresryan22) | [video](../media/designs/01M4WRBV3B4EMKR2ZDBXMXKHPV/mp4-9d34acaf.mp4) · [meta](../media/designs/01M4WRBV3B4EMKR2ZDBXMXKHPV/meta.json) |
+| **Generative Layout Engine and Design Tool Prototype** | Apps & Screenshots › Design Tools | video | [Marvin Schwaibold](https://x.com/MSchwaibold) | [video](../media/designs/01M4WP22MKH79BSSJ8XTQW9GCM/mp4-ae17df9b.mp4) · [meta](../media/designs/01M4WP22MKH79BSSJ8XTQW9GCM/meta.json) |
+| **ISO-GLOW 3D Interactive Gadgets** | Motion › 3D Motion | video | [April](https://x.com/Aprilzz423) | [video](../media/designs/01M4WHVJXEHF1NM4YGSEDRSZFW/mp4-28d82dbd.mp4) · [meta](../media/designs/01M4WHVJXEHF1NM4YGSEDRSZFW/meta.json) |
+| **Retro CRT** | UI Elements › Cards | video | @bartuiux | [video](../media/designs/01M4VMS7ZQ8TWTG6RM4BR8TPMD/mp4-92bf3d44.mp4) · [meta](../media/designs/01M4VMS7ZQ8TWTG6RM4BR8TPMD/meta.json) |
+| **Dries Bros** | Sites › Portfolio | image | — | [image](../media/designs/01M4GH6EAT48JWKYRTHGMC6GYR/imagemd-278a9b51.webp) · [meta](../media/designs/01M4GH6EAT48JWKYRTHGMC6GYR/meta.json) |
+| **Workbox.sh Box Illustration** | UI Elements › Cursor and Hover Effects | video | [Aaron](https://x.com/aaronmahlke) | [video](../media/designs/01M4FW7H7GY25FMVPEKXDV6X61/mp4-48597094.mp4) · [meta](../media/designs/01M4FW7H7GY25FMVPEKXDV6X61/meta.json) |
+| **N64 3D** | Motion › 3D Motion | video | [perfectloop](https://x.com/perfectl00p) | [video](../media/designs/01M4ATNRVFQBBH9PY140K8W5XB/mp4-4fa8db06.mp4) · [meta](../media/designs/01M4ATNRVFQBBH9PY140K8W5XB/meta.json) |
+| **Wireframe Worm** | Motion › Abstract and Generative | video | [Tolis C](https://x.com/tol_is) | [video](../media/designs/01M4ATG951GTXEZRVV2C356B3J/mp4-ca439021.mp4) · [meta](../media/designs/01M4ATG951GTXEZRVV2C356B3J/meta.json) |
+| **SVG Wave Animation** | Motion › Abstract and Generative | video | [Paulius](https://x.com/kairevicius) | [video](../media/designs/01M4ASMZ3RJSRTRSY8HWGC8HXV/mp4-371b501e.mp4) · [meta](../media/designs/01M4ASMZ3RJSRTRSY8HWGC8HXV/meta.json) |
+| **Portfolio Loading Animation** | Sites › Portfolio | video | [Daryl Patigas](https://x.com/darel023) | [video](../media/designs/01M49CBG2WEB1B29RA3TXYD05M/mp4-cc1b6d2f.mp4) · [meta](../media/designs/01M49CBG2WEB1B29RA3TXYD05M/meta.json) |

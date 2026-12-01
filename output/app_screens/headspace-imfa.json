@@ -1,0 +1,1642 @@
+{
+ "slug": "headspace-imfa",
+ "name": "Headspace",
+ "platform": "mobile",
+ "pixlpin_url": "https://pixlpin.com/apps/headspace-imfa",
+ "screen_count": 118,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW097",
+   "position": 1,
+   "caption": "Headspace, screen 1",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp0gj1hbmqvzbe9v7d-sm-ac6b6e50.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDY"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW098",
+   "position": 2,
+   "caption": "Breathing exercise animation prompting the user to breathe out.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppz0garycpyyc71eax-sm-4775dde3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW099",
+   "position": 3,
+   "caption": "Welcome screen with legal agreement checkbox and account options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppb41nrn7z6mys63q4-sm-0d8b3fab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE1"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW09A",
+   "position": 4,
+   "caption": "Welcome screen showing checked terms checkbox with active registration buttons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp7346a72x3phwc3pt-sm-6a841844.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE1"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW09B",
+   "position": 5,
+   "caption": "Account registration options with social login buttons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pptzd6by7byk9e6jsy-sm-10b9fa43.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE1"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW09C",
+   "position": 6,
+   "caption": "Account creation form with empty input fields.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppx0h3sgn36z3axtg4-sm-f3068ae3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW09D",
+   "position": 7,
+   "caption": "Filled sign up form displaying password requirements.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppvgncs1v50rtgjhaq-sm-aced8ee8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW09E",
+   "position": 8,
+   "caption": "Onboarding carousel slide highlighting mindfulness benefits.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp365n2ybpchkzjs89-sm-d6746d78.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW09F",
+   "position": 9,
+   "caption": "Onboarding carousel slide highlighting science-backed meditation stats.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp5kjxr6bqyjzw4qxx-sm-c7cbd860.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW09G",
+   "position": 10,
+   "caption": "Mindfulness goal selection screen with a list of unselected radio options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppx7n6w8bjvtenyenj-sm-6b375f1f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW09H",
+   "position": 11,
+   "caption": "Mindfulness goal selection screen with an active choice and a Continue button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppheg8rwkk08sdrk4d-sm-8dd05fe4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW09J",
+   "position": 12,
+   "caption": "Information screen explaining mindfulness features and exercises.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppfaw9arrkvaswwf6e-sm-00ff0642.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW09K",
+   "position": 13,
+   "caption": "Subscription paywall screen explaining free trial timeline and pricing options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppwvv64y6ekbsyz7kv-sm-0a8b6d0e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW09M",
+   "position": 14,
+   "caption": "Subscription screen showing a purchase successful confirmation dialog.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppbw637k9w0fxkryxz-sm-5cc3aaa7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW09N",
+   "position": 15,
+   "caption": "Post-trial confirmation screen requesting notification permission.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppnc0y2nq4tjyp0sp0-sm-aab3473c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEF",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW09P",
+   "position": 16,
+   "caption": "Introduction screen for a mindfulness style quiz.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppzh0qde77y0nq4mgt-sm-b4440a44.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW09Q",
+   "position": 17,
+   "caption": "Quiz question screen about previous mindfulness experience with a progress bar.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppqqhkc1chzwk9zydf-sm-6eb075ec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW09R",
+   "position": 18,
+   "caption": "Mindfulness experience survey question with single-select radio options and a continue button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp16s4j2dcc7jqsc8z-sm-a8cb0a9e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW09S",
+   "position": 19,
+   "caption": "Full-screen blue loading screen displaying text while selecting a personalized course.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppefehpg8wpt6dace2-sm-0fe0c41a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW09T",
+   "position": 20,
+   "caption": "Mindfulness personality profile result screen showing 'The Calm Explorer' badge and description.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppc8d83nw0x9deatm9-sm-412aa3f4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW09V",
+   "position": 21,
+   "caption": "Course recommendation screen with course details, learner count, and recommendation factors.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppd1ea403wqfzc90fn-sm-b6be8585.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW09W",
+   "position": 22,
+   "caption": "Onboarding screen introducing meditation practice features with an illustration at the top.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppq8fga8kkf133smkt-sm-90101089.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW09X",
+   "position": 23,
+   "caption": "Course detail page for Exploring Stillness with teacher selection and a guest pass tooltip.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppf33cqdxna7nxf6tz-sm-1d10e3f0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW09Y",
+   "position": 24,
+   "caption": "Meditation audio player with pause state, progress bar, and a referral prompt banner.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp33w8y8pn0n8jrv9n-sm-4e995315.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW09Z",
+   "position": 25,
+   "caption": "Meditation audio player screen showing playback controls and scrubber bar.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppf7pfrjyejm8fa1zs-sm-3dab7e3b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0A0",
+   "position": 26,
+   "caption": "Settings bottom sheet over audio player for session length, closed captions, and haptics.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppta3x6dzztfpwrw4n-sm-cd673131.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0A1",
+   "position": 27,
+   "caption": "Session preferences bottom sheet with 5-minute length selected.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp93e94ejyh1vwvpah-sm-705a4851.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0A2",
+   "position": 28,
+   "caption": "Session options bottom sheet with closed captions and haptic assistance enabled.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp4ssxd9rzb67hj6kz-sm-538f0b15.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0A3",
+   "position": 29,
+   "caption": "Audio meditation player with closed captions subtitle overlay displayed.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppa38pm7624q3spd6z-sm-e4f59ed2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0A4",
+   "position": 30,
+   "caption": "Post-session check-in prompt with a character illustration and an \"I'm ready\" button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppfzn25dt8qym0bshe-sm-70e6b87d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0A5",
+   "position": 31,
+   "caption": "Reflection survey asking how the session went with multiple-choice response buttons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppev54zhmnr2x60fxn-sm-296beab3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0A6",
+   "position": 32,
+   "caption": "Encouragement screen with an illustration and positive reinforcement text.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp7qwcb4f5r4es6gyv-sm-da1fa527.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0A7",
+   "position": 33,
+   "caption": "Session summary showing minutes meditated, an inspirational quote, and a share prompt banner.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppb54wttxnjx6ayvgf-sm-dd8a7a00.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0A8",
+   "position": 34,
+   "caption": "Streak summary showing 1 day run streak with a motivational meditation quote.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp3q6yw1xv8gyxepyc-sm-1365bbc4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0A9",
+   "position": 35,
+   "caption": "Streak summary with an active heart icon and an alternative inspirational quote.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppajbb4eka1gqp0t24-sm-bd34fe8d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFD",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0AA",
+   "position": 36,
+   "caption": "Course detail screen showing description, teacher selection list, and a \"Next Session\" button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppg8vm9cm3pag4pqvk-sm-c58512be.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0AB",
+   "position": 37,
+   "caption": "Daily mindfulness dashboard with cards for morning routines and a progress line.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppfdykgsm2131w1a2e-sm-5e01680c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDF",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0AC",
+   "position": 38,
+   "caption": "Scrolled daily mindfulness feed showing afternoon and night relaxation sessions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppbj21tnts874ygve4-sm-e7974d8a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0AD",
+   "position": 39,
+   "caption": "Lower section of daily plan displaying bedtime and sleep audio cards.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppscdc5k2tqm0nw4xk-sm-c04faba7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0AE",
+   "position": 40,
+   "caption": "Session overview screen for an anxiety exercise with header illustration and play button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppzhgahqbsbzdsatz4-sm-61041cc0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSHP"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0AF",
+   "position": 41,
+   "caption": "Full screen landscape illustration of a tree and rolling green hills under a bright sun.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppmra1bxsz9r3t22kk-sm-2e999f5b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSJ3",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0AG",
+   "position": 42,
+   "caption": "Today dashboard showing completed checkmarks along the daily routine path.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp8xxdafv4prv6a4fa-sm-ed86004d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0AH",
+   "position": 43,
+   "caption": "Empty state screen for favorites with an informative prompt banner.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppjtn5zpf7pvcbyzy3-sm-9e3ab3ca.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0AJ",
+   "position": 44,
+   "caption": "Favorites list showing a saved course item with thumbnail and details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppak6gkadhaa4v8cm1-sm-221439a8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0AK",
+   "position": 45,
+   "caption": "List of recently played meditations and audio sessions with titles and durations.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppssc8yvqdnwb5718p-sm-e752d48c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0AM",
+   "position": 46,
+   "caption": "Meditation course detail page with an illustration, description, and teacher selection options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppjzzyxqawndmd92q5-sm-906b8eab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCS",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0AN",
+   "position": 47,
+   "caption": "Course session progress list with numbered steps, download toggle, and related techniques.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppnhm7t98z7baqktc2-sm-77ac4599.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0AP",
+   "position": 48,
+   "caption": "Lower section of course detail showing technique guides and related courses.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp179yakgny5rgnnsw-sm-d5d23c62.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0AQ",
+   "position": 49,
+   "caption": "Course detail page showing a filled red heart icon after favoriting the course.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppwc5db8v4x43zkjvv-sm-2533e1b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSFD"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0AR",
+   "position": 50,
+   "caption": "Bottom sheet modal displaying instructor bio card for Andy Puddicombe with pagination dots.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppxnxbxk2nn4jy3nz2-sm-78f2ac83.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSH2"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0AS",
+   "position": 51,
+   "caption": "Bottom sheet modal presenting bio card for meditation teacher Eve Lewis Prieto.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pppmm0p9bsyjayd65j-sm-b19d1fe5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSH2"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0AT",
+   "position": 52,
+   "caption": "Course detail screen showing session progress circles, a download toggle, and a list of meditation techniques.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp5z0gv0gf9r42wwke-sm-a5a8ddad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0AV",
+   "position": 53,
+   "caption": "Course detail with session progress and a toggled-on switch indicating completed download of sessions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppwejsaxt7k9mvk7f0-sm-f20d9f78.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSJ0"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0AW",
+   "position": 54,
+   "caption": "Explore feed featuring a search bar, category buttons, featured collection card, and guided programs list.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp8cgemzsxqqxyxx6z-sm-6cfecf4c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0AX",
+   "position": 55,
+   "caption": "Collections list displaying cards for podcasts, popular meditations, and seasonal mental health topics.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppt82r7x4q6nvnjbv0-sm-527bb459.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0AY",
+   "position": 56,
+   "caption": "Scrollable list of wellness collection cards with illustrations for mindful eating, money, and videos.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppc0nn99g8dcmrg9gv-sm-d72a2ab5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0AZ",
+   "position": 57,
+   "caption": "Search screen showing an active search text field, an onscreen keyboard, and an empty state illustration.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppf65mzw3dqkk9z7t7-sm-ef78dc01.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0B0",
+   "position": 58,
+   "caption": "Search results list displaying meditation tracks with thumbnails, titles, durations, and chevrons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppdnr3d9v62p2hez8s-sm-063a4370.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0B1",
+   "position": 59,
+   "caption": "Scrollable list of meditation exercise results with preview thumbnails, titles, and durations.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppgjrvfvcd2gqxs5db-sm-4297bb08.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0B2",
+   "position": 60,
+   "caption": "Mental health collection overview with a featured video and content categories.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pptgfp265hqvtcctr5-sm-89a754f9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSHP"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0B3",
+   "position": 61,
+   "caption": "Collection content list showing advice videos and therapist recommendations.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppt4c6xskx4qfwbzxw-sm-1979ffa4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0B4",
+   "position": 62,
+   "caption": "Grid of advice cards and habit-building resources within a collection.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppt6jh3dnkf6tzzec2-sm-e8350313.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0B5",
+   "position": 63,
+   "caption": "Program detail view for a sleep course with parts breakdown and start button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppyq9ej349j05bwn2k-sm-8a3e4899.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0B6",
+   "position": 64,
+   "caption": "Program details scrolled down showing multi-part syllabus and action button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp05e7sh64w6wm3zzx-sm-68205259.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0B7",
+   "position": 65,
+   "caption": "Program session timeline showing current session card and upcoming steps.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pps9syr98fr81a4cgv-sm-fa92904e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0B8",
+   "position": 66,
+   "caption": "Video playback of a meditation teacher speaking in a cozy room.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppbdy9c5nf6491dwfd-sm-c980d064.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSJB"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0B9",
+   "position": 67,
+   "caption": "Program session list with completed first session and next active session.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppgzkyz7egy7v88vnz-sm-4fb346d6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0BA",
+   "position": 68,
+   "caption": "Guided sleep program overview with a bottom sheet menu showing options to view overview or leave program.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp9xkechk04h7y8k0m-sm-2d0b282c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSJK"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0BB",
+   "position": 69,
+   "caption": "Confirmation dialog asking the user if they are sure they want to leave the guided program.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppammnpq632dje8ac4-sm-e6d1fc37.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0BC",
+   "position": 70,
+   "caption": "Explore tab displaying categories, search bar, featured collection card, and guided programs list.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp8cgemzsxqqxyxx6z-sm-6cfecf4c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0BD",
+   "position": 71,
+   "caption": "Grid of podcast show cards under the Podcasts collection heading.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppeeh7zt8jd1mm4ebn-sm-3c8b3d09.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0BE",
+   "position": 72,
+   "caption": "Podcast series page with banner art, show description, and episode cards with play buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppdrsz49kf3mgny9wp-sm-b44e1aac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSHP"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0BF",
+   "position": 73,
+   "caption": "Scrollable list of podcast episodes with titles, short descriptions, duration, and play icons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppxar2r1tz95x1xa24-sm-977c44cb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHP"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0BG",
+   "position": 74,
+   "caption": "Podcast episode detail with cover illustration, synopsis, download option, and play button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pphyx7xa83733v5gps-sm-c62a2d3d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSHP"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0BH",
+   "position": 75,
+   "caption": "Scrolled podcast detail view displaying full episode notes and related episodes carousel.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppphay0wy3spqf7pnd-sm-60b8a70d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSHP"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0BJ",
+   "position": 76,
+   "caption": "Full-screen podcast audio player with pause, skip controls, progress slider, and toolbar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppz9fb6gqy6xq7159g-sm-50aa1f3c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSJ3"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0BK",
+   "position": 77,
+   "caption": "User profile with meditation stats, run streak, and a guest pass promotion card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppevx597b1e5jts1nw-sm-939db986.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0BM",
+   "position": 78,
+   "caption": "User profile screen showing meditation stats and a reminder message under run streak.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppsxy8nfwvshbfhzte-sm-2b90d9f2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0BN",
+   "position": 79,
+   "caption": "My progress section displaying stress check-in chart prompt and activity history list.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppzb8br57cptyw0sdn-sm-9ebaf180.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0BP",
+   "position": 80,
+   "caption": "Progress tracking screen showing stress chart status and check-in countdown.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppxn2226tpnts0jj2f-sm-9ba7d705.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0BQ",
+   "position": 81,
+   "caption": "Progress screen with anxiety toggle selected above a tracking prompt and activity history.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppd5a31p2pdar3xjjv-sm-41ffd5b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0BR",
+   "position": 82,
+   "caption": "Activity history feed with completed sessions and a view full history button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppjzhvsd6s7dpb0rz1-sm-e0346fe6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0BS",
+   "position": 83,
+   "caption": "Anxiety assessment questionnaire with multiple-choice frequency options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp40xxry6c873qzhp5-sm-e28232e1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0BT",
+   "position": 84,
+   "caption": "Selected response on an anxiety evaluation questionnaire.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppd8y2gmsa5hf94yqd-sm-ce02e1fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0BV",
+   "position": 85,
+   "caption": "Final step of the anxiety assessment survey with a selected option.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppjnby8cv4zj3q7jgp-sm-f5d5699c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0BW",
+   "position": 86,
+   "caption": "Submitting the assessment with a spinner on the primary button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pph4je1v2dv98h3f9y-sm-f29b3816.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0BX",
+   "position": 87,
+   "caption": "Progress dashboard showing anxiety tracking bar chart and recent activity history.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppzf4jaedqpwbqh1vf-sm-332df026.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0BY",
+   "position": 88,
+   "caption": "Chronological timeline of completed meditation and listening sessions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp3m7bwkw58h2f3704-sm-79b0bb14.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0BZ",
+   "position": 89,
+   "caption": "List of settings categories including account, shortcuts, and preferences.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppct3bw8dahfest5mh-sm-744f201e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0C0",
+   "position": 90,
+   "caption": "Lower section of settings menu showing legal links and log out button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppdy2fqk4gz45y8qww-sm-b7c8efda.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0C1",
+   "position": 91,
+   "caption": "Account and subscription settings with list rows to edit personal details and membership.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp0xf1wse8hker67b9-sm-5062f3c5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0C2",
+   "position": 92,
+   "caption": "Input field for editing the user's last name with save and cancel buttons and an open keyboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppv2nsm8h71gpa2kb5-sm-6f57e6df.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0C3",
+   "position": 93,
+   "caption": "Text input field with an updated last name value, save button, and open keyboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp8ag35802y2gqwqvh-sm-2b24b129.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0C4",
+   "position": 94,
+   "caption": "Account and subscription settings showing the updated last name in the list of account details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pppprm6zkc9zm1dzn0-sm-01e0d67b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0C5",
+   "position": 95,
+   "caption": "Subscription details displaying membership dates, included benefits, and a cancellation button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppsdf5a0ww66ntssw0-sm-82b60629.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0C6",
+   "position": 96,
+   "caption": "Cancellation survey asking for reasons with three selectable options and an illustration header.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppkrzva3jwe8jacbve-sm-f7ce4627.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0C7",
+   "position": 97,
+   "caption": "Cancellation flow with an unselected reason highlighted in blue among selectable buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppfvbt85rnfsg7jhmv-sm-dde6f45c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0C8",
+   "position": 98,
+   "caption": "Retention offer presenting a 50% discount on the annual plan before confirming cancellation.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppyn26pq00nhvcqs63-sm-5807faea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0C9",
+   "position": 99,
+   "caption": "Confirmation dialog asking to confirm account deletion over account settings.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppx9kthft7gtxj69ae-sm-79914b6d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M4YWXA4KJMNCW5PJDB2YW0CA",
+   "position": 100,
+   "caption": "Guest pass referral page with circular illustration and refer friend button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp5qgy7j9f8zkmjejm-sm-d080b7e5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M4YWXR8SY131BB93AE5210ZM",
+   "position": 101,
+   "caption": "List of notification preference categories with navigation chevrons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppp0x14pb8af2ea992-sm-506a42b0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M4YWXR8SY131BB93AE5210ZN",
+   "position": 102,
+   "caption": "Mindful Moments notification setting with a toggle switch turned off.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp9dc8m9enfx0r87x2-sm-87825829.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M4YWXR8SY131BB93AE5210ZP",
+   "position": 103,
+   "caption": "Mindful Moments notification setting with toggle switch switched on.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppt42me561gzd5q8q9-sm-5be12b9e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M4YWXR8SY131BB93AE5210ZQ",
+   "position": 104,
+   "caption": "Bedtime reminders screen with disabled toggles for wind-down and bedtime.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp2tz8gsy2w5rysrdy-sm-4c390d46.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M4YWXR8SY131BB93AE5210ZR",
+   "position": 105,
+   "caption": "Bedtime reminders screen with enabled toggles for wind-down and bedtime.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppzdxpbm0fwqv38xh1-sm-c2581259.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M4YWXR8SY131BB93AE5210ZS",
+   "position": 106,
+   "caption": "Bedtime reminders list showing wind-down and bedtime schedules.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppfzpds7ck4v81nesg-sm-0c3e544b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M4YWXR8SY131BB93AE5210ZT",
+   "position": 107,
+   "caption": "Bedtime reminders page with an active time picker roller for wind-down reminder.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp2w3qks98wwhnk6sx-sm-b7e82fb1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJA",
+    "01M4YAQY86RV15AGB8FWMYRSJF"
+   ]
+  },
+  {
+   "id": "01M4YWXR8SY131BB93AE5210ZV",
+   "position": 108,
+   "caption": "Adjusting the wind-down reminder time using a wheel time picker.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp3mp3pgntmwnn372m-sm-38d98736.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJA",
+    "01M4YAQY86RV15AGB8FWMYRSJF"
+   ]
+  },
+  {
+   "id": "01M4YWXR8SY131BB93AE5210ZW",
+   "position": 109,
+   "caption": "Bedtime reminders list with toggles enabled for wind-down and bedtime.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppm8gkws8j6btkv0r9-sm-f2ca65b7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M4YWXR8SY131BB93AE5210ZX",
+   "position": 110,
+   "caption": "Language selection list with English currently checked.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp76v5trzxmjygx75f-sm-b1fd04c1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M4YWXR8SY131BB93AE5210ZY",
+   "position": 111,
+   "caption": "Confirmation dialog stating language settings are updated.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppmtpq9kddtahp2tz0-sm-dfd0759a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M4YWXR8SY131BB93AE5210ZZ",
+   "position": 112,
+   "caption": "Home screen in Spanish featuring meditation and sleep cards.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppyjdt7nhd1dwvtqvq-sm-19acddb9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M4YWXR8SY131BB93AE521100",
+   "position": 113,
+   "caption": "Empty state illustration explaining how to download sessions for offline listening.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppyxzn3tg8r48jxkwt-sm-6e84aaca.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSJ0"
+   ]
+  },
+  {
+   "id": "01M4YWXR8SY131BB93AE521101",
+   "position": 114,
+   "caption": "List of downloaded meditation courses with an option to clear all downloads.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp0qhz0aa3wn5d5cwh-sm-fd5ced0f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ0"
+   ]
+  },
+  {
+   "id": "01M4YWXR8SY131BB93AE521102",
+   "position": 115,
+   "caption": "Confirmation dialog asking the user to confirm logging out from the app.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp0xy70pbkjzgfam7k-sm-0a539843.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M4YWXR8SY131BB93AE521103",
+   "position": 116,
+   "caption": "Login form with email and password fields, SSO, and social sign-in options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp201cqdxstkg07vrv-sm-a4291925.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M4YWXR8SY131BB93AE521104",
+   "position": 117,
+   "caption": "Login screen with email entered and password field focused.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/pp5x33ssmyk8kvwdds-sm-7f0bacd3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M4YWXR8SY131BB93AE521105",
+   "position": 118,
+   "caption": "iOS home screen widgets displaying audio sleepcast sessions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4Y9QWG1QMB7F21PYWAJ80XM/ppwhbxfdvft2kr0vga-sm-5059d507.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  }
+ ]
+}

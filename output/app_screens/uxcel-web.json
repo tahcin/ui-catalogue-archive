@@ -1,0 +1,5981 @@
+{
+ "slug": "uxcel-web",
+ "name": "Uxcel",
+ "platform": "web",
+ "pixlpin_url": "https://pixlpin.com/apps/uxcel-web",
+ "screen_count": 436,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM58",
+   "position": 1,
+   "caption": "Landing page hero with headline about learning UX, product and AI skills, sign-up buttons and a quiz preview.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pppmney9gbxs457753-sm-0f9be034.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM59",
+   "position": 2,
+   "caption": "Sign-up form with Google sign-in, other options and an empty email field above partner logos.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pptjasjevars5vq0pf-sm-0471d4cf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM5A",
+   "position": 3,
+   "caption": "Sign-up form with an email address entered in the field and a Continue button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppvx6321qjjgrmgcwj-sm-ffa9f7df.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM5B",
+   "position": 4,
+   "caption": "Sign-up form submitting the email, with a spinner in the disabled Continue button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppx71e2qngkq4tmgvk-sm-7d066327.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM5C",
+   "position": 5,
+   "caption": "Password creation step with a show-password toggle and a checklist of unmet password rules.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppvjbf4638ad5at0vf-sm-eae6fa64.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM5D",
+   "position": 6,
+   "caption": "Password field filled in with all four password requirement checks shown in green.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppmq2aqcpezexx1fex-sm-3337377f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM5E",
+   "position": 7,
+   "caption": "Onboarding question asking what to learn, with UX design and product management options and a progress bar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp75eejj46ywz2sk2n-sm-684a4776.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM5F",
+   "position": 8,
+   "caption": "Onboarding question with User Experience Design selected and a friendly welcome message below.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp8h88y0m86p8j75en-sm-4fe4edb1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM5G",
+   "position": 9,
+   "caption": "Onboarding step asking for your role, with an empty role dropdown and a progress bar at the top.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppwhx1yaqgy30zxxkn-sm-49ab7bd2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM5H",
+   "position": 10,
+   "caption": "Role dropdown opened with a search field and a scrollable list of job titles.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppp8d2t0y8v1r3zqc5-sm-b47cdccc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM5J",
+   "position": 11,
+   "caption": "Role dropdown filtered by the search term \"designer\", listing UI, UX, web and mobile designer roles.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp2emdb1pvhgd44vy0-sm-4c1effdf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGH"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM5K",
+   "position": 12,
+   "caption": "Role question with UX Designer picked in the dropdown and the Continue button now active.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp2ngft15d1y1y3ckv-sm-54a645b6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM5M",
+   "position": 13,
+   "caption": "Goal question offering four emoji option tiles, such as switching careers or training a team.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppha5bmwarqp7dvbgk-sm-c8dd011b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM5N",
+   "position": 14,
+   "caption": "Goal question with \"Expand my skills\" tile selected and a short caption shown below the options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppnw8tp7xq6etwzj0c-sm-6847f264.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM5P",
+   "position": 15,
+   "caption": "Topic picker with chips for UX subjects, where at least three topics must be chosen.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pps2wn1rgcrpsqm0q0-sm-7693775f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM5Q",
+   "position": 16,
+   "caption": "Topic chips with five selected, a playful \"Someone's excited\" message and an active Continue button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppf8vmy48apfy1msek-sm-4815f93c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM5R",
+   "position": 17,
+   "caption": "Daily learning goal step with four minutes-per-day options and a progress bar at the top.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppdxdx3tsfk8keffbr-sm-c045167a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM5S",
+   "position": 18,
+   "caption": "Daily learning goal step with 15 min per day selected and an encouraging message below.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppx0hs9p0by9fa680g-sm-4bf5568e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM5T",
+   "position": 19,
+   "caption": "Starting point choice with two cards: a recommended course or a quick skill assessment.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppkg0c1rx0qzp35bts-sm-23451dbd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM5V",
+   "position": 20,
+   "caption": "Starting point choice with the recommended course option selected and a guided path note.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppjnd3e9dv3ck5ntkv-sm-55521edb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM5W",
+   "position": 21,
+   "caption": "Three recommended course cards with illustrations, level, duration and star ratings.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppcxqd1trb7c2fdhz0-sm-51ca93d2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEG"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM5X",
+   "position": 22,
+   "caption": "Welcome tour dialog with a grid of member avatars over the dimmed home dashboard.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp5430xyt0eyjjpv7j-sm-304d27b4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDX"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM5Y",
+   "position": 23,
+   "caption": "Learning dashboard with an empty course slot, bulletin board cards, upgrade card and streak tracker.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp114r870dt84rgfcv-sm-b6faedd3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM5Z",
+   "position": 24,
+   "caption": "Step 2 of 5 tour dialog about building skills in 5 minutes a day, over a dimmed learning dashboard.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp8q35snqfgbr1br04-sm-c505c42d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM60",
+   "position": 25,
+   "caption": "Final tour dialog introducing live events with industry experts, with Back and Done buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppgnk0fy39bbkpng36-sm-ade43cd3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM61",
+   "position": 26,
+   "caption": "Learning dashboard with a course to resume, bulletin board cards, getting started checklist and streak.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp5ngz0wrxsf8a26qy-sm-2f944977.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM62",
+   "position": 27,
+   "caption": "Learning dashboard with the Team tab selected in the membership box, offering team training access.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1qqemf2jm1xn3jcg-sm-fd819a5e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM63",
+   "position": 28,
+   "caption": "Recommended course cards with ratings and levels, upcoming event cards, league and skill graph widgets.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp4p8rpfs9na0ar6b6-sm-2a7e18b4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM64",
+   "position": 29,
+   "caption": "Recommended courses beside a league ranking list and a skill graph with a score gauge and skill bars.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppfrrefnaz4jm1m5e5-sm-7decc31a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM65",
+   "position": 30,
+   "caption": "Upcoming workshop and portfolio review event cards with speaker photos, next to a skill graph score.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp8wwq3azancxag54q-sm-c063c9fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM66",
+   "position": 31,
+   "caption": "Resources grid with cards for the mobile app QR code, Slack, Figma, Notion, Discord and Reddit.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppk1nxxbaqf89ekg7c-sm-5958e91a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM67",
+   "position": 32,
+   "caption": "Learning dashboard with an expanded sidebar, a course to continue, a bulletin board, a streak and a league card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pptbzx4ap6jnxxxnqc-sm-68048775.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM68",
+   "position": 33,
+   "caption": "Learning dashboard with the sidebar collapsed to icons, showing course progress, streak and league cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pph1g7sc5tzed339wq-sm-ae6a753a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM69",
+   "position": 34,
+   "caption": "Empty bookmarks page with a bookmark card illustration and a prompt to explore courses.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppvga5hwadd18hxsab-sm-5bbb66d7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM6A",
+   "position": 35,
+   "caption": "Bookmarks page with category tabs, a sort menu and a grid of saved exercise cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp022qgvk3g9rejw97-sm-d6e08a4a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM6B",
+   "position": 36,
+   "caption": "Bookmarks Lessons tab with no saved lessons and a small empty folder graphic.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp58tbee92aht99q3m-sm-925ed0cb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM6C",
+   "position": 37,
+   "caption": "Bookmark search returning no matches, with a sorry message under the filter tabs.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp7aztx3ex2p00nj1w-sm-1ad7931f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM6D",
+   "position": 38,
+   "caption": "Bookmarks filtered by the search term card, showing one matching saved exercise.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp0s6kd5986ss1hbet-sm-5e472f0f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM6E",
+   "position": 39,
+   "caption": "Bookmarked exercise cards in a grid, with a sort dropdown open showing Newest and Alphabetical options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp9xcg9drdp7zp4jjz-sm-bff9d85f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM6F",
+   "position": 40,
+   "caption": "Bookmarked exercise cards grid sorted alphabetically, with category tabs and a filter field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppbjvtj3agmqbk1xtr-sm-0232f54c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM6G",
+   "position": 41,
+   "caption": "Quartz League page prompting to complete a lesson to join, with locked league badges and placeholder ranks.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3kee5ytk7p213ywh-sm-5d4c07a5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSHE"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM6H",
+   "position": 42,
+   "caption": "Quartz League ranking with top learners, XP points, days remaining and locked higher league badges.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp12rfm0j12r1dk0ps-sm-268d7caa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSHE"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM6J",
+   "position": 43,
+   "caption": "League ranking scrolled down to the highlighted user at rank 20 above a Promotion Zone divider.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppf1d6mc5866g8rmx6-sm-4ab5c4bd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHE"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM6K",
+   "position": 44,
+   "caption": "Course catalog grid with illustrated course cards, topic filter chips, sort dropdown and sidebar navigation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppaxwfksbn5q8vxsvj-sm-8caf360c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM6M",
+   "position": 45,
+   "caption": "Scrolled course grid showing course cards with instructors, ratings and Coming soon labels.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppecyf5et9nzp71eps-sm-5af4f104.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM6N",
+   "position": 46,
+   "caption": "FAQ section below the course grid with collapsed questions about courses and certificates.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppnpcy3z67060tadp7-sm-a671b826.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM6P",
+   "position": 47,
+   "caption": "FAQ accordion with the first question expanded to show an answer about how the courses work.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3pxch7wyz799b0bm-sm-050a6427.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSED"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM6Q",
+   "position": 48,
+   "caption": "Course catalog with topic chips, filter buttons and a grid of illustrated course cards with ratings.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppghxpf2fvae47r3w2-sm-e046db3e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM6R",
+   "position": 49,
+   "caption": "Course catalog with a difficulty dropdown open listing beginner, intermediate and advanced checkboxes.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp0yaj8w3j1vwkb67z-sm-736ef6dc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM6S",
+   "position": 50,
+   "caption": "Course grid filtered to beginner level with the difficulty checkbox ticked and a clear filters link.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppybv7m4tec6zgwcsp-sm-a272cfc9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM6T",
+   "position": 51,
+   "caption": "Instructor filter dropdown with checkboxes and avatars over a beginner-filtered course grid.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppabgg7vr5vw8htbmw-sm-c6339147.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM6V",
+   "position": 52,
+   "caption": "Instructor dropdown with two teachers checked over an empty results area and FAQ list.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1zpepqn83hhzmjsp-sm-dc7cba9f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGH"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM6W",
+   "position": 53,
+   "caption": "No matching courses message with a folder icon under applied filters, followed by an FAQ accordion.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppp78pxp1q0bdm2cmr-sm-50bd7fda.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM6X",
+   "position": 54,
+   "caption": "Course overview page with title, summary, metadata, and a sidebar card prompting enrollment.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppt910ett5syg7v3d4-sm-57a4759a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM6Y",
+   "position": 55,
+   "caption": "Expanded description section detailing what students will learn in the design course.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppn7c1g39nfcexjscy-sm-7aa90d95.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM6Z",
+   "position": 56,
+   "caption": "Course details section listing prerequisites and bullet points of skills gained.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp6t6kx43w6z6077q3-sm-b213d129.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM70",
+   "position": 57,
+   "caption": "Topic tags and the beginning of the syllabus section for a design course.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppfn6a7gy06ctnxz5n-sm-fcd443ba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM71",
+   "position": 58,
+   "caption": "Expanded first level syllabus showing lesson modules with reward points and a start tooltip.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppeg03g79dhwfr6dvw-sm-1a9337db.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM72",
+   "position": 59,
+   "caption": "Course syllabus listing locked pro levels with descriptions and progress indicators.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppp2za8r5qpkaft2tp-sm-f5370683.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM73",
+   "position": 60,
+   "caption": "Certificate of completion preview with benefits and the start of the instructor section.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppz95az0004jbqtdxs-sm-71eff95e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM74",
+   "position": 61,
+   "caption": "Course instructor biography card alongside learner ratings and testimonial review cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppxmh49kvp2jv14zcp-sm-db306ab8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM75",
+   "position": 62,
+   "caption": "Course page section with a 4.8 star rating, learner testimonial cards and company logos.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppmn54t62g44fdsy33-sm-7f6d82d1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM76",
+   "position": 63,
+   "caption": "Dark call-to-action block inviting learners to start the course for free, with partner logos.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp2d788sxbnzbjpz4k-sm-bb9cf1d7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM77",
+   "position": 64,
+   "caption": "Related courses as cards with illustrations, level, duration and ratings beneath institution logos.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppb824mcs59ag8d08s-sm-d45e5341.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM78",
+   "position": 65,
+   "caption": "Course detail page with a lesson dialog showing duration, exercise count and a Start lesson button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppfh2gb74gn225a1hs-sm-79d2cd4f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM79",
+   "position": 66,
+   "caption": "Centered logo with a Loading message and a tip about earning a streak bonus.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp8q494zm7bw4t1r43-sm-44e6de7d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM7A",
+   "position": 67,
+   "caption": "Multiple-choice question about form design with a sample signup form and four numbered answers.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppts08bmayztyje0w0-sm-ac55ee69.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM7B",
+   "position": 68,
+   "caption": "Quiz question with the chosen answer marked in red and an Incorrect banner with a Why? button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1tw96y900ktbgdhw-sm-86547e76.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM7C",
+   "position": 69,
+   "caption": "Image-choice quiz asking to pick the illustration showing a modal pop-up, with a progress bar on top.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp61km38w8x2hy91nb-sm-8d34cacb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM7D",
+   "position": 70,
+   "caption": "Image quiz with the correct option highlighted in green, a Correct banner and an 11-in-a-row streak badge.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1z5p78pqx7x0n38y-sm-1e7a46b6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF6",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM7E",
+   "position": 71,
+   "caption": "Time to review message with an orange repeat icon, inviting the learner to retry missed exercises.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppgw4wymwy5bb940dc-sm-b3a5fe83.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM7F",
+   "position": 72,
+   "caption": "Lesson complete message with a green checkmark and stats for points earned, accuracy and time.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppzkdzaag3370kkd2v-sm-9b64d65c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM7G",
+   "position": 73,
+   "caption": "Streak announcement celebration displaying days of the week tracker and a continue button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp24mvdsk16r4tvf49-sm-420bbbb0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM7H",
+   "position": 74,
+   "caption": "League advancement screen with a gem badge, countdown timer, and continue button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppsdncgbj1sn30faz3-sm-bed9f5ab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHA",
+    "01M4YAQY86RV15AGB8FWMYRSHE"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM7J",
+   "position": 75,
+   "caption": "Pro subscription modal highlighting career statistics, member benefits, and upgrade call to action.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp031tp3gxdv68acx8-sm-7ec8c28f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM7K",
+   "position": 76,
+   "caption": "Course detail curriculum page listing lessons, completion status, and certificate progress.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppkt3bkqt80vv4xy54-sm-83a04f5e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM7M",
+   "position": 77,
+   "caption": "Theory explanation screen showing an illustrated example of a modal with explanatory text.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp07y8pmnf5xspfcan-sm-4eb294cd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM7N",
+   "position": 78,
+   "caption": "Theory screen with an active popover previewing modal window definitions and details.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pps5f37qfemxw04wq9-sm-19053abf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM7P",
+   "position": 79,
+   "caption": "Scrolled theory lesson showing action buttons, contributor list, and keyboard shortcuts.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppt681wexvq7g6za11-sm-b2b7cdc7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM7Q",
+   "position": 80,
+   "caption": "Theory view displaying a contributor profile popover with user details and follow button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pperwrck1940npdd13-sm-bc04088c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEW",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM7R",
+   "position": 81,
+   "caption": "Lesson theory text with save, share, AI tutor and translate actions and a language selector panel loading.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppd43xpq8rkxg3nqg4-sm-06c951fe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM7S",
+   "position": 82,
+   "caption": "Lesson theory with an open language dropdown listing languages and a search field at the top.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pprya4qkmmm5mftza8-sm-adc1163e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM7T",
+   "position": 83,
+   "caption": "Lesson theory with an Arabic translation card below, helpful feedback buttons and a language selector.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pphfd9j3v91rx52ehv-sm-a70ddcb4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM7V",
+   "position": 84,
+   "caption": "Provide feedback modal with Improvement and Problem options, an empty text area and a Submit button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3pjedxcra2d0cv5f-sm-73a4c900.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHS"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM7W",
+   "position": 85,
+   "caption": "Feedback modal on the Problem tab with checkbox issue types and an empty description field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp47emv3nk4pffs8t1-sm-8de2a4dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHS"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM7X",
+   "position": 86,
+   "caption": "Problem report modal with the image issue box checked, a typed comment and an active Submit button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp72b8gkhthxs0cpzk-sm-cc4ad7a4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHS"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM7Y",
+   "position": 87,
+   "caption": "Lesson theory page with a toast confirming the report was sent and thanking the user for feedback.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppe3h2tj2xecbsfgdy-sm-5483f2e7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM7Z",
+   "position": 88,
+   "caption": "Quiz question with an open preferences dropdown menu showing topic snippets and sound toggles.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppf4deqdjb9npw08xj-sm-803db9db.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF6",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGN"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM80",
+   "position": 89,
+   "caption": "Quiz screen with the preferences menu displaying disabled topic snippets and sound effects.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pph5kmspv6jwyvf22z-sm-b693f53d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF6",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM81",
+   "position": 90,
+   "caption": "Share lesson dialog modal with a copy link button and social media sharing icons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppggfatm3bjh276h3m-sm-78b2f135.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM82",
+   "position": 91,
+   "caption": "Share lesson modal with a link copied toast notification displayed at the bottom right.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppd7gvrpbjehbtrtk3-sm-16ed5825.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM83",
+   "position": 92,
+   "caption": "Course theory introduction page with an overview, sidebar navigation, and lesson outline.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp190nkfcjh84em2d7-sm-5516961a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM84",
+   "position": 93,
+   "caption": "Course theory article explaining UI button components with illustrative diagram and lesson outline.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppab5kxdpq48q4dmxw-sm-4a4bb603.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M6B04309G4BRAMZKSNX27AGX",
+    "01M6B04309G4BRAMZKSNX27AH4"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM85",
+   "position": 94,
+   "caption": "End of a lesson theory page showing references, contributors, topic tags, and review button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp4f1jk4exjp7xeqg4-sm-60eb11aa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM86",
+   "position": 95,
+   "caption": "Course detail page with a share menu open listing social networks, email and copy link options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppc5805sxjwbd2wj1v-sm-71b3070d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSHZ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM87",
+   "position": 96,
+   "caption": "Course detail page with share menu open and a toast confirming the link was copied to clipboard.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1bn5z7mzwmz47k41-sm-67f37ba0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHZ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM88",
+   "position": 97,
+   "caption": "Instructor profile with cover banner, avatar, follow button, profile tabs, summary and achievement badges.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppzq9h8k4f7mbhday9-sm-7961608f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEW"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM89",
+   "position": 98,
+   "caption": "Instructor profile scrolled to summary, social links, achievements, statistics and course certificate list.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppcmw902kwetkcn14z-sm-e1eee013.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEW",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM8A",
+   "position": 99,
+   "caption": "Instructor profile listing course certificates, social links, toolstack chips, achievements and stats.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppb4f8hmj2a96gkvj7-sm-81acd6a1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEW"
+   ]
+  },
+  {
+   "id": "01M6BDQX9FK1BBD7V0D9Y3EM8B",
+   "position": 100,
+   "caption": "Instructor profile after following, with the button switched to Following and follower count updated.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp2m3131s6fzwgfvwg-sm-2876611e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEW",
+    "01M4YAQY86RV15AGB8FWMYRSHT"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231QM",
+   "position": 101,
+   "caption": "Course catalog grid with illustrated course cards, filter tabs and a toast confirming the course was saved.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pps910vwknw1t8p1yf-sm-1faa5c58.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231QN",
+   "position": 102,
+   "caption": "Career paths catalog with a grid of illustrated certification cards showing role titles and unit counts.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppva58wwatbe0cmapc-sm-c044e695.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231QP",
+   "position": 103,
+   "caption": "Product Designer career path overview with enroll button, course stats, details list and certification card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp8y5d0x7btz31jkks-sm-4950e000.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231QQ",
+   "position": 104,
+   "caption": "Enrollment confirmation dialog for the Product Designer career path with confirm and cancel buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp01gqwaysm9b5f1z7-sm-014010f7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231QR",
+   "position": 105,
+   "caption": "Enrolled career path page with progress bar, bonus trophies and a syllabus with a Start here tooltip.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pps97xshsh7aed17kg-sm-b3801dd7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M6B04309G4BRAMZKSNX27AGG"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231QS",
+   "position": 106,
+   "caption": "Career path syllabus list of courses and assessments with durations, levels and completion status.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppnkr8g6fkv15cggpy-sm-abe325ef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231QT",
+   "position": 107,
+   "caption": "Career path syllabus with Hide completed checked, leaving only unfinished courses and assessments.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppysns706rc8c2r1xz-sm-1946913e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231QV",
+   "position": 108,
+   "caption": "Briefs catalog of real-world design exercises shown as illustrated cards with category chips and filters.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppjepq573gmg87b5pe-sm-bc234ff6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231QW",
+   "position": 109,
+   "caption": "Design brief detail for a customer journey map project with scenario, details and a Post project sidebar card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pphh7128gnap16jq58-sm-1da404dc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231QX",
+   "position": 110,
+   "caption": "Brief detail showing the user's own project submission card under My submissions with a team promo box.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppqd53j9khn0bg5zvs-sm-e5f7dc15.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231QY",
+   "position": 111,
+   "caption": "Brief task list, submission instructions and evaluation criteria with check icons beside a Post project card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppe8dwk70554nfnrva-sm-0fa164bd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231QZ",
+   "position": 112,
+   "caption": "Brief resources section with template link, recommended courses, external links, topic tags and share icons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp6kf2qj1x5txg3nkk-sm-f78fda54.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231R0",
+   "position": 113,
+   "caption": "Post project call to action above a row of top community project submission cards with likes and comments.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp7qffrd07zf7w25ar-sm-f70f0a88.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231R1",
+   "position": 114,
+   "caption": "Assessments catalog with All, Skills and Tools filters and a grid of skill test cards showing time and questions.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppzm2va5e8ww81g1y6-sm-0117f64b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231R2",
+   "position": 115,
+   "caption": "Skill assessment detail with duration, question count, description and Start assessment buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppc4pkt2q16pshrd88-sm-65dd3798.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231R3",
+   "position": 116,
+   "caption": "Learning experience dialog with UX and Product Management options, UX selected, and a save button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1xnvzta2yr24kpt2-sm-63eca6d9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231R4",
+   "position": 117,
+   "caption": "Learning experience dialog with Product Management now selected over User Experience.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp6wrqxchv467fn2jh-sm-48f4997e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231R5",
+   "position": 118,
+   "caption": "Confirmation dialog explaining what changes when switching learning experience, with cancel and confirm.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppda0p2xs3s9500q7d-sm-32337d36.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231R6",
+   "position": 119,
+   "caption": "Skill assessment detail page with duration, question count, start button and a Pro upgrade card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppjc84azd94xh1wxkq-sm-29bd1e1b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231R7",
+   "position": 120,
+   "caption": "Skill assessment intro with test duration, question count, learning track and a Get started button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp72j98b53k2gyzks6-sm-2cccccf4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231R8",
+   "position": 121,
+   "caption": "Countdown timer ring with the number 2 and a Starting in label before the test begins.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppafm2cgcr0dvgd28k-sm-03ca0603.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231R9",
+   "position": 122,
+   "caption": "Multiple-choice question about an easing function with an animated preview, timer and progress bar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppkxtanw0b5t9d3chs-sm-c3317c25.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231RA",
+   "position": 123,
+   "caption": "Quiz question with the Ease-in answer selected and a Submit answer button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppd8n9dp9dhgj0mzfn-sm-c23ffc76.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSF6",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231RB",
+   "position": 124,
+   "caption": "Quiz question with the chosen answer locked, an Answer submitted badge and a Next question button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1k0br660qxng751j-sm-008a4ea6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231RC",
+   "position": 125,
+   "caption": "Quiz question asking to pick the better of two purple bar chart designs side by side.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppkn430rf6x0aat5tw-sm-682e0e6d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231RD",
+   "position": 126,
+   "caption": "Assessment warning dialog about the cursor leaving the test window, over a quiz question.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppkk7h51cc99cxkxn5-sm-283c561b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231RE",
+   "position": 127,
+   "caption": "Text-only multiple-choice question about service blueprints with a nearly full progress bar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp9sr2jswr45q2bj8n-sm-1b7d35c8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231RF",
+   "position": 128,
+   "caption": "Timed multiple-choice question about service blueprints with four numbered answers and a submit button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppsvcbzq1mcy4gz51d-sm-c9a62e06.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231RG",
+   "position": 129,
+   "caption": "Assessment report with a score, percentile bar chart, attempt picker and a profile card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp740nmsswwtd5v3k8-sm-0326ffb5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231RH",
+   "position": 130,
+   "caption": "Knowledge summary with strength and skill gap progress bars above recommended course cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp21gczdmjmpxpkh8d-sm-138d8253.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231RJ",
+   "position": 131,
+   "caption": "Grid of recommended course cards with illustrations, instructors, levels, durations and ratings.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppdf4grqhhhmgcxs01-sm-0639c583.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231RK",
+   "position": 132,
+   "caption": "Rules dialog listing assessment guidelines with icons over a dimmed test intro page.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppzgssd12n2rwfcc0x-sm-397b4d1c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSED"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231RM",
+   "position": 133,
+   "caption": "Skill graph impact dialog loading with a placeholder hexagon radar chart and score card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp093v3kmm3s0fye03-sm-c3747f1c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDC",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231RN",
+   "position": 134,
+   "caption": "Skill graph dialog with a hexagon radar chart of six skills, a 58/100 score and share icons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppa9f92835117kctk1-sm-a10b76d1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231RP",
+   "position": 135,
+   "caption": "Skill graph dialog with a tooltip explaining the 100-point score beside the radar chart.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppmbverrgnpx6b5fkp-sm-f0d5e567.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231RQ",
+   "position": 136,
+   "caption": "Answer review dialog showing a wrong easing-function answer, with a question progress dot row and question details.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppghqjyj93f5v29rss-sm-b4e17d24.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF6",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231RR",
+   "position": 137,
+   "caption": "Blurred answer review dialog with an upgrade prompt to view all questions, plus a 25% off badge.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp2tfp1barsnt1hrg6-sm-cfebd71e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231RS",
+   "position": 138,
+   "caption": "Answer review dialog showing a correct pick between two bar chart designs, with a link to get an explanation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppmmz9r96jx4a93rt2-sm-5ca3c6a1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSF6",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M6B04309G4BRAMZKSNX27AH3"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231RT",
+   "position": 139,
+   "caption": "Tutorials library with filter chips, a sort dropdown and a grid of illustrated tutorial cards next to a sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppmryc1jdqq3hbnmad-sm-9bbc1e51.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231RV",
+   "position": 140,
+   "caption": "Tutorial editor with title field and cover upload area, plus a tips panel from a guide with a carousel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pppx83cpasvqkb5vqn-sm-4a448807.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231RW",
+   "position": 141,
+   "caption": "Empty tutorial editor with title placeholder, drag-and-drop cover image area and body text field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppwtkem3106vp93gym-sm-434f3292.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231RX",
+   "position": 142,
+   "caption": "Tutorial editor showing a dark tooltip under the title advising a descriptive tutorial name.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppkzj3fr1gtjmwznzk-sm-fe42abac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231SX",
+   "position": 143,
+   "caption": "Tutorials library grid of cards with topic filters, sort menu and a tutorial deleted toast.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3vptgkgjg8rq67me-sm-bf9e7020.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231SY",
+   "position": 144,
+   "caption": "Tutorial article header with title, author, read time, Helpful button and instructor card beside it.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pps57ztzgs145brmtc-sm-8ae9344a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231SZ",
+   "position": 145,
+   "caption": "Tutorial article body with a dark cover image, intro paragraphs and instructor card in the sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pptrm9w36mh073nvkr-sm-427aa6ad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231T0",
+   "position": 146,
+   "caption": "End of a tutorial article with closing paragraphs, topic tags and social share icons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppvbyrh2jas3yfm7q7-sm-7698998c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231T1",
+   "position": 147,
+   "caption": "Recommended tutorial cards with illustrations and like counts, followed by popular courses.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppfa4gtkbm7m9emmk4-sm-d8ccccdf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEG"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231T2",
+   "position": 148,
+   "caption": "Tutorial article header with the like button filled in and the count raised to 14.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppbcavsds50symxd0z-sm-12c5bc26.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSFG"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231T3",
+   "position": 149,
+   "caption": "Arcade page with a grid of design game cards, each with a colorful illustration and description.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppqsna9drjdxnvgqph-sm-b11ddc6c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231T4",
+   "position": 150,
+   "caption": "High scores ranking of top pixel earners with avatars, roles, scores and game and region dropdowns.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp9jg59x23bfa4ry64-sm-0fe486c1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSHE"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231T5",
+   "position": 151,
+   "caption": "Empty high scores leaderboard filtered to connections with a lonely message.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppmzf2csqt97gj46hc-sm-3a58f328.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSHE"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231T6",
+   "position": 152,
+   "caption": "Design quiz asking which of two shape pairs has vertical centers aligned, with hearts and score at top.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp069wr7f2ma0pmd7p-sm-fa0d410b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231T7",
+   "position": 153,
+   "caption": "Correct answer feedback showing aligned shapes with a center guide line and a green continue bar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1gfwh2pwhhdpgqp3-sm-a3948076.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231T8",
+   "position": 154,
+   "caption": "Quiz asking which of two delete confirmation dialogs is more correct, with one heart left.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3h5489cwe7dj8kt3-sm-ae4d6630.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231T9",
+   "position": 155,
+   "caption": "Incorrect answer state with a broken heart animation over the chosen option and a red footer.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppvs7jt5z9bwdayp8c-sm-4c230d70.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231TA",
+   "position": 156,
+   "caption": "Answer explanation titled Button Label Typo showing the correct dialog with a click to compare tag.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp8kh4we4mkzn36xkx-sm-0d961441.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231TB",
+   "position": 157,
+   "caption": "Comparison view showing the dialog with the misspelled Delet button after an incorrect answer.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pprveyj8378a4fme0a-sm-24bb6008.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231TC",
+   "position": 158,
+   "caption": "Game over summary with a personal best badge, answers, score and time stats, plus share and replay buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp38z6jq73v73mqmfc-sm-1ca509e6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231TD",
+   "position": 159,
+   "caption": "Showcase gallery of community design projects in cards with sort chips and a post project button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp42ms5ge3agwz2azp-sm-35e81719.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSHG"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231TE",
+   "position": 160,
+   "caption": "Upgrade dialog listing Pro membership benefits over a showcase grid of design project cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp8rpg8hwvrw4t99v1-sm-fc924d36.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231TF",
+   "position": 161,
+   "caption": "Empty project editor with a title placeholder, drag-and-drop cover image area and description prompt.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppwx9k5zf0jrdzw36a-sm-d25bed13.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231TG",
+   "position": 162,
+   "caption": "Project editor filled with a title, a large black logo cover image and an opening description.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppvg5hb130xs88xtnp-sm-35276f94.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231TH",
+   "position": 163,
+   "caption": "Final touches dialog with thumbnail preview and fields for project link, tools, topics and collaborators.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppk5hyhfqbpggv9rd9-sm-eb19876a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231TJ",
+   "position": 164,
+   "caption": "Final touches dialog with a project URL entered and Figma, Google Analytics and Trello tool tags added.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppbw2mh753k2bsq0z9-sm-8053856f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231TK",
+   "position": 165,
+   "caption": "Scrolled final touches dialog showing visibility toggles for feedback and hiding from profile.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp8wzbcdrxxs8zm9bf-sm-b4c2bf8f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231TM",
+   "position": 166,
+   "caption": "Final touches dialog with both visibility toggles turned on before publishing the project.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1wj20xrksty17ahk-sm-e5d33b76.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231TN",
+   "position": 167,
+   "caption": "Submission progress message reading 90% complete beneath a hexagon logo on a blank white page.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pphw4h1068rc2y4bc7-sm-88015215.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231TP",
+   "position": 168,
+   "caption": "Success dialog announcing a project is live, with next steps to review others and share via social icons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppbryvg4hhjwxwqcsx-sm-0f813a16.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M6BDX1BYS3D6JFCBT0T231TQ",
+   "position": 169,
+   "caption": "Portfolio project page with a cover image, edit and comment buttons, and a creator profile card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppg0hgbrb2kjyd6gj8-sm-b5a2865e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHM"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6703",
+   "position": 170,
+   "caption": "Project description with before and after notes, tools used, source brief, topic tags and share icons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3gtsyy931s71yqav-sm-ce12ff8a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHM"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6704",
+   "position": 171,
+   "caption": "Reviews section with no reviews yet, a claps rating breakdown and recommended project cards below.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp6qm0r205ga36m7xq-sm-7abc1896.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6705",
+   "position": 172,
+   "caption": "Community design project page with review, claps and comment buttons, cover image and creator card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppq1heth052r01z1sb-sm-a18e2dfb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHM"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6706",
+   "position": 173,
+   "caption": "Project page with an overflow menu open showing options for project details and reporting the project.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp9cgghrpsea7fnap6-sm-7de11ff3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSHM",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6707",
+   "position": 174,
+   "caption": "Project details dialog with a thumbnail, view, rating and review counts, and the publish date.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3eeekpccwnq1raxd-sm-2b74e9c0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSHM"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6708",
+   "position": 175,
+   "caption": "Empty project review form with a clap rating row, feedback text area and project card on the left.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp499fvfzmvsswbmj7-sm-a0e7b35f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6709",
+   "position": 176,
+   "caption": "Project review form with four of five claps selected, typed feedback and an active submit button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppy5aqd85kgwt6wx4h-sm-6d75a18b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ670A",
+   "position": 177,
+   "caption": "Project reviews list with the new review on top, clap ratings and a clap distribution summary card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pphqcnjzjnj43tqvqj-sm-0570b0ae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSHB",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ670B",
+   "position": 178,
+   "caption": "Dialog listing do's and don'ts for writing a good review over the dimmed review form.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppyvjy3tqy25evtgdj-sm-912c1b8b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSED"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ670C",
+   "position": 179,
+   "caption": "Reviews list with an empty inline reply box opened under the user's review, with Cancel and Reply buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppth9a4g4nrmafng1w-sm-7779b582.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHB",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ670D",
+   "position": 180,
+   "caption": "Inline reply box with typed text under a review and an enabled Reply button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppvkqn87x8r46zxpzb-sm-9e6353fc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHB",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ670E",
+   "position": 181,
+   "caption": "Reviews list showing the posted reply nested under the original review in a thread.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp544wjtbza9daz2hz-sm-c49b14bc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHB",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ670F",
+   "position": 182,
+   "caption": "Reviews list with an open contextual dropdown menu on a user review.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppxvf0vp5dyfxb0vsm-sm-b2a432e7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSHB",
+    "01M4YAQY86RV15AGB8FWMYRSHF",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AH5"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ670G",
+   "position": 183,
+   "caption": "Delete review confirmation modal dialog overlaying the reviews page.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp0b6jv1nhafdtw4a6-sm-8cbdf7a0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ670H",
+   "position": 184,
+   "caption": "Reviews list showing ratings distribution and comments after deleting a review.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppn13nmjsgw730h2pv-sm-4d84441d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHB",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ670J",
+   "position": 185,
+   "caption": "Project detail page showing design preview and creator information.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppd7mzs11sjh40kcj7-sm-e8ef5f20.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFG",
+    "01M4YAQY86RV15AGB8FWMYRSHM"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ670K",
+   "position": 186,
+   "caption": "Feedback confirmation dialog inviting the user to write an in-depth review.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppg53ghpejw6vzt06z-sm-b512caf8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ670M",
+   "position": 187,
+   "caption": "Certifications directory displaying cards for professional design exams.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppmpekbejr9bnfhjj0-sm-fd2ad9d9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSHA",
+    "01M6B04309G4BRAMZKSNX27AGJ"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ670N",
+   "position": 188,
+   "caption": "Certification info section with details on credentials and a sample certificate.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppjek5fqvhjys0he1k-sm-aeedd9fe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ670P",
+   "position": 189,
+   "caption": "Product Designer certification overview with requirements, process steps and an upgrade card in the sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp7hdq5f0t5nq4bchz-sm-0cab3bcd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ670Q",
+   "position": 190,
+   "caption": "Certification study guide listing recommended skill assessments and courses beside an upgrade prompt.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppf4s8ard985xe6vkz-sm-f5e72010.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ670R",
+   "position": 191,
+   "caption": "Exam details rubric comparing proficient and lacking skills in visual and interaction design cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp0paanb0vnqndmtzj-sm-e762254d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ670S",
+   "position": 192,
+   "caption": "Exam details rubric with a Start exam button showing two attempts left and a team promo card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppz2ag5g4eyv4twhmh-sm-669714f7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ670T",
+   "position": 193,
+   "caption": "Exam start page with title, time limit, question count and a Get started button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppy7ffd917h65ej74r-sm-50c8c0dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ670V",
+   "position": 194,
+   "caption": "Exam results showing a passed message, overall score and per-skill percentage bars under a badge seal.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3kffrbs3ta2s4yse-sm-c34415ae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ670W",
+   "position": 195,
+   "caption": "Earned UX/UI Designer certificate with credential ID, Share on LinkedIn button and holder profile card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppevqvx7eg515j8x57-sm-ab4e228f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ670X",
+   "position": 196,
+   "caption": "Earned UX/UI Designer certificate preview with verified credentials, LinkedIn share and download options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp6erx1hvdg9sfg3sf-sm-a3908300.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ670Y",
+   "position": 197,
+   "caption": "Update certificate dialog asking for a full name before regenerating the shareable certificate.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp4cmd8we1n4sfzsjg-sm-448f979d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ670Z",
+   "position": 198,
+   "caption": "Update certificate dialog with a full name entered in the text field and an Update button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pphqvkve8wfb2me2tq-sm-e1f6a4ad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6710",
+   "position": 199,
+   "caption": "Certificate update dialog in a generating state with a toast asking the user to be patient.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppdmffey9w4tq66w0z-sm-c0f51403.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6711",
+   "position": 200,
+   "caption": "Updated UX/UI Designer certificate page showing the regenerated certificate with share and download.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppc26m7gmkyq591yss-sm-53db9f9d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6712",
+   "position": 201,
+   "caption": "Salary table listing min, max and average pay by country with role filter chips and currency picker.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppwv7880d1bcnk9pck-sm-7819b67a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6713",
+   "position": 202,
+   "caption": "Empty salary submission form with role search and optional company field under a bold heading.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppf1xwzx4ffghdx2wr-sm-99d7c538.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6714",
+   "position": 203,
+   "caption": "Salary form with UX Designer role chosen and seniority level radio options below it.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppg98vdrk0qxqt9sxa-sm-4c80f3ed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6715",
+   "position": 204,
+   "caption": "Long salary form with a completed company section and an empty work experience and location section.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppfbp1y6zsz95t9wj6-sm-f494835b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6716",
+   "position": 205,
+   "caption": "Salary form with offer month and year chosen and experience, location and arrangement fields still empty.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppbpp7xshwcrbydzza-sm-ef45de28.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6717",
+   "position": 206,
+   "caption": "Filled work experience and location section above compensation fields for salary, currency and pay type.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppp5d59rcdrbttttye-sm-958673bb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6718",
+   "position": 207,
+   "caption": "Salary of 88000 USD entered with a Contractor chip picked and optional demographic dropdowns below.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp2mzsxt2npchbzrzf-sm-8f480553.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6719",
+   "position": 208,
+   "caption": "Completed salary form with gender, age, ethnicity and education filled in, ready to submit.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppa8fwxdfxs34k2348-sm-3ca3fd4f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ671A",
+   "position": 209,
+   "caption": "Confirmation dialog asking to submit the salary, showing $88,000 total yearly compensation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppzz3pvg1pnc75x8dm-sm-27c4dd59.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ671B",
+   "position": 210,
+   "caption": "Thank-you dialog after an anonymous salary submission, shown over a table of salaries by country.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp0znzpa60xpf7h3c4-sm-721d5a0f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ671C",
+   "position": 211,
+   "caption": "Salary report for one country with a green bar chart showing low, median and high pay.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp7hs92xte7mydnc0f-sm-0bf53bb4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ671D",
+   "position": 212,
+   "caption": "Currency dropdown open above a country salary chart, with USD checked.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp19wc9kzkmjbdcmde-sm-c89b5a63.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ671E",
+   "position": 213,
+   "caption": "Country salary chart showing low, median and high pay converted to GBP.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppbeyf381nkq84smdv-sm-8b32446a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ671F",
+   "position": 214,
+   "caption": "Job board with a grid of job cards showing company logos, plus a personalized feed banner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppk553kb3s6dy2taya-sm-a3f677e2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ671G",
+   "position": 215,
+   "caption": "Empty job postings tab with a folder icon, a no-jobs message and a post free job button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1wm0a9exv24cxb4q-sm-7fb5bc23.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ671H",
+   "position": 216,
+   "caption": "My job postings tab with one job card showing views, clicks, location and salary range.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppbqg3wmpccy9936kz-sm-32632e03.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ671J",
+   "position": 217,
+   "caption": "Empty job posting form with title field, rich text description editor and a sidebar on why to post jobs.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppt3c2jq70swtde75p-sm-66b81cbb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ671K",
+   "position": 218,
+   "caption": "Job posting form with a filled title and formatted description beside benefits and a manager testimonial.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pppm93x2qwy2j4t177-sm-2f788d05.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ671M",
+   "position": 219,
+   "caption": "Scrolled job form showing the filled description, workplace type dropdown and worldwide yes/no options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppgsa1xxsy4gantpxc-sm-4828c16a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ671N",
+   "position": 220,
+   "caption": "Job form with location restrictions, job type, seniority and role dropdowns, salary range and apply URL.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pph2t29ty075pk7rne-sm-b4325199.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ671P",
+   "position": 221,
+   "caption": "Filled job details with selected country tags, contract type, junior level, salary range and apply link.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppzgb8tpy9c1hajrdj-sm-f3cb4bb1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ671Q",
+   "position": 222,
+   "caption": "Empty company information form with logo upload, name, website, tagline, size and industry fields.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppys49j90p3z2j2jqp-sm-f732b98e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ671R",
+   "position": 223,
+   "caption": "Company information form with an uploaded circular logo and empty name, website and tagline fields.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppn9qnt96tspay8xmx-sm-759eb531.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ671S",
+   "position": 224,
+   "caption": "Completed company information form with logo, name, website, tagline, company size and industry.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppkd5msyatkrdzdnsp-sm-87b591ff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ671T",
+   "position": 225,
+   "caption": "Job post preview with role details, company sidebar, and Edit job and Post now buttons at step 2 of 2.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp9cj0n8hcdzx7tctk-sm-87e26268.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ671V",
+   "position": 226,
+   "caption": "Posted job detail page with a yellow banner saying the listing is under validation by the review team.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp5dkeszkzqtqmcdr1-sm-4afacc87.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ671W",
+   "position": 227,
+   "caption": "Job listing scrolled to required skills and a Similar jobs section with a job card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppqxr7em3f5bhazm5n-sm-bf1ecdba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ671X",
+   "position": 228,
+   "caption": "Search modal with trending subject tiles, popular search chips and top course cards over a dimmed dashboard.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppdnzjkgsrvdqc1a73-sm-17194b42.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ671Y",
+   "position": 229,
+   "caption": "Search modal with a typed query and a single suggestion to search all results for it.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppe0hj0mjnjkc1xmtb-sm-5128a882.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ671Z",
+   "position": 230,
+   "caption": "Search results page showing no matches found with popular search chips to try instead.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppwqkhr9qb5vtceve9-sm-0ff939f2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6720",
+   "position": 231,
+   "caption": "Search results for a topic with a summary, filter tabs and exercise cards with bookmark icons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppsv5myqxskvk9hm44-sm-1b3c1aa7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6721",
+   "position": 232,
+   "caption": "Search results filtered to exercises, showing two exercise cards with thumbnails and bookmark icons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppthfvns619n5pf2gn-sm-1a831aab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6722",
+   "position": 233,
+   "caption": "Search results filtered to projects, showing a grid of design project cards with authors and reactions.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppt4b55wbrgmbftp7e-sm-f916c924.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6723",
+   "position": 234,
+   "caption": "Search results filtered to community members, shown as profile cards with follower counts and follow links.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppq0xp40w2d3jv64ce-sm-1ec8ac16.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSHC"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6724",
+   "position": 235,
+   "caption": "Glossary of product topics with an A–Z letter index, topic search, and topic cards with Follow buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppsf7czskj09p0x7ms-sm-f879249b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6725",
+   "position": 236,
+   "caption": "Glossary topic page for 3D Design with definition, follow button, related topics and a 3D shapes image.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pph56p7m2ead5khxzs-sm-3e2b69de.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6726",
+   "position": 237,
+   "caption": "Glossary article text on 3D design with bullet lists and an FAQ section of expandable questions.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppy9bjapxextkxh02b-sm-c5d919ee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6727",
+   "position": 238,
+   "caption": "Pricing plans comparing Free and Pro with a yearly billing toggle and a countdown discount banner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp0dgsjg1j27dvds4s-sm-e933e9d0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6728",
+   "position": 239,
+   "caption": "Pricing plans with monthly billing selected, showing Free starter and $19 per month Pro plan cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppe4jgyk22js8ytzaw-sm-e9073916.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6729",
+   "position": 240,
+   "caption": "Feature comparison table of Free and Pro plans with checkmarks and upgrade button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppgxk8zz2j9xs46bt7-sm-35222b46.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ672A",
+   "position": 241,
+   "caption": "End of plan comparison table with upgrade buttons and career impact stats on salary and promotions.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp56w26mv1r86mjb73-sm-65d40db2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ672B",
+   "position": 242,
+   "caption": "Pro subscription checkout form with monthly or yearly billing toggle and payment options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppjxvwam2bbk6zk2k5-sm-8923b4d6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ672C",
+   "position": 243,
+   "caption": "Checkout form displaying an inline error message for an invalid credit card number.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp27h83p3q28xz0w2h-sm-98308d95.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ672D",
+   "position": 244,
+   "caption": "Checkout form with valid masked credit card details entered and ready for confirmation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppwmwv3e4m2karsp9d-sm-a2c28385.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ672E",
+   "position": 245,
+   "caption": "Dialog modal welcoming user to Pro membership over the home dashboard.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp9m43t219907h6k7p-sm-4aa08135.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ672F",
+   "position": 246,
+   "caption": "Home learning dashboard with course resume card, recommendations, streak widget, and league stats.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp4d5m5g5fyre3z6pp-sm-ef044c35.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ672G",
+   "position": 247,
+   "caption": "Home screen showing an open popover with current and best learning streak statistics.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp6et5p11qktb91cmq-sm-5e41eeb5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ672H",
+   "position": 248,
+   "caption": "Home screen displaying a weekly activity popover with a bar chart of daily earned XP.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppf8krqzsf54pfxzfm-sm-4d5c40ff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ672J",
+   "position": 249,
+   "caption": "Referral dialog over a dashboard with an invite link, copy button and social share icons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pprx7xs15vga9ybk4w-sm-2ebcd1ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ672K",
+   "position": 250,
+   "caption": "Rewards tab of a referral dialog showing $0 ready to claim, a no-rewards empty state and payment button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3z9c36btp32w3mnm-sm-49f4d4e8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ672M",
+   "position": 251,
+   "caption": "Referral FAQ dialog explaining how referrals work and how to claim rewards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppxfs0h2bhv1z77w2h-sm-9dffcb2d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSED"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ672N",
+   "position": 252,
+   "caption": "Invite friends dialog with the copy button changed to a Link copied confirmation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp6dpm5rzntxy4rph1-sm-697665d1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ672P",
+   "position": 253,
+   "caption": "Notifications dropdown listing new course announcements with unread dots and a Mark all as read link.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppz3sy2a511my3gsha-sm-8e98791f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDE",
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ672Q",
+   "position": 254,
+   "caption": "Notifications dropdown after marking all as read, with unread dots and the count cleared.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pph6s4cjrka40fa6h7-sm-70b1422a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ672R",
+   "position": 255,
+   "caption": "Home dashboard with a user profile and settings dropdown menu opened from the top navigation bar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pprg3v1j1ts6cc8taz-sm-5ddfbbb5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ672S",
+   "position": 256,
+   "caption": "Empty user profile page displaying the About tab, placeholder banner, and summary prompt.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppmybtp08r7a5hj1rm-sm-6b2d9a85.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ672T",
+   "position": 257,
+   "caption": "User profile page on the Projects tab displaying a published UX case study card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppba1s0sh2a0t6kq8d-sm-56534693.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ672V",
+   "position": 258,
+   "caption": "User profile page on the Tutorials tab displaying an empty state illustration and action button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppxf8ex6zjs4pjj08r-sm-32aad059.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ672W",
+   "position": 259,
+   "caption": "User profile page on the Career tab displaying career preferences and visibility settings.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp29hv80egcw5ecyfp-sm-f9362f18.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ672X",
+   "position": 260,
+   "caption": "Career profile section with options to add preferences, work experience, education, and resume.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1ybp3xdv312931qa-sm-99165d27.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ672Y",
+   "position": 261,
+   "caption": "Filled-in career profile details showing job preferences, experience history, and visibility status.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppberth1s9hgkb2hrp-sm-0d6ff402.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSE4"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ672Z",
+   "position": 262,
+   "caption": "Career profile view displaying workplace preferences, work experience, and educational background.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp8qsray24a4cvw5wv-sm-de503c7d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6730",
+   "position": 263,
+   "caption": "Profile page with an empty cover image upload area and an \"Uploading cover image\" toast at the bottom.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppbfah5pd9kqddgwz5-sm-c6dd0045.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6731",
+   "position": 264,
+   "caption": "Profile page showing a newly added gradient cover image above the avatar, name and profile tabs.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppcbfww4wsv48rdvbe-sm-233f26b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6732",
+   "position": 265,
+   "caption": "Profile edit dialog with avatar upload, name and role fields, seniority radio buttons and company search.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pphs2ad8tpdjgdqkns-sm-6ba04d34.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6733",
+   "position": 266,
+   "caption": "Profile edit dialog showing a newly uploaded profile photo with a delete option beside the upload button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppbxjb7gzknrh9e5mt-sm-f48921b4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6734",
+   "position": 267,
+   "caption": "Profile edit dialog with updated display name, Middle seniority selected and a company chosen.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppg9ekt3rxj6jy45zy-sm-77bbdee2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6735",
+   "position": 268,
+   "caption": "Scrolled profile edit dialog with country field and a make profile private toggle switched off.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pps2xz9amd1vb4vm1b-sm-93a9fb24.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6BE1X8V8SDFKQZBM3FZ6736",
+   "position": 269,
+   "caption": "Profile edit dialog with country changed to United States and the private profile toggle turned on.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppwp6nhqwk954hevps-sm-2bc23ef3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1JA",
+   "position": 270,
+   "caption": "Profile edit dialog saving changes with a disabled Saving button and an uploading picture toast.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1z7q1gdfwdh4xbt0-sm-70f2b290.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1JB",
+   "position": 271,
+   "caption": "Updated user profile page with gradient cover, role, country, tabs and a profile updated toast.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppy5a891v1v47rzvt7-sm-62866b3f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1JC",
+   "position": 272,
+   "caption": "User profile page with gradient cover and a dropdown offering account settings or adding an intro video.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppxqz80wkdra27qaba-sm-8cffdf09.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1JD",
+   "position": 273,
+   "caption": "Video intro dialog with an empty upload placeholder, recording instructions and a disabled save button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1vjatbwtzyp92bpz-sm-b84b06d8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1JE",
+   "position": 274,
+   "caption": "Video intro dialog showing a selected video thumbnail with an enabled save button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppwk7gjwj95ra42nda-sm-5bfa4f91.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1JF",
+   "position": 275,
+   "caption": "Video intro dialog with a toast at the bottom saying the profile intro video is uploading.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pppd99hytr85eg0e10-sm-9dcf3b55.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1JG",
+   "position": 276,
+   "caption": "Profile page with a small floating intro video player in the bottom right corner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppvvs84qpwq2ndzty1-sm-da3aa92c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSJB",
+    "01M4YKVVYY90TWSRWF1MZYC5YC"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1JH",
+   "position": 277,
+   "caption": "Profile page with an expanded intro video player showing sound, pause, edit and upgrade controls.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp7greeq8nf3qrkxs3-sm-3c195b07.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSJB",
+    "01M4YAQY86RV15AGB8FWMYRSJN",
+    "01M4YKVVYY90TWSRWF1MZYC5YC"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1JJ",
+   "position": 278,
+   "caption": "Profile page with an expanded intro video player that has its sound muted.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp7f055p4dwz4566wm-sm-11d49939.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSJB",
+    "01M4YKVVYY90TWSRWF1MZYC5YC"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1JK",
+   "position": 279,
+   "caption": "Profile About tab with empty summary, links and certificates sections beside achievements and activity stats.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pps3jtp48qv53qe9nk-sm-f6650d18.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1JM",
+   "position": 280,
+   "caption": "Profile summary section in edit mode with an empty text area, character counter and Save link.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppmca57trjcbjyqndc-sm-2df903c1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1JN",
+   "position": 281,
+   "caption": "Profile summary text area filled with a short designer bio, showing a character count and Save option.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3q8z9g8r81ctb0xn-sm-dc731b86.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1JP",
+   "position": 282,
+   "caption": "Profile with the saved summary bio and a toast confirming the profile has been updated.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp6kbxs0zgynxqcvn7-sm-4987b215.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1JQ",
+   "position": 283,
+   "caption": "Links dialog over a profile with empty fields for LinkedIn, Dribbble, Behance, Figma and other portfolio sites.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppjsrgtcjqymy156w5-sm-1e883fda.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1JR",
+   "position": 284,
+   "caption": "Scrolled links dialog with a Figma URL entered and custom link and calendar fields below.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp5mne8tmghz63exvq-sm-f4996dac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1JS",
+   "position": 285,
+   "caption": "Links dialog with a custom portfolio URL and link text filled in, with a character counter.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppbz1qf3xz4e1yzyp1-sm-60606b25.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1JT",
+   "position": 286,
+   "caption": "Profile page showing saved portfolio and Figma link chips with a profile updated toast.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1pmh1tzwh5n0nv5h-sm-21a592fa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1JV",
+   "position": 287,
+   "caption": "User profile with summary, link chips, empty certificates and toolstack sections, and stats cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp5bkjztrmykcj5azr-sm-f09900b5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1JW",
+   "position": 288,
+   "caption": "Profile with the toolstack section in edit mode, showing a search tool field and save button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3pykvhmyq35py508-sm-35a3adef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1JX",
+   "position": 289,
+   "caption": "Searchable dropdown listing design tools like Adobe Photoshop and Affinity Designer for the toolstack.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppq5m63tdv0v16e9v8-sm-2f451039.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGH"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1JY",
+   "position": 290,
+   "caption": "Toolstack editor with Adobe Photoshop, Figma, Balsamiq and Canva added as tool chips.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1b1d4ncj2vfz7shp-sm-ee642020.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1JZ",
+   "position": 291,
+   "caption": "Achievements dialog listing badges such as Top 5% Tester and Super Streaker over a profile page.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppnq83fh0jmwfwfc7p-sm-614987d1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1K0",
+   "position": 292,
+   "caption": "Profile Skill Graph tab with a radar chart illustration and a Get started button to discover strengths.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppdsaydtmmds4bxd5x-sm-1d0fb4ee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1K1",
+   "position": 293,
+   "caption": "Hexagonal radar chart of design skills with competency score bars and global and country peer rankings.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp90dbmf1wya4pres0-sm-5cd2e446.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1K2",
+   "position": 294,
+   "caption": "Skill radar chart with point markers and a play button centered, plus competency score and rankings.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3b2grt724nzfhj74-sm-b1e7f2b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1K3",
+   "position": 295,
+   "caption": "Skill radar chart comparing a smaller personal skill shape against a peer benchmark outline.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppj4c02q2cddd525a8-sm-c617677a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1K4",
+   "position": 296,
+   "caption": "Content Strategy side panel with a skill description and course list beside the skill radar chart.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppfj2ftr4z4qe9b7xa-sm-126c190c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1K5",
+   "position": 297,
+   "caption": "Skill graph options menu with a Benchmarking toggle, About Skill Graph and Change learning experience.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp5tyzmtm3fe17zz87-sm-5b2c9a37.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1K6",
+   "position": 298,
+   "caption": "Skill radar chart showing only the personal skill shape after benchmarking is turned off.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppqvk6nw7b1p93r7w0-sm-83b4dad6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1K7",
+   "position": 299,
+   "caption": "Empty career preferences form with role and location dropdowns, job type chips and a salary field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppx3083m98fyk25nw9-sm-cd1cb576.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1K8",
+   "position": 300,
+   "caption": "Career preferences form filled in with chosen roles, countries, a $100,000 salary and seniority level.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp92pwzkyts881fr9y-sm-a55bd7b5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1K9",
+   "position": 301,
+   "caption": "Lower part of career form with industry dropdown, company size chips, and empty work experience and education.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppv14n234jg2gy6v0q-sm-d07dcf50.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1KA",
+   "position": 302,
+   "caption": "Career form with Media and IT industries chosen and several company size chips selected.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppdm3898x96mjpwt5q-sm-341916a8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1KB",
+   "position": 303,
+   "caption": "Career preferences with work experience entries and an education entry listed below the chips.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppy470e1w6bkwr75xr-sm-78517dd1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1KC",
+   "position": 304,
+   "caption": "Top of the filled career preferences form with Cancel and Save links ready to submit.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp6qzgyjyefv9dk8jq-sm-29674c0d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1KD",
+   "position": 305,
+   "caption": "Saved career preferences summary shown as tags, with a profile updated toast at the bottom.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp8bxwsfjtmqmvnhtr-sm-0624f0c8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1KE",
+   "position": 306,
+   "caption": "Modal dialog with empty form fields to add job title, company name, location, and dates.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppgqgdj36p105d17c2-sm-5a2d6c64.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1KF",
+   "position": 307,
+   "caption": "Modal dialog filled in with job title, company, location, and employment dates.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppdnfeptwh0g9dp27q-sm-02e57619.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1KG",
+   "position": 308,
+   "caption": "Career preferences page displaying work experience and a confirmation toast banner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppgym3jej37ht3r363-sm-ca52056d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1KH",
+   "position": 309,
+   "caption": "Profile settings with an open dropdown menu to change work availability status.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pptv97295zbyzgpg7n-sm-d2d40e0e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1KJ",
+   "position": 310,
+   "caption": "Career settings dashboard displaying career preferences, visibility cards, and a CV upload section.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp73cdgfb5tq9xba4f-sm-68fb532e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1KK",
+   "position": 311,
+   "caption": "Profile page showing an uploaded CV PDF with a success toast notification.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppd0gaa6n8054tr6pe-sm-5aae9e8c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1KM",
+   "position": 312,
+   "caption": "Dark dashboard with an account dropdown menu showing profile, settings, theme toggle and sign out.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppyw29qdm18jrpae0y-sm-6c3c8dba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1KN",
+   "position": 313,
+   "caption": "Dark learning dashboard with a course to resume, recommended courses, streak tracker and league ranking.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppaf2qv7vsmc05fp73-sm-36277d67.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1KP",
+   "position": 314,
+   "caption": "Dark league leaderboard with locked tier badges, a countdown and ranked learners with points.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp9adxpf21hpfmp3cq-sm-1610a229.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHE",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1KQ",
+   "position": 315,
+   "caption": "Dark course catalog grid with topic filter chips, sort dropdown and illustrated course cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppmd1y5qjhm99g4qj2-sm-bafb79d2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1KR",
+   "position": 316,
+   "caption": "Dark salary explorer page with a bar chart of salary distribution for a country and median pay.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppxdvvbtkbr737aevq-sm-544e4c59.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1KS",
+   "position": 317,
+   "caption": "Dark user profile with gradient cover, avatar, tabs, summary, links, achievements and a video popup.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp0w83bdvb3vrnbmyh-sm-6ca3c537.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1KT",
+   "position": 318,
+   "caption": "Centered login form with Google sign-in, other options, email and password fields and continue button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pptx1580t6hncw4nkk-sm-bd537f12.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1KV",
+   "position": 319,
+   "caption": "Account settings tab with username and email fields and toggles for topic snippets and sound effects.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp136xjmts10md82x8-sm-27c7338a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1KW",
+   "position": 320,
+   "caption": "Password tab with old and new password fields and a checklist of password requirements.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppweykpbhdh2znrpk3-sm-7f1598f5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1KX",
+   "position": 321,
+   "caption": "Subscription tab showing the current monthly plan, upgrade offer, saved Visa card and billing info.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp9f1xx9btv52p4tev-sm-9f1a5ed8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1KY",
+   "position": 322,
+   "caption": "Notifications tab with mobile and Slack app channel cards and reminder settings with a time dropdown.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppjpshszdfdr7zfrmp-sm-2c262a01.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1KZ",
+   "position": 323,
+   "caption": "Account settings tab with username and email fields and the learning toggles switched off.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppc7eehv10je1kt4tp-sm-7202b941.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1M0",
+   "position": 324,
+   "caption": "Account settings with a newly typed username and the Save link now active.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppzk3tvk52ag4vhgx6-sm-80071e06.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1M1",
+   "position": 325,
+   "caption": "Account settings with the edited username and topic snippets and sound effects toggles turned on.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3hpk56rpzqymy3kb-sm-66657cfe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1M2",
+   "position": 326,
+   "caption": "Account settings with a toast confirming the profile was updated and the new profile URL shown.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp131582zpgpa9bbk1-sm-06866ef9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1M3",
+   "position": 327,
+   "caption": "Password settings tab with old and new password fields and a checklist of password rules.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp7cnh9ssykjhcktvz-sm-d27e0615.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1M4",
+   "position": 328,
+   "caption": "Password settings with cleared fields and a toast confirming the password was updated.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp6cy2wmt7c6m9acjx-sm-73c28834.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1M5",
+   "position": 329,
+   "caption": "Billing and subscription settings displaying payment method, billing details, and a cancel option.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppm08gqgavrjw814fc-sm-53956e53.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1M6",
+   "position": 330,
+   "caption": "Subscription cancellation survey dialog prompting the user to select reasons before leaving.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppwq2fme9ww3tabbs7-sm-811cba3c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1M7",
+   "position": 331,
+   "caption": "Cancellation survey modal with an option selected, follow-up radio buttons, and a text field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp7k5gyty28bd0debe-sm-6da713f8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1M8",
+   "position": 332,
+   "caption": "Completed exit survey dialog with text feedback entered and an active continue button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp2yywetmvh0xb4zr3-sm-02852193.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1M9",
+   "position": 333,
+   "caption": "Confirmation dialog warning the user about losing access before finalizing cancellation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppr1dx0hppe05tr059-sm-04c1466c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1MA",
+   "position": 334,
+   "caption": "Subscription settings showing a canceled plan status with a reactivate button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppt5836daf89w9q874-sm-ff51b4e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1MB",
+   "position": 335,
+   "caption": "Lower section of billing settings showing payment details, invoice history, and reactivate option.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppv16sct8494ajb72r-sm-f953d1ef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1MC",
+   "position": 336,
+   "caption": "Slack authorization page asking to allow access, with a workspace dropdown and a permissions summary.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppac3t31nyr9tnzzqv-sm-0cc13c81.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1MD",
+   "position": 337,
+   "caption": "Slack authorization page with the permission row expanded to show sending messages as the app.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp58raex0g2rjth332-sm-4dd082f8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1ME",
+   "position": 338,
+   "caption": "Centered message confirming Slack was connected, with a button to return to Slack.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppk6yrxma44q4bnkh7-sm-c12ec4d2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1MF",
+   "position": 339,
+   "caption": "Notification settings tab with mobile app QR code, reminder channel toggles and a reminder time picker.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pprwmkfc3awmtssvcf-sm-7fd01519.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1MG",
+   "position": 340,
+   "caption": "Notification settings with an overflow menu open offering to disable email, Slack or all notifications.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1mgv0tp98r1sc3na-sm-8911e2b4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1MH",
+   "position": 341,
+   "caption": "Notification settings with email channel buttons showing loading dots while being disabled.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppaf1mv7ezgzvhj4kp-sm-f7c1693d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1MJ",
+   "position": 342,
+   "caption": "Notification settings listing reminders with email, mobile and Slack channel buttons and a reminder time.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppa0np8v5e2g0hd4fr-sm-013ca1ec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1MK",
+   "position": 343,
+   "caption": "Login form with Google sign-in, other options, and email and password fields filled in.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppdsb2am8r18n7fezd-sm-701107df.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1MM",
+   "position": 344,
+   "caption": "Login form with red-outlined fields and an invalid email or password error message.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp9xrke0cv9cvyh39h-sm-0ecce175.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1MN",
+   "position": 345,
+   "caption": "Login form with the password re-entered after an error, ready to continue.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppsf2b4jmrc1xb79an-sm-6365b41b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1MP",
+   "position": 346,
+   "caption": "Yellow discount popup offering 25% off Pro membership with a countdown timer over the dashboard.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppswyv9a4n9kenmktz-sm-3e13baf9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1MQ",
+   "position": 347,
+   "caption": "Learning dashboard with course progress, recommended courses, streak tracker and league ranking.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppza7fzzm6z3zk4wj5-sm-0a8a3904.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1MR",
+   "position": 348,
+   "caption": "Forgot password form with an email field and a purple button to send a reset link.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp8e8vc6ed2vhmawpg-sm-aa8f51f2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1MS",
+   "position": 349,
+   "caption": "Reset email sent message with a resend link and a success toast in the bottom corner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp3bv51eaccwm41ser-sm-f189ade5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1MT",
+   "position": 350,
+   "caption": "Empty new password form with password and confirm fields, show icons and a save button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp23y4026nwq2frnq9-sm-f80034d1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1MV",
+   "position": 351,
+   "caption": "New password form with masked password and confirmation filled in, ready to save.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp7kevwczn7t460tke-sm-6d81f4a7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1MW",
+   "position": 352,
+   "caption": "Password updated confirmation message with a back to login button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp5j5aycbskdf9drem-sm-5681c5d8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1MX",
+   "position": 353,
+   "caption": "Marketing landing page for team education with a bold headline, demo and trial buttons, and client logos.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp64139g4jps8eqrw8-sm-16424f02.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1MY",
+   "position": 354,
+   "caption": "Free 14-day trial signup with a Google option, business email field and trusted company logos.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp36gzr683y86z9nj1-sm-c8ef466d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1MZ",
+   "position": 355,
+   "caption": "Account creation form with Google sign-in, other options button and an email address field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp0phve6tfcsy31mc7-sm-621845c8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1N0",
+   "position": 356,
+   "caption": "Password creation field with a show toggle and a checklist of unmet password requirements.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppscpk3s49zjwtmyrb-sm-9dd75446.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1N1",
+   "position": 357,
+   "caption": "Filled password field with all strength requirements checked in green before creating a trial account.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppnkfc0eqhxgtzhyks-sm-dc8fc171.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1N2",
+   "position": 358,
+   "caption": "Team setup form with logo upload, company name, website and brand color fields under a progress bar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp445hjyrq5chh70j0-sm-28427515.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1N3",
+   "position": 359,
+   "caption": "Team setup form showing an uploaded profile image beside empty company, website and brand color fields.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp34qtjv81kjq1grg4-sm-0fcb99ba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1N4",
+   "position": 360,
+   "caption": "Completed team setup form with company name, website and purple brand color, and an active Continue button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1ps6tfvb2vpm9tmc-sm-47b67b3d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1N5",
+   "position": 361,
+   "caption": "Onboarding step asking for your role with an empty dropdown, a progress bar and a disabled Continue button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pppj9qv6j3efhc0821-sm-8e32ea2b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1N6",
+   "position": 362,
+   "caption": "Role question with UX Manager selected in a dropdown and an active Continue button with an Enter hint.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pppwsyg9vyp5ny3486-sm-14accd31.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1N7",
+   "position": 363,
+   "caption": "Teams welcome page with an onboarding checklist that is 75% complete, with ticked-off steps and a sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppt4mfg9e7qyyatg3v-sm-7b5b723d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1N8",
+   "position": 364,
+   "caption": "Expanded checklist item prompting you to send your first assignment, plus Help Center and demo cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppy490q0wxnzmvt1mt-sm-16ef4cca.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1N9",
+   "position": 365,
+   "caption": "Team dashboard with learning hours for this and the previous period, a line chart and a date range filter.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp0txj63pbxqae63a7-sm-31e1ccf9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1NA",
+   "position": 366,
+   "caption": "Organization performance dashboard with learning hours chart and time range filter.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp4k4w8e7zwk0zdfmm-sm-71ed9f4e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1NB",
+   "position": 367,
+   "caption": "Performance chart on an organization dashboard displaying hover tooltip values.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pps25sqen8qnxx4vfb-sm-3467efd3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1NC",
+   "position": 368,
+   "caption": "Team overview section displaying skill radar graph, assignment progress, and adoption rate cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppnb5tvrww3h19vr2e-sm-c7be1a58.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6BE71YAXKWC6RV0A3RMM1ND",
+   "position": 369,
+   "caption": "Dashboard analytics cards showing team skill polygon, assignment completion, and fifty percent adoption.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppca2kde10fmt02tw4-sm-0b781fdd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAKC",
+   "position": 370,
+   "caption": "Dashboard performance chart switched to the Pixels metric tab.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppzdbndxjyr7btafgn-sm-e28daba1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAKD",
+   "position": 371,
+   "caption": "Dashboard with an open timeframe dropdown menu showing date range options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppaf550kqygnphc4ty-sm-1c3e589e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAKE",
+   "position": 372,
+   "caption": "Performance dashboard filtered to show activity metrics for the last seven days.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp47zqxzcpn781kgek-sm-662a67cb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAKF",
+   "position": 373,
+   "caption": "Empty team assignments page with a folder placeholder, an All filter and a Create assignment button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppgyet3ze67tqnhw09-sm-68844b62.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAKG",
+   "position": 374,
+   "caption": "Team assignments table listing a course, assessment and PX goal with assignees, status, due dates and progress.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppec164h3k82x7jtav-sm-d868505b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAKH",
+   "position": 375,
+   "caption": "Create assignment dialog with content search, type chips and a list of design courses.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppwbpaz2p014mn65bd-sm-52aef031.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAKJ",
+   "position": 376,
+   "caption": "Create assignment dialog filtered to assessments, listing skill tests with popular tags.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppayqfsrnnj5sa2j4j-sm-70c6717c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAKK",
+   "position": 377,
+   "caption": "Assignment setup dialog with selected module, organization or individual radios, due date and option.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppb0cdzc6cfn8x9nnq-sm-ea50a768.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAKM",
+   "position": 378,
+   "caption": "Calendar popover for picking a due date over the create assignment dialog.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp8nx53zdc622z0re8-sm-f70a6140.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAKN",
+   "position": 379,
+   "caption": "Calendar popover with a new due date of June 16 selected over the assignment dialog.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppmqeez6k5crj1qtt2-sm-caa5b023.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAKP",
+   "position": 380,
+   "caption": "Assignment setup dialog showing the updated due date of June 16, due in 38 days.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppy86eff810d4ek2h8-sm-a9b9c33b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAKQ",
+   "position": 381,
+   "caption": "Assignment setup dialog with auto-assign to new team members checkbox ticked.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp731gf961pcvz7ckd-sm-5897656f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAKR",
+   "position": 382,
+   "caption": "Publish assignment dialog asking to confirm sharing the assignment with team members.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppnv6a4jwgem5abjqs-sm-fc7ed15e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAKS",
+   "position": 383,
+   "caption": "Assignments table listing a new assessment with a success toast confirming the assignment was created.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1a97jsfqyg5g5r06-sm-069bb223.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAKT",
+   "position": 384,
+   "caption": "Assignment detail with due date, status filters and a table of members showing completion status.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp7bn6zvpj5v9q644d-sm-6404f199.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAKV",
+   "position": 385,
+   "caption": "Assignments table with an open row menu offering to edit the due date or delete the assignment.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppe4415zaaczsk23hc-sm-67d643a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAKW",
+   "position": 386,
+   "caption": "Edit due date dialog with a monthly calendar over the assignments list, plus Cancel and Save buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppwdcvc6xk9p3dwkv6-sm-2969b04c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAKX",
+   "position": 387,
+   "caption": "Edit due date dialog with May 18 highlighted in the calendar before saving the change.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppx3e6xrk4ckt445vj-sm-4415f23f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAKY",
+   "position": 388,
+   "caption": "Assignments table showing the updated May 18 due date and a toast confirming the edit.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pptrmk1x88djnn6tab-sm-d5326819.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAKZ",
+   "position": 389,
+   "caption": "Delete assignment dialog asking the user to type a confirmation phrase before deleting, over an assignments table.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pph8c2nep1b7aadz5w-sm-b5f08f40.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAM0",
+   "position": 390,
+   "caption": "Delete assignment dialog with the confirmation phrase typed in and a red delete button ready to press.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppcj1ramnd0487gkg4-sm-de96f3be.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAM1",
+   "position": 391,
+   "caption": "Assignments table with two remaining courses and a toast confirming the assignment was deleted.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppz21nkcvfpncgkj4y-sm-0e4c85c0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAM2",
+   "position": 392,
+   "caption": "Team reporting page with an empty skill graph placeholder, warning banner and Send reminder button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp4f2e6dycyn6cr65t-sm-ca66f4c8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAM3",
+   "position": 393,
+   "caption": "Organization skill graph as a hexagonal radar chart comparing UX skill areas.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppvggxsnv2c5wha1dd-sm-3886ba04.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAM4",
+   "position": 394,
+   "caption": "Radar skill chart above competency analysis bars for score, reliability and benchmark, plus role split.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppbpq5hn5mwxzanh34-sm-815453b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAM5",
+   "position": 395,
+   "caption": "Team learning overview with hours line chart, period comparison, date range menu and assignment bars.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppevvj9513rr1kyrv9-sm-fe87b56e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAM6",
+   "position": 396,
+   "caption": "Assignment and unit completion stats at zero, with an empty activity feed and warning banner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppchx0an7a3de6v4yp-sm-996337a1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAM7",
+   "position": 397,
+   "caption": "Assignment and unit completion breakdowns above an activity feed showing a completed assessment.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pph6fxexpkypby9zp0-sm-f6daa9d3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAM8",
+   "position": 398,
+   "caption": "Team reporting page with a toast confirming reminders sent over the empty skill graph placeholder.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp96dxwvv62xfg2qxp-sm-9d9cbbbe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAM9",
+   "position": 399,
+   "caption": "Team leaderboard with time range filter chips, a member filter field and an empty folder placeholder.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp9npq63me97sngk1v-sm-661597e0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSHE"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAMA",
+   "position": 400,
+   "caption": "Team leaderboard table ranking one member by hours, with time range chips and a metric dropdown.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppj92a4mq0zykark9x-sm-8c1a0a4e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHE",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAMB",
+   "position": 401,
+   "caption": "Candidate screening table listing assessment takers with completion dates, roles and color-coded scores.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppbdwk7qtn5jaqrnte-sm-16cc6e84.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ",
+    "01M6B04309G4BRAMZKSNX27AGW"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAMC",
+   "position": 402,
+   "caption": "Send assessment dialog with an assessment type role dropdown and a disabled send invite button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp7yd082nyp7abj6wj-sm-2d1e7fe3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAMD",
+   "position": 403,
+   "caption": "Send assessment dialog with Product Designer chosen, an invite link option and an email field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppg1b4tgmhv9pcaz0b-sm-82148f41.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAME",
+   "position": 404,
+   "caption": "Send assessment dialog with an entered candidate email and an enabled Send Invite button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppqbvra57hert5p3n8-sm-eac04774.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAMF",
+   "position": 405,
+   "caption": "Candidate table with a newly added anonymous invitee and an invitation sent toast at the bottom.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppqcq6ntdg4zcy66cy-sm-49a6116c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAMG",
+   "position": 406,
+   "caption": "Candidate screening table showing a pending anonymous Product Designer invitee without a score.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppvqj2v1930b0zj732-sm-08e020e3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAMH",
+   "position": 407,
+   "caption": "Send Assessment dialog with assessment type dropdown, invite link with copy button and email invite field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pppk2jad0bhxwyk7az-sm-aa2e3a16.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAMJ",
+   "position": 408,
+   "caption": "Send Assessment dialog with a toast confirming the invite link was copied to clipboard.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppxb5pmbss3psq7s5v-sm-0d13bac0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAMK",
+   "position": 409,
+   "caption": "Candidate screening report with score, percentile bar chart and skill gap progress bars.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppm5sat0qn9erty36y-sm-cfbf63df.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAMM",
+   "position": 410,
+   "caption": "Report details with skill gap bars, test invite and completion dates, and proctoring info.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp6h8frzq7ssfdbvfw-sm-42b4cd47.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF6",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAMN",
+   "position": 411,
+   "caption": "Team members table with filter chips, role and level dropdowns, and an Invite Member button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp82xfb1f5jyz2rca9-sm-17cedd69.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEW",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAMP",
+   "position": 412,
+   "caption": "Invite members dialog with a comma-separated email field, role dropdown and send invites button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp7zt51m9xa29dzka3-sm-bc90bcb4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAMQ",
+   "position": 413,
+   "caption": "Invite members modal with an email address entered and member role selected before sending.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pprgr69j9jkne1nc3d-sm-b2262b92.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAMR",
+   "position": 414,
+   "caption": "Team members table showing a new invited row and an \"Invites have been sent\" toast.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppmbaqmevtxyz4rf09-sm-47bc5737.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAMS",
+   "position": 415,
+   "caption": "Team members table listing two members with role, level, permission dropdowns and pro access status.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppnhmyexd1se2csppx-sm-bb534512.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEW",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAMT",
+   "position": 416,
+   "caption": "Team members table with role, level, permission dropdowns, pro access status and filter chips.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp86jrv41d079p1j38-sm-74822696.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEW",
+    "01M4YAQY86RV15AGB8FWMYRSJJ",
+    "01M6B04309G4BRAMZKSNX27AGW"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAMV",
+   "position": 417,
+   "caption": "Members table with a seniority level set to Middle for one team member.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp32sac357t39m5avk-sm-0fecbb18.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEW",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAMW",
+   "position": 418,
+   "caption": "Members table with a permissions dropdown offering Member or Admin access with descriptions.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp32wpwkd3qf3kzpfk-sm-58fb3466.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAMX",
+   "position": 419,
+   "caption": "Confirmation dialog asking whether to make a team member an admin with billing control.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppbx7barpqwne3hh40-sm-391bcb07.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAMY",
+   "position": 420,
+   "caption": "Members table showing the updated Admin permission for a team member.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppb13bzqy8m3w40at5-sm-1e5837c1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEW",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAMZ",
+   "position": 421,
+   "caption": "Members table with a row actions menu to disable pro access, remove member or view profile.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppzag5kbdns8v35wpx-sm-1461505f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAN0",
+   "position": 422,
+   "caption": "Confirmation dialog asking to remove pro access from a team member.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppcvsvdq3mv03ms79x-sm-c1aa0372.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAN1",
+   "position": 423,
+   "caption": "Members table showing a team member's pro access now marked as Disabled.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp2eq4a2z5v7h1strv-sm-1aa1810b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEW",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAN2",
+   "position": 424,
+   "caption": "Team account settings with company logo upload, name, website and brand color fields, plus a delete team link.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppsns1a2hpxwrarkfe-sm-ea77201c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAN3",
+   "position": 425,
+   "caption": "Squads tab empty state with emoji avatars inviting teams to request a demo for team segmentation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppz4caf0trnd3vy85w-sm-8dfe69e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAN4",
+   "position": 426,
+   "caption": "Team privacy settings with toggles for onboarding assessment, public profiles, email updates and job board access.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp1cs8r9y78adr0x3c-sm-75f53744.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAN5",
+   "position": 427,
+   "caption": "Delete team dialog asking to type a confirmation phrase and tick an acknowledgement checkbox.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppcc0vhncvrd1tat3t-sm-7ddebc5d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAN6",
+   "position": 428,
+   "caption": "Delete team dialog with the confirmation phrase entered and acknowledgement box checked, ready to delete.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppc979qe8gh7xdtsy3-sm-94798391.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAN7",
+   "position": 429,
+   "caption": "Learner home with an empty continue-learning card, bulletin board course, getting-started checklist and streak.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp30hgtef9777gaq27-sm-dd69b072.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAN8",
+   "position": 430,
+   "caption": "Upgrade to Teams dialog listing checked plan benefits over an analytics dashboard, with continue to checkout.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppm49dxzmbagqe69dt-sm-4a2ec3b2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAN9",
+   "position": 431,
+   "caption": "Team dashboard with an account dropdown open listing Learning and Teams workspaces, profile and sign out.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppkmcxvwjxtkjfz0c4-sm-bdeb6f07.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYANA",
+   "position": 432,
+   "caption": "Learner home with an empty continue learning card, bulletin board course, getting started checklist and streak.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppa7txh7vr1ery5d6y-sm-2494edd5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYANB",
+   "position": 433,
+   "caption": "Login form with Google sign-in, other options, empty email and password fields and a Continue button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp6rr106rzv3jy641p-sm-1f651b8b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYANC",
+   "position": 434,
+   "caption": "Login form with filled email and masked password, Google sign-in option and a Continue button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppds115mf3mt6zymgw-sm-dd7291a5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYAND",
+   "position": 435,
+   "caption": "Team dashboard loading with grey skeleton blocks and a placeholder chart beside the sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/pp7xxbabapmbexbe53-sm-a3522139.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDC",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6BEACYPR2BJFGDA9QHPYANE",
+   "position": 436,
+   "caption": "Organization dashboard with learning hours stats, a line chart, date range filter and sidebar navigation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ6499TAESYDXSNHQ2AVDR/ppsts1nz2bar56m4kh-sm-462cdc40.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  }
+ ]
+}

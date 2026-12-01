@@ -1,0 +1,22 @@
+# Tag: Breadcrumbs
+
+16 designs, newest first. [All tags](README.md)
+
+| Design | Section › Category | Type | Creator | Files |
+|---|---|---|---|---|
+| **Monospace Terminal Design System and Blog Reader** | Sites › Developer Tools and Docs | image | [Jimmy Lee](https://x.com/wwwjim) | [image](../media/designs/01M50WACFF11E7S55PKEPG5PJW/imagemd-9c0c03cf.webp) · [meta](../media/designs/01M50WACFF11E7S55PKEPG5PJW/meta.json) |
+| **Transreport SaaS Performance Report Dashboard** | Apps & Screenshots › Business and SaaS | image | [Salung Prastyo](https://x.com/salungprastyo) | [image](../media/designs/01M504PH2G2NDT0A5TBZTV7F88/imagemd-a0a4907f.webp) · [meta](../media/designs/01M504PH2G2NDT0A5TBZTV7F88/meta.json) |
+| **Terminal Monospace Mobile Blog Layout** | Sites › Media and Editorial | image | [Jimmy Lee](https://x.com/wwwjim) | [image](../media/designs/01M4ZMEERS4HY1B3PY46TFSKX4/imagemd-268f8b06.webp) · [meta](../media/designs/01M4ZMEERS4HY1B3PY46TFSKX4/meta.json) |
+| **Agentic UI Design System Documentation** | Sites › Developer Tools and Docs | image | [Alex](https://x.com/alexgilev) | [image](../media/designs/01M4Z9BQF1D09F5NJ4NRJDTJTY/imagemd-220d1a82.webp) · [meta](../media/designs/01M4Z9BQF1D09F5NJ4NRJDTJTY/meta.json) |
+| **Dashboard Dark and Light Mode Theme Switch** | UI Elements › Toggles and Switches | video | [Alexander Avdeev](https://x.com/privetavdey) | [video](../media/designs/01M4Z1T9K3J4CK9MEY4X880EPM/mp4-a9d60ce6.mp4) · [meta](../media/designs/01M4Z1T9K3J4CK9MEY4X880EPM/meta.json) |
+| **Minimal Light Workspace Dashboard Navigation Sidebar** | UI Elements › Sidebars | image | [Preet Suthar](https://x.com/preetsuthar17) | [image](../media/designs/01M4YCG72M7PMNV1PJBWV4QY63/imagemd-dd46c280.webp) · [meta](../media/designs/01M4YCG72M7PMNV1PJBWV4QY63/meta.json) |
+| **AI Workforce Management Empty State Animation** | UI Elements › Empty States | video | [blanq space](https://x.com/blanqspaceui) | [video](../media/designs/01M4Y8SADERZCAMCHND1Q0ZHZ3/mp4-bebdddfa.mp4) · [meta](../media/designs/01M4Y8SADERZCAMCHND1Q0ZHZ3/meta.json) |
+| **Customer Support Agent Settings and Metrics** | Apps & Screenshots › Business and SaaS | image | [Osha](https://x.com/Osha_Lion) | [image](../media/designs/01M4Y3AH45KDMT3H52NZKRT2E9/imagemd-e17afc4a.webp) · [meta](../media/designs/01M4Y3AH45KDMT3H52NZKRT2E9/meta.json) |
+| **AI Invoice Processing Automation Workflow Canvas** | Apps & Screenshots › Business and SaaS | image | [mikun](https://x.com/mikun_ux) | [image](../media/designs/01M4Y1X5B4V0FSSX824NW372MX/imagemd-c199514b.webp) · [meta](../media/designs/01M4Y1X5B4V0FSSX824NW372MX/meta.json) |
+| **URL Performance Analytics Dashboard** | Apps & Screenshots › Business and SaaS | image | [Omer Erdogan](https://x.com/omererdgan) | [image](../media/designs/01M4XGG1VYNSBW2ZAD6JXF3WD1/imagemd-d4eccece.webp) · [meta](../media/designs/01M4XGG1VYNSBW2ZAD6JXF3WD1/meta.json) |
+| **Interactive Flame Graph Profiler Component** | UI Elements › Charts and Graphs | video | [Jeet](https://x.com/jeetnirnejak) | [video](../media/designs/01M4X6ZEM18S0W43D684FZW6YV/mp4-4cc0a418.mp4) · [meta](../media/designs/01M4X6ZEM18S0W43D684FZW6YV/meta.json) |
+| **Drill-Down Tree Menu Interaction** | UI Elements › Menus and Command Bars | video | [Nitish Khagwal](https://x.com/nitishkmrk) | [video](../media/designs/01M4X277P6M0R6781XTJ8C1SXD/mp4-59c5708e.mp4) · [meta](../media/designs/01M4X277P6M0R6781XTJ8C1SXD/meta.json) |
+| **Sidebar Keyboard Navigation and Collapse Animation** | UI Elements › Sidebars | video | [Jamie Merrill](https://x.com/Jamie_Merrill) | [video](../media/designs/01M4WWDGK22FXVY706F3T9WQB8/mp4-a10b928c.mp4) · [meta](../media/designs/01M4WWDGK22FXVY706F3T9WQB8/meta.json) |
+| **Dokument** | Sites › Agency and Studio | video | [Dokument](https://dokument.studio/) | [video](../media/designs/01M4R0K039VYMSSDD01RVM765T/mp4-34bbd296.mp4) · [meta](../media/designs/01M4R0K039VYMSSDD01RVM765T/meta.json) |
+| **Dhimas Putra** | Sites › Portfolio | video | [Dhimas Putra](https://www.halodhimas.com/) | [video](../media/designs/01M4R0G65010Q7VYSQ4J897ZYH/mp4-d2c8eec7.mp4) · [meta](../media/designs/01M4R0G65010Q7VYSQ4J897ZYH/meta.json) |
+| **Rail flyout** | UI Elements › Sidebars | video | [Jamie Merrill](https://x.com/Jamie_Merrill) | [video](../media/designs/01M4QHGK7BRZTH45G43SMV9EHY/mp4-bf954afb.mp4) · [meta](../media/designs/01M4QHGK7BRZTH45G43SMV9EHY/meta.json) |

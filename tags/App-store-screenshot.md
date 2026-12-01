@@ -1,0 +1,24 @@
+# Tag: App store screenshot
+
+18 designs, newest first. [All tags](README.md)
+
+| Design | Section › Category | Type | Creator | Files |
+|---|---|---|---|---|
+| **mymind** | Ads › App Store Screenshots | image | [mymind – Extend your mind](https://apps.apple.com/app/id1520332347) | [image](../media/designs/01M4GMW9QEQ8HB9G9474060BS3/imagemd-c185e786.webp) · [meta](../media/designs/01M4GMW9QEQ8HB9G9474060BS3/meta.json) |
+| **Open** | Ads › App Store Screenshots | image | [Open: Breathwork + Meditation](https://apps.apple.com/app/id1482725254) | [image](../media/designs/01M4GMSZ8Y80Y464Y35XWFWNP0/imagemd-1044cb9d.webp) · [meta](../media/designs/01M4GMSZ8Y80Y464Y35XWFWNP0/meta.json) |
+| **Manus** | Apps & Screenshots › AI | image | [Manus - AI Agent & Automation](https://apps.apple.com/app/id6740909540) | [image](../media/designs/01M4GMSGKFX7JY21G48NJA10R7/imagemd-4bfecb30.webp) · [meta](../media/designs/01M4GMSGKFX7JY21G48NJA10R7/meta.json) |
+| **Numo** | Ads › App Store Screenshots | image | [Numo: ADHD Brain Dump](https://apps.apple.com/app/id1628994767) | [image](../media/designs/01M4GMS2BJ7A6SPM0MGD7679M9/imagemd-4df3d3b2.webp) · [meta](../media/designs/01M4GMS2BJ7A6SPM0MGD7679M9/meta.json) |
+| **Sugar** | Ads › App Store Screenshots | image | [Sugar - chat beyond the bubble](https://apps.apple.com/app/id6470037899) | [image](../media/designs/01M4GMQM4H7NGK36VXY30REH02/imagemd-48321784.webp) · [meta](../media/designs/01M4GMQM4H7NGK36VXY30REH02/meta.json) |
+| **Methods** | Ads › App Store Screenshots | image | [Methods - Make Money Online](https://apps.apple.com/app/id6753773454) | [image](../media/designs/01M4GMPCHJWDGEC96PSM1SSBTT/imagemd-75d16853.webp) · [meta](../media/designs/01M4GMPCHJWDGEC96PSM1SSBTT/meta.json) |
+| **Twitch** | Ads › App Store Screenshots | image | [Twitch: Live Streaming](https://apps.apple.com/app/id460177396) | [image](../media/designs/01M4GMNX2R0QY87P1NF1Z2KHXR/imagemd-63eeefe9.webp) · [meta](../media/designs/01M4GMNX2R0QY87P1NF1Z2KHXR/meta.json) |
+| **Thru** | Ads › App Store Screenshots | image | [Thru: Virtual Hiking](https://apps.apple.com/app/id6753733703) | [image](../media/designs/01M4GKYPVZK81JNKQ91NYV4FQA/imagemd-0801e96c.webp) · [meta](../media/designs/01M4GKYPVZK81JNKQ91NYV4FQA/meta.json) |
+| **Tripadvisor** | Ads › App Store Screenshots | image | [Tripadvisor: Plan & Book Trips](https://apps.apple.com/app/id284876795) | [image](../media/designs/01M4GKXDFF56CK1PM4WVF9WWGK/imagemd-3f4d1f8c.webp) · [meta](../media/designs/01M4GKXDFF56CK1PM4WVF9WWGK/meta.json) |
+| **Granola** | Ads › App Store Screenshots | image | [Granola - AI Meeting Notes](https://apps.apple.com/app/id6739429409) | [image](../media/designs/01M4GKW7PF7RPV8JNKB6YF52DB/imagemd-45fa0d72.webp) · [meta](../media/designs/01M4GKW7PF7RPV8JNKB6YF52DB/meta.json) |
+| **Joi** | Ads › App Store Screenshots | image | [Joi: Daily Planner & Organizer](https://apps.apple.com/app/id6736852235) | [image](../media/designs/01M4GKV4F7M0N194EFD463KV0C/imagemd-7932c114.webp) · [meta](../media/designs/01M4GKV4F7M0N194EFD463KV0C/meta.json) |
+| **Eight Sleep** | Apps & Screenshots › Health and Fitness | image | [Eight Sleep](https://apps.apple.com/app/id1086913845) | [image](../media/designs/01M4GKT21A8BM1XP8B1K1F7JF7/imagemd-f310e4df.webp) · [meta](../media/designs/01M4GKT21A8BM1XP8B1K1F7JF7/meta.json) |
+| **Picky AI** | Ads › App Store Screenshots | image | — | [image](../media/designs/01M4GKR5ZJ2ET020DWPDHMQRDC/imagemd-b7aa4edb.webp) · [meta](../media/designs/01M4GKR5ZJ2ET020DWPDHMQRDC/meta.json) |
+| **Zeitgeist Journal & Diary** | Apps & Screenshots › Lifestyle | image | [Zeitgeist Journal & Diary](https://apps.apple.com/app/id6751783015) | [image](../media/designs/01M4GKQMDQ4F6BQK3QD3FRZER2/imagemd-d70f9ede.webp) · [meta](../media/designs/01M4GKQMDQ4F6BQK3QD3FRZER2/meta.json) |
+| **Linear Mobile** | Ads › App Store Screenshots | image | [Linear Mobile](https://apps.apple.com/app/id1645587184) | [image](../media/designs/01M4GKQ2T7RY82VYMBWAEYDX7C/imagemd-7b726a87.webp) · [meta](../media/designs/01M4GKQ2T7RY82VYMBWAEYDX7C/meta.json) |
+| **Cursor** | Apps & Screenshots › Developer Tools | image | [Cursor](https://apps.apple.com/app/id6767085653) | [image](../media/designs/01M4GKPH93BC9Q89JEG0GC3EPT/imagemd-8ebcd0b2.webp) · [meta](../media/designs/01M4GKPH93BC9Q89JEG0GC3EPT/meta.json) |
+| **PURE** | Ads › App Store Screenshots | image | [PURE: Open-Minded Dating App](https://apps.apple.com/app/id690661663) | [image](../media/designs/01M4GKP29C2B5TVYXHKM40JY3B/imagemd-78f8966c.webp) · [meta](../media/designs/01M4GKP29C2B5TVYXHKM40JY3B/meta.json) |
+| **App Store Screenshots** | Ads › App Store Screenshots | image | [Val Pievniou](https://x.com/mamkindesigner) | [image](../media/designs/01M4FNRTC79DNJN96W8VH84N7P/imagemd-188a3cea.webp) · [meta](../media/designs/01M4FNRTC79DNJN96W8VH84N7P/meta.json) |

@@ -1,0 +1,3668 @@
+{
+ "slug": "clay-web",
+ "name": "Clay",
+ "platform": "web",
+ "pixlpin_url": "https://pixlpin.com/apps/clay-web",
+ "screen_count": 263,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2X5",
+   "position": 1,
+   "caption": "Landing page with headline, call to action button, and customer logo showcase.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp9b1mrt25bjrdwaew-sm-39cce969.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2X6",
+   "position": 2,
+   "caption": "Sign-up form with social login and input fields beside a product preview graphic.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppb9y4tc7898qtyaft-sm-2108b412.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2X7",
+   "position": 3,
+   "caption": "Sign-up form with name field filled out, alongside product preview graphic.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp9b8ywrez3xqdy0bj-sm-be9ff656.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2X8",
+   "position": 4,
+   "caption": "Sign-up form displaying validation error message on the full name input field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppm43gv007g62xh8w5-sm-4791c19a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2X9",
+   "position": 5,
+   "caption": "Sign-up form with completed name and email fields.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp8jx15jnfv6jdk96n-sm-58d85380.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2XA",
+   "position": 6,
+   "caption": "Password creation step with character requirement list.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pprst9370ktyr7fxps-sm-4e4a148b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2XB",
+   "position": 7,
+   "caption": "Masked password entry with satisfied requirement validation indicator.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppf5kr68tjqsf27j5c-sm-2434bc4b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2XC",
+   "position": 8,
+   "caption": "Unmasked password entry with satisfied requirement validation indicator.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp1v7wweq9egx0taqm-sm-01d1ee90.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2XD",
+   "position": 9,
+   "caption": "Registration form with text fields, password requirements, and an inline error alert.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppkaee3zzypkq2f0bc-sm-00a8e0f5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2XE",
+   "position": 10,
+   "caption": "Registration form displaying a masked password and an error notification banner.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp9yq0qkrjyqqyvmbe-sm-c9ba4ae8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2XF",
+   "position": 11,
+   "caption": "Email verification screen with an envelope illustration and a resend link button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppttqkw71c85148ha2-sm-15e6e5ea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2XG",
+   "position": 12,
+   "caption": "Workspace creation screen with workspace name input and image upload placeholder.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppzh386nwntn1jphv9-sm-455f422d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2XH",
+   "position": 13,
+   "caption": "Workspace setup form with an uploaded avatar icon and workspace name input field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppyae46n7t9dznxy45-sm-e8d92cf8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2XJ",
+   "position": 14,
+   "caption": "Role selection questionnaire with option chips for team department.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppfvjp4v79tb1mx4sa-sm-d3333dd8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2XK",
+   "position": 15,
+   "caption": "Role selection step with the Agency option chip highlighted and an active continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp7vm3ex04a8bxtevg-sm-9a47554f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2XM",
+   "position": 16,
+   "caption": "Integration preference screen with clickable tool and CRM service chips.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppptjvebjfb4z8tjhj-sm-7628ed04.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2XN",
+   "position": 17,
+   "caption": "Onboarding survey question asking for CRM or database selection with option chips.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppm9ke3k6medqtk5h7-sm-b6b126b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2XP",
+   "position": 18,
+   "caption": "Onboarding question to choose existing workflow tools using interactive chips.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp3614p3jy8c8wrc22-sm-2550a1e4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2XQ",
+   "position": 19,
+   "caption": "Tool selection screen with multiple integration options highlighted.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppt86983amw9hstx50-sm-2b552cd1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2XR",
+   "position": 20,
+   "caption": "Survey prompt asking how the user heard about the platform with an empty input field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppg1zymxnnc49jmr4d-sm-beb7a657.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2XS",
+   "position": 21,
+   "caption": "Survey question with user input entered in the referral text field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp1hnx62yk7q8nf5v1-sm-35c65e2e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2XT",
+   "position": 22,
+   "caption": "Initial project template selection step with a list of template options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppmv56e08x98ag38bh-sm-561f517f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2XV",
+   "position": 23,
+   "caption": "Project template choice screen with the 'Find and enrich people' option selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp5j2k8qce5vrxzgax-sm-d1652b10.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2XW",
+   "position": 24,
+   "caption": "Lead search interface featuring filter controls, data preview table, and an AI chat assistant panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppry8a15zvnda70mzh-sm-0f7c54b7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJJ",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2XX",
+   "position": 25,
+   "caption": "Modal dialog to upload a workspace image or select a 3D icon.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppqjf990kc9wy168ek-sm-6835f65a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2XY",
+   "position": 26,
+   "caption": "Modal dialog showing an uploaded logo preview and 3D icon options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp8trd1e4d8cpbpvty-sm-fe18ff6c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2XZ",
+   "position": 27,
+   "caption": "Workspace home screen with quick start prompt cards, an AI search input, and a table of files.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppyfv0y7q0b78h9az6-sm-49679e4c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2Y0",
+   "position": 28,
+   "caption": "Workspace dashboard displaying all table files, action cards, and an AI prompt input.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppwat5vy0m86x3y31w-sm-bde00f46.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJH",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2Y1",
+   "position": 29,
+   "caption": "Workspace home screen viewing recently accessed files in a table list.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppn220vw47a7x29dcd-sm-4a49c94e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2Y2",
+   "position": 30,
+   "caption": "Workspace home screen with the Favorites tab open displaying starred files.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppw2h3mjgx4xpnxhb7-sm-f5ffd3b2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFD",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2Y3",
+   "position": 31,
+   "caption": "Workspace dashboard showing starred files with the header prompt collapsed.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp4qxrryeggkty8tmf-sm-a49fe462.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2Y4",
+   "position": 32,
+   "caption": "Home dashboard with an expanded menu under the Find leads option.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp1z0gpfctegfvbttr-sm-4bc081e3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2Y5",
+   "position": 33,
+   "caption": "Lead search interface with filter controls on the left, a results table, and an AI chat assistant.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppbxyd8c7fw1zm2dv6-sm-62fd359b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJJ",
+    "01M6B04309G4BRAMZKSNX27AGJ",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2Y6",
+   "position": 34,
+   "caption": "Lead search results with an open menu displaying options to save leads to a table or workbook.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppn6wck62j436fc09m-sm-90427339.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2Y7",
+   "position": 35,
+   "caption": "Modal dialog to select data enrichments for discovered leads with a preview table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppncx60w39wyf8qfg1-sm-22298bf2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFH",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2Y8",
+   "position": 36,
+   "caption": "Enrichment selection modal with columns added to the lead data preview table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppd78bnzyx3fq5hmpv-sm-43283e73.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSFH",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2Y9",
+   "position": 37,
+   "caption": "Data enrichment modal showing email enrichment selected and updated in the preview table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pprra7e9re6kkf802w-sm-e9a2d1b2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFH",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2YA",
+   "position": 38,
+   "caption": "Spreadsheet view of enriched leads with an AI chat assistant panel and progress indicator.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pppp0xxw2c5g3ndfkt-sm-f0e82f1d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2YB",
+   "position": 39,
+   "caption": "Enriched lead spreadsheet with completed progress bar and AI chat assistant.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp5st3p4bg4rpeyw7a-sm-737ac5c0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2YC",
+   "position": 40,
+   "caption": "Lead finder interface with a filter sidebar, table preview of people leads, and an AI chat assistant panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppe3gy786x3kfw81pm-sm-d9423bac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2YD",
+   "position": 41,
+   "caption": "Open dropdown menu selecting an industry to include within the company attributes filter.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pprkyjhcv6qjz5rzmm-sm-7667055d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2YE",
+   "position": 42,
+   "caption": "Lead results table updated after applying an industry filter chip.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp6f4b8w6kgv2bjvv4-sm-4aa90c94.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2YF",
+   "position": 43,
+   "caption": "Filter sidebar scrolled to the limit results section alongside a preview table of filtered leads.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp3k0r3yw0xx87gr7d-sm-60a9994f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2YG",
+   "position": 44,
+   "caption": "Job title accordion expanded with inputs for seniority, job functions, and keyword matching.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppt7rrtepf1khrg4xx-sm-be13fa10.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2YH",
+   "position": 45,
+   "caption": "Lead preview table updated after selecting an Owner seniority filter chip.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppe0ef4zktdnn34d6x-sm-4a54e628.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2YJ",
+   "position": 46,
+   "caption": "Limit results accordion open with inputs to limit total rows and rows per company.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp4w648nbk4x7n07rj-sm-6c7e90ae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2YK",
+   "position": 47,
+   "caption": "Lead preview table limited to 10 results after setting a maximum row count in filters.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppn4p3reyy0bm5c8vk-sm-7153a681.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2YM",
+   "position": 48,
+   "caption": "Lead search view showing a dropdown menu of recent and saved filter searches.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppfs88g2gm54rhnx2r-sm-264103db.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2YN",
+   "position": 49,
+   "caption": "Lead finder view with restored company attribute filters and updated results table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp01cq8z8e03jq3s12-sm-c43b1a32.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2YP",
+   "position": 50,
+   "caption": "Modal dialog for saving a lead search query with name and description input fields.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp0w5jd63gdny3y6vw-sm-9c871238.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2YQ",
+   "position": 51,
+   "caption": "Modal dialog with an entered search name to save the current lead filter settings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppq5qtndp9emj7svyk-sm-ac1e12a3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2YR",
+   "position": 52,
+   "caption": "Lead search view showing a success toast notification after saving search filters.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pphngf5ya7dkbda5d1-sm-76173b91.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2YS",
+   "position": 53,
+   "caption": "Lead preview table and filter sidebar with the AI assistant panel collapsed.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp3gr9mz95y888ynjj-sm-6be8b949.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2YT",
+   "position": 54,
+   "caption": "Multi-pane search interface with filter sidebar, table preview, and AI assistant panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp0zf59tsqenatewb9-sm-51f852c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2YV",
+   "position": 55,
+   "caption": "Lead search view showing a query submitted to the AI assistant in the right panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppz3k47x9wryqey2fm-sm-9ef6aab9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2YW",
+   "position": 56,
+   "caption": "Search screen updated with active filters and AI assistant response next to a preview table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp61d0jhhjctmtyt4t-sm-12e5d8b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2YX",
+   "position": 57,
+   "caption": "Confirmation dialog over a data table asking to cancel all enrichment runs.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp8v22jg0htaak2m15-sm-307c93b2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2YY",
+   "position": 58,
+   "caption": "Data table with a bottom toast notification indicating that all runs are being canceled.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp1ddtfydwns6tdr27-sm-cb50d62b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSF9",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2YZ",
+   "position": 59,
+   "caption": "Spreadsheet table view with left-side chat assistant panel and stopped progress status.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppty2qez23esp6wpp3-sm-3639b4a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2Z0",
+   "position": 60,
+   "caption": "Spreadsheet table showing a green toast notification reading Copied to Clipboard.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppwd1rxsk4bza0x3gv-sm-bc15b032.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2Z1",
+   "position": 61,
+   "caption": "Feedback modal dialog open over a data table and AI assistant panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppagrpem0v0139d91c-sm-a8198958.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2Z2",
+   "position": 62,
+   "caption": "Feedback modal dialog with a category selected over a data table workspace.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppr5wxw47m696pqhan-sm-b28346bf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2Z3",
+   "position": 63,
+   "caption": "Lead table view with an AI chat assistant sidebar and bottom notification.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppjfx2mh6b9tp9bdff-sm-5fe1c88d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJJ",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2Z4",
+   "position": 64,
+   "caption": "Conversation settings dialog over an AI assistant and spreadsheet workspace.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp2xvs4fbp32tj1bfh-sm-eebb9b59.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2Z5",
+   "position": 65,
+   "caption": "Conversation settings modal showing customization options over a data table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pppr3vsntaw8mxapy2-sm-7f7e0394.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2Z6",
+   "position": 66,
+   "caption": "Conversation settings modal with updated response detail and scope options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp6m0ncctgmw41jr20-sm-7e79528c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2Z7",
+   "position": 67,
+   "caption": "Confirmation dialog to start a new chat over a spreadsheet workspace with an AI assistant sidebar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppbwd3fch51y356skr-sm-24bdf926.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2Z8",
+   "position": 68,
+   "caption": "AI assistant sidebar with prompt suggestions next to a populated spreadsheet data table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp0c5det7k1x2e5w34-sm-cc245924.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2Z9",
+   "position": 69,
+   "caption": "AI chat interface with an entered prompt query in the input box alongside a data spreadsheet.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp8w32tz7kgc879jf4-sm-26cc4c74.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJJ",
+    "01M6B04309G4BRAMZKSNX27AGG"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2ZA",
+   "position": 70,
+   "caption": "AI analysis results showing key insights and an SQL query block beside a prospects data table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppt00027vjq4v7fgke-sm-17853ece.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGR"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2ZB",
+   "position": 71,
+   "caption": "AI chat panel showing query results formatted as an inline summary table beside the main dataset.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pphtmz6fpx6nagj8x6-sm-66657977.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2ZC",
+   "position": 72,
+   "caption": "Expanded modal view showing a full table of job title frequency counts over the workspace.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp5a3a9ea12x78q15t-sm-4c1c2157.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSG5"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2ZD",
+   "position": 73,
+   "caption": "Spreadsheet table view with an auto-run settings popover overlay.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppm0jhm10ggqysh4zq-sm-5176eadb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2ZE",
+   "position": 74,
+   "caption": "Lead table view with a right-hand sidebar panel for table settings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppwc7nbpx0epa4rdr6-sm-556a56a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2ZF",
+   "position": 75,
+   "caption": "Table settings panel with an AI-generated description and success toast notification.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppcefrkjnwbc4p3z5x-sm-d67abe9b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2ZG",
+   "position": 76,
+   "caption": "Table settings drawer showing deduplication options and extension toggles.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp9ys2krch27a618xg-sm-4b3fe208.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2ZH",
+   "position": 77,
+   "caption": "Table settings panel with Chrome Extension toggle enabled.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp9rk6gz1zmseeqryq-sm-15d7d17b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2ZJ",
+   "position": 78,
+   "caption": "Spreadsheet view with a success toast confirming table settings updated.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppkc3hqkhxe1vxmh1r-sm-4e54b2e5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2ZK",
+   "position": 79,
+   "caption": "Table settings drawer displaying share as template toggle and link input.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp43vcn3tvppxb1vt8-sm-01918ead.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2ZM",
+   "position": 80,
+   "caption": "Table settings drawer with a toast indicating template link copied to clipboard.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pprvn1qfd83ffwvwkd-sm-f29a7cfb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2ZN",
+   "position": 81,
+   "caption": "Data table view with an open dropdown menu listing different views including Graph view.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppggnwwsf0dz9s6rx4-sm-c4547c86.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2ZP",
+   "position": 82,
+   "caption": "Node-based workflow canvas showing connected data enrichment steps next to an AI chat panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp4r44rck59x53hsd7-sm-92b55642.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGW",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2ZQ",
+   "position": 83,
+   "caption": "Table column management menu showing search, visibility toggles, and sorting options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppnz3815ahzb979em5-sm-7bf7d8cf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGQ",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2ZR",
+   "position": 84,
+   "caption": "Column configuration menu with a nested flyout submenu displaying the Sort by data flow option.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppgwvw313xc8wwavv8-sm-b3691dee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2ZS",
+   "position": 85,
+   "caption": "Data table displaying reordered columns with a green toast notification confirming columns sorted.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp0q5r0hthc388dwmk-sm-04fc7c77.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2ZT",
+   "position": 86,
+   "caption": "Data table view with an open filter options menu and an AI assistant sidebar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppapk2nn2gf8s8dnre-sm-b47dbc20.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2ZV",
+   "position": 87,
+   "caption": "Filter configuration popup with condition and column selectors above a data table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppe56bjs1ea34ah308-sm-ce504bfd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2ZW",
+   "position": 88,
+   "caption": "Filter rule editor setting location equals condition above data table rows.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp5a2dah3pec94fdcs-sm-87f3d910.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2ZX",
+   "position": 89,
+   "caption": "Filtered data table displaying matched contact rows alongside an AI chat sidebar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp60b0sqjx7yg1e21a-sm-1c83aaec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2ZY",
+   "position": 90,
+   "caption": "Data table showing an Add sort popup menu overlay.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp8pgdfq9qq86c3phz-sm-55ae1d7f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F2ZZ",
+   "position": 91,
+   "caption": "Sort configuration modal with dropdown selectors for column and direction.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp4w034baekpj0826a-sm-e586d0de.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F300",
+   "position": 92,
+   "caption": "Sort rule configured by Job Title descending displayed above a refreshed data table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppb4hkjzbx2qy2crmy-sm-50b9da76.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F301",
+   "position": 93,
+   "caption": "Sorted data table showing reordered contact records with an AI assistant panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp9m7xtfqw7r9zs8q7-sm-e4dfd08c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F302",
+   "position": 94,
+   "caption": "Lead enrichment table view alongside an AI assistant side panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppkw6e6ff8s29d65w6-sm-91f5f6da.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJJ",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F303",
+   "position": 95,
+   "caption": "Entering a company search term in the data table toolbar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppdghh6dtm4m53g33b-sm-ed3ddfd1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJJ",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F304",
+   "position": 96,
+   "caption": "Highlighted search match in the spreadsheet table with result counter.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pptt0hq8tadgyx8aq2-sm-3a57dbe3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJJ",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F305",
+   "position": 97,
+   "caption": "Multi-column data table view with an AI chat assistant on the left and enrichment tools panel on the right.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppnhrecqwz7qkz55b1-sm-fc58bae3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJN",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F306",
+   "position": 98,
+   "caption": "Table workspace displaying data sources options in the right sidebar panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppa5qyf7z3bq9awpns-sm-31680501.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F307",
+   "position": 99,
+   "caption": "Modal dialog prompting to select a search and number of profiles to add to the table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppmsj59yaebebbdw6g-sm-f55c8006.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6F7G1Q68JSRR5MX1N91F308",
+   "position": 100,
+   "caption": "Modal showing selected search criteria details with metadata fields listed.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppe4gst4pr6d4pabvq-sm-cefaebab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z0Y",
+   "position": 101,
+   "caption": "Dialog scrolled to show more query parameters and an input field for profile count.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppvqtn7yp8hs24kc65-sm-139d4f27.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z0Z",
+   "position": 102,
+   "caption": "Dialog with ten entered into the number of profiles field before adding.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppcx2jz28qf3g23h22-sm-36169afc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z10",
+   "position": 103,
+   "caption": "Data table updated with newly added rows and a success message in the right configuration panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp826d4m0txycbjt05-sm-da755424.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z11",
+   "position": 104,
+   "caption": "Data table with an AI assistant panel on the left and a signals setup panel on the right.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppsgaregm6thrc7kst-sm-73e14906.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z12",
+   "position": 105,
+   "caption": "Step wizard to select a table and company identifiers for tracking job postings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp3gk7qz9cvhpytprw-sm-4c46d7bf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z13",
+   "position": 106,
+   "caption": "Configuration step with filter options for tracking job postings and a data preview.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp051thpy1t5qt3xn3-sm-3ee18657.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z14",
+   "position": 107,
+   "caption": "Schedule configuration step to set the run frequency for checking job posting signals.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppwvn8hyeg6wcjk6fy-sm-1fca616a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z15",
+   "position": 108,
+   "caption": "Schedule configuration step showing a loading state for signal preview results.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp47v78qs1e3w02pd7-sm-c3054655.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z16",
+   "position": 109,
+   "caption": "Enrichment configuration step with suggested actions to enhance job posting data.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp620gzgmd19v44ndx-sm-2db5551a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z17",
+   "position": 110,
+   "caption": "Table view displaying tracked job posting events with a configuration sidebar on the right.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppa2htkf1egnfawcmy-sm-294ea41a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z18",
+   "position": 111,
+   "caption": "Spreadsheet view with an AI copilot sidebar and an exports panel showing a CSV download option.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pphz1tdcte5ddezjez-sm-6b66497f.webp",
+   "large": null,
+   "terms": [
+    "01M6B04309G4BRAMZKSNX27AGW",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z19",
+   "position": 112,
+   "caption": "Confirmation dialog announcing that the CSV data export has completed.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp5hqp4wzh5m1e87a5-sm-5f95450e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z1A",
+   "position": 113,
+   "caption": "Workflow canvas showing connected data sources, tables, and signal nodes with side configuration panels.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppx5x2xn0x52z89s9v-sm-0368741a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSJN",
+    "01M6B04309G4BRAMZKSNX27AGW",
+    "01M6B04309G4BRAMZKSNX27AGX",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z1B",
+   "position": 114,
+   "caption": "Workflow overview with a dropdown menu displaying workbook management options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppmgwz4y0ah0d5aeqe-sm-b4674256.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z1C",
+   "position": 115,
+   "caption": "Editing the workbook title within a text input field in the right sidebar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pppz1pvyvp2zgry8b1-sm-2f14e853.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z1D",
+   "position": 116,
+   "caption": "Workflow canvas displaying the updated workbook title in the top navigation and right sidebar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp72cj2bjxxtp2ztxj-sm-e6ce4cfb.webp",
+   "large": null,
+   "terms": [
+    "01M6B04309G4BRAMZKSNX27AGX",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z1E",
+   "position": 117,
+   "caption": "Duplicated workflow canvas displaying copied data pipeline nodes with a new workbook name.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppf1jzwvak4bf2xjjy-sm-e07cf8c2.webp",
+   "large": null,
+   "terms": [
+    "01M6B04309G4BRAMZKSNX27AGX",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z1F",
+   "position": 118,
+   "caption": "Workbook options menu open showing that the workbook has been added to favorites.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppwra7f8qzcffc85j7-sm-6e0bbbf8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z1G",
+   "position": 119,
+   "caption": "Modal dialog to select a target folder for moving a workbook over an overview canvas.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp3nb5612d0hcs5sj9-sm-8164efd9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSHV"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z1H",
+   "position": 120,
+   "caption": "Workflow overview canvas displaying interconnected table nodes with a success toast notification.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppq3yy4dhac4wyz62j-sm-16fad1ef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z1J",
+   "position": 121,
+   "caption": "Canvas overview of a data pipeline with an open tag search popover in the workspace.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp4ghghd3vfk11scmk-sm-c5b4518e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGQ",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z1K",
+   "position": 122,
+   "caption": "Tag search popover with text entered to create a new tag on the workflow canvas.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp0rx9tkb1pz8wc4wm-sm-8611a9b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGQ",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z1M",
+   "position": 123,
+   "caption": "Modal dialog to create a tag with tag name and color dropdown fields over the workflow canvas.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pppj67dh6wcg1z91rs-sm-4e625cc5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z1N",
+   "position": 124,
+   "caption": "Create tag modal dialog with an open color dropdown menu showing color choices.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp3x38s3zrp7de0nbd-sm-5771701b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z1P",
+   "position": 125,
+   "caption": "Create tag modal with Pomegranate color selected before saving.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppr7161n1qk824wm1s-sm-59c56737.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z1Q",
+   "position": 126,
+   "caption": "Workflow canvas showing the newly added UX tag chip in the right properties panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp0k08z0jj6vvs6mvr-sm-8fcc2981.webp",
+   "large": null,
+   "terms": [
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z1R",
+   "position": 127,
+   "caption": "Workflow overview with multiple tags and a green toast notification confirming tag creation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppjpdjqhfdmnyjryy4-sm-97e92491.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z1S",
+   "position": 128,
+   "caption": "Modal dialog with a map and radius controls to find local businesses using Google Maps.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppwe2g74emcphbrd9z-sm-6e9d82f4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z1T",
+   "position": 129,
+   "caption": "Modal dialog showing business type dropdown option for Google Maps lead generation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppz0gd4bgynmg57vy1-sm-de03b384.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z1V",
+   "position": 130,
+   "caption": "Modal dialog showing selected business categories as tags and a results count input.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp2rbexxwzdnj56xn0-sm-68bf1409.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z1W",
+   "position": 131,
+   "caption": "Popup dialog asking to add leads to a new blank table or an existing table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppp1qvdvjq4rvw8z10-sm-535f122c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z1X",
+   "position": 132,
+   "caption": "Spreadsheet view with a side panel indicating Google Maps data extraction is currently running.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppcgtbh3rzex8cee3p-sm-20a70086.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z1Y",
+   "position": 133,
+   "caption": "Spreadsheet view with an error banner in the side panel stating source run failed due to invalid input.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppek5qtnds7x0wn74x-sm-81eb3543.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSJJ",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z1Z",
+   "position": 134,
+   "caption": "Setup form to find company lookalikes alongside an integration data overview.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppw8gd0yham7fq64ze-sm-3869e635.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z20",
+   "position": 135,
+   "caption": "Lookalike company search form with a tabular data preview of matched companies.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp5k3wy075gzr44jgc-sm-65f86e6c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z21",
+   "position": 136,
+   "caption": "Lead source configuration with an adjusted row limit and matched results preview.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp4hj2mpwnqmgrnt0v-sm-bf5243d1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z22",
+   "position": 137,
+   "caption": "Data table of imported company leads with a side panel of enrichment options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppbv3hkcw2gyerdq6p-sm-d08ac22a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z23",
+   "position": 138,
+   "caption": "Dashboard with an open import data menu showing options to import CSV or import from CRM.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp8zvwmherbqjrhg21-sm-e3bbda33.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z24",
+   "position": 139,
+   "caption": "Modal dialog for uploading a CSV file with drag-and-drop or file browsing options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp84h5b91p3jx4s02j-sm-2d2ac301.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z25",
+   "position": 140,
+   "caption": "CSV import dialog showing uploaded file details, delimiter options, and header row checkbox.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pphwdvhayvgmjj77ws-sm-6ac45bb4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z26",
+   "position": 141,
+   "caption": "Dialog to select destination table for the imported CSV, choosing between new or existing table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppb5f0qz46g7am1885-sm-77ea3fca.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z27",
+   "position": 142,
+   "caption": "CSV import dialog with New blank table selected and a Complete import button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp28v62gjwx6qek7f2-sm-b74be412.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z28",
+   "position": 143,
+   "caption": "Spreadsheet view displaying imported data table with a side panel of AI enrichments.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppw89m15t0y15qt5hw-sm-31fb24e6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJJ",
+    "01M6B04309G4BRAMZKSNX27AGW"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z29",
+   "position": 144,
+   "caption": "Video tutorial modal introducing email sequencer capabilities over the campaign setup page.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppgvh0zep6jm8p8qtq-sm-28820ac6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YKVVYY90TWSRWF1MZYC5YC"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z2A",
+   "position": 145,
+   "caption": "Campaign setup builder with lead source options and an AI message generation prompt.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppbpyn333dnrk187b4-sm-9a9c0c7a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z2B",
+   "position": 146,
+   "caption": "Dialog modal showing a searchable list of data tables to import as campaign leads.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppsjsqsxd0w3q78csv-sm-8fe6d211.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z2C",
+   "position": 147,
+   "caption": "Table selection dialog drilled down into a specific folder with available data views.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppttemfmyry8adt6zf-sm-639d650c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z2D",
+   "position": 148,
+   "caption": "Table selection dialog with a specific table selected and ready to confirm.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppnmm0kgnx1pcat4vp-sm-a137bee3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z2E",
+   "position": 149,
+   "caption": "Campaign setup view displaying imported lead emails in a column next to an AI message prompt.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppen1q2mt02r3md3g1-sm-e2cfa22d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z2F",
+   "position": 150,
+   "caption": "Message drafting form with subject and body inputs beside an empty email preview card.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppedrmdd041wmbfntd-sm-821bdddf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z2G",
+   "position": 151,
+   "caption": "Email composer populated with dynamic variable tokens alongside a live message preview.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppy3wbdy85vy959n4x-sm-4547c1b9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z2H",
+   "position": 152,
+   "caption": "Email campaign sequence editor with lead parameters, email list, and message template preview.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppm61h0es2wdqs8nez-sm-351993af.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z2J",
+   "position": 153,
+   "caption": "Campaigns dashboard listing outreach sequences, delivery metrics, and draft statuses in a table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppvm47j8g9am4a7gmn-sm-6b1f8c4f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z2K",
+   "position": 154,
+   "caption": "Modal with template categories and template cards over workspace dashboard.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pphrk4x1bxp4x2tkh6-sm-76826be3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z2M",
+   "position": 155,
+   "caption": "CSV import setup screen with column mapping options and empty preview table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp7kc0p16fxkj4yb58-sm-76666fcd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJJ",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z2N",
+   "position": 156,
+   "caption": "CSV import interface with column matching configuration and empty data table preview.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppn4tc27j9zpz06dah-sm-4d369905.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJJ",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z2P",
+   "position": 157,
+   "caption": "CSV import mapper with mapped columns and populated table preview data.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppx7ga3cve5me2kyys-sm-7bbfc000.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJJ",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z2Q",
+   "position": 158,
+   "caption": "CSV column mapping screen with an added empty field and data preview table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppy947h0htcvj7kq64-sm-b66f6cb6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJJ",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z2R",
+   "position": 159,
+   "caption": "CSV import screen with a headline column added to configuration and preview.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppamh2cc09pmr9jvyv-sm-14d65d04.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJJ",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z2S",
+   "position": 160,
+   "caption": "CSV import modal showing fully mapped columns including headline with preview data.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppvk77n0zvtyy00qvf-sm-17fe6805.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJJ",
+    "01M4YAX04RW04A8TMKRKYJ2JRW",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z2T",
+   "position": 161,
+   "caption": "Data enrichment spreadsheet view with side panel offering enrichments and tools.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppgqc4rn6b3nf70rkp-sm-7333dfa4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z2V",
+   "position": 162,
+   "caption": "Home dashboard with a file list and an open contextual menu on a workbook item.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppys2vsww27k8s04d8-sm-80fee30b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z2W",
+   "position": 163,
+   "caption": "Delete confirmation dialog over the home dashboard for deleting a workbook file.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppq099nrcd440jm8ta-sm-a1919728.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z2X",
+   "position": 164,
+   "caption": "Home dashboard displaying a green toast notification confirming a resource was deleted.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppgxrxv20b1qg1cnbp-sm-d54728d7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z2Y",
+   "position": 165,
+   "caption": "Signals monitoring page featuring quick link cards and a table of automated signal events.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppd9dj9mkmwmtrkeyn-sm-7a2736fa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z2Z",
+   "position": 166,
+   "caption": "Campaigns dashboard listing email sequences with analytics metrics in a data table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppwk7aqk3r1wxdh2r3-sm-0b226dfa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z30",
+   "position": 167,
+   "caption": "AI agent creator with a natural language input box, template cards, and an empty agent list.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppdr1z7k4506m05crh-sm-fe23851d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z31",
+   "position": 168,
+   "caption": "AI agent creator showing a prompt input, template cards, and a table of configured agents.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppzek40y21atyjcnbb-sm-bb0917d5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M6B04309G4BRAMZKSNX27AGJ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z32",
+   "position": 169,
+   "caption": "Agent creation dashboard with natural language prompt input and template cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppd4mhd6cwqj9cgsrj-sm-74611100.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z33",
+   "position": 170,
+   "caption": "Model selection dropdown menu open over the AI agent creation form.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp1j94j9a16mwrg9nz-sm-a50a209b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z34",
+   "position": 171,
+   "caption": "Agent creation form showing the selected model and an upload files button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppjkhknr67gt6cyezh-sm-2abe5349.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z35",
+   "position": 172,
+   "caption": "Modal dialog for browsing and uploading files, Google Docs, or Notion pages.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppjxgf8gf320dj4p4g-sm-b6ce1c92.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z36",
+   "position": 173,
+   "caption": "Agent builder form with an attached PDF chip and an upload complete notification toast.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppztrmm7438zg58b3y-sm-069fe524.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z37",
+   "position": 174,
+   "caption": "Multi-pane AI agent editor with assistant reasoning, prompt instructions, and configuration.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp7b3xzmwmzmq54brk-sm-65a1bd6c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z38",
+   "position": 175,
+   "caption": "Agent editor workspace displaying JSON schema outputs and a green success toast.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pptrjwzcj0h2989976-sm-fde46edd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z39",
+   "position": 176,
+   "caption": "Full three-column agent editor showing assistant chat, prompt details, and output schema.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppv9fn93n1jaewbtb3-sm-26313f22.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGG",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z3A",
+   "position": 177,
+   "caption": "AI agent editor showing prompt details, configuration panel, and an open options dropdown menu.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppjksymwsnd6xa7n2g-sm-130d585e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z3B",
+   "position": 178,
+   "caption": "Modal dialog to save an AI agent as a new template with name and description input fields.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pph0h14dtj83jssn43-sm-36bc98fa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z3C",
+   "position": 179,
+   "caption": "Save template modal dialog with filled-in name and description text fields.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp7rtf2my1amzcj48g-sm-184b9c16.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z3D",
+   "position": 180,
+   "caption": "Agent builder workspace with a green toast notification confirming the template was saved.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pppbskjwt9qg16d0rp-sm-40a20d3b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z3E",
+   "position": 181,
+   "caption": "Agent testing view showing sample input variable rows ready to run against test outputs.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppem6xhr5tfzez5g1c-sm-abd70645.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFH",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z3F",
+   "position": 182,
+   "caption": "Testing panel showing live execution stream details and step logs while generating an output.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppjbgppksje7t6hff5-sm-00449be9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z3G",
+   "position": 183,
+   "caption": "Completed agent test output panel displaying generated email body, reasoning, and subject line.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp3hs9rmfwnnfqt8s0-sm-d932fcd8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z3H",
+   "position": 184,
+   "caption": "Modal dialog to add an AI agent to a table with column input mapping options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp7xx5cdcn7h6jz4zg-sm-238f5f82.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z3J",
+   "position": 185,
+   "caption": "Modal dialog to search and select a table from the workspace.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppzzpban31wfeh43w8-sm-050102c2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z3K",
+   "position": 186,
+   "caption": "Table picker modal showing folder navigation and an available table option.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppnmyswdp5fs1re2cw-sm-c21dda4e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z3M",
+   "position": 187,
+   "caption": "Table selection modal with a selected table indicated by a checkmark.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pphds3vg2vbd1hkf5p-sm-3aeafe7e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z3N",
+   "position": 188,
+   "caption": "Add agent to table modal with mapped input columns and confirmation button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp05x076ymv4hj2pdc-sm-181eef09.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z3P",
+   "position": 189,
+   "caption": "Spreadsheet view with an open sidebar to configure AI agent inputs and settings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppk0pabpgtcpv33qfg-sm-3e492e5a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z3Q",
+   "position": 190,
+   "caption": "Exports management page displaying an empty state with no exports yet.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp9sjswxed8tsanv63-sm-5000cf20.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z3R",
+   "position": 191,
+   "caption": "Exports page listing generated CSV files with export timestamps and expiration dates.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppms32snbpbqvgw3vp-sm-83aa6d7c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z3S",
+   "position": 192,
+   "caption": "Empty trash screen displaying a placeholder message with sidebar navigation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppv60608hcmcdg7qr7-sm-35d8bebb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSJ2"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z3T",
+   "position": 193,
+   "caption": "Trash list displaying deleted tables and files with a confirmation toast in the corner.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp7qrrne8ajm34m6xx-sm-091ea744.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSJ2"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z3V",
+   "position": 194,
+   "caption": "Trash item actions menu open with options to restore or permanently delete.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppa7f3gj7hfas4q0dc-sm-44a54903.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ2",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z3W",
+   "position": 195,
+   "caption": "Spreadsheet table view showing restored domain data with a success toast notification.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppm6z9g2gyk950v3bv-sm-2b68c044.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z3X",
+   "position": 196,
+   "caption": "Workspace home dashboard with user profile dropdown showing settings and sign out options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppkwt90e66nj3g970s-sm-738bf75d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z3Y",
+   "position": 197,
+   "caption": "Marketing landing page with value proposition headline and partner brand logos.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp5g2dq7nmfaeckthq-sm-5f7b9fbe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z3Z",
+   "position": 198,
+   "caption": "Workspace settings with inputs for workspace name, billing email, and workspace deletion option.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppvrka99pbfs5th8s9-sm-35383fb8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z40",
+   "position": 199,
+   "caption": "AI context settings with domain lookup and text areas for business context, ICP, and buyer personas.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppsq63bq10sq4ze9f1-sm-20de340e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6F87BTGHAFXHBTK9ZHM8Z41",
+   "position": 200,
+   "caption": "Team management table listing members, search input, role filters, and an invite button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp79k55dft6ed6eqcj-sm-f3eeb140.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KB5",
+   "position": 201,
+   "caption": "Connected accounts settings view with an empty state and a button to add a new connection.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppzjfcqmjdcykykvf6-sm-19d58e2e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KB6",
+   "position": 202,
+   "caption": "Web intent tracking settings showing an empty state and an option to connect a website.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppqnwt0fwasx0hc5wz-sm-3608cff7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KB7",
+   "position": 203,
+   "caption": "Plan and billing overview displaying current subscription tier, credit allowances, and payment method.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppqh3z9wcby258npre-sm-055857ad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEH"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KB8",
+   "position": 204,
+   "caption": "Workspace usage dashboard with progress meters for data credits and available actions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp23d5nbw4j5wqydyp-sm-608edbe3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KB9",
+   "position": 205,
+   "caption": "Referrals dashboard with shareable link, summary cards for leads and credits, and referral list.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp7aqjcw35s5zmfav0-sm-7f148265.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KBA",
+   "position": 206,
+   "caption": "List of data enrichment integrations with toggle switches and a search bar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp6mm2q0fbtqh0gt69-sm-4fd97b57.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KBB",
+   "position": 207,
+   "caption": "Ads settings page with a toggle to restrict ad sync enrichments to first-party data.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppz0ey0g8vcpxyg4rt-sm-496c176f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KBC",
+   "position": 208,
+   "caption": "AI context settings with an automated domain lookup tool and manual description fields.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppfw1waj0ft5z04abe-sm-0f936782.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KBE",
+   "position": 209,
+   "caption": "Invite members modal dialog with email input and role selector over team settings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppqvrcabdqzffa5h1m-sm-27474317.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KBF",
+   "position": 210,
+   "caption": "Invite members modal with an email input suggestions dropdown.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp4cw6dw3g8hnfj8r5-sm-33eb7a67.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KBG",
+   "position": 211,
+   "caption": "Invite members modal with an email address entered into the input field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppc2ahphjchvb6recm-sm-87f35699.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KBH",
+   "position": 212,
+   "caption": "Invite members modal with admin role selected from the permissions dropdown.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppdarv1rqs62a4mdxw-sm-250101cd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KBJ",
+   "position": 213,
+   "caption": "Team members list with a success toast notification confirming users invited.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppss066vrdn5g4ana5-sm-eb3e5893.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KBK",
+   "position": 214,
+   "caption": "Team members settings showing a list of workspace members and their roles.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppx3rzp7wbn93w10x5-sm-f3fa0eb1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KBM",
+   "position": 215,
+   "caption": "Team settings with member list and an open context menu showing an option to remove member.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp6ey0154ng0ye0gn6-sm-5fc32a53.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KBN",
+   "position": 216,
+   "caption": "Confirmation modal asking to confirm member removal from the workspace.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp5bkh3x0ekhxybgmn-sm-01778418.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KBP",
+   "position": 217,
+   "caption": "Team settings showing one remaining member with a green success toast notification at the bottom.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp5w7wwzp258wfemy0-sm-5c5e4a99.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KBQ",
+   "position": 218,
+   "caption": "Modal dialog listing integration services to connect to the workspace.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppne0tmhancwc6q1q5-sm-3afc86f3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KBR",
+   "position": 219,
+   "caption": "GitHub OAuth authorization page requesting permission to link an account.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pprc928weq0xemfv44-sm-4211a1a8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KBS",
+   "position": 220,
+   "caption": "Modal dialog to name and configure a newly connected GitHub account.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppwdky70pxv8ag4vbs-sm-875bd626.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KBT",
+   "position": 221,
+   "caption": "Modal dialog with an updated connection name for the GitHub account.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppt0szebgpnnjsrwzh-sm-0c390345.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KBV",
+   "position": 222,
+   "caption": "GitHub connections list showing the connected account and a green success toast.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp3vrdm75wezm7p3j6-sm-e5c9d377.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KBW",
+   "position": 223,
+   "caption": "Modal dialog prompting for a web intent connection name over an empty state settings view.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppk1j4v6qd18bydxpd-sm-ed02145d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KBX",
+   "position": 224,
+   "caption": "Create web intent connection dialog with a name entered and an active Continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pphh962sqb6yvvwbpz-sm-cabc1ab2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KBY",
+   "position": 225,
+   "caption": "Website connection setup page showing tracking script snippets, provider options, and filters.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp9a3xweq2pp3s8we2-sm-ce46d773.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KBZ",
+   "position": 226,
+   "caption": "Web intent settings page with credit spend limits, toggle options, and a success confirmation toast.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp8m91bhzn0pqfte5d-sm-9b98beba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KC0",
+   "position": 227,
+   "caption": "Web intent settings screen listing an active website connection awaiting incoming visitor data.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp6r1eph6n9c3cvy22-sm-d7358b46.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KC1",
+   "position": 228,
+   "caption": "Workspace usage table detailing credits and actions consumed across different tables and dates.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppdjn5b4spz3z590h0-sm-dfcedf8a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KC2",
+   "position": 229,
+   "caption": "Integrations usage table displaying credit consumption broken down by third-party data providers.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppqr8hndzg7mdj3db1-sm-449e63c0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KC3",
+   "position": 230,
+   "caption": "Workspace usage table in settings with filter options, credit counts, and expandable rows.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppqhbz48vw8rjbtqzs-sm-54e1d98f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ",
+    "01M6B04309G4BRAMZKSNX27AGP"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KC4",
+   "position": 231,
+   "caption": "Workspace usage table showing hovered list item with action buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppn1d3yg9mgk2js21v-sm-5c168b84.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KC5",
+   "position": 232,
+   "caption": "Modal dialog displaying a bar chart of data credits usage over time.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppbv7txnwyjsxyv3n9-sm-2d8f3f0a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KC6",
+   "position": 233,
+   "caption": "Modal dialog displaying column breakdown of cell counts, average costs, and credit usage.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppwrmdzf6r8dwbpefq-sm-87e25358.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KC7",
+   "position": 234,
+   "caption": "Modal dialog displaying run execution history with timestamps, descriptions, and data credits.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppnytvdtynd2c2earf-sm-5940a69e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KC8",
+   "position": 235,
+   "caption": "Usage history modal showing an open time range dropdown over a bar chart.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppayet7ypk7zee1y3y-sm-b34e412a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KC9",
+   "position": 236,
+   "caption": "Usage history modal displaying a daily aggregated bar chart of credits and actions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppyxmkvqjx9f82zrbw-sm-98e3f3bc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KCA",
+   "position": 237,
+   "caption": "Usage history modal showing an hourly aggregated bar chart with action and credit counts.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pptsa3jesh3zstznky-sm-7c900602.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KCB",
+   "position": 238,
+   "caption": "Usage history modal with stacked bar chart broken down by enrichment type.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp3047rv9vdnx8qr84-sm-db978083.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KCC",
+   "position": 239,
+   "caption": "Referrals page displaying referral link copied confirmation, summary cards, and empty state.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppvtrhz6z803j67497-sm-7f315aac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KCD",
+   "position": 240,
+   "caption": "Settings page for enrichments showing expandable integrations list with all toggles enabled.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppztr9j1f27h97jp3z-sm-acf11d37.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KCE",
+   "position": 241,
+   "caption": "Settings page for enrichments with partial status after disabling specific actions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp7s713xz5v5mdrcpn-sm-57df1f3d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KCF",
+   "position": 242,
+   "caption": "Profile settings tab showing name and email fields with an option to upload an avatar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppgf6me3333bz24rej-sm-0abc5522.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KCG",
+   "position": 243,
+   "caption": "Security settings tab displaying account creation details, password change, and logout options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp95pkvbapws7bhmfk-sm-37fccd1d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KCH",
+   "position": 244,
+   "caption": "API key settings tab displaying a masked API key with copy and regenerate options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp7s21ddfdka0nnd1k-sm-eac71e9c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KCJ",
+   "position": 245,
+   "caption": "Profile settings page showing an edit icon over the profile avatar placeholder.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp144wkj84ps9g4w3f-sm-961058ee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KCK",
+   "position": 246,
+   "caption": "Modal dialog for uploading a profile image or selecting an avatar icon.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pphwfg42ahprqz5xce-sm-bade547e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KCM",
+   "position": 247,
+   "caption": "Modal dialog previewing an uploaded profile photo with a save changes button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppc03rjw0e2dvcf7qx-sm-ca5b2c32.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KCN",
+   "position": 248,
+   "caption": "Profile settings page with updated avatar and an account successfully updated confirmation toast.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppmvg15ehx2z3frsrc-sm-0d3ceecf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KCP",
+   "position": 249,
+   "caption": "Profile settings page showing the updated user avatar and profile details.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppgjzbdjz05hq12e4t-sm-c6fa2d1c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KCQ",
+   "position": 250,
+   "caption": "Account details settings page with profile photo upload, name and email input fields, and a save button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppwevzp8118sbdda50-sm-49c65269.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KCR",
+   "position": 251,
+   "caption": "User profile settings screen displaying a confirmation toast stating account successfully updated.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp8j1mvz91kvav4r98-sm-9cd6852f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KCS",
+   "position": 252,
+   "caption": "Split sign-in page with social login buttons, an email field, and product feature illustration.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp5reh95j4xrjt8cjp-sm-32c335e8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KCT",
+   "position": 253,
+   "caption": "Sign-in screen showing an entered email address and a continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppmjzf40zj4npj8t4h-sm-5c0a3d85.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KCV",
+   "position": 254,
+   "caption": "Sign-in step prompting for account password with a forgot password link.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppnszf0nba14vv358p-sm-ca3b9116.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KCW",
+   "position": 255,
+   "caption": "Sign-in form with masked password filled in and a continue button ready to submit.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppr5cf2tzwtgneyxnn-sm-a6589188.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KCX",
+   "position": 256,
+   "caption": "Sign-in page displaying an unable to login error message below the password field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppak769nmqsteehe08-sm-02940100.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KCY",
+   "position": 257,
+   "caption": "Workspace home dashboard featuring an AI prompt bar, quick action tiles, and a list of files in a table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppmqm2w6a2sbj41xg2-sm-9960666d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KCZ",
+   "position": 258,
+   "caption": "Card prompt to request a password reset link by entering an email address.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pppqyxj5444vj7e92v-sm-4896b1bf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KD0",
+   "position": 259,
+   "caption": "Password reset request card with the user's email address entered.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppk8mdww2ppkv72ayr-sm-d9c10514.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KD1",
+   "position": 260,
+   "caption": "Notification card confirming that a password reset link has been sent to the user's email.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp30kq06sebmjv9k4y-sm-47c9a9a1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KD2",
+   "position": 261,
+   "caption": "Form card to create and confirm a new password with character requirement guidelines.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppb99zkf8qr359ep10-sm-52599889.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KD3",
+   "position": 262,
+   "caption": "Password reset form with filled password inputs and validated requirement checks.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/ppqd528frsm00adekz-sm-7080194d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M6F8NDGW6V365PQ33CHW4KD4",
+   "position": 263,
+   "caption": "Confirmation card indicating the password was reset successfully, with a button to log in.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E530QG1KJBZAPF1KTN0C41/pp8940e229fchmmqqx-sm-909dc2ee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  }
+ ]
+}

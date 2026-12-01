@@ -1,0 +1,27 @@
+# Tag: Split hero
+
+21 designs, newest first. [All tags](README.md)
+
+| Design | Section › Category | Type | Creator | Files |
+|---|---|---|---|---|
+| **Portraits of Light and Stillness Editorial Grid Layout** | Sites › Media and Editorial | image | [Georgi](https://x.com/GotinGeorgiG) | [image](../media/designs/01M50VDY44T7CHSWC263ZWQ1KN/imagemd-0e349848.webp) · [meta](../media/designs/01M50VDY44T7CHSWC263ZWQ1KN/meta.json) |
+| **Agentmail AI Email Infrastructure Landing Page** | Sites › Developer Tools and Docs | image | [Emir Ayaz](https://x.com/emirayaaz) | [image](../media/designs/01M50VAYF0H66N1BTG3GY334SR/imagemd-72c48676.webp) · [meta](../media/designs/01M50VAYF0H66N1BTG3GY334SR/meta.json) |
+| **Photly Photon Optimization Hero** | Sites › Deep Tech | video | [Kosta](https://x.com/MotreskuKosta) | [video](../media/designs/01M50QS31NDTN95TNSBSR10Q7G/mp4-2a868a97.mp4) · [meta](../media/designs/01M50QS31NDTN95TNSBSR10Q7G/meta.json) |
+| **Clean Energy Software Hero Section** | Sites › Deep Tech | image | [Tony](https://x.com/Tony_dsgn) | [image](../media/designs/01M508TP0D3X743FWSC5NGZZ9Y/imagemd-668a4c79.webp) · [meta](../media/designs/01M508TP0D3X743FWSC5NGZZ9Y/meta.json) |
+| **Cinematic Film Studio Hero Section** | Sites › Agency and Studio | image | [Marto Mads](https://x.com/martomads) | [image](../media/designs/01M5064NN08309ZSPXWNQAZQFD/imagemd-f25ccc03.webp) · [meta](../media/designs/01M5064NN08309ZSPXWNQAZQFD/meta.json) |
+| **Editorial Hero Section with Column Grid System** | Sites › Media and Editorial | image | [Georgi](https://x.com/GotinGeorgiG) | [image](../media/designs/01M504Q8XP8KKNBKG09E1JP976/imagemd-bf9a29eb.webp) · [meta](../media/designs/01M504Q8XP8KKNBKG09E1JP976/meta.json) |
+| **Minimal SaaS Productivity Hub Landing Hero** | Sites › SaaS | image | [Amina Akhtar](https://x.com/builtbyamina) | [image](../media/designs/01M503RRYY3WDMA0G6FPC2HDD3/imagemd-fb893bf9.webp) · [meta](../media/designs/01M503RRYY3WDMA0G6FPC2HDD3/meta.json) |
+| **Minimalist Dark SaaS Hero Section** | Sites › SaaS | image | [Cedrik Stephen](https://x.com/cedrikstephen) | [image](../media/designs/01M501DATX9TH2H7VVQ0ZVT4FM/imagemd-b3bb2687.webp) · [meta](../media/designs/01M501DATX9TH2H7VVQ0ZVT4FM/meta.json) |
+| **Minimal AI Sign Up Screen with Glass Flower** | Apps & Screenshots › AI | image | [Santu](https://x.com/santu_design) | [image](../media/designs/01M4ZR07E9DN8WT5YY8NW694CF/imagemd-ebb2adb3.webp) · [meta](../media/designs/01M4ZR07E9DN8WT5YY8NW694CF/meta.json) |
+| **Endex Financial AI Hero and Particle Preloader** | Sites › AI | video | [Basit A. Khan](https://x.com/basit_designs) | [video](../media/designs/01M4ZCZQHT0K8MGHDYB4WG3F6F/mp4-1baecac7.mp4) · [meta](../media/designs/01M4ZCZQHT0K8MGHDYB4WG3F6F/meta.json) |
+| **Elsa AI Crypto Copilot Landing Page** | Sites › AI | video | Maxim Kuznetsov | [video](../media/designs/01M4ZA1SF2Q300ZZ21BX6GNYC5/mp4-2cb76cd0.mp4) · [meta](../media/designs/01M4ZA1SF2Q300ZZ21BX6GNYC5/meta.json) |
+| **Sustainable AI Tech Landing Page Hero** | Sites › AI | video | [Basit A. Khan](https://x.com/basit_designs) | [video](../media/designs/01M4Z8PN3BAV72VQDBCKCE4PGM/mp4-1c57c3b6.mp4) · [meta](../media/designs/01M4Z8PN3BAV72VQDBCKCE4PGM/meta.json) |
+| **Illustrated 3D Studio Hero Section** | Sites › Agency and Studio | video | [BenjaminUIX](https://x.com/BenjaminUIX) | [video](../media/designs/01M4Z2GH37F17CZEP79TZW996J/mp4-03a253e5.mp4) · [meta](../media/designs/01M4Z2GH37F17CZEP79TZW996J/meta.json) |
+| **AI Platform Hero Section with Animated Harmonic Wireframe** | Sites › AI | video | [Roman Tesliuk](https://x.com/RomaTesla) | [video](../media/designs/01M4YW457QJQ5Y9GR13MH1BQ3Q/mp4-4d41910b.mp4) · [meta](../media/designs/01M4YW457QJQ5Y9GR13MH1BQ3Q/meta.json) |
+| **Dark Mode Hero Section with Interactive Particle Grid** | Sites › Agency and Studio | video | [Himawan](https://x.com/adamhmwn) | [video](../media/designs/01M4XXWHY979DE6NQDGSE52AT8/mp4-c2b8d0f9.mp4) · [meta](../media/designs/01M4XXWHY979DE6NQDGSE52AT8/meta.json) |
+| **Interactive Jelly Segmented Control and Audio Player** | UI Elements › Segmented Controls and Tabs | video | [Lorenzo Dossi](https://x.com/lorenzodossi) | [video](../media/designs/01M4WMZEHG86M3H42TDZGNNA9W/mp4-c06ea041.mp4) · [meta](../media/designs/01M4WMZEHG86M3H42TDZGNNA9W/meta.json) |
+| **Writer** | Sites › SaaS | video | [Writer](https://writer.computer/) | [video](../media/designs/01M4S1YB7Q30WP4Z0QKB27DX36/mp4-8fefd3bc.mp4) · [meta](../media/designs/01M4S1YB7Q30WP4Z0QKB27DX36/meta.json) |
+| **Placing the light** | Apps & Screenshots › Design Tools | video | [Alex Liashenko](https://x.com/alx_mindset) | [video](../media/designs/01M4QE7YXY9RQ9XEA3YCVD51Y0/mp4-4d5d98a0.mp4) · [meta](../media/designs/01M4QE7YXY9RQ9XEA3YCVD51Y0/meta.json) |
+| **Faculty Department** | Sites › Media and Editorial | video | [Faculty Department](https://facultydept.com/) | [video](../media/designs/01M4HHX69A98NG5X80AY0W45H8/mp4-5307922a.mp4) · [meta](../media/designs/01M4HHX69A98NG5X80AY0W45H8/meta.json) |
+| **TwelveLabs** | Graphic › Social Media Graphics | image | — | [image](../media/designs/01M4GK1XHPC6A86VEQ94VXYZPF/imagemd-63bdd701.webp) · [meta](../media/designs/01M4GK1XHPC6A86VEQ94VXYZPF/meta.json) |
+| **Project Becoming** | Graphic › Posters | video | [Akinbinu Akintayo](https://x.com/47thegreat_) | [video](../media/designs/01M4ARY7MAYF9Y6KQA8AN1W6BR/mp4-c335fe89.mp4) · [meta](../media/designs/01M4ARY7MAYF9Y6KQA8AN1W6BR/meta.json) |

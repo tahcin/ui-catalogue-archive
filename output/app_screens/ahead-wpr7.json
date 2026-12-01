@@ -1,0 +1,3079 @@
+{
+ "slug": "ahead-wpr7",
+ "name": "Ahead",
+ "platform": "mobile",
+ "pixlpin_url": "https://pixlpin.com/apps/ahead-wpr7",
+ "screen_count": 222,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A4V",
+   "position": 1,
+   "caption": "Mindfulness breathing intro with a character illustration.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp7gs8g76sxcgcgtv7-sm-88adda4d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSDY",
+    "01M4YAQY86RV15AGB8FWMYRSE1"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A4W",
+   "position": 2,
+   "caption": "Intro screen displaying app accolades, member count, and awards.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp55kj0ez3fmeykh9j-sm-67eb652d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A4X",
+   "position": 3,
+   "caption": "Commitment prompt with an avatar and an empty drawing box to make a promise.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppk66vnyjzveydqsas-sm-cf980a7c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFB"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A4Y",
+   "position": 4,
+   "caption": "Checkmark drawn in the canvas box confirming personal commitment.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppywy2k0f7erer6zj9-sm-477f3a45.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFB"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A4Z",
+   "position": 5,
+   "caption": "Confetti animation confirming promise commitment submission.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppqwgm23qpee3x0zqd-sm-3bc2518e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSG4"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A50",
+   "position": 6,
+   "caption": "Landing screen with mascot illustration and options to get started or log in.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp00trwfz8eexykwax-sm-77e37fff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE1"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A51",
+   "position": 7,
+   "caption": "Sign-up bottom sheet with Google, Apple, and email options over a welcome screen.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp7wsjbr663vw2j8em-sm-1b345a1b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE1"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A52",
+   "position": 8,
+   "caption": "Sign-up form with input fields for first name, email address, and password.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppws3q5p4abdz1ga2a-sm-18253bb5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A53",
+   "position": 9,
+   "caption": "Sign-up form showing filled name and email with validation checkmarks and password error.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pppcdze0b4w9hrw969-sm-eeaa3015.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A54",
+   "position": 10,
+   "caption": "Sign-up form with all fields validated and an active Sign up button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppw1e34gm9rfq7esww-sm-e61e81e6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A55",
+   "position": 11,
+   "caption": "Sign-up form displaying a playful animated character interacting with the submit button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppjmewagadestscpmd-sm-4599ef68.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A56",
+   "position": 12,
+   "caption": "Feature explanation screen displaying scientific credibility and university endorsements.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp7ghg44ftreg4k1kc-sm-dabd789f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A57",
+   "position": 13,
+   "caption": "Informational screen explaining the fair trial policy with a comparative illustration.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pphw4xpgzjj8ws98c5-sm-95208fc0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEM"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A58",
+   "position": 14,
+   "caption": "Introductory screen for personalization with an illustration and privacy notice.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppdazj0j8fz21m705f-sm-69ea0a38.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A59",
+   "position": 15,
+   "caption": "Goal selection screen during onboarding with a vertical list of improvement areas.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppbdfyh8ac8mj8hnyg-sm-4ef17e0b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A5A",
+   "position": 16,
+   "caption": "Selected goal option highlighting peace of mind with a forward navigation arrow.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppbq4f38gkqsvymvsa-sm-3a536654.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A5B",
+   "position": 17,
+   "caption": "Behavioral quiz question with a mascot illustration and an interactive slider.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp8zt2f9smh7a8t030-sm-f2f3c696.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A5C",
+   "position": 18,
+   "caption": "Personality question showing the slider dragged toward staying cool with a next button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp1r6rdk5c6breyf5n-sm-68507184.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A5D",
+   "position": 19,
+   "caption": "Informational mid-quiz card providing psychological tips about noticing triggers.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp12nxrxsqbsgdqnec-sm-168843c7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A5E",
+   "position": 20,
+   "caption": "Assessment question about handling work stress with a slider scale and mascot.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pprymkbpacnrtb24va-sm-99b8907f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A5F",
+   "position": 21,
+   "caption": "Daily investment time options with a disabled continue button and motivational tip.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppm3cd9nfrqactjzkj-sm-192adf13.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A5G",
+   "position": 22,
+   "caption": "Selected daily time goal option with an active purple continue button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppdw6f6nfrg19p0j0d-sm-01858542.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A5H",
+   "position": 23,
+   "caption": "Age range selection list with options from 17 or younger to 55 or older.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp8mehhd2ev7vf19yt-sm-ca35429d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A5J",
+   "position": 24,
+   "caption": "Age range selection with the 30 to 34 option highlighted and a floating forward arrow button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppbraz468pcznnkb3t-sm-fd14332c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A5K",
+   "position": 25,
+   "caption": "Emotional state assessment question with ghost illustration holding a candle and list of options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppeag5fs5h7tsf6ng5-sm-6e7d7227.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A5M",
+   "position": 26,
+   "caption": "Emotional assessment with the I'm okay right now option selected and a floating continue arrow button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pprwe8nzpwat8yhbrm-sm-652d850d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A5N",
+   "position": 27,
+   "caption": "Tracking permission pre-prompt explanation with a cute ghost character and a Got it! button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppazv0c7j7tdjvqb15-sm-73abc4e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A5P",
+   "position": 28,
+   "caption": "Answer analysis progress with an animated character holding an hourglass and multiple progress bars.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppf5vb0nzffzz2gdc2-sm-868d12c7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A5Q",
+   "position": 29,
+   "caption": "Mind map results screen featuring a radar chart, superpower and growth area cards, and a Continue button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp7erka2szr4s4d8p9-sm-7fbcb141.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A5R",
+   "position": 30,
+   "caption": "Course journey recommendation screen with selected slots and cards for Anger, Confidence, and Anxiety.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppqm8kvrd2rdbk2bya-sm-b5ef74f7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A5S",
+   "position": 31,
+   "caption": "Grid of recommended journeys with character illustrations and add buttons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pptj56nm39h3vkt2xz-sm-b4fa3de1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A5T",
+   "position": 32,
+   "caption": "Multi-selection grid of emotional challenges to overcome.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppey32jczz3atye59d-sm-f0d88d4c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A5V",
+   "position": 33,
+   "caption": "Questionnaire with selected challenge options highlighted in purple outlines.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppd7cz8b46t7hmms2e-sm-b2d413a5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A5W",
+   "position": 34,
+   "caption": "Single-choice prompt asking which selected issue to tackle first.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp4tdptjc2s72jt5sj-sm-f0faad07.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A5X",
+   "position": 35,
+   "caption": "Personalized welcome screen featuring a flying ghost character illustration.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppky0tnfaacy3dq1gd-sm-84f4bcdc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A5Y",
+   "position": 36,
+   "caption": "Mind map results screen displaying a radar chart and highlighted personality insights.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppj7hxhah7ypfmws9m-sm-940ce893.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A5Z",
+   "position": 37,
+   "caption": "Catalog of journey topics with illustrative cards and add buttons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp0trb96nvd1rd2954-sm-d0755417.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A60",
+   "position": 38,
+   "caption": "Onboarding screen highlighting academic research backing with university logos and a continue button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pph2y7dcyvdzmz18gd-sm-375e41dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A61",
+   "position": 39,
+   "caption": "Onboarding screen showing emotional progress stats with a comparison chart and a user review testimonial.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppb4nav7hwgzst5jvh-sm-63d8f3a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A62",
+   "position": 40,
+   "caption": "Carousel screen displaying member results chart and a review card with page dots below.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppjhc20g5swmmkv1fs-sm-4114ab6a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSHF",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A63",
+   "position": 41,
+   "caption": "Commitment prompt asking to draw a happy face in a blank drawing canvas area.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppwgd7rd58j61kadpz-sm-04d755bd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFB"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A64",
+   "position": 42,
+   "caption": "Commitment step showing a drawn smiley face in the input box and an active commit button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pphjdyknp8war2ndb9-sm-8fc2511f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFB"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A65",
+   "position": 43,
+   "caption": "Reminder permission prompt explaining notification benefits with action buttons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppw839xk91qsek58sy-sm-664e9fc4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEF",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A66",
+   "position": 44,
+   "caption": "Subscription paywall with benefits list, design award badge, rating stars, and free trial CTA.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pptfme9z4fkmhfsdsv-sm-6e74026f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A67",
+   "position": 45,
+   "caption": "Trial reminder notice with a cartoon character holding a bell and a button to continue.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppxd7sg3z5fksp2aka-sm-858d3b3c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A68",
+   "position": 46,
+   "caption": "Trial customization screen with timeline steps and options to select a 7-day or 30-day trial.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pprsq7meydwwts6g6f-sm-06340fe4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A69",
+   "position": 47,
+   "caption": "Bottom sheet modal displaying membership plans with yearly, 3-month, and lifetime pricing.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp5pbkcpmvyd5f1d1m-sm-d99040af.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A6A",
+   "position": 48,
+   "caption": "Design your trial screen with a central loading spinner overlay.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp0052nn08t7eeey30-sm-6aa74d0a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A6B",
+   "position": 49,
+   "caption": "Prompt requesting notification permissions with an illustration of a flag on a hill.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp6n846nnvvxtjx1z9-sm-fbeb515d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEF",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A6C",
+   "position": 50,
+   "caption": "All set confirmation screen with a green checkmark and starry background.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppnvw1ez8wzmechyax-sm-674cc94e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A6D",
+   "position": 51,
+   "caption": "Commitment dialog with a cheerleader character introducing daily journey activities.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pptej5hwkzkatjy7p2-sm-ab5f6f13.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A6E",
+   "position": 52,
+   "caption": "Gamified journey map with sequential level nodes, river landscape, and coach mark bubble.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppnzz9ks8vctrp5s72-sm-c4bf9263.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDF",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A6F",
+   "position": 53,
+   "caption": "Learning journey roadmap with numbered steps and an illustrated squirrel badge on an outdoor landscape.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppymtnhsq8npr589p9-sm-b730e8f0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A6G",
+   "position": 54,
+   "caption": "Gamified learning path showing an animated sun mascot emerging from clouds in a river landscape.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppgawext0czg7y4xe3-sm-b59d3360.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A6H",
+   "position": 55,
+   "caption": "Activity preview card showing topic summary, reading time, sources, and a button to start.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppr56tck7zc4qwyma0-sm-6f60173e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A6J",
+   "position": 56,
+   "caption": "Introductory reading step in a lesson with progress bar and a ready confirmation button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pper33r95e9vy4zz06-sm-353c3055.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A6K",
+   "position": 57,
+   "caption": "Single-choice reflection question with two selectable answer tiles.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppen53z8n30jdtgzsp-sm-a5148ba3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A6M",
+   "position": 58,
+   "caption": "Loading state displaying an animated character and feedback text after answering.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp1hxgva4ebtgjefve-sm-4f880009.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A6N",
+   "position": 59,
+   "caption": "Multiple choice quiz question with one selected answer.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppq5w5j6wzqvzttvh8-sm-3f28bcb2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A6P",
+   "position": 60,
+   "caption": "Success feedback bottom sheet confirming a correct quiz answer.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp4n15gyxk2x5jg8vm-sm-ce1f7741.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A6Q",
+   "position": 61,
+   "caption": "Fill-in-the-blank recap exercise showing available word choices at the bottom.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppcz0nrq7cyf7mb9kj-sm-adb37515.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A6R",
+   "position": 62,
+   "caption": "Fill-in-the-blank exercise with an inserted word and a Check validation button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppybpxs4bpnsnfyxk5-sm-0165a588.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A6S",
+   "position": 63,
+   "caption": "Fill-in-the-blank quiz recap question with word bank options and a try again bottom sheet.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppm1y99h51rgpx899a-sm-4714eca9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A6T",
+   "position": 64,
+   "caption": "Lesson screen introducing a personal collection of insecurity signs with a character illustration.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pppt64pegy7wrxr656-sm-c7538a39.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A6V",
+   "position": 65,
+   "caption": "Interactive lesson instruction screen with an animated character and bulleted action steps.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppyzrcwpdy0vena0dq-sm-a09cf874.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A6W",
+   "position": 66,
+   "caption": "Question card in a lesson asking to identify insecurity signs with Yes and No choices.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppbsrwv9rnsbtdq7gn-sm-d62aa4ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A6X",
+   "position": 67,
+   "caption": "Exercise summary screen displaying a collection of selected insecurity signs as chips.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppya5e3bwfkjsj5nt6-sm-068009a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A6Y",
+   "position": 68,
+   "caption": "Tip screen showing advice on pairing habit practice with daily routines beside an illustration.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppfx828bcmywxqgpet-sm-84305638.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A6Z",
+   "position": 69,
+   "caption": "Article sources sheet listing external psychology references with title and author details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppjdy32gbg4q1ccae8-sm-5e072bb8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSH2"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A70",
+   "position": 70,
+   "caption": "Educational quote screen displaying a banner confirmation that content was saved to Toolkit.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp0k7xb1e5db0a14n2-sm-b797abb3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A71",
+   "position": 71,
+   "caption": "Lesson card with a text prompt, top progress bar, bookmark icon, and call-to-action button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp9ckxffvcrx18e36q-sm-f330ee69.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A72",
+   "position": 72,
+   "caption": "Social share preview card featuring a lesson quote and quick share options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pph69wr52w5smghcv5-sm-88c3fc70.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A73",
+   "position": 73,
+   "caption": "Daily habit selection list with emojis and a top progress bar.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp1g20ehw6ae5fccmy-sm-6e524162.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A74",
+   "position": 74,
+   "caption": "Time picker for setting a daily reminder with a push notification preview.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pphj7e6z36h9exdvzg-sm-ec9c5977.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJA",
+    "01M4YAQY86RV15AGB8FWMYRSJF"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A75",
+   "position": 75,
+   "caption": "Time picker adjusted to 7:00 AM with a confirmation button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppwq2661czzahyqgp3-sm-6838f824.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJA",
+    "01M4YAQY86RV15AGB8FWMYRSJF"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A76",
+   "position": 76,
+   "caption": "Confirmation screen with cheerful ghost characters celebrating saved choices.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppyyks68m1y0jbyma9-sm-66c75b0d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A77",
+   "position": 77,
+   "caption": "Activity completion summary with a trophy illustration and feedback rating thumbs.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppktpqrt9p4jpegkw4-sm-f2ebd33b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSG4"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A78",
+   "position": 78,
+   "caption": "Minimal loading animation featuring a flame graphic.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppngbqae8pkma5yfvf-sm-9e158208.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A79",
+   "position": 79,
+   "caption": "Streak tracking screen showing day one completed and weekly tracker dots.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp0v6jyr9akds4bnzm-sm-cd78b9bc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A7A",
+   "position": 80,
+   "caption": "Confetti overlay celebrating earned XP and emotion skill level up.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppxkdyctjpr4s7dbhn-sm-621549c0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG4",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A7B",
+   "position": 81,
+   "caption": "XP reward summary after completing a lesson, showing earned points and progress toward the next level.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppd83kdv78g6rat5q5-sm-75883a53.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A7C",
+   "position": 82,
+   "caption": "Level unlocked celebration featuring an illustrated character wearing a monocle.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp9twm3qtn7rtrw51c-sm-4840eb0f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A7D",
+   "position": 83,
+   "caption": "Reward selection screen displaying three treasure chests on a purple background.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppc09yjxc1ahvqma10-sm-428dcdf4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A7E",
+   "position": 84,
+   "caption": "Treasure box selection prompt with three treasure chest illustrations on a purple background.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp4v66w1wqk8tejf2m-sm-b686680c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A7F",
+   "position": 85,
+   "caption": "Reward unlock screen displaying a meme card with confetti and a cute ghost character.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppevpdeh1f0vaah9pm-sm-d5af80d4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSG4"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A7G",
+   "position": 86,
+   "caption": "Unlocked reward screen displaying a cat meme and confetti celebration.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp0hats3vb26q8ctbq-sm-5e4cfb92.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSG4"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A7H",
+   "position": 87,
+   "caption": "Full screen overlay displaying an enlarged cat meme.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppesfpdf5za9atdsc0-sm-e9e68f33.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A7J",
+   "position": 88,
+   "caption": "App satisfaction prompt in a bottom sheet overlaying a learning roadmap.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppw9p46qhj6ykv3ner-sm-f6811122.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A7K",
+   "position": 89,
+   "caption": "Learning path map with numbered step bubbles, progress tracker, and bottom navigation bar.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppp0ntbb2ws5423hj6-sm-e7317a9a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A7M",
+   "position": 90,
+   "caption": "Interactive journey map with path steps, a prompt bubble, and an egg surprise.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp310rpnk9pq00xjb0-sm-2afbe1c0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A7N",
+   "position": 91,
+   "caption": "Popup celebration overlay announcing an unlocked travel buddy with confetti.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp2dtm9xqttwht9zbh-sm-b43a3af2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSG4",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A7P",
+   "position": 92,
+   "caption": "Modal celebrating an unlocked chipmunk character with an inspiring quote and continue button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp3frn7arzw0rsdeaf-sm-2dfc8228.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A7Q",
+   "position": 93,
+   "caption": "Share card preview showing the unlocked chipmunk character and social sharing options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppfb4sky6tdz5ek71a-sm-637229f7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A7R",
+   "position": 94,
+   "caption": "Share screen displaying a quote card over a scenic background with share options below.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppp5a1hqn7gmq6x1x8-sm-3862a0b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A7S",
+   "position": 95,
+   "caption": "Dropdown menu allowing selection between different mental health focus areas.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppf624dkm3nezyd2n9-sm-7af08efd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A7T",
+   "position": 96,
+   "caption": "Journey screen loading skeleton placeholders with a weekly day-picker row at the top.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppcdjkwpf4hz81tz91-sm-d0a4d572.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDC",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A7V",
+   "position": 97,
+   "caption": "Procrastination journey home view with level 1 lesson cards and weekly progress track.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppy2kjk2y9g7vxcp4x-sm-859747bd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A7W",
+   "position": 98,
+   "caption": "Character prompt asking if the user will return tomorrow with a tap action.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppw332s8vab2apwsqb-sm-4b66cb36.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A7X",
+   "position": 99,
+   "caption": "Mascot winking and giving a thumbs up with a farewell message bubble.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp1tvjxtme0f6epdhs-sm-0c55ca36.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M506X2ER3X09J5MRDQWP9A7Y",
+   "position": 100,
+   "caption": "Home screen showing learning levels, mood categories, and overall journey progress.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pprs2yzv123xcjeepp-sm-4f681462.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETC6",
+   "position": 101,
+   "caption": "Techniques tab featuring technique of the day and categories to explore.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppgtr6h2ew92fq8d5d-sm-3227668a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETC7",
+   "position": 102,
+   "caption": "Techniques overview showing daily recommendation, saved favorites, and categories.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppjdhhbrj12zmnx694-sm-aee3d4c2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETC8",
+   "position": 103,
+   "caption": "Category cards grid with completion counts for managing stress and anxiety.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp8jjfzgvgvg0r3j3j-sm-53dd15aa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETC9",
+   "position": 104,
+   "caption": "Mindfulness exercise card with prompt text, reflection input, and progress bar.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppfegsrq6vt1dzfjgr-sm-16fd586e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETCA",
+   "position": 105,
+   "caption": "Thought exercise screen with worry check prompt and an empty reflection note field.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppwb89s4qkxq5f63bv-sm-f835c591.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSHK"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETCB",
+   "position": 106,
+   "caption": "Lesson screen with thought inquiry prompt and typed text in the reflection input box.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppqqypcgvc18bw3ans-sm-155a892e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSF6",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHK"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETCC",
+   "position": 107,
+   "caption": "Selection screen offering mantra options in vertical list cards with a completion button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp3dsqt1by10fhd023-sm-3506b80f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETCD",
+   "position": 108,
+   "caption": "Mantra choice screen showing a highlighted card selection and a confirmation button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp826bwft4n089pte0-sm-9954c03a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSF6",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETCE",
+   "position": 109,
+   "caption": "Completion screen featuring a crowned trophy character and emoji feedback rating options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp1b0e3jaf6f92kbk4-sm-ec00a57d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETCF",
+   "position": 110,
+   "caption": "Mindfulness exercise step with text prompt, note input field, and software keyboard open.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppca399dd5gzwvzr8g-sm-6fd67bd0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSHK"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETCG",
+   "position": 111,
+   "caption": "Text typed into a realization note input during an anxiety management exercise.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pprvcr87pqvpwyh0t3-sm-58e67516.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSHK"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETCH",
+   "position": 112,
+   "caption": "Lesson screen displaying a top banner confirmation that notes have been saved.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppxkbsh34vpn035tsn-sm-808dcd21.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETCJ",
+   "position": 113,
+   "caption": "Step 2 of a reality-check technique showing thought prompt and an optional note field.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppkyx40yhshtmeahw8-sm-78b6c782.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETCK",
+   "position": 114,
+   "caption": "Technique screen showing a top toast notification confirming the exercise is favorited.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppb709vvxfdakyx0g9-sm-9f2f4a7e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETCM",
+   "position": 115,
+   "caption": "Step 2 of an exercise with filled favorite heart icon in the navigation bar.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp1bs0kgd3sha7zp66-sm-c35cfb67.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSFD"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETCN",
+   "position": 116,
+   "caption": "Feedback bottom sheet over a trophy illustration asking what the user loved about the technique.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppr16kbrfwacsb32b1-sm-6c89dcfb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETCP",
+   "position": 117,
+   "caption": "Feedback bottom sheet with entered text and an active keyboard.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppgrp3kqehkx3x1mdw-sm-534e69a5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETCQ",
+   "position": 118,
+   "caption": "XP earned confirmation screen displaying self-control progress and a continue button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp4cxa0ce7c1qefygn-sm-cc37f650.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETCR",
+   "position": 119,
+   "caption": "Techniques list with a bottom overlay asking to explore emotional situation exercises.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp7vp579hzr6z21sxr-sm-d3ea1af7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETCS",
+   "position": 120,
+   "caption": "Techniques screen with a bottom sheet offering guidance on saving exercises.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppf8ke8k6apc7sp1qf-sm-0f09aa66.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETCT",
+   "position": 121,
+   "caption": "Techniques catalog showing category tabs and a featured card.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppwp65j48915g8g3re-sm-bdbf5d1b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETCV",
+   "position": 122,
+   "caption": "Techniques screen with horizontally scrolled category tabs.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppf92azy5trmrtsrk4-sm-7336ca71.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETCW",
+   "position": 123,
+   "caption": "List of technique cards under the acting insecurely category.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppaxxfwp43wcwqxxhx-sm-7606fc9d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETCX",
+   "position": 124,
+   "caption": "Techniques overview page with favorite practices, journey progress, and category cards.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppa3nt14g1an3m4jwd-sm-f14c59ed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETCY",
+   "position": 125,
+   "caption": "Procrastination category page showing a technique of the day card and a grid of topic cards.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pprr4r4ahtp4s60wff-sm-883218fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETCZ",
+   "position": 126,
+   "caption": "Greeting screen introducing an AI companion with an animated avatar illustration.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppqay867x71svg673x-sm-b98b2d23.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETD0",
+   "position": 127,
+   "caption": "Introduction transition screen describing the companion as an empathetic AI.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pprhxt12smkgc5h6bd-sm-ab2c588b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETD1",
+   "position": 128,
+   "caption": "AI chatbot main screen with an avatar face, text input bar, microphone button, and tabs.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppxg6421cmyzjxzj8q-sm-0117a800.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETD2",
+   "position": 129,
+   "caption": "Insights conversation history screen showing a saved chat card under the insights tab.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppx4acj0xkzrkvq6gx-sm-554aae20.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETD3",
+   "position": 130,
+   "caption": "Centred supportive message on a light purple background creating a calm transition space.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp6x57jzj5km0s1kd3-sm-eec01d8d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETD4",
+   "position": 131,
+   "caption": "Card introducing a guided breathing exercise with a cute ghost illustration and launch button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppt9z9r0jehdccmyck-sm-6bb4b3c1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETD5",
+   "position": 132,
+   "caption": "Breathing exercise intro screen with a calming animated character and duration selectors.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp67wxk0ftk05rhp87-sm-469a0723.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETD6",
+   "position": 133,
+   "caption": "Active breathing guidance screen prompting to breathe in deeply with duration chips.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp6a1y86p8x0y635j5-sm-207babbd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETD7",
+   "position": 134,
+   "caption": "Exercise card displaying breathing technique details with a Done button in the header.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppqnf5azrkjac9w31h-sm-684b41c2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETD8",
+   "position": 135,
+   "caption": "AI therapy chat interface offering multiple choice reply chips and text input bar.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp77r3k22t402drfyx-sm-3efdd558.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETD9",
+   "position": 136,
+   "caption": "Chat bot conversation showing user response and an analyzing status indicator.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp81bzgkjyxfcsv5r7-sm-983b862d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETDA",
+   "position": 137,
+   "caption": "Therapy bot questionnaire in chat format with multiple choice options to explore emotions.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp74t825vnww1j6a6y-sm-5904cd2d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETDB",
+   "position": 138,
+   "caption": "AI chatbot conversation presenting multiple-choice reflection questions with speech input option.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppckaz4seagyfht2a0-sm-5e087d1e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETDC",
+   "position": 139,
+   "caption": "Voice recording audio waveform active inside a chat conversation with multiple choice options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppkjmrsqx6d4xqb45w-sm-fed8978f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSJ4",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETDD",
+   "position": 140,
+   "caption": "AI assistant analyzing user input in a conversation interface.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppjqbvah7vg5pg9qbh-sm-cddc3da7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETDE",
+   "position": 141,
+   "caption": "AI conversation asking how the user feels with option buttons and an input field.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppsfytptdazedkychg-sm-8946c4f2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETDF",
+   "position": 142,
+   "caption": "Mood rating screen featuring a ghost character, a scale slider, and a reflection text input.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp8ejebz9xpw2vkx2m-sm-e3c63388.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETDG",
+   "position": 143,
+   "caption": "Mood check screen showing a happy ghost character selected on an emotional scale.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppcxm9t2btcyazs3hb-sm-bca1e3c5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETDH",
+   "position": 144,
+   "caption": "Centered loading screen reflecting on shared thoughts with animated circular background.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppadxr4693xg1vh2v3-sm-344b40e2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETDJ",
+   "position": 145,
+   "caption": "Completion screen displaying number of insights collected with a continue button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppv8by5nqhjr4pf99a-sm-05eb6ea3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETDK",
+   "position": 146,
+   "caption": "Prompt to share insights with a ghost character illustration and action buttons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppj5wjb593v5cx7wcz-sm-b5628165.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETDM",
+   "position": 147,
+   "caption": "Progress completion screen featuring a trophy character and feedback reaction options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp1rnj40pf56b4t27k-sm-8e5ad5de.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETDN",
+   "position": 148,
+   "caption": "Emotion tap challenge intro screen with instructions and a central monster icon.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pphqhfrg0k62tqx1g8-sm-e5fd6323.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETDP",
+   "position": 149,
+   "caption": "Countdown tap exercise showing a timer and a counter button with floating hearts.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppg3qhg14100gnf33v-sm-172cdbaf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETDQ",
+   "position": 150,
+   "caption": "Active tapping challenge screen showing a score of 34, a countdown timer, and floating emojis.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp9wfj8yr3sd0cy89f-sm-90eeee53.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETDR",
+   "position": 151,
+   "caption": "Challenge completion summary showing a personal record score and an 'All done' button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppk90h7yswmzrxdxnn-sm-bf8b0dd3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETDS",
+   "position": 152,
+   "caption": "Mind map overview card with streak counter and a list of insecurity signs.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppc5cjkh3h312yeh2p-sm-a0027f0d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETDT",
+   "position": 153,
+   "caption": "List of insecurity signs with count of occurrences and a monthly calendar preview.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppnjga9s4gthzkf0e9-sm-96bbf9f3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETDV",
+   "position": 154,
+   "caption": "Monthly calendar view showing activity history and marked days.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppvp8w6vn7sp4efp7k-sm-f9403805.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSFV"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETDW",
+   "position": 155,
+   "caption": "Saved insight card about autopilot insecurity behaviors below calendar days.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppcm947rbq18xmg2gv-sm-6b6b89d8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETDX",
+   "position": 156,
+   "caption": "Mind map screen with streak status and locked key discoveries card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppj2zhjev46n6r4f2f-sm-f8acdb54.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETDY",
+   "position": 157,
+   "caption": "Locked personality insights card requiring a 7-day streak to unlock.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppktmfw0bvjkjt1kv1-sm-8ceaa315.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETDZ",
+   "position": 158,
+   "caption": "Vertical timeline of locked insight cards requiring consecutive streak days.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pppce51jkfehx9kybw-sm-d80e4c96.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETE0",
+   "position": 159,
+   "caption": "Grid of warning signs with a bottom sheet prompt asking to untangle an emotional situation.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp1g88xrjnfkdst2z5-sm-87b974a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETE1",
+   "position": 160,
+   "caption": "Text input form with on-screen keyboard to name and describe a moment or select a saved one.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppghrg14ckv0vcqw13-sm-587f8e8b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHK"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETE2",
+   "position": 161,
+   "caption": "Form with filled text input describing an argument and an active continue button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp12tn4p0p86kzsyp5-sm-fcd601fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETE3",
+   "position": 162,
+   "caption": "Selection screen asking when an event happened with chip options for today, yesterday, or days ago.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp58f2fwsnmpt42bmc-sm-5d973fcb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETE4",
+   "position": 163,
+   "caption": "Date and time picker dialog over the moment time selection screen.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pphhbqyn8jqhbyc6zm-sm-a8c979cb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETE5",
+   "position": 164,
+   "caption": "Time selection screen showing the selected custom date and time with a create moment button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppdjrz7cycsvxtq01x-sm-211f6911.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETE6",
+   "position": 165,
+   "caption": "Warning signs grid screen overlaid with a bottom sheet guiding the user to untangle feelings.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppamjakw1rsqfw7hpa-sm-150f4412.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETE7",
+   "position": 166,
+   "caption": "Interactive grid displaying warning signs such as criticizing myself, tapping, and fidgeting.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppzb4pdkhejpfaftgk-sm-00a6579e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETE8",
+   "position": 167,
+   "caption": "Grid of emotion tiles to select warning signs with top navigation tabs.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp5hzrfrhs49bxrp09-sm-3cf236a3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETE9",
+   "position": 168,
+   "caption": "Scrolled grid of emotional trigger tiles under the trigger emotions tab.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppysej3c0ssfb3rgjn-sm-393680e5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETEA",
+   "position": 169,
+   "caption": "Grid of emotion tiles with one tile selected showing a checkmark and description.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppkjfpp68hmdvbqzh9-sm-5ed3a5b4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETEB",
+   "position": 170,
+   "caption": "Emotion selection grid with multiple triggers marked and a save button counter.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp5wyh7nsjv8qjf2ws-sm-ccf45c82.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETEC",
+   "position": 171,
+   "caption": "Review list of selected trigger emotions and body reactions with save options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp21eazazspcwvq4cb-sm-ea7e128b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSCS",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETED",
+   "position": 172,
+   "caption": "Scroll view of categorized emotional signs with action buttons at the bottom.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppx1zxt64yq48a9r1m-sm-d95b42f5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETEE",
+   "position": 173,
+   "caption": "Completion screen with a trophy illustration and feedback rating options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppar8dx7tzqhnpc7rn-sm-5a68a945.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETEF",
+   "position": 174,
+   "caption": "XP reward screen showing skill improvement and level progress.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp3gvgrfr89zt84n0m-sm-8efee202.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETEG",
+   "position": 175,
+   "caption": "Learning overview with a bottom sheet prompting next actions for managing signs of insecurity.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppr7r1s81gr24at4aj-sm-adf26675.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETEH",
+   "position": 176,
+   "caption": "Learnings dashboard listing signs of insecurity and logged moments above the tab bar.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp071g99ckpwea02ra-sm-d66bdd97.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETEJ",
+   "position": 177,
+   "caption": "List of logged emotional reflection moments organized by time of day.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp15vs9b0y540zk21j-sm-ef92a12b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSHK"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETEK",
+   "position": 178,
+   "caption": "Saved learnings list with text insight cards, share, and delete action buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp6thsn383r7g6p235-sm-ea9e90bc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETEM",
+   "position": 179,
+   "caption": "Community feed with daily question cards and topic categories for discussion.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppd1r4yvtpj7gj1rhw-sm-95de76e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSHD",
+    "01M4YAQY86RV15AGB8FWMYRSHG"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETEN",
+   "position": 180,
+   "caption": "Community question cards showing comment counts in horizontal carousels.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppmeh4t6j4a5sp5feq-sm-ca1dd809.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSHD",
+    "01M4YAQY86RV15AGB8FWMYRSHG"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETEP",
+   "position": 181,
+   "caption": "Encouragement and solidarity prompt cards in a community discussion feed.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp0j6pf7t9fv7sqrhb-sm-350a4697.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSHD",
+    "01M4YAQY86RV15AGB8FWMYRSHG"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETEQ",
+   "position": 182,
+   "caption": "Community question prompt with comment feed and response input bar at the bottom.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp0brfdgrddn6ev884-sm-2ee2a0fa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHB",
+    "01M4YAQY86RV15AGB8FWMYRSHM"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETER",
+   "position": 183,
+   "caption": "Scrolled list of user comments under a community post.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppbygpp32e2gbf19fn-sm-4d8df3bd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSHB",
+    "01M4YAQY86RV15AGB8FWMYRSHM"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETES",
+   "position": 184,
+   "caption": "Thread view showing a specific user post and existing reply.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppqyccysxenb3v12hs-sm-951936a2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHB",
+    "01M4YAQY86RV15AGB8FWMYRSHM"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETET",
+   "position": 185,
+   "caption": "Active comment composition with keyboard open and drafted reply text.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppmag8fmbqt9s7xa2b-sm-5db86b8b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHB"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETEV",
+   "position": 186,
+   "caption": "Comments list showing a newly posted reply and a confirmation toast notification at the top.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp9hf9vpefknwrqt5y-sm-72ddf1b2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHB"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETEW",
+   "position": 187,
+   "caption": "Thread displaying the author's published comment tagged with a You badge.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp9xn21tatq6hwf6jf-sm-de9628ed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHB",
+    "01M4YAQY86RV15AGB8FWMYRSHM"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETEX",
+   "position": 188,
+   "caption": "Post detail screen with a filled purple heart icon showing an updated like count.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppxqn5yrjb4vpz9j2v-sm-22eaa90e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFG",
+    "01M4YAQY86RV15AGB8FWMYRSHM"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETEY",
+   "position": 189,
+   "caption": "List of discussion prompt cards under the Solidarity category topic.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp5br7wdvcmcjbzqs4-sm-bfb877f8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSHD"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETEZ",
+   "position": 190,
+   "caption": "User profile showing emotion management skill progress bars and an avatar illustration.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppae04z7p0kgfe2z04-sm-e4c6e233.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETF0",
+   "position": 191,
+   "caption": "Profile screen with skill stats, a test self-awareness prompt card, and activity streaks.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp6d4z6rz48q3jmdkf-sm-2bf4b4e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETF1",
+   "position": 192,
+   "caption": "Profile page displaying test completion score and daily activity statistics.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pph3dr71xntj64nfcx-sm-3f6ab4e4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETF2",
+   "position": 193,
+   "caption": "Waiting screen for assessment results with a shareable invite link and hourglass illustration.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppjm6jxtfvhk9qx0es-sm-f3ad8879.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETF3",
+   "position": 194,
+   "caption": "Overview of self-awareness test results showing feedback provider count and match percentage.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppy93kmwt93s37zkfy-sm-bbf37516.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETF4",
+   "position": 195,
+   "caption": "Self-awareness questionnaire comparison showing user answer versus peer responses on rating scales.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppsvf7jffxbp52ewrh-sm-56bc32e0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSF6",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETF5",
+   "position": 196,
+   "caption": "Final question of comparison test with a link box to share with more friends.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppztcgcrm3jdzz5p0n-sm-a9bc43f3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETF6",
+   "position": 197,
+   "caption": "App settings menu with a share promo banner and options for appearance, notifications, and account.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppttqf3mqr5nnys6mm-sm-b44cd573.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETF7",
+   "position": 198,
+   "caption": "Scrolled settings screen showing support options, app version, and a log out button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp9jjm9p78axcqt8ms-sm-364e6723.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETF8",
+   "position": 199,
+   "caption": "Invite friends pop-up modal with cute illustrations and an invite button over the settings screen.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp6maqh59j4rck2mqp-sm-9b8b1852.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M5073E2BNQEHDM596787ETF9",
+   "position": 200,
+   "caption": "Settings menu displaying an action sheet to select appearance theme mode.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppeqjqc3jydtnqx2xv-sm-2c7ca484.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJK"
+   ]
+  },
+  {
+   "id": "01M5074J7P4A3P8SWD1S0BHMQC",
+   "position": 201,
+   "caption": "Settings menu viewed in dark mode with options for notifications, subscription, and FAQs.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppe8m5bvzca68wa3qe-sm-7a479c4f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M5074J7P4A3P8SWD1S0BHMQD",
+   "position": 202,
+   "caption": "Interactive journey road map displaying numbered milestone lessons across a landscape illustration.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp25x0v16xtc92c7js-sm-128a8760.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M5074J7P4A3P8SWD1S0BHMQE",
+   "position": 203,
+   "caption": "Quiz question screen with multiple choice answer options about negativity bias.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp7j00gqs2fxxq8b01-sm-dad2d1df.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF6",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M5074J7P4A3P8SWD1S0BHMQF",
+   "position": 204,
+   "caption": "Techniques overview screen featuring technique of the day and categorized cards.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppmdxa9fs09fbh08fh-sm-7967cd7f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M5074J7P4A3P8SWD1S0BHMQG",
+   "position": 205,
+   "caption": "Chat bot conversation screen with a calm animated face icon and text input field.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppx3ha95m0f0hffjfd-sm-21eb2c3c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M5074J7P4A3P8SWD1S0BHMQH",
+   "position": 206,
+   "caption": "Learnings tab showing a 7-day streak card and a list of tracked emotional signs.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppsd32qyynsmgpv2gs-sm-500a0f1d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M5074J7P4A3P8SWD1S0BHMQJ",
+   "position": 207,
+   "caption": "Community tab with daily discussion question and comment count cards.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppk0ntvz1m35zh3xdq-sm-815944d4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSHD",
+    "01M4YAQY86RV15AGB8FWMYRSHG"
+   ]
+  },
+  {
+   "id": "01M5074J7P4A3P8SWD1S0BHMQK",
+   "position": 208,
+   "caption": "Notification settings list with options for daily, self-awareness, and custom reminders.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp9804s1t7q751rvs6-sm-ba2c5e25.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M5074J7P4A3P8SWD1S0BHMQM",
+   "position": 209,
+   "caption": "Daily reminder detail view in a bottom sheet with an enabled active toggle.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppxym9955ems79571v-sm-e08189c5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M5074J7P4A3P8SWD1S0BHMQN",
+   "position": 210,
+   "caption": "Daily reminder detail view in a bottom sheet with the active toggle switched off.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp7jm66z7xev74mfp8-sm-aebc4205.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M5074J7P4A3P8SWD1S0BHMQP",
+   "position": 211,
+   "caption": "Notification settings with a top banner confirmation indicating changes were saved.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp0qj3mermfsdrb611-sm-fb0b03c7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M5074J7P4A3P8SWD1S0BHMQQ",
+   "position": 212,
+   "caption": "Manage subscription screen showing current yearly plan details and support links.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp1p0y7mx44awppxgb-sm-2f4b6fd0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M5074J7P4A3P8SWD1S0BHMQR",
+   "position": 213,
+   "caption": "Subscription plan selection list with cards for monthly, yearly, family, and lifetime tiers.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppq09gnexy5f20zkjv-sm-44567ff0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M5074J7P4A3P8SWD1S0BHMQS",
+   "position": 214,
+   "caption": "Manage account screen displaying username, email, and a delete account button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppyh3et57k6x0mkx23-sm-3681ef7c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M5074J7P4A3P8SWD1S0BHMQT",
+   "position": 215,
+   "caption": "Account deletion confirmation screen with a sad character illustration and a warning box.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppj2m4d9mh9988xbnr-sm-0773cd93.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M5074J7P4A3P8SWD1S0BHMQV",
+   "position": 216,
+   "caption": "Loading state showing account data deletion in progress.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppqhzvawfab3hfcpw0-sm-efaaf132.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M5074J7P4A3P8SWD1S0BHMQW",
+   "position": 217,
+   "caption": "Success screen confirming that the account has been deleted with a checkmark badge.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp72804rf8k6xvrf05-sm-b2d77c56.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M5074J7P4A3P8SWD1S0BHMQX",
+   "position": 218,
+   "caption": "Login bottom sheet with email and password fields and social login buttons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp07z92n15tmccvzek-sm-2f816f01.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M5074J7P4A3P8SWD1S0BHMQY",
+   "position": 219,
+   "caption": "Login bottom sheet with filled-in email and password inputs and validation icons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pphf54d1x2xf5rq6j7-sm-0c2d41b0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M5074J7P4A3P8SWD1S0BHMQZ",
+   "position": 220,
+   "caption": "Gamified learning path showing numbered milestone nodes on an illustrated map.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppcxvd5cnzskq49x8k-sm-c3f9dffb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M5074J7P4A3P8SWD1S0BHMR0",
+   "position": 221,
+   "caption": "Preview of home screen widgets displaying mental framing affirmations.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/pp90ft4m1zxjvgkcqy-sm-b069cc8f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  },
+  {
+   "id": "01M5074J7P4A3P8SWD1S0BHMR1",
+   "position": 222,
+   "caption": "Preview of illustrated brain character widgets with the phrase Think differently.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M4ZYFZ740XP7T16157T93M69/ppwf2g0mwagm39deqt-sm-604cebe9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  }
+ ]
+}

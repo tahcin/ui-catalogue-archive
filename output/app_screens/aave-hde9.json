@@ -1,0 +1,2716 @@
+{
+ "slug": "aave-hde9",
+ "name": "Aave",
+ "platform": "mobile",
+ "pixlpin_url": "https://pixlpin.com/apps/aave-hde9",
+ "screen_count": 192,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M88TEGK226S08B3DHP457BKN",
+   "position": 1,
+   "caption": "Onboarding carousel slide with a 3D coin illustration, interest rate promotion, and Get Started button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppgxda810p6nd5t6cc-sm-1c9c7608.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BKP",
+   "position": 2,
+   "caption": "Onboarding carousel slide with a 3D padlock illustration explaining account protection.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppqqrz15v4387pfh8t-sm-50403b6f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BKQ",
+   "position": 3,
+   "caption": "Onboarding carousel slide showing a 3D clock illustration highlighting anytime withdrawals.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppjy3aj54gac3nx29r-sm-ee730cf9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BKR",
+   "position": 4,
+   "caption": "Email input form with an active software keyboard and option to switch to phone number.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppstxknm71wtqmzknv-sm-333b9fd1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BKS",
+   "position": 5,
+   "caption": "Empty six-digit verification code input screen with a custom number pad.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppf28wd9d6e5e21y1j-sm-172b31d4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BKT",
+   "position": 6,
+   "caption": "Verification code screen filled with digits and showing a loading indicator on the continue button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp0psda5f2v6b6k9ar-sm-94acea8f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BKV",
+   "position": 7,
+   "caption": "Empty password entry screen displaying password strength guidelines and a continue button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pph7dg18g8kz0jkj9f-sm-2e946bf0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BKW",
+   "position": 8,
+   "caption": "Password creation screen with a weak password indicator showing red alert text.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp3kjpxx9btrptkeez-sm-6178862e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BKX",
+   "position": 9,
+   "caption": "Password creation input with masked characters and strength indicator.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp4xcweze9dhqy2a4s-sm-369d20d4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BKY",
+   "position": 10,
+   "caption": "Confirm password step with masked text field and validation hint.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppx3hqq2dpzw4xeqhn-sm-4378932a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BKZ",
+   "position": 11,
+   "caption": "Phone number entry screen with country code picker and numeric keypad.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppmyne32yy6cenayv4-sm-831ed81f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BM0",
+   "position": 12,
+   "caption": "Completed phone number field with consent notice and continue button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppkgwp0fr3q80g4881-sm-e3ff4d28.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BM1",
+   "position": 13,
+   "caption": "Country selection list with search input and national flags.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppe2xq4d1s86tw1vzt-sm-23602d0a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BM2",
+   "position": 14,
+   "caption": "Invite code entry input with paste option and on-screen keyboard.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppxygqf0age34fa4xn-sm-3df082e0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BM3",
+   "position": 15,
+   "caption": "First name input field with legal name instructions and keyboard visible.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppsfhqahatgytt9jhm-sm-7b1053a4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BM4",
+   "position": 16,
+   "caption": "First name entered in text box with active continue button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppbpztvthb4wbfyc07-sm-5c6ffa85.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BM5",
+   "position": 17,
+   "caption": "Text field for middle name entry with skip and continue buttons above an on-screen keyboard.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppy9z8n15a0x8acbf7-sm-47bbdc77.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BM6",
+   "position": 18,
+   "caption": "Text field for entering last name matching ID, with a continue button and on-screen keyboard.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppn908atvd8k10bt90-sm-d93c9bc1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BM7",
+   "position": 19,
+   "caption": "Last name entry with text filled in, an active continue button, and keyboard visible.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp0vfq0e79cpjg03ww-sm-8d13e3c3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BM8",
+   "position": 20,
+   "caption": "Profile avatar selection screen showing a default placeholder and a continue button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppb7748cfw04xj2tgf-sm-f8a43a37.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BM9",
+   "position": 21,
+   "caption": "Waitlist confirmation screen displaying a savings rate progress gauge and referral options.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp3qp4hm2sfdnxz8p9-sm-b311b1c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BMA",
+   "position": 22,
+   "caption": "Bottom sheet menu presenting options to take a photo, choose a photo, or choose an emoji.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppeg3tvwvwacs900yb-sm-8349b684.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BMB",
+   "position": 23,
+   "caption": "Bottom sheet modal to customize an emoji avatar with a color picker grid and save button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppwwfakgx05t9d5vdc-sm-c2ce2c1c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BMC",
+   "position": 24,
+   "caption": "Profile avatar screen showing the updated emoji avatar and a continue button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppy00krrqqhzegjbqt-sm-069756a7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BMD",
+   "position": 25,
+   "caption": "Referral details card on a waitlist page showing steps to invite friends and social sharing icons.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppzcdkavh4qget2qn4-sm-9f4b6ea5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BME",
+   "position": 26,
+   "caption": "Waitlist bypass card with an option to redeem a pass alongside referral terms and social share buttons.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppe29x3ka559a7sgw1-sm-8e8cd4ab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BMF",
+   "position": 27,
+   "caption": "Waitlist screen with an open overflow menu showing support, notification, and referral privacy options.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp04sd1s27qekx5epa-sm-dfb45cf0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BMG",
+   "position": 28,
+   "caption": "Confirmation dialog asking to enable private referrals to hide personal information from contacts.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp8z8dh3z8se3r40xg-sm-abd7b875.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BMH",
+   "position": 29,
+   "caption": "Waitlist status dashboard displaying current savings rate, potential rate boosts, and referral prompts.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppj4sfer3hkxmt4416-sm-6bfb9e71.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BMJ",
+   "position": 30,
+   "caption": "Bottom sheet explaining key features, balance protection, and benefits of the savings account.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppvq6bg9taj03byb8e-sm-d0b8e06a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSH2"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BMK",
+   "position": 31,
+   "caption": "Modal sheet announcing access granted with 3D graphic elements and a continue button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppkr7w73xyhv42j1cn-sm-41082d85.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BMM",
+   "position": 32,
+   "caption": "Terms of Service and Privacy Policy consent modal sheet with unchecked agreement boxes.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp2v6f0pxjvz83k89h-sm-e024ee93.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSH3",
+    "01M4YAQY86RV15AGB8FWMYRSH5"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BMN",
+   "position": 33,
+   "caption": "Terms of Service and Privacy Policy modal with selected checkboxes and an active continue button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppa9py4skk735jax4p-sm-c0427707.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSH3",
+    "01M4YAQY86RV15AGB8FWMYRSH5"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BMP",
+   "position": 34,
+   "caption": "Feature highlights sheet outlining savings benefits with icons and a continue button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp30gb1y8b760a5c4t-sm-5117435c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BMQ",
+   "position": 35,
+   "caption": "Modal prompt asking for Face ID biometric authentication permissions with an unlocked 3D lock.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pptz67d09c0368zmmv-sm-02bff37f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BMR",
+   "position": 36,
+   "caption": "Loading sheet showing an animated status while securing the user's account.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pps91382kh2y36khe5-sm-303ff3b3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BMS",
+   "position": 37,
+   "caption": "Success confirmation sheet displaying a locked 3D padlock indicating the account is secured.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppy7m92nge9jse3fma-sm-27c527ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BMT",
+   "position": 38,
+   "caption": "Interest growth projection calculator with an interactive line chart, deposit slider, and keypad prompt.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppp9k156z6ea4bzf46-sm-058890e3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSFN",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BMV",
+   "position": 39,
+   "caption": "Interactive interest calculator with a growth projection graph, timeframe tooltip, and deposit slider.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppzhcf01n41beevtbz-sm-7a5e810a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BMW",
+   "position": 40,
+   "caption": "Growth calculator with a tooltip pointing to the profile icon to manage account settings.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppymn0gakht9vvy8b5-sm-15bfffbb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BMX",
+   "position": 41,
+   "caption": "Interest earnings calculator showing estimated value over time with a growth chart and deposit slider.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp0e2rtyfpww0kb4h7-sm-5c896ff3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BMY",
+   "position": 42,
+   "caption": "Modal sheet for selecting a funding method to add money via bank account or stablecoin wallet.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppybad59z57496k5jh-sm-26d0fc7a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BMZ",
+   "position": 43,
+   "caption": "Phone number entry to connect a bank account via Plaid.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp90p79v5dnmxbnpy6-sm-57eb44cc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BN0",
+   "position": 44,
+   "caption": "Plaid phone number form with a loading indicator on the submit button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp56x5xca9fytxxffn-sm-481f2f74.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BN1",
+   "position": 45,
+   "caption": "Phone number verification code entry screen with a numeric keypad.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp2ffh478cbty8vpmm-sm-64a141c2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BN2",
+   "position": 46,
+   "caption": "Verification screen with a loading spinner inside the submission button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppw4ta0ya5e2tcknm3-sm-c20735ce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BN3",
+   "position": 47,
+   "caption": "List of bank accounts available to select for linking via Plaid.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppe9e0mpfsq5vqjypx-sm-7ac0bd0e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BN4",
+   "position": 48,
+   "caption": "Bank account selection list with a checking account chosen.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppwsw7tj8cr9zh9aa4-sm-0a014571.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BN5",
+   "position": 49,
+   "caption": "Connecting status screen verifying account information via Plaid.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppnm6qfxdpzkq7mk7d-sm-17fa8e11.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BN6",
+   "position": 50,
+   "caption": "Bottom sheet displaying a loading spinner while linking the bank account.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppf9xbb2cwdd3jd1ex-sm-400777e1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BN7",
+   "position": 51,
+   "caption": "Bottom sheet to choose a funding source for adding money.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppwxrjwn4hanyjcjva-sm-29253f7d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BN8",
+   "position": 52,
+   "caption": "Number pad modal to enter a deposit amount.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppjpwsd59yvfv54ypc-sm-06b0337d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BN9",
+   "position": 53,
+   "caption": "Number pad modal showing a two thousand dollar deposit entry.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppgegspwm93afgnq61-sm-8c32a616.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BNA",
+   "position": 54,
+   "caption": "Deposit review modal with estimated return, funding details, and a slide-to-confirm control.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppq63fkknxhc4dywy5-sm-a2f627ec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BNB",
+   "position": 55,
+   "caption": "Loading sheet displaying a circular progress bar while processing a deposit.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppszpn9n427gcnfn04-sm-3b4a0527.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BNC",
+   "position": 56,
+   "caption": "Completion sheet with a checkmark badge showing the deposit succeeded.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp3tky0ndhfaxggz46-sm-f0c6125a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BND",
+   "position": 57,
+   "caption": "Interest earning dashboard showing current balance, recent yield chart, and action buttons.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp1c625q8k2hk6rvzw-sm-41d00db7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSDE",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BNE",
+   "position": 58,
+   "caption": "Future projection sheet displaying an estimated balance graph over 5 years with interest breakdown.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pphje0jvh7b6rsnz62-sm-1a299ae5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BNF",
+   "position": 59,
+   "caption": "Future projection sheet showing estimated compound growth at 29 years with an interactive line chart slider.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp4hbcxptpedskqaa1-sm-459d5346.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BNG",
+   "position": 60,
+   "caption": "Account dashboard showing a balance, past month earnings, and an empty state placeholder for chart data.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pptsbd3248qssqemsm-sm-77ac09b3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BNH",
+   "position": 61,
+   "caption": "Balance overview with All-time timeframe selected, showing total earned interest and a no-data notice.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp40r6zzghe5d4qf1x-sm-ce28863b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BNJ",
+   "position": 62,
+   "caption": "Future projection screen in dark mode featuring a 30-year bar chart of simulated compound earnings.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppbrzdaqj5gww63535-sm-96d8cfc5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BNK",
+   "position": 63,
+   "caption": "Withdraw destination selection sheet showing connected bank and stablecoin wallet options.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppp10c7kewfckrn74z-sm-121cf0b5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BNM",
+   "position": 64,
+   "caption": "Withdrawal amount input sheet with a slider and a prompt to tap to use keypad.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppndf1qxe654t85ftr-sm-748361b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BNN",
+   "position": 65,
+   "caption": "Withdrawal amount entry sheet with a numeric keypad and maximum amount option.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppr596p12080m2nard-sm-ced846e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BNP",
+   "position": 66,
+   "caption": "Review sheet for a withdrawal showing destination, currency, fees, and a confirm button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp87j8c6kp22y7e099-sm-6931f78c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BNQ",
+   "position": 67,
+   "caption": "Withdrawal processing state with a circular loading indicator around the amount.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pptqpjbm54v7gf166j-sm-5aad4d6a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BNR",
+   "position": 68,
+   "caption": "Confirmation sheet displaying a checkmark and an All Done message after withdrawal.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppf2tdscqq0v9vg8d0-sm-3bd9b889.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BNS",
+   "position": 69,
+   "caption": "Modal introducing stablecoin wallet withdrawal options with supported tokens and setup time.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pprhw82j3zsvn70425-sm-4313f033.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BNT",
+   "position": 70,
+   "caption": "Bottom sheet input for searching or pasting an ENS or stablecoin wallet address with keyboard.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pppjt9avgc1xj9y7xn-sm-e96473e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BNV",
+   "position": 71,
+   "caption": "Wallet address input showing an exact match search result with keyboard open.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppt2my6rhjtc48pezm-sm-a985be8f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BNW",
+   "position": 72,
+   "caption": "Bottom sheet displaying a selected exact match wallet address with a checkmark.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp6z8kt3jjvejakx3m-sm-9e58591f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BNX",
+   "position": 73,
+   "caption": "Form for setting a wallet name and icon avatar with keyboard active.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp233wka0ch8n64e1m-sm-b06547dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BNY",
+   "position": 74,
+   "caption": "Wallet details form showing an emoji avatar and entered wallet name with keyboard open.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp27t5617w1sncmj6q-sm-e1d1aa90.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BNZ",
+   "position": 75,
+   "caption": "Verification code sheet prompting for an email code with segmented pin boxes and number pad.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppsatkt2gs7dsvzcvq-sm-51bcb2ea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BP0",
+   "position": 76,
+   "caption": "Passcode verification sheet showing a loading indicator while submitting the entered code.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppbrc60tgybqbc5j9y-sm-16479995.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BP1",
+   "position": 77,
+   "caption": "Withdrawal amount slider modal over dashboard with balance and earnings.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppt4ac0njhqa9fc392-sm-2bffba50.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BP2",
+   "position": 78,
+   "caption": "Numeric keypad modal for entering withdrawal amount with max balance option.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppm0v1v56c1q1bggp4-sm-4828bad4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BP3",
+   "position": 79,
+   "caption": "Destination selection sheet with bank accounts and stablecoin wallet options.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppv0vywfv0p45tys10-sm-1726d6db.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BP4",
+   "position": 80,
+   "caption": "Currency selection bottom sheet listing stablecoins and transfer fees.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppm68t3ehq9smpjc1e-sm-68ec1772.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BP5",
+   "position": 81,
+   "caption": "Review modal displaying withdrawal details and a slide-to-confirm button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppz08dachsdvbndam2-sm-ff3638a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BP6",
+   "position": 82,
+   "caption": "Withdrawal destination list showing bank accounts, saved wallets, and an add method button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppztk08e5gc5zdpyvq-sm-f5569014.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BP7",
+   "position": 83,
+   "caption": "Add withdrawal method sheet with option to add a stablecoin wallet.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppbtyn6he4tdqp5525-sm-f98a4c1c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BP8",
+   "position": 84,
+   "caption": "Withdrawal processing sheet with circular loading progress indicator.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppw2vzg7bd3wcykhyp-sm-96508083.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BP9",
+   "position": 85,
+   "caption": "Success confirmation overlay displaying an All Done message with a checkmark icon.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pprg8x05wjawr01sh2-sm-f7fdd36c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BPA",
+   "position": 86,
+   "caption": "Financial dashboard displaying account balance, an earnings bar chart, time frame filters, and action buttons.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppv32ghppyjfdck7b2-sm-b46088d9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BPB",
+   "position": 87,
+   "caption": "Bottom sheet overlay displaying a list of blockchain networks to select for withdrawal.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppejg9yp3kc3sc6dns-sm-e448c88e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BPC",
+   "position": 88,
+   "caption": "Deposit source selection sheet with bank and stablecoin wallet options.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp1wp4g9evb8zbmkbs-sm-9a6198e5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BPD",
+   "position": 89,
+   "caption": "Network selection modal listing blockchain networks with minimum deposit requirements.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppmsd4a282bbxvjy01-sm-7dcfcea7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BPE",
+   "position": 90,
+   "caption": "Deposit notice detailing the minimum transfer amount on the Ethereum network.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppmks6smv7as41vssx-sm-f99ed0bf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BPF",
+   "position": 91,
+   "caption": "Deposit address sheet showing a QR code placeholder and copy address button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp6me2qwxax35dkbv6-sm-733b07c5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BPG",
+   "position": 92,
+   "caption": "Deposit sheet showing a success toast confirming the wallet address was copied.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppfa351enymhcz9crr-sm-89f05865.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BPH",
+   "position": 93,
+   "caption": "Wallet balance screen with earnings bar chart, timeline filters, and action buttons.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppx3m37d9cfe53x724-sm-a430c0d6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BPJ",
+   "position": 94,
+   "caption": "Interest rate bottom sheet displaying current APY and an incentive boost opportunity.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppc9x9y0kbvj0mjwk8-sm-56f93494.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BPK",
+   "position": 95,
+   "caption": "Bottom sheet modal with a keypad to enter an amount to simulate earnings.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp2z1p8r36q2gdxpza-sm-8af0ea0b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFH",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BPM",
+   "position": 96,
+   "caption": "Simulation editor modal showing monthly deposit configuration with numeric keypad.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppk2vj6fqget0dn1tk-sm-046fda35.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BPN",
+   "position": 97,
+   "caption": "Bar chart displaying 30-year projected earnings based on simulated deposits.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp6mehvdv2agq0s8pd-sm-da3fdb77.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BPP",
+   "position": 98,
+   "caption": "Information sheet explaining Future Mode compounding interest and related help topics.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppz6kzb5z5an80sk5m-sm-21195cb5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSH2"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BPQ",
+   "position": 99,
+   "caption": "Formula explanation sheet breaking down the compound interest projection calculation.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppvgf1n4g7ak6mnjbv-sm-3507ea8d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSED"
+   ]
+  },
+  {
+   "id": "01M88TEGK226S08B3DHP457BPR",
+   "position": 100,
+   "caption": "Chronological list of recent account transactions grouped by pending, today, and month.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppa8wv280haagtdd2g-sm-28408043.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604YB",
+   "position": 101,
+   "caption": "Deposit transaction details modal with amount, status, source, currency, and fees.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppv9q2y796vq3yhzg6-sm-314c5222.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604YC",
+   "position": 102,
+   "caption": "Withdrawal transaction details modal showing amount, recipient address, stablecoin, and network.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp4ak05q2r1etgtdx5-sm-24347469.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604YD",
+   "position": 103,
+   "caption": "Activity detail modal displaying join date and timestamp.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppc8w9hvqejjf0bp1r-sm-d9cddb9c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604YE",
+   "position": 104,
+   "caption": "Account screen with profile avatar, invite button, APY boost stats, and account menu items.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppvpny3jzmed5w75yg-sm-8d3d05ae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604YF",
+   "position": 105,
+   "caption": "Account settings screen listing options for account, notifications, appearance, and support.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pps6mk5gdpf0brny8g-sm-5a6f31be.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604YG",
+   "position": 106,
+   "caption": "Referral screen detailing bonus APY, Ghost Passes, referral link sharing, and social share buttons.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp6fy1y18q32pd0dhr-sm-14de0cbf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604YH",
+   "position": 107,
+   "caption": "Contact invitation sheet with a search bar and a list of contacts with add buttons.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp4eksthxed2trcdgw-sm-cee43793.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604YJ",
+   "position": 108,
+   "caption": "Ghost Pass detail sheet showing ticket graphic and button to send a pass.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppygx16v2djqaa2fha-sm-b4e942dc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604YK",
+   "position": 109,
+   "caption": "Information modal explaining Ghost Pass invites overlaid on a referral screen.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppvgrfj3pp3p0bbrg5-sm-e11b4a8d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604YM",
+   "position": 110,
+   "caption": "Referral screen with copied link notification, instructions, and sharing options.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppehq41wk4yefnrex3-sm-436104a2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604YN",
+   "position": 111,
+   "caption": "Available APY boosts showing referral and savings progress cards.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pprkcq2dvf82rez4r8-sm-f0a38b22.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604YP",
+   "position": 112,
+   "caption": "Boost details modal explaining APY benefits for friend referrals.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp9yd3tp2rj82peqc3-sm-c752462d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604YQ",
+   "position": 113,
+   "caption": "Empty payment methods screen with instructions to add a bank account or stablecoin wallet.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppfhvg5bdcze8shmaj-sm-05a72042.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604YR",
+   "position": 114,
+   "caption": "Payment methods screen listing a connected stablecoin wallet and an add button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppma1w2b2wjw49w2w6-sm-5d772b6e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604YS",
+   "position": 115,
+   "caption": "Bottom sheet modal prompting to choose between adding a bank account or a stablecoin wallet.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppckn22f4dgff9wqb1-sm-2021e046.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604YT",
+   "position": 116,
+   "caption": "Plaid verification screen with a text field to enter an SMS security code.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppmg4rg3yy1wggx6zb-sm-928f4a05.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604YV",
+   "position": 117,
+   "caption": "Plaid verification screen with entered code and a loading spinner on the submit button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppvfec6mppmpb8esqa-sm-bbdd9775.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604YW",
+   "position": 118,
+   "caption": "Plaid loading screen showing connection verification and account info retrieval status.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppcrets1r56sy0hd0e-sm-afce0539.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604YX",
+   "position": 119,
+   "caption": "Success modal sheet displaying a large checkmark icon and 'All Done!' message.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp6azgg8ncd76g4q5q-sm-94976ace.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604YY",
+   "position": 120,
+   "caption": "Payment methods screen showing connected bank accounts and stablecoin wallets with a toast badge.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp4737d6qhsa3yeqst-sm-1532532b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604YZ",
+   "position": 121,
+   "caption": "Payment methods list showing connected bank accounts and wallets with an unlink option displayed.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pprawvrcp9ca3cbdcq-sm-d0433149.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604Z0",
+   "position": 122,
+   "caption": "Confirmation dialog asking to confirm unlinking a bank account.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp8f34xhhjb2w1x0kk-sm-bae2c38f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604Z1",
+   "position": 123,
+   "caption": "Transfer limits screen displaying bank account limits with progress bars and an increase limits button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pppedr4sq6v72mr6ba-sm-417d1ff4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604Z2",
+   "position": 124,
+   "caption": "Transfer limits screen scrolled down showing stablecoin limits alongside remaining bank limits.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp6q6x8z5veh7dyjq2-sm-6dee5e58.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604Z3",
+   "position": 125,
+   "caption": "Withdrawal limits screen displaying bank account and stablecoin limits with withdraw tab selected.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppt5y2q4ge4cb0btw3-sm-94853c06.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604Z4",
+   "position": 126,
+   "caption": "Limits increase prompt displayed on an overlay card with instructions and estimated completion time.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppkc8ev6nymr5v33q4-sm-169a6e47.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604Z5",
+   "position": 127,
+   "caption": "Identity verification intro screen detailing document requirements and selfie submission steps.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppwefgcjf9n5rsbr8y-sm-cf6a15cb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604Z6",
+   "position": 128,
+   "caption": "Document selection list featuring driver's license, government ID, and passport options.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pphtynyxydyycrbyq4-sm-5ec505b0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604Z7",
+   "position": 129,
+   "caption": "Driver's license photo capture screen with a segment selector for front of ID and camera view area.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp5jfz41vr76jh2anm-sm-5a058aa1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604Z8",
+   "position": 130,
+   "caption": "Driver's license back of ID capture view with capture and file selection options.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppeqs7d9mgtzm11a7e-sm-9d7c86bf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604Z9",
+   "position": 131,
+   "caption": "Selfie verification tips page listing lighting and visibility instructions before capturing.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp8akkvnq2xn1stz08-sm-887e7b31.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604ZA",
+   "position": 132,
+   "caption": "Persona identity verification camera interface during selfie check.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp3a93n2wh5e88m5m5-sm-6d517ce9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604ZB",
+   "position": 133,
+   "caption": "Loading state showing a circular progress indicator while identity checks are running.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppec8fggdz2qv0c06p-sm-cde4860c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604ZC",
+   "position": 134,
+   "caption": "Success screen displaying a checkmark and the message You're all set.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppc8ymr90jhb8ymdtz-sm-2529480f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604ZD",
+   "position": 135,
+   "caption": "Transfer limits screen showing daily, weekly, and yearly limits with progress bars.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pparyaf2pxsbkkdj0q-sm-86edefd4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604ZE",
+   "position": 136,
+   "caption": "Balance Protection feature details screen outlining requirements to qualify.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppkdmrfcrqqbspqbz1-sm-8ce3ab37.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604ZF",
+   "position": 137,
+   "caption": "Bottom sheet explaining how to set up an authenticator app for balance protection.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppgme13fsd7k2d36b5-sm-c924cdef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604ZG",
+   "position": 138,
+   "caption": "List of authenticator apps with radio buttons and a search input.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp6by5j36t9q5hz75y-sm-08c3eea2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604ZH",
+   "position": 139,
+   "caption": "Instructions to connect an authenticator app with a hidden setup key and copy action.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp3h3zhvjv8qqaybvb-sm-f1d09a75.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604ZJ",
+   "position": 140,
+   "caption": "Code verification screen with a numeric text field and a number keypad.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppxj01k2p4cdnvhy93-sm-2e9c7ac4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604ZK",
+   "position": 141,
+   "caption": "Screen displaying a masked backup code with an option to copy it.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp6hnjzqjptxgc93k5-sm-4554db41.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604ZM",
+   "position": 142,
+   "caption": "Checklist of qualification tasks for balance protection with completed items.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppn1qxma57qckd6mnh-sm-c81a06a7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604ZN",
+   "position": 143,
+   "caption": "Bottom sheet explaining terms and details of the balance protection program.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp47s0qws1y557sxj0-sm-1e2645a5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSED"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604ZP",
+   "position": 144,
+   "caption": "Login and security settings screen with Face ID toggle and primary login method details.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pphwy1fcxk4vtpmma8-sm-c5947dc4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604ZQ",
+   "position": 145,
+   "caption": "Security settings page with options for Face ID, password change, and two-factor authentication.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppwt5mc7dkjmapmrjj-sm-931f479d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604ZR",
+   "position": 146,
+   "caption": "Phone number entry form with country flag indicator and a Continue button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pps34mg1r15tkgb73b-sm-14cfe9da.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604ZS",
+   "position": 147,
+   "caption": "Dialog modal warning that the entered phone number is already set as the primary login method.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pps5bwea56spp1e6wy-sm-9dad18a0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604ZT",
+   "position": 148,
+   "caption": "Phone number input screen with active numeric keypad and SMS disclosure text.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppjj2t70hwpsc5463y-sm-aec00f4f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604ZV",
+   "position": 149,
+   "caption": "Empty six-digit verification code input screen with resend timer and keypad.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppxcd3jje2ktq67bsf-sm-c4dca085.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604ZW",
+   "position": 150,
+   "caption": "Verification code input screen populated with six digits and an active Continue button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppeahtw2131e5y24mx-sm-c59bb5ff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604ZX",
+   "position": 151,
+   "caption": "Login and security settings screen with a top pill toast confirming login method changed.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp2s0y87kkjne4ce64-sm-8723e0eb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604ZY",
+   "position": 152,
+   "caption": "Empty text field prompting for current password with a reset password link.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp88qdd2d3z7kqy4a1-sm-6dfed8e5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE604ZZ",
+   "position": 153,
+   "caption": "Filled current password field with obscured characters and an enabled continue button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppf4z5wsymmvf42v38-sm-a1a64497.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE60500",
+   "position": 154,
+   "caption": "Password creation screen showing a weak password validation warning and requirements.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp6jgtv1w7jw782ths-sm-37a571c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE60501",
+   "position": 155,
+   "caption": "Confirm password input screen with a message stating passwords must match.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp9f59kxdrwbw0yzz6-sm-e623aff0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE60502",
+   "position": 156,
+   "caption": "Confirm password input showing green checkmark and 'Passwords Match' confirmation.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppzdv56hr73vghqrjy-sm-066ba03b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE60503",
+   "position": 157,
+   "caption": "Login & security settings with a 'Password Changed' banner confirmation at the top.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp2fs860h402r17k0d-sm-10f75da9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE60504",
+   "position": 158,
+   "caption": "Bottom sheet modal explaining account recovery unlock requirements with balance progress.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppmnxqgpej6ppak8ys-sm-d128c545.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE60505",
+   "position": 159,
+   "caption": "Login and security settings list with Face ID, login credentials, and authenticator toggle.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppq4kn2g60a2sm2q9j-sm-f8d48080.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE60506",
+   "position": 160,
+   "caption": "Account settings with an open bottom sheet toggle for allowing notifications, currently switched off.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppfqyn15fjrv2cmr85-sm-a0470f5d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE60507",
+   "position": 161,
+   "caption": "Notifications bottom sheet with the allow notifications toggle enabled.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppky2ppwq4vcjek969-sm-2262c3ed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE60508",
+   "position": 162,
+   "caption": "Account preferences sheet displaying appearance choices for system, light, and dark mode.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp0mkwq02vham3797d-sm-6c6532b5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE60509",
+   "position": 163,
+   "caption": "Appearance selection bottom sheet in dark mode with options for system, light, and dark mode.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppskbh3ny4pt0bvsjr-sm-db972ad9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE6050A",
+   "position": 164,
+   "caption": "Account profile view with invite friends button, APY boosts status, and account settings links.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppfsmm57yrc9mb1j0g-sm-ee8e389d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE6050B",
+   "position": 165,
+   "caption": "Account and preferences menu displaying security, notifications, appearance, and advanced options.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppmjkkz55ecamsjbm7-sm-a4d247e5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE6050C",
+   "position": 166,
+   "caption": "Wallet balance display with a bar chart, timeframe selector, and withdraw and add money actions.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppet2hwrkxwq3nfffw-sm-1f3fbd59.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE6050D",
+   "position": 167,
+   "caption": "Withdrawal destination bottom sheet listing linked bank and crypto wallet options.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppdcfpvk3pmc6s4rdm-sm-ffb64ab8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFN",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE6050E",
+   "position": 168,
+   "caption": "Withdrawal amount input sheet featuring a slider control and available balance indicator.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pps2ha2awevbtn7tmp-sm-e5e0bce7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFN",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE6050F",
+   "position": 169,
+   "caption": "Transaction activity timeline showing referral banner, pending deposits, and past withdrawals.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppmw8p07cdqe6tq9g8-sm-119e11d7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE6050G",
+   "position": 170,
+   "caption": "Bottom sheet presenting three app icon choices over account settings.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppava81cvn2e1e8vm8-sm-debb1048.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE6050H",
+   "position": 171,
+   "caption": "System alert dialog confirming that the app icon has been successfully changed.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppydkfw7b18cqyv9nb-sm-b7f4422f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE6050J",
+   "position": 172,
+   "caption": "Help and support screen with support options, feedback link, and common FAQ questions.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp36khes3919kgm53a-sm-3de65a94.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE6050K",
+   "position": 173,
+   "caption": "Help and support list view displaying common questions and categorized help topics.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppq9z0e1cgfrtj1p7e-sm-c63a9601.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE6050M",
+   "position": 174,
+   "caption": "FAQ answer screen addressing fund custody details with related question links below.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp86cye7em79tfvn69-sm-bf618737.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE6050N",
+   "position": 175,
+   "caption": "Help article detailing account recovery steps when a user forgets their password.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppamfmns46xqv55xa6-sm-052631ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE6050P",
+   "position": 176,
+   "caption": "Category list for support inquiry selection with radio buttons and a continue button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppmqt6zqg0577p7bwb-sm-c9b83a9b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE6050Q",
+   "position": 177,
+   "caption": "Selection list for specifying money addition issues with radio options.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pphaeyjwxwsxbwk65e-sm-c11a9c1c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE6050R",
+   "position": 178,
+   "caption": "Media attachment prompt with an upload illustration and an add attachment button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pptxjhaxj46drg3d1q-sm-4df4a5ad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE6050S",
+   "position": 179,
+   "caption": "User feedback form with a text entry field and a submit button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppwjdnjpv6mbcqkjq0-sm-04c12368.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE6050T",
+   "position": 180,
+   "caption": "Advanced settings menu displaying options to clear cache and delete account.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppcg6448022d744jdz-sm-16e9e02b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE6050V",
+   "position": 181,
+   "caption": "Delete account confirmation dialog over an advanced settings page.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppxy8pdrz15ddyj3jj-sm-f8e16cfb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE6050W",
+   "position": 182,
+   "caption": "Account dashboard with an open context menu showing profile actions.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp8661jenjbxznrdfn-sm-3e907755.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE6050X",
+   "position": 183,
+   "caption": "Edit profile view showing avatar customization and locked name input fields.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppfnf8n3v6f9yt0vzq-sm-1401e507.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE6050Y",
+   "position": 184,
+   "caption": "Sign out confirmation dialog displayed over the account settings screen.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppzzb3y2ermap5bhxm-sm-876f7a2e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE6050Z",
+   "position": 185,
+   "caption": "Phone number entry screen with a country code picker and numeric keypad.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppmrg79529hyj5ynv4-sm-5ea9ba68.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE60510",
+   "position": 186,
+   "caption": "Completed phone number field with an enabled continue button and keypad.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pps57hjhajsbg52awm-sm-21a5e01d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE60511",
+   "position": 187,
+   "caption": "Password input screen with a forgot password link and continue button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/pp9nesvthp706pndt3-sm-0f51fcfc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE60512",
+   "position": 188,
+   "caption": "Password input screen displaying an incorrect password error message.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppv5r9b313sqtghr61-sm-74aa7de9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE60513",
+   "position": 189,
+   "caption": "Two-factor authenticator code entry screen with a paste option and keypad.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppgbatfwej94twykw1-sm-95b97e55.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE60514",
+   "position": 190,
+   "caption": "Authenticator code input screen with filled code and enabled continue button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppyh86qc9thzs2twgd-sm-322a5462.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE60515",
+   "position": 191,
+   "caption": "Email address input field with keyboard and an option to switch to phone login.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppntkxhs392996atcc-sm-96cb40f5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M88TWBC298SEMKGV1ZE60516",
+   "position": 192,
+   "caption": "Email entry screen displaying a loading spinner on the continue button.",
+   "width": 480,
+   "height": 1037,
+   "small": "media/apps/01M88SWKJ3WEVPQE9GB1M47F27/ppv7nqsjt0cwb8w2qd-sm-36cd007b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  }
+ ]
+}

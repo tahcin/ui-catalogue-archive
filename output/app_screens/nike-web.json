@@ -1,0 +1,4575 @@
+{
+ "slug": "nike-web",
+ "name": "Nike",
+ "platform": "web",
+ "pixlpin_url": "https://pixlpin.com/apps/nike-web",
+ "screen_count": 312,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9TF",
+   "position": 1,
+   "caption": "Store homepage highlighting featured back-to-basics clothing with navigation links and promotional banners.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppnzvthpgrpq9gq562-sm-ab092226.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9TG",
+   "position": 2,
+   "caption": "Membership introduction page highlighting free shipping, community benefits, and a call-to-action button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppfkkscymq0v7m1jjh-sm-288c43ee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9TH",
+   "position": 3,
+   "caption": "Email address input field with country indicator and agreement terms to sign in or create an account.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppn1crbbkta45kd635-sm-101788b2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M6B04309G4BRAMZKSNX27AGJ"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9TJ",
+   "position": 4,
+   "caption": "Email entry field highlighted in red displaying an invalid email address error message.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp6fd1d3fxfkqe1hr8-sm-8ef6809a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9TK",
+   "position": 5,
+   "caption": "Email input form filled with a valid user email address above a black continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pphr1224bctxj4akwp-sm-114f151a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9TM",
+   "position": 6,
+   "caption": "Filled email input screen displaying an active loading spinner inside the primary button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppv3ewrnmq3k81zs11-sm-bf1d11ce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9TN",
+   "position": 7,
+   "caption": "Account registration form for entering a verification code, name, password, preferences, and birth date.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppsk7mb3qyzn8teqba-sm-09590001.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9TP",
+   "position": 8,
+   "caption": "Filled account registration form with code, full name, hidden password, and met password requirements.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppq2zypyy6tr2da9pv-sm-1b65d856.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9TQ",
+   "position": 9,
+   "caption": "Membership registration form with verification code, name, password, preferences, and date of birth.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp50pamtxnw8e3srqm-sm-0e138217.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9TR",
+   "position": 10,
+   "caption": "Date of birth field with an open calendar date picker overlay.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp7rveavhw96kcetjh-sm-8c2beccf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9TS",
+   "position": 11,
+   "caption": "Date picker modal showing year and month selection grid.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppeaz0bwg7zz2hzdya-sm-5b23c043.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9TT",
+   "position": 12,
+   "caption": "Date picker overlay showing scrollable list of birth years.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppd9t421086cjegbxa-sm-342b8351.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9TV",
+   "position": 13,
+   "caption": "Date picker showing month selector with the year 1995 chosen.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pphewmh5h2s16gqn3y-sm-d8c8cdaa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9TW",
+   "position": 14,
+   "caption": "Date picker displaying February 1995 calendar with days grid.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp5y8qbrz8grd3dws3-sm-2db582c3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9TX",
+   "position": 15,
+   "caption": "Account creation form populated with personal info, password, and completed date of birth.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp8jf28mg7s5h492x3-sm-980b24e0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9TY",
+   "position": 16,
+   "caption": "Completed member registration form ready for submission.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp0bnvt9k4sxtpgwcb-sm-efe11340.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9TZ",
+   "position": 17,
+   "caption": "Account creation form with verification code, name, password, shopping preference, and date of birth.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppwc8sas2y2j99cz37-sm-b9bd6591.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9V0",
+   "position": 18,
+   "caption": "Store homepage showcasing back to school collection banners and featured footwear.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppy8b01f96awcmjzqk-sm-b1a5c6e4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9V1",
+   "position": 19,
+   "caption": "Featured footwear cards showcasing trail running and road running shoes with shop buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppcg5dkepe6jhtdbrq-sm-145acddf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YKVVYY90TWSRWF1MZYC5YD"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9V2",
+   "position": 20,
+   "caption": "Product carousel of popular Nike Air Force 1 shoes with navigation arrows and prices.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppppayacat0dpdfqvk-sm-aaaaed0d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YKVVYY90TWSRWF1MZYC5YD"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9V3",
+   "position": 21,
+   "caption": "Scrolled view of the popular shoes carousel displaying different styles and pricing.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp16nr71a7ns3rmf03-sm-7085f034.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9V4",
+   "position": 22,
+   "caption": "Top navigation bar and newly released product cards with shop buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp9e66z54n48a8x2m8-sm-cb07eedc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9V5",
+   "position": 23,
+   "caption": "Promotional banner for maternity workout collection with call-to-action buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppfh3s13n9m2ykt0ev-sm-64883977.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9V6",
+   "position": 24,
+   "caption": "Sports category grid featuring football, soccer, and volleyball gear.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppqez6ff8aj2dmc0gf-sm-8e66b548.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YKVVYY90TWSRWF1MZYC5YD",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9V7",
+   "position": 25,
+   "caption": "High-contrast membership banner highlighting community perks and free shipping.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp6945ptak8k2jfp6c-sm-31da2ecb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9V8",
+   "position": 26,
+   "caption": "Three cards highlighting member perks including exclusive styles, shipping, and customization.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppgjh6k2rnbhwhvv2n-sm-8efe6601.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9V9",
+   "position": 27,
+   "caption": "Website footer with category links, customer support resources, company info, and social links.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppa35c1w84fpev05vv-sm-e719095c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M6B04309G4BRAMZKSNX27AGJ"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9VA",
+   "position": 28,
+   "caption": "Expanded mega menu for the New and Featured category displayed over the homepage.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppcqn82pahbfvyg1g6-sm-7ae149a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M6B04309G4BRAMZKSNX27AH6"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9VB",
+   "position": 29,
+   "caption": "Navigation mega menu for Men showing columns of shoes, clothing, collections, and guides.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pppwwv2ev2yafbfdrh-sm-a80004f5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M6B04309G4BRAMZKSNX27AH6"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9VC",
+   "position": 30,
+   "caption": "Navigation mega menu for Women displaying subcategories for footwear, apparel, and collections.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppx795zkry48rfj9zc-sm-66fda949.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M6B04309G4BRAMZKSNX27AH6"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9VD",
+   "position": 31,
+   "caption": "Navigation mega menu for Kids with shopping options divided by gender, age, and size.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp06pv0vy3tdcnaxny-sm-3fdee6ce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M6B04309G4BRAMZKSNX27AH6"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9VE",
+   "position": 32,
+   "caption": "Mega menu for the Sale section featuring discount department links for men, women, and kids.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppec18q4xetaggk8qm-sm-c74d81fc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M6B04309G4BRAMZKSNX27AH6"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9VF",
+   "position": 33,
+   "caption": "Seasonal Back to School mega menu organized by age, size, gender, price, and sport.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppb7fx95r1mpm22h1d-sm-88490c30.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M6B04309G4BRAMZKSNX27AH6"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9VG",
+   "position": 34,
+   "caption": "Open Help dropdown menu with customer service options over the homepage hero banner.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pppqq027mbvef9deq7-sm-87d140fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9VH",
+   "position": 35,
+   "caption": "User account dropdown menu open from the top header showing profile, order, and setting links.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppa4hz7f4nbpraxk70-sm-06b68c96.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9VJ",
+   "position": 36,
+   "caption": "Brand landing page for Jordan featuring top navigation and the top of a hero photograph.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp7d3w89x67ck3ee8g-sm-03b474a1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9VK",
+   "position": 37,
+   "caption": "Jordan brand landing page highlighting a university partnership with a large group photograph.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppcjpxqcg65xpbhhxq-sm-1fd9fe07.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9VM",
+   "position": 38,
+   "caption": "Promotional story section introducing Howard University partnership with text, a shop button, and banner.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppyf40zrbmpz2km10m-sm-b179c3c5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9VN",
+   "position": 39,
+   "caption": "Back to School promotional section with campaign typography, kids lifestyle photos, and a shop button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp8skkytsbgw499kwt-sm-5d615555.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9VP",
+   "position": 40,
+   "caption": "Product category showcase featuring model apparel and sneaker photos with a shop button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppwp5awsk4kr3f2bgb-sm-7108bfc5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9VQ",
+   "position": 41,
+   "caption": "Three-column editorial grid showcasing Jordan essentials for men, women, and kids with shop buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppv0gz82cm1kwe1k50-sm-88b46448.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9VR",
+   "position": 42,
+   "caption": "Product carousel showing popular Jordan shoes with product names, category tags, and prices.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppe0spxtm1qwmr1g7z-sm-9bbe6f79.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9VS",
+   "position": 43,
+   "caption": "Three featured cards linking to the SNKRS app, Jordan Basketball, and the collection lookbook.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppq3zh8c6kjbqg22sj-sm-96ec232b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9VT",
+   "position": 44,
+   "caption": "Promotional hero banner for back-to-school shopping with links to discounts and products.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppagkytcd0c1m6d78t-sm-0744e058.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YKVVYY90TWSRWF1MZYC5YC",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9VV",
+   "position": 45,
+   "caption": "Grade level categories for back-to-school shopping displayed as cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pphgfjqf9044ehz460-sm-2dbff713.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9VW",
+   "position": 46,
+   "caption": "Carousel of school categories showing middle school, elementary school, and preschool.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp6ejhk6p8tzjvk1sg-sm-bbde263b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9VX",
+   "position": 47,
+   "caption": "Featured collection tiles for backpacks and school uniforms with lifestyle imagery.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pprhdy0sw4t9hvdwca-sm-c5d1406e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9VY",
+   "position": 48,
+   "caption": "Promotional banner inviting users to download the mobile app for member perks.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pppkcfb9w6yr6bzrtw-sm-0d11766a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9VZ",
+   "position": 49,
+   "caption": "Product carousel displaying footwear options with titles, categories, and prices.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppf3esf52pc048x7jw-sm-e36ed98e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9W0",
+   "position": 50,
+   "caption": "Curated parenting guides and articles presented in an editorial card carousel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppzrp3j1xvghws35a4-sm-3f6d7d00.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9W1",
+   "position": 51,
+   "caption": "Editorial sports section banner introducing school athletics collections.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp896mcjkb8v7rfzdh-sm-ad2b6acd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9W2",
+   "position": 52,
+   "caption": "Back to School sports category tiles with photo collages and shop buttons for football, volleyball, and soccer.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppkc5ftesa6j495fk6-sm-aba9a9ab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YKVVYY90TWSRWF1MZYC5YD",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9W3",
+   "position": 53,
+   "caption": "Callout banner prompting users to share outfits with a hashtag, flanked by student photos and an illustration.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp482qmgy1xr52tf1g-sm-c3dfff19.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YKVVYY90TWSRWF1MZYC5YC"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9W4",
+   "position": 54,
+   "caption": "Nike By You customization landing page with a hero banner showing shoes on a laptop screen.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppc4j9q820j21jk6az-sm-e8ade1d8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG5",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9W5",
+   "position": 55,
+   "caption": "Section of the customization landing page featuring a visual of hands typing on a laptop.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppma4pskvqk0bxyjeb-sm-f4369780.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG5",
+    "01M4YKVVYY90TWSRWF1MZYC5YC"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9W6",
+   "position": 56,
+   "caption": "Nike By You call-to-action banner with a Customize button and member shop preview.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pphpas2w9tt8tpcjhm-sm-3bb1c5f1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG5"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9W7",
+   "position": 57,
+   "caption": "Grid of customizable shoe models featuring Air Max 95 options with customize links.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppzgpdq2xp0d5sktms-sm-601a2eb0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG5",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9W8",
+   "position": 58,
+   "caption": "How-to guide banner displaying a laptop and materials for customizing shoes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp3ezy1ccvq0ajfszr-sm-d8482b82.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSG5",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9W9",
+   "position": 59,
+   "caption": "Tips and tricks section with an Explore button above a gallery of customer-designed shoes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp8yqvfkzevetkdgvp-sm-10216cee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSG5"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9WA",
+   "position": 60,
+   "caption": "User-generated style showcase featuring customer photos of custom sneakers.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppsb6e8ztvp3vmkrcd-sm-e8e42499.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSG5",
+    "01M4YAQY86RV15AGB8FWMYRSHG"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9WB",
+   "position": 61,
+   "caption": "Men's best sellers product listing with a category sidebar and grid of items.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pprdejpcj983h8209m-sm-86894c7d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJH",
+    "01M4YKVVYY90TWSRWF1MZYC5YD",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9WC",
+   "position": 62,
+   "caption": "Product catalog grid showing men's apparel and sneakers with left sidebar filters.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp68nynnqrbbw8yz73-sm-bbc84b69.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9WD",
+   "position": 63,
+   "caption": "Product listing with colorway swatches shown under a sneaker card.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppme51m87ke934rbtt-sm-50eaf8d4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9WE",
+   "position": 64,
+   "caption": "Product card preview updated to show the black colorway variant.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppg8mdzjhxe864dshh-sm-bc559724.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9WF",
+   "position": 65,
+   "caption": "Bottom of product catalog showing backpacks and related category recommendation chips.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp05vcd6q8ty8dx28b-sm-b8723ae9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9WG",
+   "position": 66,
+   "caption": "Men's best sellers product listing with a category and filter sidebar on the left and a product grid.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp1kq646xgyfxc3bez-sm-6fb28f51.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9WH",
+   "position": 67,
+   "caption": "Men's best seller shoes product list with shoe category links and collapsible filter options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp21hcfr0yhr5wr4cn-sm-6e51a88a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9WJ",
+   "position": 68,
+   "caption": "Footwear catalog showing price checkboxes and color swatch circles in the filter pane.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppth71kw3dh5ddxz2z-sm-a5ad158c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9WK",
+   "position": 69,
+   "caption": "Filtered footwear results showing selected color swatches in the left sidebar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pptae6bdjrxm1g0p1c-sm-1826786d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9WM",
+   "position": 70,
+   "caption": "Shoe listing with brand and model icon filter accordions expanded on the left.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppyzt01jaa7558xg1y-sm-2e8d657c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9WN",
+   "position": 71,
+   "caption": "Shoe collection with width, surface, material, and a grid of shoe size tiles in the filter column.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp6tr7y342qbnqk3vh-sm-4c21c28d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9WP",
+   "position": 72,
+   "caption": "Product grid alongside an expanded shoe size picker showing multiple numeric and unisex size options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppt9gqjg3jhy7m95ps-sm-f94224c2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9WQ",
+   "position": 73,
+   "caption": "Product grid alongside scrolled dual-gender shoe size filter buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppqgsnt809017k6tdh-sm-37761f04.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9WR",
+   "position": 74,
+   "caption": "Men's best sellers product listing filtered by shoe size with side filter sidebar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppkj10zt2n581apq0v-sm-4818138a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9WS",
+   "position": 75,
+   "caption": "Men's best sellers storefront with sort dropdown menu open displaying options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppnedkrr7wtrbd4swk-sm-ad6ace26.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9WT",
+   "position": 76,
+   "caption": "Men's best sellers product listing sorted by newest items with side filter navigation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppr93s2fhkx41k9wmr-sm-7a923f71.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9WV",
+   "position": 77,
+   "caption": "Full-width product grid of men's best sellers with filter sidebar hidden.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp0dhb5ra0g43cx9f8-sm-198303f7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9WW",
+   "position": 78,
+   "caption": "Product detail page for sneakers with photo gallery, color options, and size selector grid.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppnfj003085pyha8qk-sm-58417b66.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YKVVYY90TWSRWF1MZYC5YD"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9WX",
+   "position": 79,
+   "caption": "Product sizing options, installment payment info, and add to bag action buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pppxw17s1a1nn5ktmg-sm-7cb111de.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9WY",
+   "position": 80,
+   "caption": "Product description text with expandable accordion rows for shipping, returns, and reviews.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppqf0f3ha1a46s5jtg-sm-5962e9f9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9WZ",
+   "position": 81,
+   "caption": "Close-up product photos of sneaker materials alongside shipping terms and customer ratings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp9e2x994sats487qs-sm-977e1b0d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9X0",
+   "position": 82,
+   "caption": "Detailed shoe sole imagery leading into a community style inspiration section.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp48r8fd781v214qnz-sm-607ef586.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSHG"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9X1",
+   "position": 83,
+   "caption": "User-generated styling photos carousel showing how customers wear the shoes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppty5kn2kp6tx2xtg9-sm-6399c656.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSHG"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9X2",
+   "position": 84,
+   "caption": "Recommended outfit combinations displayed in a horizontal carousel to complete the look.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppk8g5p84n44k8fvvm-sm-6f70cef5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9X3",
+   "position": 85,
+   "caption": "Full-width editorial campaign photograph featuring a model wearing the featured sneakers.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppbh7nx7kyjnnhhsmv-sm-5433819b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9X4",
+   "position": 86,
+   "caption": "On-model product photography highlighting footwear and styling details.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppm8neptwzfat6ntfa-sm-27242abe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9X5",
+   "position": 87,
+   "caption": "Recommended footwear carousel with product cards showing images, titles, and pricing.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp15ns4zs9g23t1ddj-sm-599130ee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9X6",
+   "position": 88,
+   "caption": "Full-screen side profile image of a white sneaker with a close button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppznwe9122h8t689f6-sm-697e0321.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9X7",
+   "position": 89,
+   "caption": "Angled close-up photo of white sneakers displayed in full-screen gallery view.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp9nhgshgwf5hdv3md-sm-c790b6f1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9X8",
+   "position": 90,
+   "caption": "Shoe product detail page showing black colorway selection, imagery, and size selection grid.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pparnz7t1rmvksw1g1-sm-9861f08a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9X9",
+   "position": 91,
+   "caption": "Unisex footwear size conversion chart displaying international measurements.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppp6htb6c1nh64ctqv-sm-1c1acbad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9XA",
+   "position": 92,
+   "caption": "Unisex shoe size guide with a detailed measurement comparison table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp0c278rj8gzj8ne49-sm-7e73a530.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9XB",
+   "position": 93,
+   "caption": "Scrolled view of footwear size guide table showing larger US, UK, and European shoe sizes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppw3x7ermpawj0esgt-sm-7d888e63.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9XC",
+   "position": 94,
+   "caption": "Modal popup explaining Klarna four interest-free payment installments for a product.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppw1anq2qdf56fmd8m-sm-83312ae3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M6B04309G4BRAMZKSNX27AGJ"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9XD",
+   "position": 95,
+   "caption": "Sneaker product detail page with size selector grid and Add to Bag action button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppy1cshtssnmw0swhp-sm-7469b901.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9XE",
+   "position": 96,
+   "caption": "Confirmation overlay showing item added to bag with buttons to view bag or checkout.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp7j6404yn4ftrswke-sm-b313f557.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSH6",
+    "01M4YKVVYY90TWSRWF1MZYC5YD",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9XF",
+   "position": 97,
+   "caption": "Overlay confirming a sneaker was added to favorites with a link to view favorites.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppv8cn4c07x91npra6-sm-216ccc1f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFD",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9XG",
+   "position": 98,
+   "caption": "Sneaker product page showing size options, Add to Bag, and a favorited state button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp4fdzts9hh8w67wx0-sm-c53a150f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFD"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9XH",
+   "position": 99,
+   "caption": "Modal dialog displaying product description, benefits, specifications, and history.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppj80p1jnz5622c39c-sm-5e7a35f5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHGW6PA8E4JXAE79DVJ9XJ",
+   "position": 100,
+   "caption": "Product detail page with shoe imagery and an expanded reviews accordion section.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppyxya9xrbd8hmnp6s-sm-462cb259.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51WJ",
+   "position": 101,
+   "caption": "Product detail page with customer reviews and a prompt to share wearing styles.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp7dv0qr6h0wq0xxn6-sm-05b1a374.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51WK",
+   "position": 102,
+   "caption": "Reviews overlay with aggregate rating stars, sizing sliders, and sorting options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp3z16h0cewd3fg68c-sm-f8b9dae8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51WM",
+   "position": 103,
+   "caption": "Detailed product review entry featuring customer feedback and a direct brand reply.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppbhxbz0ngpqpx222g-sm-a3d69265.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51WN",
+   "position": 104,
+   "caption": "List of customer reviews with individual star ratings, fit metrics, and upvotes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp2j4yp12mv2rb475g-sm-b888ce76.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51WP",
+   "position": 105,
+   "caption": "Customer reviews list featuring user-uploaded photos alongside feedback and ratings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppj4rkgw0wr5bqsxhe-sm-b7a67f39.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51WQ",
+   "position": 106,
+   "caption": "Product reviews section with overall rating, fit and comfort gauges, sort dropdown, and user reviews.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp7z7ads8r13gta7by-sm-77b681ce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51WR",
+   "position": 107,
+   "caption": "List of customer reviews showing star ratings, sizing feedback, comments, and customer photos.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pphkfcnqcfzxxbtfbw-sm-69ab4b17.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51WS",
+   "position": 108,
+   "caption": "Modal overlay showing an enlarged customer photo, review details, and linked product card.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppjjpvxhx0t2rrc55d-sm-7d860620.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSHF",
+    "01M4YKVVYY90TWSRWF1MZYC5YD"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51WT",
+   "position": 109,
+   "caption": "Complete the look carousel displaying styled outfit bundles with shoppable tags and prices.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppmt213k1c87dsjb69-sm-943c7b41.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51WV",
+   "position": 110,
+   "caption": "Dialog presenting an outfit arrangement alongside a list of shoppable clothing items and prices.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pppgef5dnjtbdaje7p-sm-f79bd699.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YKVVYY90TWSRWF1MZYC5YD"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51WW",
+   "position": 111,
+   "caption": "Outfit modal scrolled to reveal additional matching accessories and apparel items with prices.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppfcadxgy3g1zq7pkx-sm-99eb404d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51WX",
+   "position": 112,
+   "caption": "Dialog showing the second styled outfit pairing along with its itemized product catalog list.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppvqnywyhd2eknqry2-sm-ff5e3ebf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51WY",
+   "position": 113,
+   "caption": "Product detail page for custom sneakers with photo gallery, gender selector, and size grid.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp2pjz00p9wbgb8zqn-sm-f435acde.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51WZ",
+   "position": 114,
+   "caption": "Sneaker detail view highlighting size selection tiles, customize action, and Add to Bag button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppx33kb75gd3t4dmfm-sm-fcb30a79.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51X0",
+   "position": 115,
+   "caption": "Sneaker product details showing product copy, share button, and user styling photo gallery.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp20hw3fwkf4bbhmj4-sm-f534c7ca.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSHG"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51X1",
+   "position": 116,
+   "caption": "Product page section featuring user-generated Instagram styling photos and product details link.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp3j1f9z2sctbjp9kr-sm-3bc073fe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSHG"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51X2",
+   "position": 117,
+   "caption": "Product details for a customizable shoe with photo gallery, price, and customize action button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp82vr184hrfjwh446-sm-edf0637a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51X3",
+   "position": 118,
+   "caption": "Dialog modal introducing builder updates over a blurred customizer screen.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppjr35saby00xnpgs0-sm-bb03114c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51X4",
+   "position": 119,
+   "caption": "Step one of an onboarding tour explaining the 360-degree interactive 3D view feature.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp01a80hseghm0jcbs-sm-aa7fd7b0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51X5",
+   "position": 120,
+   "caption": "Step two of a tutorial highlighting the builder tray tool with a popover card.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pphazej4jgx1s04322-sm-307ff8df.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51X6",
+   "position": 121,
+   "caption": "Shoe customizer screen showing a front 3D view of sneakers with material chips and color swatches.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppdenv03q3w1y9mgnf-sm-1f9b17f6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1",
+    "01M6B04309G4BRAMZKSNX27AGW",
+    "01M6B04309G4BRAMZKSNX27AH3"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51X7",
+   "position": 122,
+   "caption": "Shoe customizer showing a side angle preview while editing the tip with a yellow strike swatch.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppg3d7vbrxqfk1r458-sm-e92872cb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51X8",
+   "position": 123,
+   "caption": "Customizer screen updating the shoe tip color to sail on a side view preview.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppfpqbc8ep0rgr5263-sm-1da257cf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51X9",
+   "position": 124,
+   "caption": "Shoe customizer editing the swoosh element with lime ice color selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppex4y4fazvxyhckpb-sm-2e81e4f6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51XA",
+   "position": 125,
+   "caption": "Shoe customizer showing side angle with material buttons and color swatches for the Swoosh.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp9rr687bh9jfnpkrb-sm-fcde4f8c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51XB",
+   "position": 126,
+   "caption": "Shoe customizer rear view displaying Lime Ice color selected for backtab.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppvyx0bknqpg4hdz4e-sm-984ed025.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51XC",
+   "position": 127,
+   "caption": "Shoe customizer rear view showing Gym Red selected for backtab and backstay.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp4c242yb5x0q2dw3x-sm-737db27a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51XD",
+   "position": 128,
+   "caption": "Shoe customizer top view showing Yellow Strike color chosen for tongue and lining.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppeqkbh5wgbcn7mrmx-sm-05d2d891.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51XE",
+   "position": 129,
+   "caption": "Shoe customizer top view showing White selected for tongue and lining.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppf4ghkc5zk3hnj34v-sm-05c4fe36.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51XF",
+   "position": 130,
+   "caption": "Shoe customizer side angle displaying White option chosen for midsole.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppfmdrf047sn3yxb5k-sm-cf038976.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGW"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51XG",
+   "position": 131,
+   "caption": "Shoe customizer with Gum Medium Brown midsole and a compatibility toast message.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp3n8wst8837d3m041-sm-5fdde9a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGW"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51XH",
+   "position": 132,
+   "caption": "Shoe customizer underside view showing outsoles in Gum Medium Brown with informational notice.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pptvspj274x5fhpbtq-sm-3ace9d22.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51XJ",
+   "position": 133,
+   "caption": "3D shoe customizer showing the back of the sneakers with a color picker and text options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppq8eeg717qvh5q9gc-sm-e8f525d4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGW"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51XK",
+   "position": 134,
+   "caption": "Modal overlay displaying a checklist of all customizable shoe components.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppdfde9m3k6a7zxtaf-sm-a4d2562b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJN",
+    "01M6B04309G4BRAMZKSNX27AGM",
+    "01M6B04309G4BRAMZKSNX27AGW"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51XM",
+   "position": 135,
+   "caption": "Share dialog overlay displaying a preview card of the custom shoe with share options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp6adtham7qsbhrwjn-sm-ba576579.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSHZ",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51XN",
+   "position": 136,
+   "caption": "Share dialog overlay showing confirmation after copying the custom design link.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pprpedq0fbfbwscyt3-sm-76e90fa2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51XP",
+   "position": 137,
+   "caption": "Product detail page for custom sneakers with an image gallery, gender toggle, and size grid.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pphreajvkctzantpvv-sm-c5a1c31c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51XQ",
+   "position": 138,
+   "caption": "Product detail view with shoe size tiles, customize action, and an add to bag button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pps2rc8xkhrp47hq4c-sm-410cd220.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51XR",
+   "position": 139,
+   "caption": "Product detail page scrolled down to show outsole photos, product description, and social header.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppwpsnfeg3zqzdh0wd-sm-f1d0a267.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51XS",
+   "position": 140,
+   "caption": "Product page community gallery showcasing user-submitted Instagram photos styling the shoes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp7z7dfh2vfd685996-sm-e2247b3b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSHG"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51XT",
+   "position": 141,
+   "caption": "Share modal overlay over a shoe customization page with social icons and a copy link button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pppgxdc02xz3v3wt1v-sm-f0c95a7e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51XV",
+   "position": 142,
+   "caption": "Share modal overlay over a shoe customization page showing a copied confirmation button state.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppg7ahfcbqxsccg9dt-sm-08b734cd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51XW",
+   "position": 143,
+   "caption": "Search bar overlay displaying a list of popular search terms over a dimmed background.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppev9n58wbzjmn124s-sm-2a9f5cc2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51XX",
+   "position": 144,
+   "caption": "Search view with top query suggestions and instant product preview cards for socks.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppjen1jpcw5bqx4p7g-sm-c44ed582.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJN",
+    "01M4YKVVYY90TWSRWF1MZYC5YD",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51XY",
+   "position": 145,
+   "caption": "Product search results page with a filter sidebar and a three-column grid of socks.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp44f9wtdvpbhb1hpr-sm-69cca66c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51XZ",
+   "position": 146,
+   "caption": "Search results page scrolled to show color filter options and product cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppeqcm0nw1a0p079yh-sm-c3431fb4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51Y0",
+   "position": 147,
+   "caption": "Search results grid displaying various socks with filter sidebar visible on the left.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppm69xbq4v2ztrns36-sm-350c6ced.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51Y1",
+   "position": 148,
+   "caption": "Product detail page with photo gallery, color swatches, size selector, and Add to Bag button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppg8ze89ewjsc91gs0-sm-d83c7aae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51Y2",
+   "position": 149,
+   "caption": "Middle section of product page with shipping details, store pickup, and product description.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppk6v66kst9dn1kqnr-sm-38ff1b54.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51Y3",
+   "position": 150,
+   "caption": "Product details section showing collapsed shipping accordion and rating summary.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppz4a0px1mpfq5f93z-sm-0d3c8566.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M6B04309G4BRAMZKSNX27AGJ"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51Y4",
+   "position": 151,
+   "caption": "Product page view with expanded shipping and returns accordion panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp8bap6qp9xrnnrp01-sm-55355514.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51Y5",
+   "position": 152,
+   "caption": "Lower section of product page with shipping information and top of related items carousel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppy1ck0ngs3x11ksjd-sm-ad7f12de.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51Y6",
+   "position": 153,
+   "caption": "Product recommendations carousel above footer links.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp7m8zb0vkbp1b7rms-sm-072e1cdd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51Y7",
+   "position": 154,
+   "caption": "Saved favorites list showing saved items in a grid with size selection buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppakb5tq1zkhmy4tqg-sm-620a470c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51Y8",
+   "position": 155,
+   "caption": "Saved favorites grid with product photos, prices, size selectors, and an edit mode active.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppnt2zh5hph8xnj1eg-sm-a77b7497.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51Y9",
+   "position": 156,
+   "caption": "Favorites management screen showing an item un-favorited by deselecting its heart icon.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp3dfzs4px108z6j49-sm-32146cbd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51YA",
+   "position": 157,
+   "caption": "Favorites page displaying a single saved shoe with an Edit button in the header.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppbe1vxtfx5bdjq699-sm-664d6b14.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51YB",
+   "position": 158,
+   "caption": "Shopping bag with cart items, order summary, checkout actions, and saved favorites below.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppk587bdagej2xfnt5-sm-9038f093.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSH6",
+    "01M4YKVVYY90TWSRWF1MZYC5YD"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51YC",
+   "position": 159,
+   "caption": "Lower section of shopping cart page showing saved favorite items and recommended products.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppv9zdhs2qvz0w56p5-sm-1059634c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSH6",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51YD",
+   "position": 160,
+   "caption": "Product recommendation carousel at the bottom of the shopping bag page above the footer.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppw29wg2wmk0bk81se-sm-4cd0b5f1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51YE",
+   "position": 161,
+   "caption": "Shopping cart screen with an open quantity dropdown menu on an item.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppd44cxffpk77vher1-sm-7f264620.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSH6",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51YF",
+   "position": 162,
+   "caption": "Shopping bag screen showing updated item quantity and recalculated order total.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppepxp1rn0sa90gkh6-sm-1e72ff08.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSH6"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51YG",
+   "position": 163,
+   "caption": "Shipping options modal with a zip code input and estimated delivery speeds over the shopping bag.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppksqfhkfm8e1zpc0x-sm-af2348af.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSH6"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51YH",
+   "position": 164,
+   "caption": "Shipping options dialog with a postal zip code entered into the input field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp2327g3hpfg5j4m7h-sm-0b375aad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSH6"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51YJ",
+   "position": 165,
+   "caption": "Shipping options dialog displaying updated delivery dates for the submitted zip code.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppgphqqe5d0q98vvyg-sm-7aad7976.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSH6"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51YK",
+   "position": 166,
+   "caption": "Shopping bag with item details, updated shipping location, order summary, and checkout actions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pphywx9thp11s4b5p4-sm-a6514934.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSH6"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51YM",
+   "position": 167,
+   "caption": "Checkout delivery options form with ship or pick up choices and blank contact fields.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppwx7r5pv9cfpwdt3z-sm-a90406ae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51YN",
+   "position": 168,
+   "caption": "Delivery address form with name entered and address search input field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppw02jk3gxn9p3r1yr-sm-75b6c6d0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51YP",
+   "position": 169,
+   "caption": "Address autocomplete search field displaying matching location suggestions dropdown.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp49097vj4d191c22c-sm-a707efe9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGH"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51YQ",
+   "position": 170,
+   "caption": "Populated delivery address form showing street, city, state dropdown, and postal code.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppthhwvxkyvdspqmh3-sm-b5bd8147.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51YR",
+   "position": 171,
+   "caption": "Completed shipping details form with email, phone number, and active save button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp790ermg4zxcvwtw0-sm-7d3af9d6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51YS",
+   "position": 172,
+   "caption": "Shipping speed options list with a saved delivery address summary card above.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp02ds758a78h74pq1-sm-77e10c7c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51YT",
+   "position": 173,
+   "caption": "Selected shipping speed option with continue to payment button displayed below.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp2zwbptgm8tajb1n2-sm-e07091eb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51YV",
+   "position": 174,
+   "caption": "Dark tooltip overlay explaining shipping estimates and delivery conditions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pph9aevzf1yvfbpfwh-sm-0814aaad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51YW",
+   "position": 175,
+   "caption": "Payment method selection with credit card input fields and order item summary.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppf58hghm1anwm70kr-sm-bd7e0c29.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51YX",
+   "position": 176,
+   "caption": "Payment method selection with credit card fields and an inactive order review button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp4xppasssgspr3eh4-sm-5ab014c9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51YY",
+   "position": 177,
+   "caption": "Filled credit card payment form with an active button to proceed to order review.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppx0cf07dtm5yx21dn-sm-eb6b49f4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51YZ",
+   "position": 178,
+   "caption": "Checkout page displaying a loading spinner in the payment section.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppye7ybkan6pdzq0hh-sm-edd5b4ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51Z0",
+   "position": 179,
+   "caption": "Order review step displaying saved payment method, billing details, and a place order button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp008nt6bt8xbezdc8-sm-71c09f56.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M6B04309G4BRAMZKSNX27AGJ"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51Z1",
+   "position": 180,
+   "caption": "Order processing screen with a loading spinner and warning message.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp6q21qk7m373q9sc6-sm-99ad8419.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51Z2",
+   "position": 181,
+   "caption": "Order confirmation screen showing success message, order number, shipment info, and summary.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppxv1ehg9b7p3hj5rw-sm-8c9040e8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSH7"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51Z3",
+   "position": 182,
+   "caption": "Order confirmation details showing payment method, billing address, and a print button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppemja9vc602z8hnzp-sm-24a5981a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSH7",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51Z4",
+   "position": 183,
+   "caption": "Product advice hub with featured categories for buying guides, product care, and styling tips.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pptx2c7defmcpaav09-sm-cf638839.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSG5"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51Z5",
+   "position": 184,
+   "caption": "Advice category tiles with View All buttons above an article carousel section.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp31e6ny5eag79nzny-sm-dadd8553.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSG5",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51Z6",
+   "position": 185,
+   "caption": "Carousel of buying guide articles highlighting sports bras and football gear.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppc7p25hcf0g1zrcph-sm-7614c286.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG5"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51Z7",
+   "position": 186,
+   "caption": "Running advice carousel featuring beginner running shoes, hiking shoes, and sunglasses.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp6jp64xgpcdvegc65-sm-3646c6b2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG5"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51Z8",
+   "position": 187,
+   "caption": "Buying guides landing page with a promotion banner and guide article cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppx8pc7xnj8pzfj2wp-sm-c5b162f9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG5"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51Z9",
+   "position": 188,
+   "caption": "Grid of buying guide story cards with photo thumbnails, titles, and excerpts.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppckn8mhxxdeannr2q-sm-64b43137.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG5",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51ZA",
+   "position": 189,
+   "caption": "Bottom of the buying guides list with cards and numbered pagination buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppxhyn9se658bp0c9f-sm-572e504e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG5",
+    "01M6B04309G4BRAMZKSNX27AH3"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51ZB",
+   "position": 190,
+   "caption": "Buying guide article header with title, publication details, top navigation bar, and hero photo.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pptpask6jk7k3690qv-sm-324be1ee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51ZC",
+   "position": 191,
+   "caption": "Article body featuring a large hero photo of an urban runner with introductory text below.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp3scymsq6sbja5qn4-sm-11b20056.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51ZD",
+   "position": 192,
+   "caption": "Article text explaining how to assess foot arch types for running shoes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppn09kjt3hwaet3pjw-sm-ec253ffd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M6B04309G4BRAMZKSNX27AGJ"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51ZE",
+   "position": 193,
+   "caption": "Product recommendation section within the article displaying pair photos of running shoes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppjdpj02pdf9bwh891-sm-6388f56a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51ZF",
+   "position": 194,
+   "caption": "Article segment with expert quotation and next section heading for flat or low arches.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppbsk594dqv89f3yh4-sm-9c04f552.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51ZG",
+   "position": 195,
+   "caption": "Shoppable product carousel featuring running shoe cards with prices and navigation arrows.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp21m5rex0mpj3je43-sm-e4df064c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEX"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51ZH",
+   "position": 196,
+   "caption": "Related stories carousel with thumbnail images and article titles above site footer links.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppfqbp7nwwy3909mp0-sm-ba69db9d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51ZJ",
+   "position": 197,
+   "caption": "Running shoe finder guide header featuring a runner photo and category navigation links.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp76dy0qxxy5j5tx5v-sm-46d9add2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG5"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51ZK",
+   "position": 198,
+   "caption": "Editorial section introducing shoe cushioning and support options with carousel controls.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppyq6nr0n36nf3bzj4-sm-cabc3760.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG5"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51ZM",
+   "position": 199,
+   "caption": "Shoe comparison cards displaying support, cushion, and responsiveness ratings with shop buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppgereqjsktj97ekt7-sm-d4be2fac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG5"
+   ]
+  },
+  {
+   "id": "01M7XHQN9491ESHQXZHNFE51ZN",
+   "position": 200,
+   "caption": "Comparison cards highlighting shoe models with rating meters and men and women shop links.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pprfp05tv426n4z1sm-sm-633c2241.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG5"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V893X",
+   "position": 201,
+   "caption": "Interactive finder cards matching running shoe styles to runner profiles like Jogger and Runner.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppj53hrrs3wzvbpcvy-sm-2f2e4619.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG5"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V893Y",
+   "position": 202,
+   "caption": "Runner type category cards with descriptions and shop buttons for men and women.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp517544xtwatj7ffe-sm-656b1cdb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG5"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V893Z",
+   "position": 203,
+   "caption": "Grid of image cards categorizing running shoes by terrain: Road, Track, and Trail.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppp7b5np3bggnt7mte-sm-0395fd7d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG5"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8940",
+   "position": 204,
+   "caption": "Membership promotion banner with a lifestyle photo and a call-to-action button to join.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pprqej4jzx5syq4kvx-sm-9e33f962.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSG5"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8941",
+   "position": 205,
+   "caption": "Member benefits and shopping services overview with an invitation to join.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp587gzqecvqzjaj39-sm-0288d9c4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSG5"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8942",
+   "position": 206,
+   "caption": "Header and hero section of a soccer cleat buying guide with product photos and top navigation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppw7y28696x6z0k1ey-sm-65224a46.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG5"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8943",
+   "position": 207,
+   "caption": "Hero image of soccer cleats with guide title and an introduction to choosing playing surfaces.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp6z4jnd0n6hz4gzft-sm-55c0f007.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG5"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8944",
+   "position": 208,
+   "caption": "Guide section explaining how to choose cleat sole plates based on playing surfaces.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppamhex5gk36hqv552-sm-927f3da4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG5"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8945",
+   "position": 209,
+   "caption": "Horizontal carousel comparing cleat outsoles for firm ground, multi-ground, and turf.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppgppn791n9c6z7pef-sm-d527b52f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG5"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8946",
+   "position": 210,
+   "caption": "Section matching cleat models to playing styles, featuring Mercurial and Phantom boots.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp6g25seyt7bmnjz7g-sm-c87db963.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG5"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8947",
+   "position": 211,
+   "caption": "Buying guide grid highlighting Mercurial and Tiempo cleat models with descriptions and shop links.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppxnzqczm4mca3tztd-sm-b4e177e4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG5"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8948",
+   "position": 212,
+   "caption": "Product tier comparison showing Elite, Pro, and Academy versions of soccer cleats.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppwg1f5t50qgr17kt0-sm-469cafaa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG5"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8949",
+   "position": 213,
+   "caption": "Membership call-to-action and shopping benefits footer below a cleat buying guide.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppm4whqydqp9k9kgt8-sm-df8ec6cf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSG5"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V894A",
+   "position": 214,
+   "caption": "Soccer cleat guide footer section highlighting membership benefits, return policy, and store pickup options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppy0yb3yz76r4ez3r6-sm-c2eb9429.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSG5"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V894B",
+   "position": 215,
+   "caption": "SNKRS feed displaying featured release stories and a grid of upcoming and available sneakers.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp510sdnwq58m7zzpg-sm-b632224f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YKVVYY90TWSRWF1MZYC5YD",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V894C",
+   "position": 216,
+   "caption": "Feed of sneaker models and community feature cards with titles and learn more buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp1zky90bttv70xpae-sm-2d14ac37.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V894D",
+   "position": 217,
+   "caption": "Three-column grid showcasing Air Jordan, Air Max, and ISPA sneaker models with product names.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pph9ftvk6b1qan7jbz-sm-1221f639.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V894E",
+   "position": 218,
+   "caption": "Weekly story overlay showing a video segment and progress bar indicator.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp68vp3p2f7wqmgvxm-sm-22d04c8c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSHQ",
+    "01M4YKVVYY90TWSRWF1MZYC5YC",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V894F",
+   "position": 219,
+   "caption": "Story viewer showing behind-the-design skater footage with a segment progress bar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppwf3z704d16rv5rzx-sm-5945a59a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSHQ"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V894G",
+   "position": 220,
+   "caption": "Story segment featuring a community spotlight interview with sneaker showcases.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppzjp2sacz3yaef2j3-sm-98f32288.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSHQ",
+    "01M4YKVVYY90TWSRWF1MZYC5YC",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V894H",
+   "position": 221,
+   "caption": "Sneakers catalog displaying available shoes in a grid with top navigation tabs.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp72nfqv7erfjs5rds-sm-bf8a0291.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V894J",
+   "position": 222,
+   "caption": "Grid view of sneakers in stock with various colorways and models.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp1qkmqjh0hc9yenav-sm-6af272bb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V894K",
+   "position": 223,
+   "caption": "Lower section of sneaker catalog grid showing available athletic shoes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppj3dxjkxng0m77a24-sm-532fe1b6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V894M",
+   "position": 224,
+   "caption": "Upcoming sneakers releases grid showing release dates, models, and photos.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppyzy3gee8s6ztbdvz-sm-d7a6b106.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V894N",
+   "position": 225,
+   "caption": "Cards for upcoming sneaker releases showing drop dates and model names.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp83cabyq7a5qseeyc-sm-20e27935.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V894P",
+   "position": 226,
+   "caption": "Release schedule cards showing launch dates and upcoming sneaker editions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp0pk10fckhrssvr17-sm-f901bfea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V894Q",
+   "position": 227,
+   "caption": "Sneaker product page with multi-angle photos, release date, pricing, and a notification button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppppjyg83qa1wcz52q-sm-e0ec2977.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V894R",
+   "position": 228,
+   "caption": "Product gallery and description for a sneaker with top-down and profile view images.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp6hfd2xqf6hjr2j9v-sm-c85f49b2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V894S",
+   "position": 229,
+   "caption": "Sneaker product view highlighting heel and side perspectives alongside product description.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppjzq31fp6n0v4g8qt-sm-159a9f87.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V894T",
+   "position": 230,
+   "caption": "Close-up macro photo displaying the texture, stitching, and material of the sneaker toe box.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppn7c0a9hdgrc9a6c0-sm-7645f0bf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V894V",
+   "position": 231,
+   "caption": "Heritage story section for a sneaker model above the website footer.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppxpgfn1yz218aasxp-sm-1f10ece0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V894W",
+   "position": 232,
+   "caption": "Modal dialog for adding a mobile phone number with a country code picker and terms checkbox.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp80wmqfy0mzwwm6yy-sm-06497513.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSHT",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V894X",
+   "position": 233,
+   "caption": "Phone number entry modal with filled number input and unchecked terms agreement.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppbe55an906vj8225v-sm-abeab04d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V894Y",
+   "position": 234,
+   "caption": "Phone number modal with entered phone number, checked agreement checkbox, and active Send Code button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppgp67r5vyygnsbyhb-sm-1837ce30.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSHT"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V894Z",
+   "position": 235,
+   "caption": "Verification code entry modal with countdown timer to resend SMS.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp710r58zz3sjmr1kg-sm-820ccdff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8950",
+   "position": 236,
+   "caption": "Modal dialog with a completed six-digit verification code and active Done button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppfc8da8sg3e2cbx1b-sm-dc723a3d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8951",
+   "position": 237,
+   "caption": "Modal overlay showing shoe sizes in a grid with an inactive Save & Continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppjb4nk6cx8fc75kdv-sm-2c5ef92a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSHT"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8952",
+   "position": 238,
+   "caption": "Size selection modal with Men's 9 selected and active Save & Continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppxx7a5zwf7vxwd151-sm-50c5a799.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSHT"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8953",
+   "position": 239,
+   "caption": "Modal overlay with completed size and shipping details, showing payment method options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppwptbjmm2qd58e7ry-sm-e188a3de.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSHT"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8954",
+   "position": 240,
+   "caption": "Checkout modal for entering credit card details and billing address preferences.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppfc64br993ppnkgnx-sm-7fe0fbb6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8955",
+   "position": 241,
+   "caption": "Checkout modal displaying entered credit card information with options to save and continue.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppvxcy3ndx2hngv7gn-sm-ea5595d5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSHT"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8956",
+   "position": 242,
+   "caption": "Order review modal showing size, shipping, payment confirmation, and price breakdown.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp5rqzps873r4p285h-sm-51ced280.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSHT"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8957",
+   "position": 243,
+   "caption": "Community events feed featuring design workshops and running sessions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp1np67v2x0a64msxh-sm-0b29ab69.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YKVVYY90TWSRWF1MZYC5YD",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8958",
+   "position": 244,
+   "caption": "Footer of community experiences page with a user testing research panel callout.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppm8tysb3426a7kysv-sm-cf27f1bb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8959",
+   "position": 245,
+   "caption": "City selection dropdown menu with a search field and list of international cities.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pphtvvk6hp2fh7d1yd-sm-c0753647.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V895A",
+   "position": 246,
+   "caption": "City search input showing typed query and filtered location suggestions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppxbyc5hefsb2mr22t-sm-876e26cf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V895B",
+   "position": 247,
+   "caption": "Community experiences page filtered by New York showing an upcoming running event card.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppsfftbnx6md8dpwzg-sm-195ab5d5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V895C",
+   "position": 248,
+   "caption": "Event header with stylized character illustrations, navigation links, and the event title.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppthyjg1g1e9j2bsmh-sm-47434726.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSHJ",
+    "01M4YKVVYY90TWSRWF1MZYC5YF",
+    "01M6B04309G4BRAMZKSNX27AGJ"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V895D",
+   "position": 249,
+   "caption": "Event overview with date, time, meeting location, event description, and a join button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp36vhn9q20gqcqfyr-sm-c212d9d1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSHJ"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V895E",
+   "position": 250,
+   "caption": "Guidelines and requirements for attending a running event alongside a location map.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp6n4qz1svrkvphrz0-sm-69ac149d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSHJ",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V895F",
+   "position": 251,
+   "caption": "Bottom of an event page with recommendations for more events, user testing, and app download.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp3fwa0t6t364wtbah-sm-6359d1da.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSHJ",
+    "01M6B04309G4BRAMZKSNX27AGJ"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V895G",
+   "position": 252,
+   "caption": "Event registration form with emergency contact fields and agreement checkboxes beside event info.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp50wf86rnncj9mhaq-sm-480ed75d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFH",
+    "01M4YAQY86RV15AGB8FWMYRSHJ"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V895H",
+   "position": 253,
+   "caption": "Event registration form filled with emergency contact name and phone number.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp2v8fjqgfwb63ngqa-sm-18c879f2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFH",
+    "01M4YAQY86RV15AGB8FWMYRSHJ"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V895J",
+   "position": 254,
+   "caption": "Completed event registration form with checked agreement terms and an active register button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppx2nj2a8jp0ewsjdz-sm-b03708a7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFH",
+    "01M4YAQY86RV15AGB8FWMYRSHJ"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V895K",
+   "position": 255,
+   "caption": "Event registration form showing a processing loading state on the register button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppmwgdzjqnbsvcv8x9-sm-38bc5295.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSHJ"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V895M",
+   "position": 256,
+   "caption": "Event confirmation and detail page displaying registered status and event logistics.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppzznnx0wdmfdmrgr0-sm-cd7e51f1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHJ"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V895N",
+   "position": 257,
+   "caption": "Confirmation dialog to cancel registration for a running event over the event page.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp49ncv90znqc5apms-sm-2edbbda6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF9",
+    "01M4YAQY86RV15AGB8FWMYRSHJ"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V895P",
+   "position": 258,
+   "caption": "Cancellation dialog showing an in-progress loading state on the confirmation button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppkdc9efbnxgnpw8c0-sm-514fed0d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V895Q",
+   "position": 259,
+   "caption": "Event details screen displaying a Link Copied feedback indicator below the join button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pptsnf4d2tz15y2p5w-sm-c7eb0525.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHJ",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V895R",
+   "position": 260,
+   "caption": "User experiences page displaying an upcoming running event with an illustration and event details.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppqya4e5d06y906ra5-sm-16df11fb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSHJ"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V895S",
+   "position": 261,
+   "caption": "Registered experiences page with upcoming event card and attended section.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppjk33b9c4zndz3czg-sm-f7bc6143.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSHJ"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V895T",
+   "position": 262,
+   "caption": "Empty state container for previously attended community events.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppeeye84kxhkbswfmm-sm-e7bcb53a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V895V",
+   "position": 263,
+   "caption": "Profile dashboard header displaying member details and a carousel of member benefits.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp4hpyrk0z397125rs-sm-1d85eee3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YKVVYY90TWSRWF1MZYC5YD"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V895W",
+   "position": 264,
+   "caption": "Profile screen section showing favorited shoes and member rewards preview.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp7a5n7b98amp5mjkw-sm-f6b41fe1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V895X",
+   "position": 265,
+   "caption": "Member rewards section with promo cards on a dark background.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp73f9wstqt4p82793-sm-5c908861.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V895Y",
+   "position": 266,
+   "caption": "Featured ecosystem apps showcase with device mockups and download buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp7a5y264cb3skpfgy-sm-7b831685.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YKVVYY90TWSRWF1MZYC5YD",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V895Z",
+   "position": 267,
+   "caption": "Order history list showing a confirmed footwear purchase with action buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppvdktm3z1mgdwpd95-sm-307932db.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSH8",
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8960",
+   "position": 268,
+   "caption": "Order details page showing purchased shoes, order confirmation status, shipping address, and summary.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppctc2hy5tv42946fy-sm-263a4398.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSH8",
+    "01M4YKVVYY90TWSRWF1MZYC5YD"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8961",
+   "position": 269,
+   "caption": "Lower section of order details page showing support options, contact links, and footer navigation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppafvk29sgktzs9xet-sm-7d6b2834.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSH8",
+    "01M6B04309G4BRAMZKSNX27AGJ"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8962",
+   "position": 270,
+   "caption": "Confirmation modal asking the user to confirm canceling their placed order.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pppc3y531sb86ry11s-sm-27fd400b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8963",
+   "position": 271,
+   "caption": "Processing modal with a loading spinner while order cancellation is being submitted.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp21p5ncs4a4rpysp8-sm-720d0d16.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8964",
+   "position": 272,
+   "caption": "Success modal confirming that the order has been cancelled free of charge.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppb1z64d9davdpmnrc-sm-9a7f9b72.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8965",
+   "position": 273,
+   "caption": "Order details page updated with cancelled status for the purchased item.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp8wdrhgqp284r53ye-sm-399c6b6c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8966",
+   "position": 274,
+   "caption": "Account inbox showing a list of order status notifications.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp5wv0vn6fq7z447ja-sm-762ac025.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSDE",
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M4YAQY86RV15AGB8FWMYRSF0"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8967",
+   "position": 275,
+   "caption": "Empty inbox view indicating that messages and notifications will appear here.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppn9vkwe6g9bkxqwbc-sm-9bd0f58d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8968",
+   "position": 276,
+   "caption": "Account details form showing email, password, birth date, and country.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppjs0d6ss0c2mekk9p-sm-2e58f89a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8969",
+   "position": 277,
+   "caption": "Lower section of account details form with location fields and account deletion option.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppqw5mdf5667n2nsag-sm-366edb7d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V896A",
+   "position": 278,
+   "caption": "Confirmation dialog outlining membership benefits before deleting account.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppz4yfcfgkawgjq1fh-sm-8f97d99f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V896B",
+   "position": 279,
+   "caption": "Delete account confirmation modal with the agreement checkbox selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppsjgne1r53zcf3dax-sm-979a648f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V896C",
+   "position": 280,
+   "caption": "Sign in or register screen with email input field and agreement notice.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppn1crbbkta45kd635-sm-101788b2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V896D",
+   "position": 281,
+   "caption": "Empty state for saved payment methods with a button to add a new card.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp1zdk6vq9hpjt1848-sm-7a254208.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V896E",
+   "position": 282,
+   "caption": "Modal dialog with empty credit card input fields to add a new payment method.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppabks3ywragbm0n6e-sm-6eb81786.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V896F",
+   "position": 283,
+   "caption": "Modal dialog with a Visa card number entered and blank expiration and security code fields.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppssx5ak5yxx2sak5g-sm-e04b8ab4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V896G",
+   "position": 284,
+   "caption": "Modal dialog with empty form fields for entering a billing address.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppmz9q9vpj345exe7f-sm-465e507f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V896H",
+   "position": 285,
+   "caption": "Modal form for billing address with name, street, city, and zip code filled in.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp0nxmhfqzrb0jn521-sm-1de623f1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V896J",
+   "position": 286,
+   "caption": "Completed billing address modal form with state selected and an active Save button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppmtffcpdv1jrmaaxc-sm-8392832c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V896K",
+   "position": 287,
+   "caption": "Payment method modal showing entered card details, a confirmed billing address, and a Save button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppmr7pwr3h1bt3eahz-sm-f1878188.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V896M",
+   "position": 288,
+   "caption": "Account settings page showing saved payment methods with a listed card and an Add Payment Method button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp7kf4dj34gxnhez0w-sm-e567c4a8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V896N",
+   "position": 289,
+   "caption": "Account settings page displaying saved delivery addresses with an edit option and an Add Address button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppp0hq6fvtv7ed6n89-sm-77ddc4ec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V896P",
+   "position": 290,
+   "caption": "Shop preferences settings with shoe size select and radio options for department and measurement unit.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp0b1bedy6h5rt7j79-sm-e0c4fb68.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V896Q",
+   "position": 291,
+   "caption": "Expanded dropdown menu showing shoe size options over shop preferences settings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pps6s4vmdjwjtya1xt-sm-e4c53006.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V896R",
+   "position": 292,
+   "caption": "Shop preferences settings with shoe size updated to 9 and an active save button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp7j4js0sebb66wqzf-sm-5d9e20c0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V896S",
+   "position": 293,
+   "caption": "Shop preferences settings displaying saved preferences with inactive save button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppeqm1g5gyke0afjpt-sm-889e16f0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V896T",
+   "position": 294,
+   "caption": "Communication preferences page with email update subscription checkbox.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp37azpcshzcn6awab-sm-4a26ec81.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V896V",
+   "position": 295,
+   "caption": "Privacy settings page with a checkbox for workout data sharing across training apps.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppn76vsc77p74dwtqz-sm-f5841e68.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V896W",
+   "position": 296,
+   "caption": "Profile visibility settings with user avatar and product review visibility radio options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppg29espkwhfhqn2vb-sm-f6003abe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V896X",
+   "position": 297,
+   "caption": "Lower section of profile visibility settings showing location sharing radio options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pps32pp4sn49t6q7zg-sm-f4229e9f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V896Y",
+   "position": 298,
+   "caption": "Modal dialog to upload a profile picture with file format guidelines and placeholder avatar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pptcjr96j18pf9ttzn-sm-9981ded1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V896Z",
+   "position": 299,
+   "caption": "Modal dialog previewing an uploaded photo cropped inside a circular frame with a save button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppv0p777qg72e1cr5z-sm-42b4f8f3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSG1"
+   ]
+  },
+  {
+   "id": "01M7XHY0H43N6HHX19QD0V8970",
+   "position": 300,
+   "caption": "Profile visibility settings with avatar display, edit options, and privacy radio buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp6pzx587pc6x99mss-sm-2d98eca9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7XHYY7M5W5BGB4W5F9V6ER0",
+   "position": 301,
+   "caption": "Modal dialog with text fields for editing user profile details such as name and screen name.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppfz3e0p7xg5qb0b0f-sm-7a64e767.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7XHYY7M5W5BGB4W5F9V6ER1",
+   "position": 302,
+   "caption": "Modal dialog for updating profile details with text input fields and an active save button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppbyybprs7w74j7dw3-sm-c449824d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7XHYY7M5W5BGB4W5F9V6ER2",
+   "position": 303,
+   "caption": "Profile visibility settings with avatar display, edit options, and privacy radio buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppv15rj8fa2wq39svr-sm-5ba62d4b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7XHYY7M5W5BGB4W5F9V6ER3",
+   "position": 304,
+   "caption": "Linked accounts settings page with an empty state notice for connected apps or services.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp30e971mg128gqjpj-sm-ccc349eb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M7XHYY7M5W5BGB4W5F9V6ER4",
+   "position": 305,
+   "caption": "Email input form for joining or signing into an account.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppy2tmp8gn539t64em-sm-54e9581b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M7XHYY7M5W5BGB4W5F9V6ER5",
+   "position": 306,
+   "caption": "Password input step with email display and forgotten password link.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp9z1hkrdmvfdbv30n-sm-6a31d1ff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M6B04309G4BRAMZKSNX27AGJ"
+   ]
+  },
+  {
+   "id": "01M7XHYY7M5W5BGB4W5F9V6ER6",
+   "position": 307,
+   "caption": "Password field populated with masked text and sign in button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppbf7pj5614fqhnsrr-sm-5d770796.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M7XHYY7M5W5BGB4W5F9V6ER7",
+   "position": 308,
+   "caption": "Verification code and new password input fields with validation rules.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp2ytba619xh2epzm0-sm-aae09667.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M7XHYY7M5W5BGB4W5F9V6ER8",
+   "position": 309,
+   "caption": "Completed verification code and masked new password with satisfied requirements.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp3gsdwy2w91973njy-sm-5b236547.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M7XHYY7M5W5BGB4W5F9V6ER9",
+   "position": 310,
+   "caption": "Password reset form showing a loading spinner on the submit button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/pp1ghqe1yvamb1q5xe-sm-dd78df04.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M7XHYY7M5W5BGB4W5F9V6ERA",
+   "position": 311,
+   "caption": "Success confirmation stating the user has been signed in successfully.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppwks4wz52f7sfq962-sm-7f2cd36d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M7XHYY7M5W5BGB4W5F9V6ERB",
+   "position": 312,
+   "caption": "404 error page with top trending shoe recommendations carousel below.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M7X32RHS6VCC7W6Y0DNT7JB2/ppeq4jp7knjk0patwt-sm-0adebdab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSEG"
+   ]
+  }
+ ]
+}

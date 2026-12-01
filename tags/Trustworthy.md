@@ -1,0 +1,29 @@
+# Tag: Trustworthy
+
+23 designs, newest first. [All tags](README.md)
+
+| Design | Section › Category | Type | Creator | Files |
+|---|---|---|---|---|
+| **Philadelphia Art Museum Circular Griffin Emblem** | Graphic › Logos | image | [JoséPablo*](https://x.com/jdomito_) | [image](../media/designs/01M50XFS6GH82YDXTB71EYWK2K/imagemd-dcf4bfc4.webp) · [meta](../media/designs/01M50XFS6GH82YDXTB71EYWK2K/meta.json) |
+| **Fintech Brand Identity System for Balance** | Graphic › Brand Identity | image | [Irfan Khatri](https://x.com/dzineloop) | [image](../media/designs/01M50P7JECWAN32SSESXK4BQYG/imagemd-9e7752f2.webp) · [meta](../media/designs/01M50P7JECWAN32SSESXK4BQYG/meta.json) |
+| **Dentprice Visual Identity and Guidelines** | Graphic › Brand Identity | video | [Robert @ nuova](https://x.com/TheRobertAvram) | [video](../media/designs/01M50P6RN59CD4DSJ7G1QBT82D/mp4-700d1190.mp4) · [meta](../media/designs/01M50P6RN59CD4DSJ7G1QBT82D/meta.json) |
+| **SaaS Interactive Pricing Calculator UI** | UI Elements › Cards | image | [Ümit Çelik](https://x.com/umitceliks) | [image](../media/designs/01M50FNHEMYS282MFG1CHNWDCQ/imagemd-2cbe7cea.webp) · [meta](../media/designs/01M50FNHEMYS282MFG1CHNWDCQ/meta.json) |
+| **Speed Through Certification Spot Illustration Card** | Graphic › Illustration | image | [James McDonald](https://x.com/jamesm) | [image](../media/designs/01M50E1E0DTA4QE8QCFY48AQB9/imagemd-fd4e865c.webp) · [meta](../media/designs/01M50E1E0DTA4QE8QCFY48AQB9/meta.json) |
+| **Government Efficiency Editorial Cards** | Graphic › Social Media Graphics | image | [alle](https://x.com/aledzn) | [image](../media/designs/01M4ZN641D78BETVX5NAAXMZ22/imagemd-b6230446.webp) · [meta](../media/designs/01M4ZN641D78BETVX5NAAXMZ22/meta.json) |
+| **Accessibility and Compliance Glassmorphism Icon Set** | Graphic › Icon Sets | image | [ZAAD](https://x.com/Ishanzaad) | [image](../media/designs/01M4ZN4QKH39ET0CHWV6ZW6GD5/imagemd-1e6d28f4.webp) · [meta](../media/designs/01M4ZN4QKH39ET0CHWV6ZW6GD5/meta.json) |
+| **Omnicare Foundation Logo Lockup** | Graphic › Logos | image | [Sohel](https://x.com/logosohel1) | [image](../media/designs/01M4ZMEE321N2HN8Q544QVBGAN/imagemd-d62b2d91.webp) · [meta](../media/designs/01M4ZMEE321N2HN8Q544QVBGAN/meta.json) |
+| **Hotel Listing Card Component** | UI Elements › Cards | image | [Kate Loseva](https://x.com/loseva_pro) | [image](../media/designs/01M4ZJX1F66CRGSCR1V19FD7RX/imagemd-642cc978.webp) · [meta](../media/designs/01M4ZJX1F66CRGSCR1V19FD7RX/meta.json) |
+| **Dark Mode Testimonials Masonry Grid** | Sites › Design Tools | image | [Basit A. Khan](https://x.com/basit_designs) | [image](../media/designs/01M4ZHDQM2ZV0ZPBCAX0ZVQY4X/imagemd-bf2e5238.webp) · [meta](../media/designs/01M4ZHDQM2ZV0ZPBCAX0ZVQY4X/meta.json) |
+| **Resources Section with Document Cover Stack** | Sites › Health and Wellness | image | [Kent Williams](https://x.com/_kentw) | [image](../media/designs/01M4ZEAX9ZKSH11GAPJMYT37WA/imagemd-4bac3c17.webp) · [meta](../media/designs/01M4ZEAX9ZKSH11GAPJMYT37WA/meta.json) |
+| **Unclaimed Property Claim Process Carousel Animation** | UI Elements › Carousels and Galleries | video | [Oguz B](https://x.com/moguzbulbul) | [video](../media/designs/01M4YH0CXYGKG5YDJGYGVQM8X7/mp4-1ddc3cea.mp4) · [meta](../media/designs/01M4YH0CXYGKG5YDJGYGVQM8X7/meta.json) |
+| **Security Feature Grid Cards** | Sites › SaaS | image | [James McDonald](https://x.com/jamesm) | [image](../media/designs/01M4YFKFDY66RN42YAM9WXEFJG/imagemd-a829f5d1.webp) · [meta](../media/designs/01M4YFKFDY66RN42YAM9WXEFJG/meta.json) |
+| **Bank Transfer Progress Bottom Sheet** | UI Elements › Bottom Sheets and Drawers | image | [Halil](https://x.com/halil_works) | [image](../media/designs/01M4Y7VVXDFX252B9JKM43GWZT/imagemd-412b1d9b.webp) · [meta](../media/designs/01M4Y7VVXDFX252B9JKM43GWZT/meta.json) |
+| **Travel Loyalty Program Settings Page** | Apps & Screenshots › Travel | image | @dejvdesign | [image](../media/designs/01M4Y7706SHXQASNYWJ7NQAY6F/imagemd-a41e23d8.webp) · [meta](../media/designs/01M4Y7706SHXQASNYWJ7NQAY6F/meta.json) |
+| **Anything Insurance Logo and Brand Mark** | Graphic › Logos | image | [Emir Ayaz](https://x.com/emirayaz) | [image](../media/designs/01M4XB75RN7EZC99KNSA6PW117/imagemd-bc890973.webp) · [meta](../media/designs/01M4XB75RN7EZC99KNSA6PW117/meta.json) |
+| **New Calendly logo** | Motion › Logo Animation | video | @mikesmith187 | [video](../media/designs/01M4VMQ5KTK6ARG1E8WB3XHYKC/mp4-3665f157.mp4) · [meta](../media/designs/01M4VMQ5KTK6ARG1E8WB3XHYKC/meta.json) |
+| **Skiff** | Sites › SaaS | video | [Skiff](https://skiff.com/) | [video](../media/designs/01M4RSNS3HZBACJP15DQ67TG1A/mp4-d7c7d0f2.mp4) · [meta](../media/designs/01M4RSNS3HZBACJP15DQ67TG1A/meta.json) |
+| **Legora** | Sites › AI | video | [Legora](https://legora.com/) | [video](../media/designs/01M4KNEKTQ2172C92AZD7FEP2D/mp4-85e15a6c.mp4) · [meta](../media/designs/01M4KNEKTQ2172C92AZD7FEP2D/meta.json) |
+| **Invoice Maker & Estimates App** | Graphic › App Icons | image | — | [image](../media/designs/01M4GPY22KP87Z2Z0Q4RT0ADM1/imagemd-6e61eefa.webp) · [meta](../media/designs/01M4GPY22KP87Z2Z0Q4RT0ADM1/meta.json) |
+| **YNAB** | Graphic › App Icons | image | [YNAB](https://apps.apple.com/app/id1010865877) | [image](../media/designs/01M4GNNTGSPWM7AVAEVH1VKYSG/imagemd-1ccbf719.webp) · [meta](../media/designs/01M4GNNTGSPWM7AVAEVH1VKYSG/meta.json) |
+| **Virtual Card UI** | UI Elements › Cards | video | [T. Costa](https://x.com/tcosta) | [video](../media/designs/01M4G27Y351J1BXBPGM6XD7AGB/mp4-06ef130a.mp4) · [meta](../media/designs/01M4G27Y351J1BXBPGM6XD7AGB/meta.json) |
+| **IPO Allotment Status** | Apps & Screenshots › Finance | video | [sagnik](https://x.com/bagchi_sagnik) | [video](../media/designs/01M47YH5HNKSESP1X53B39C3MV/mp4-6022d5bc.mp4) · [meta](../media/designs/01M47YH5HNKSESP1X53B39C3MV/meta.json) |

@@ -1,0 +1,24 @@
+# Tag: Packaging
+
+18 designs, newest first. [All tags](README.md)
+
+| Design | Section › Category | Type | Creator | Files |
+|---|---|---|---|---|
+| **09 Concept Winter Performance Brand Identity** | Motion › Brand Animation | video | [Ovyon Labs ® \| Brand Experience Lab](https://www.instagram.com/ovyonlabs/) | [video](../media/designs/01M5SP60NMRBDQA4KM6DR4NWK5/mp4-92261796.mp4) · [meta](../media/designs/01M5SP60NMRBDQA4KM6DR4NWK5/meta.json) |
+| **Altº Concept Fragrance Campaign Video** | Ads › Brand Film | video | [Ovyon Labs ® \| Brand Experience Lab](https://www.instagram.com/ovyonlabs/) | [video](../media/designs/01M5SP5QJMRB3DFWD53E59K3S2/mp4-47f83828.mp4) · [meta](../media/designs/01M5SP5QJMRB3DFWD53E59K3S2/meta.json) |
+| **NikeLab Chicago Re-Creation Center Promotional Pass** | Graphic › Stationery and Merch | image | [Figs From Plums](https://x.com/FigsFromPlums) | [image](../media/designs/01M507KXXNH2MZXGAQM47Y6ACX/imagemd-3fa978db.webp) · [meta](../media/designs/01M507KXXNH2MZXGAQM47Y6ACX/meta.json) |
+| **FollowUp Sun Brand Identity Motion** | Motion › Brand Animation | video | [Dev Nath](https://x.com/devxnuj) | [video](../media/designs/01M4Z3F4CMTHVJK80NVS9BVPRZ/mp4-a4ff63af.mp4) · [meta](../media/designs/01M4Z3F4CMTHVJK80NVS9BVPRZ/meta.json) |
+| **Creative Venture Studio Launch Showreel** | Ads › Launch Film | video | [Rohan](https://x.com/dvvdle) | [video](../media/designs/01M4XW0B59QM6655KSW8PQYY4K/mp4-134ab72c.mp4) · [meta](../media/designs/01M4XW0B59QM6655KSW8PQYY4K/meta.json) |
+| **Orion Athletics Brand Identity Motion Showcase** | Motion › Brand Animation | video | [byamine](https://x.com/byamine__) | [video](../media/designs/01M4XR4M03GVAGR1FFSXHVTC3Z/mp4-aa47cba7.mp4) · [meta](../media/designs/01M4XR4M03GVAGR1FFSXHVTC3Z/meta.json) |
+| **AgentMail AI Email Platform Visual Identity** | Graphic › Brand Identity | image | [Ayush Soni](https://x.com/ayushsoni_io) | [image](../media/designs/01M4XP9D6FE47X3TT51HM4QG8E/imagemd-ad6e363d.webp) · [meta](../media/designs/01M4XP9D6FE47X3TT51HM4QG8E/meta.json) |
+| **Brand Identity Systems and Guidelines Showcase** | Graphic › Brand Identity | video | [Ab studio \| Brand Designer](https://x.com/Abstudiobrand) | [video](../media/designs/01M4X91FHZCJVGQ0GN7G44DD8W/mp4-3d29ac1b.mp4) · [meta](../media/designs/01M4X91FHZCJVGQ0GN7G44DD8W/meta.json) |
+| **Textured Envelope Mockup with Floral Wax Seal** | Graphic › Stationery and Merch | image | [Ayush Soni](https://x.com/ayushsoni_io) | [image](../media/designs/01M4WTM3ZX60GM8TPMEYQ3GV3Q/imagemd-0d2d3794.webp) · [meta](../media/designs/01M4WTM3ZX60GM8TPMEYQ3GV3Q/meta.json) |
+| **Generative Cymatic Playing Cards Motion** | Motion › Abstract and Generative | video | [Maëlie](https://x.com/MaelieLusson) | [video](../media/designs/01M4WQ8NMK9863RY7T9H8BH3J4/mp4-7cac2164.mp4) · [meta](../media/designs/01M4WQ8NMK9863RY7T9H8BH3J4/meta.json) |
+| **DESSN welcome envelope** | Motion › 3D Motion | video | @eminimnim | [video](../media/designs/01M4VFWCS8QXY444QPJ1FA9BBV/mp4-ec0b984a.mp4) · [meta](../media/designs/01M4VFWCS8QXY444QPJ1FA9BBV/meta.json) |
+| **Sona Music Protocol Identity** | Graphic › Brand Identity | image | [Wednesday Studio](https://x.com/wwwwednesday) | [image](../media/designs/01M4G7KBPCE73JYK0E6H2SVQB4/imagemd-c3c9ffe2.webp) · [meta](../media/designs/01M4G7KBPCE73JYK0E6H2SVQB4/meta.json) |
+| **WorkOS CD Case Mockups** | Ads › Feature Announcement | video | [Berin Holy](https://x.com/BerinHoly) | [video](../media/designs/01M4FX79VS21S0AHAQ18H1BSWQ/mp4-b8aeda59.mp4) · [meta](../media/designs/01M4FX79VS21S0AHAQ18H1BSWQ/meta.json) |
+| **Postage Stamp Designs** | Graphic › Stationery and Merch | image | [Aarzoo](https://x.com/AarzooAly) | [image](../media/designs/01M4FQFAB0BPZDRRT3DGBR200C/imagemd-a543e8b9.webp) · [meta](../media/designs/01M4FQFAB0BPZDRRT3DGBR200C/meta.json) |
+| **Tour Merch Graphics** | Graphic › Stationery and Merch | image | [Dan Barkle](https://x.com/danbarkle) | [image](../media/designs/01M4FPP7Y7WA6R9JACAD13JXWQ/imagemd-e4da8b9b.webp) · [meta](../media/designs/01M4FPP7Y7WA6R9JACAD13JXWQ/meta.json) |
+| **SBMR Zine & Sticker Set** | Graphic › Stickers and Emoji | image | [sbmr](https://x.com/sobamaru0815) | [image](../media/designs/01M4FPK7B9V51317GB4YFKK29A/imagemd-ce42ab6c.webp) · [meta](../media/designs/01M4FPK7B9V51317GB4YFKK29A/meta.json) |
+| **Insight Studio Identity** | Graphic › Brand Identity | video | [Daniel Ross Luft](https://x.com/danielrossluft) | [video](../media/designs/01M4FKNCYCVYTY30GWRPGEGMVD/mp4-acccca20.mp4) · [meta](../media/designs/01M4FKNCYCVYTY30GWRPGEGMVD/meta.json) |
+| **Cyberguard Labs Identity** | Motion › Brand Animation | video | [kushal](https://x.com/kuxshl) | [video](../media/designs/01M49FCZP78XVHB36421NN3BNZ/mp4-dccec713.mp4) · [meta](../media/designs/01M49FCZP78XVHB36421NN3BNZ/meta.json) |

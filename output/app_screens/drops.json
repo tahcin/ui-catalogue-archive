@@ -1,0 +1,2609 @@
+{
+ "slug": "drops",
+ "name": "Drops",
+ "platform": "mobile",
+ "pixlpin_url": "https://pixlpin.com/apps/drops",
+ "screen_count": 187,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GD2",
+   "position": 1,
+   "caption": "Yellow wordmark logo centered on a purple background with a company credit at the bottom.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pppm0w71bzgs993vye-sm-88519bd5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSDY"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GD3",
+   "position": 2,
+   "caption": "Waving character illustration with colorful circles, a greeting headline, a get started button and a login link.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp5wr8zabmyrz6gqss-sm-9bbbdb99.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE1"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GD4",
+   "position": 3,
+   "caption": "Language picker list with flag drop icons in rounded rows under a progress bar.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp2hn7f7a2k3axk2jr-sm-bb67d5bb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GD5",
+   "position": 4,
+   "caption": "Scrolled language list with flag icons in rounded pill rows and a step progress bar at the top.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp4fwjpym7asth34qb-sm-54585ffb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GD6",
+   "position": 5,
+   "caption": "Language list with French selected and checked, plus a continue button pinned at the bottom.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppg2394kzmrrxcvp99-sm-86e47338.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GD7",
+   "position": 6,
+   "caption": "Character illustration above a large headline saying how many people learned French with the app.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp7ew5v5hkcec67pqk-sm-18cb9152.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GD8",
+   "position": 7,
+   "caption": "Question about French skill level with three rounded answer options under a progress bar.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp1z365pnssdpkb9wk-sm-73e6f2b5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GD9",
+   "position": 8,
+   "caption": "Skill level question with Nonexistent checked and a continue button at the bottom.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppf7ktb5ne6yf8j3ke-sm-884b3b45.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GDA",
+   "position": 9,
+   "caption": "Multi-select list of French learning goals as rounded pills under a progress bar.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppbx6dp6pp78tw8pwy-sm-5315250d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GDB",
+   "position": 10,
+   "caption": "Learning goals list with three options checked and a lime Continue button at the bottom.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppym5c6abh34rzgxvr-sm-e686ef6b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GDC",
+   "position": 11,
+   "caption": "Scrolled learning goals list with two goals checked and a Continue button.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppymy9dhp49gadtht9-sm-0b09f441.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GDD",
+   "position": 12,
+   "caption": "Daily learning time question with three duration options from 5 to 15 minutes.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppyyk7dp05t87j7h8x-sm-d291dfa1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GDE",
+   "position": 13,
+   "caption": "Daily learning time question with 10 mins daily selected and a Continue button.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp8n3a1n416fmt5284-sm-2d5114ad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GDF",
+   "position": 14,
+   "caption": "Illustrated person in a swim ring above a message about learning 400 words a month.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppyejzj31z8nj3wea9-sm-611b71ff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GDG",
+   "position": 15,
+   "caption": "Practice time picker with a slider set to 11:00 above a line-art skyline of landmarks.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp15c44bcbrj1zt8n0-sm-ef64bbeb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJA",
+    "01M4YAQY86RV15AGB8FWMYRSJF"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GDH",
+   "position": 16,
+   "caption": "Practice time slider moved to 17:30 with the landmark skyline shifted toward evening.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppvwtjfmm1pza0marc-sm-09c240b5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSJA"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GDJ",
+   "position": 17,
+   "caption": "Interest selection screen with multiple topic pills and a top progress bar.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppqe14ndfg2vxfmj8b-sm-dfa2ac10.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GDK",
+   "position": 18,
+   "caption": "Topic selection screen with chosen interest chips highlighted and a continue button.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppfgn6jh19d112kmxn-sm-1ed20fcb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GDM",
+   "position": 19,
+   "caption": "Age bracket selection screen with stacked options and a progress bar.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppp0hzee30f1ybkkxb-sm-e15a3beb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GDN",
+   "position": 20,
+   "caption": "Age selection screen with a checked bracket and a continue button.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp8d1p8g4jbeccsyep-sm-a5c79e2e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GDP",
+   "position": 21,
+   "caption": "Loading screen showing initial circular progress while preparing a language course.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pprq14rmy5cv8fshb1-sm-e06dad89.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GDQ",
+   "position": 22,
+   "caption": "Course loading screen showing halfway progress on a circular ring.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pphgp0n5wfcw31a0ye-sm-55aa2ae7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GDR",
+   "position": 23,
+   "caption": "Course loading screen showing a nearly complete circular progress indicator.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppv0zrzqwpbz9vs59p-sm-720db3fe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GDS",
+   "position": 24,
+   "caption": "Premium upgrade screen with a learning progress chart and a free trial button.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppbfrdawvj7j7ka1mn-sm-c04cf0a4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GDT",
+   "position": 25,
+   "caption": "Free trial timeline showing today, day 6 reminder and day 7 charge, with yearly price and start trial button.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppx0zabdxfs412j89s-sm-6036f24d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GDV",
+   "position": 26,
+   "caption": "Dialog prompting to log in to sync purchases across devices, with a cloud illustration and sync or skip buttons.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp0fvbjdzvgc67gjvg-sm-4ee6aded.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GDW",
+   "position": 27,
+   "caption": "Account creation prompt with Continue with Apple and create account buttons and a log in link.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppy38n7d33hyva1zh3-sm-661d7917.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE1"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GDX",
+   "position": 28,
+   "caption": "Empty sign up form with name, email and password fields and a disabled sign up button.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp0sgx7mptwadhs8x2-sm-137aed8f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GDY",
+   "position": 29,
+   "caption": "Sign up form filled with name, email and password, with an active sign up button.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppk67rq0xat24ch1c4-sm-a3703e54.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GDZ",
+   "position": 30,
+   "caption": "Dimmed sign up form with a loading dots indicator while the account is being created.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp1cbh8qgt0pv5a7yf-sm-bbc304b3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GE0",
+   "position": 31,
+   "caption": "Free trial timeline paywall with a plan picker sheet offering Lifetime and Monthly options.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppj0pmmmta5g0wx40q-sm-c7b4f9fa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GE1",
+   "position": 32,
+   "caption": "Plan picker sheet dimmed with a loading indicator after choosing the monthly plan.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppkf5xty3h1bq5ff2h-sm-c0adf9f8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GE2",
+   "position": 33,
+   "caption": "App Store purchase sheet showing monthly premium subscription price, policy and Subscribe button.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp5kjtc4e2rdvenz5p-sm-aac09ae2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GE3",
+   "position": 34,
+   "caption": "App Store purchase sheet with a Done checkmark confirming the subscription payment.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppgt8m7byv91rft4mz-sm-12060c22.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GE4",
+   "position": 35,
+   "caption": "Dimmed plan picker with a loading indicator while the purchase finishes processing.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppn2qz6xk57rz25vey-sm-c52f96ab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GE5",
+   "position": 36,
+   "caption": "Alert saying you're all set and the purchase was successful, over the paywall plan picker.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pprwnm2q7x96v0vh3t-sm-74ce1a12.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GE6",
+   "position": 37,
+   "caption": "Welcome to Premium message with logo, confetti and a Got It button on purple background.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppwqvwg2be53v6dd6s-sm-7f8a42d2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSG4"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GE7",
+   "position": 38,
+   "caption": "Welcome to Premium message with logo, premium badge and a Got It button on purple background.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp95fnf38x5vt1gmd6-sm-b8c3cb86.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GE8",
+   "position": 39,
+   "caption": "Vocabulary flashcard for \"bonjour\" with a waving person illustration and swipe up to hide or down to learn.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppxcxr0mc6vjtsc5qt-sm-1cd4962b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GE9",
+   "position": 40,
+   "caption": "Large green check mark in a white circle on an orange background confirming a learned word.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppxkm5cp1sqj173vcj-sm-d8302a38.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GEA",
+   "position": 41,
+   "caption": "Drag-and-pair exercise hint with a hand gesture between two illustrations and a toast instruction.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppvh60hk3e3qzhxrvn-sm-a541835c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSF6",
+    "01M4YAQY86RV15AGB8FWMYRSJM",
+    "01M4YKVVYY90TWSRWF1MZYC5YC"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GEB",
+   "position": 42,
+   "caption": "Matching exercise with the word \"bonjour\" in a circle between two illustrated answer options.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppvvkhdd8hmncbraks-sm-ac2872fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GEC",
+   "position": 43,
+   "caption": "Green check mark in a white circle on a teal background after a correct answer.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp9d3veer2msx65ttv-sm-3278f02c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GED",
+   "position": 44,
+   "caption": "Word \"bonjour\" shown beneath a waving person illustration on a teal background as answer reveal.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppwpch8wxwqqabs5bw-sm-523067db.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GEE",
+   "position": 45,
+   "caption": "Transition animation with a white water drop falling on an orange background between lesson steps.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp0bpr60532f99acvn-sm-411c0dde.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YKVVYY90TWSRWF1MZYC5YC"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GEF",
+   "position": 46,
+   "caption": "White ring shape centered on an orange background during a transition between lesson cards.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pphb45fhb0psfv5smk-sm-40d6ed10.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GEG",
+   "position": 47,
+   "caption": "Vocabulary card showing an illustrated man and the word \"thank you\" with swipe up to hide, down to learn.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp5at8as0armqtagyy-sm-c6ed6e29.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GEH",
+   "position": 48,
+   "caption": "Vocabulary card flipped to the French word \"merci\" under an illustration of a grateful man.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppdf8a48a2n290atrm-sm-e12d347f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GEJ",
+   "position": 49,
+   "caption": "Word card shrinking as it is swiped down toward a Learn target, with Hide and Learn labels shown.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pphtv6kyeafyqgh1qt-sm-c806c110.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSF6",
+    "01M4YKVVYY90TWSRWF1MZYC5YC"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GEK",
+   "position": 50,
+   "caption": "Word card dropping into the Learn circle at the bottom after a swipe-down gesture.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp25gxqe7ygebjwyrg-sm-b0fe99b9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GEM",
+   "position": 51,
+   "caption": "Large green checkmark in a white circle on an orange background confirming a completed session.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppxkm5cp1sqj173vcj-sm-d8302a38.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GEN",
+   "position": 52,
+   "caption": "Challenge intro for a 5-session kickoff with goal, deadline, participant count and a Join button.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp973yaydh4rw4b3h5-sm-64ae1b01.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GEP",
+   "position": 53,
+   "caption": "Topics home with Starter Pack progress, a Continue button and swipeable topic cards by category.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp0zm447pthy2nm96b-sm-45e87734.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDF",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GEQ",
+   "position": 54,
+   "caption": "Purple confirmation with a check mark circle and the message Challenge Accepted.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp6fyjn1hfe92xyrbv-sm-b803256b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GER",
+   "position": 55,
+   "caption": "Vocabulary exercise with a French word in the center and four illustrated answer choices around it.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp72m198rh4gf2an2x-sm-f3443a91.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSF6",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GES",
+   "position": 56,
+   "caption": "Word matching exercise with the word being dragged toward one of four illustrated picture choices.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppx4s5mgy8qmat3gzh-sm-42daf2e3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GET",
+   "position": 57,
+   "caption": "Large green check mark in a white circle confirming a correct answer, with a countdown timer.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppvfy2ez0yh8kf1534-sm-268adc7b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GEV",
+   "position": 58,
+   "caption": "Flashcard with a dog illustration and French word, a tap hint banner, and wrong or right buttons.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppt7k70w3yedhyw4ct-sm-392e1006.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GEW",
+   "position": 59,
+   "caption": "Dog flashcard with a hand gesture hint showing how to swipe, plus cross and check answer buttons.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppn1hnd133n550ssey-sm-35a8ee82.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSF6",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GEX",
+   "position": 60,
+   "caption": "Dog flashcard tilting sideways as it is swiped away above cross and check answer buttons.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp9q0ww3jhfzghy217-sm-65cccecc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GEY",
+   "position": 61,
+   "caption": "Green check mark in a white circle on blue confirming a correct answer, with a countdown timer.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pptg71bmye1argc64j-sm-b27395d8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GEZ",
+   "position": 62,
+   "caption": "Vocabulary flashcard showing a dog illustration with the French word \"le chien\" and a countdown timer.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppk78pk6jhas2cahab-sm-e8841f33.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GF0",
+   "position": 63,
+   "caption": "True or false word quiz card pairing a waving person illustration with \"le chien\" and X or check buttons.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppv80ea0vy5rg6m6qf-sm-97e10a2d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GF1",
+   "position": 64,
+   "caption": "Large red cross in a white circle on blue showing a wrong answer during a timed quiz.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pptfr7pr8ss3xw1dwe-sm-b4c5b79b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GF2",
+   "position": 65,
+   "caption": "Bubble matching game pairing French words with pictures, with a hand pointer hint and an instruction banner.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppszrn6qn98nhn8fbb-sm-2ff3d83f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSF6",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GF3",
+   "position": 66,
+   "caption": "Bubble matching game with French words and picture bubbles under an instruction to pair matches.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppqk9k1xhmjp9s2tme-sm-cad3a499.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GF4",
+   "position": 67,
+   "caption": "Bubble matching game with \"la maison\" selected, waiting to be paired with its picture.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp56kkzyarzjm7zyf2-sm-1cdbdada.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GF5",
+   "position": 68,
+   "caption": "Bubble matching game with four bubbles left after a correct pair, a timer and pack progress.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp6gen5skw0cwm3ev5-sm-ed0418af.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GF6",
+   "position": 69,
+   "caption": "Large green check mark in a white circle confirming a correct answer during a timed session.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp5nkjg2b32ct5tfdy-sm-ebf9a6a0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GF7",
+   "position": 70,
+   "caption": "Word-building exercise with an illustration of a waving man, letter bubbles and a tip banner at the top.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppmkmwdppex0ah93bx-sm-d32d70af.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GF8",
+   "position": 71,
+   "caption": "Spelling exercise showing the translation hint \"hi\" above a waving-man illustration and letter bubbles.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppebar2aap2m3yjdf6-sm-34b2b95e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GF9",
+   "position": 72,
+   "caption": "Timed spelling exercise with a letter bubble dragged into the answer field and a countdown timer.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp5t1csaz3za50bq4d-sm-09fe9c5c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GFA",
+   "position": 73,
+   "caption": "Completed word \"bonjour\" shown under a waving-man illustration, with the timer at zero.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppz6peha2a4b3xpnw3-sm-1d1fb51e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GFB",
+   "position": 74,
+   "caption": "\"Time's up!\" message with an illustration of a man holding up a trophy.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppds9cn0wb6bwkaze0-sm-2c09aeb4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GFC",
+   "position": 75,
+   "caption": "\"Let's see how you did!\" transition with an illustration of a man looking through a telescope.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppaxnzgebf0sq3h1xq-sm-533ba86b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GFD",
+   "position": 76,
+   "caption": "\"Wow, well done!\" card with a gold trophy asking the user to leave a review or skip.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppfaw6xj8z8a5xnkhe-sm-5e5c5e96.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GFE",
+   "position": 77,
+   "caption": "\"Share some Drops\" referral prompt with people illustrations and a Send Invites button.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppg8q4x0886f494tns-sm-6ba0d337.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GFF",
+   "position": 78,
+   "caption": "Session progress summary with daily stat bar charts, a French milestone badge and a challenge preview.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppnssmpkxky9kn4eyr-sm-3ea665bf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GFG",
+   "position": 79,
+   "caption": "Challenge progress card above a review list of French words with illustrations, hearts and more menus.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp2pkfnr4sfegqceer-sm-4226cb5e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GFH",
+   "position": 80,
+   "caption": "Scrolled list of reviewed French words with translations, mastery bars, heart and more buttons.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pphcben8pmqxyhysg2-sm-257477cc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GFJ",
+   "position": 81,
+   "caption": "Explainer of the 2-day streak rule with a streak bar, arrows and emoji annotations.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp333d87427dkfbq6c-sm-97331573.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GFK",
+   "position": 82,
+   "caption": "Streak count with a trophy above a monthly calendar highlighting today, plus next and share buttons.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp4ew9n5a199tza40q-sm-48eee273.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GFM",
+   "position": 83,
+   "caption": "Encouragement to keep learning with a climbing illustration and a starter pack progress card.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppj3t2hbk79agz9tm7-sm-2646c2e0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GFN",
+   "position": 84,
+   "caption": "Paused session timer with stop and resume buttons and toggles for listening exercise and native assist.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp5aeg6khsz75eg1c1-sm-5cb13739.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFH",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GFP",
+   "position": 85,
+   "caption": "Paused timer with stop and resume controls, listening exercise toggle now turned off.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppmczy9w6tbjye3hnx-sm-fc3985ed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GFQ",
+   "position": 86,
+   "caption": "Topics home with a Starter Pack progress hero, continue button and swipeable Food & Drinks topic cards.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp0zm447pthy2nm96b-sm-45e87734.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDF",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GFR",
+   "position": 87,
+   "caption": "Topics home with the Food & Drinks row swiped sideways to Spices and Sweets and Herbs cards.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pprnc1p3re05p4sth6-sm-d9ae2de5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GFS",
+   "position": 88,
+   "caption": "Scrolled topic list with Food & Drinks, Travel Talk and Just for you rows of illustrated cards.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppx1dsc6pxyysht4cb-sm-6944db1d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GFT",
+   "position": 89,
+   "caption": "Topic categories for Workplace Talk, Foundation and Nature & Animals shown as rows of illustrated cards.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp2d0114vz00ch3sry-sm-76572f95.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GFV",
+   "position": 90,
+   "caption": "Topic rows for Fashion & Clothing, Fun & Recreation and Science & Wisdom with colorful illustrated cards.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp20f4vf8tgm4pvy8x-sm-275fdccc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GFW",
+   "position": 91,
+   "caption": "Dialog with a clock illustration asking to start a new session, with Yes please and Close buttons.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppktcesp79frgxeprj-sm-18edaf1f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GFX",
+   "position": 92,
+   "caption": "Topics home with the session timer reset to 05:00 after starting a new sprint.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppmh8a7cc9pw0gmtmt-sm-9cef6951.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GFY",
+   "position": 93,
+   "caption": "Starter Pack topic page with illustration, seen-terms progress bar, Continue and Reset buttons, and word list.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp3rg13egtcvp1p62x-sm-f56b0e0f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GFZ",
+   "position": 94,
+   "caption": "Word spelling exercise with dog illustration, letter grid, swipe hand hint and instruction toast on top.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppyja7rex9rfmqvda8-sm-9b5de650.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSF6",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GG0",
+   "position": 95,
+   "caption": "Completed letter-connecting puzzle spelling 'le chien' under a dog illustration with a timer.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppzynvgfzgssnq0vzv-sm-125ed112.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GG1",
+   "position": 96,
+   "caption": "Green checkmark with a message that the Starter Pack is 25% mastered on a teal background.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppqh91dpjg9wd541np-sm-4899bc8d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GG2",
+   "position": 97,
+   "caption": "Encouraging message 'You're well on your way!' with an illustration of a person standing on a road.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp9hya0tyqyax0qnej-sm-360ecd57.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GG3",
+   "position": 98,
+   "caption": "Final test spelling exercise with sunglasses illustration, blank word dashes, letter tiles and hint toast.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp6j7s9ks27gmyjpdh-sm-8d5feed5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GG4",
+   "position": 99,
+   "caption": "Spelling quiz filling in 'les lunettes de soleil' by tapping letter tiles under a sunglasses illustration.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pphsmmmx7p1hfyj0yb-sm-dff494b2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M67GZG1SD40KEKFNZ4E95GG5",
+   "position": 100,
+   "caption": "Large green checkmark in a white circle on a purple background confirming a correct answer.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppzh8vf4b2vh2r30f1-sm-98f0815a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26S5",
+   "position": 101,
+   "caption": "Large green checkmark in a white circle on blue, stating the Starter Pack is 90% mastered.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp48v5jy21bpb38jdy-sm-5a4b1dd2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26S6",
+   "position": 102,
+   "caption": "White illustration of two people dancing and high-fiving on blue with a playful break message.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppkndc2hp5me058841-sm-97d7a85d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSG5"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26S7",
+   "position": 103,
+   "caption": "Encouragement message with a weightlifter illustration, Starter Pack 93% mastered bar and continue button.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppcfw438g22tb07bt9-sm-9cc771ad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26S8",
+   "position": 104,
+   "caption": "French word flashcard with a party illustration and cross or check buttons to judge the answer.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp847d81sxw7pfe0j9-sm-894e5031.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26S9",
+   "position": 105,
+   "caption": "Topic completed dialog with an icon cluster, offering to check out the next topic or skip.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppmrws7fwhj748334g-sm-40c80aed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEG"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26SA",
+   "position": 106,
+   "caption": "Challenge completed badge for finishing five sessions, with next and share achievement buttons.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppth52ryxbk3pv1dh3-sm-a9330ba1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26SB",
+   "position": 107,
+   "caption": "New milestone medal for collecting 25 French words, with next and share progress buttons.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp6s0tgf0s2a51a3ra-sm-1333f5ba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26SC",
+   "position": 108,
+   "caption": "Daily statistics with mini bar charts for new words, accuracy and practice, plus milestones and achievements.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppncw133mbrmw52f3g-sm-00ade148.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26SD",
+   "position": 109,
+   "caption": "Category selection page with current topic progress and horizontal topic carousels.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppfzft986pyd80c9pf-sm-80c7836f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26SE",
+   "position": 110,
+   "caption": "Topic list browsing with mastered packs and practice options.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp2mhq03m5jkg6y9np-sm-23494549.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26SF",
+   "position": 111,
+   "caption": "Starter Pack topic overview with mastery status, vocabulary list, and action buttons.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppwwgf4tbzpkdz329x-sm-528214b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26SG",
+   "position": 112,
+   "caption": "Milestone progress screen showing current level, terms collected, and unlocked badges.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppy79z2xp2tbdmtnam-sm-0a2f5462.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26SH",
+   "position": 113,
+   "caption": "Scrollable list of locked future milestones with required collection counts.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppnxbvkkkgs2z32zeq-sm-4028f002.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26SJ",
+   "position": 114,
+   "caption": "Informational screen explaining language milestones and how to unlock them.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppjm4g028hg09ms846-sm-dd4d350f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26SK",
+   "position": 115,
+   "caption": "Language picker listing the current language above all available languages with flag drop icons.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppa76fpa3b5933xfsp-sm-0ffd9ce2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26SM",
+   "position": 116,
+   "caption": "Scrolled list of languages from Dutch to Hindi, each with a flag drop icon in a rounded row.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp9qysntav6km69xcr-sm-a0a76271.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26SN",
+   "position": 117,
+   "caption": "Home showing a Starter Pack with a start button and topic card rows for food and travel phrases.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppbf70bggrh7mkre2z-sm-99d6452d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26SP",
+   "position": 118,
+   "caption": "Language list with German and French under your languages above all available languages.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppz8pmbj27fdxkx3pg-sm-fdb2b57e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26SQ",
+   "position": 119,
+   "caption": "Word collection with a search bar and an expanded Food section of illustrated words with progress bars.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp6pyd8f7q3c5ybbq0-sm-fc919ce7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSDF",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26SR",
+   "position": 120,
+   "caption": "Collection of learned words grouped into expandable topic sections like Food and Essentials.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp30t4ffdnkc8gatya-sm-5050be9a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26SS",
+   "position": 121,
+   "caption": "End of the word collection with holiday topic sections and a prompt to restart a topic.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppr7bjre3zmferb2cr-sm-e118aed1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26ST",
+   "position": 122,
+   "caption": "Green toast confirming a word was added to favorites above a new Favorites word section.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppz839rdaxbmmcs100-sm-72b650f5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFD",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26SV",
+   "position": 123,
+   "caption": "Vocabulary collection list with an expanded Food group, word illustrations, progress bars and action icons.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppab4kftjejxewzxqh-sm-923d54a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26SW",
+   "position": 124,
+   "caption": "Report issues dialog with radio options for issue type, a details field, and Report and Cancel buttons.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppr05bdebng7x7gm60-sm-d18be1aa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHS"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26SX",
+   "position": 125,
+   "caption": "Report issues dialog with the Illustration option selected and the Report button still disabled.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp2kg4rnq2mp9h3fdx-sm-792766e8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSHS"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26SY",
+   "position": 126,
+   "caption": "Report issues dialog with Illustration selected, details text entered and an enabled yellow Report button.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppxvn1cfmm2r5qv0q0-sm-952e82f3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHS"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26SZ",
+   "position": 127,
+   "caption": "Collection search with 'le' typed, showing matching French food words with translations and progress bars.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppefnj5vf9b3d3e4te-sm-da009f1e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26T0",
+   "position": 128,
+   "caption": "Restart topic list of rounded pill buttons for topics like Food, Fruits and Essentials.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp49esv0rwyk365wdm-sm-c16d854b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26T1",
+   "position": 129,
+   "caption": "Warning dialog about resetting topic progress with a red Restart Topic button and Cancel.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppa76m9sjkyfccyrqk-sm-19078627.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26T2",
+   "position": 130,
+   "caption": "Word collection with a green 'Topic progress reset' toast and a prompt to restart another topic.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp4fgb0vwtvtk7mt2e-sm-e531e321.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26T3",
+   "position": 131,
+   "caption": "Dimmed profile page with a tooltip pointing to the Challenges tab saying Discover Drops Challenges.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppwq9pp0me0zs1rcrq-sm-902b1bd2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDF",
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26T4",
+   "position": 132,
+   "caption": "Welcome dialog introducing challenges with an illustration of a leaping figure and a Got It button.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppevf0kbj630nqjf59-sm-31e4fc1a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26T5",
+   "position": 133,
+   "caption": "Challenges list with illustrated thumbnails, session goals, days-left tags and premium badges.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pptgvsgn07kgdzb0hz-sm-350c761e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSDF",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26T6",
+   "position": 134,
+   "caption": "Scrolled challenges list showing dojo challenges and previous challenges with completed progress bars.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp3mteqw1a2y84n2br-sm-b9762f80.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26T7",
+   "position": 135,
+   "caption": "Challenge detail with an illustrated header, a premium tag, a days-left label, details list and a Join button.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp47yk23t7fprktnxy-sm-7e89be32.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSHJ"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26T8",
+   "position": 136,
+   "caption": "Scrolled challenge detail listing details, benefits and a reward badge above a Join button.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppx4d1wc5tssw5nf9n-sm-c0f0612e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26T9",
+   "position": 137,
+   "caption": "Challenge Accepted message with a check mark in a circle on a plain purple background.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp54xkzbhnt4ezasky-sm-07dd48c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26TA",
+   "position": 138,
+   "caption": "Joined challenge detail showing a 6/10 progress bar, a welcome message and a Start Session button.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp4cn0g3pkqrs71905-sm-2b54f94d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26TB",
+   "position": 139,
+   "caption": "Challenges list with your active challenge and its progress bar plus monthly challenges to join.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppkj8bd5vw0x1g1ne6-sm-5ae71988.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26TC",
+   "position": 140,
+   "caption": "Completed challenge detail with a full 5/5 progress bar, a congratulations card and challenge details.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp70f4m3fcce0w6w1x-sm-f80bf08e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26TD",
+   "position": 141,
+   "caption": "Profile with initial avatar, premium badge, learning language flags, streak count and achievements header.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp95sg5rz82f72yt67-sm-2e2b2bcb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDF",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE4"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26TE",
+   "position": 142,
+   "caption": "Scrolled profile showing earned challenge badges and an illustrated prompt to add a friend.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp00caacxm1hgz80kw-sm-39af4c13.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26TF",
+   "position": 143,
+   "caption": "Bottom of profile with add friend prompt, star rating row, refer option and business link.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp3faehq9dt8255sxf-sm-47fe5762.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26TG",
+   "position": 144,
+   "caption": "Streak calendar for February with the current day highlighted and a one-day streak count.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pppac427tymw4gfsqk-sm-97fffda7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26TH",
+   "position": 145,
+   "caption": "March streak calendar with two consecutive days joined in a green pill and a two-day streak.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppxr0wggx4h4w195fv-sm-619f5b8c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26TJ",
+   "position": 146,
+   "caption": "Achievements list with earned challenge badges and faded locked Archer level badges.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppgdd7wxdnwsd02agg-sm-a28f60e7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26TK",
+   "position": 147,
+   "caption": "Grid of locked Marathoner badges for daily streak milestones from 3 to 365 days.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp4ad3f9faa9g9fbs9-sm-fd849de6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26TM",
+   "position": 148,
+   "caption": "Marathoner level 9 badge detail with a 365-day streak goal and a progress bar at 270/365.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppqa652kf5s5r4gvqs-sm-0106d6eb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26TN",
+   "position": 149,
+   "caption": "Invite a friend page with an arm-wrestling illustration and share buttons for Messages and more options.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp589jgxybc34qq1nq-sm-cf7061e7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26TP",
+   "position": 150,
+   "caption": "iOS share sheet over the invite page with a prefilled invite message, app targets and copy option.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp8c3syxmb7p7sybnm-sm-ac6061e5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26TQ",
+   "position": 151,
+   "caption": "Refresh invitation link prompt explaining the old link becomes invalid, with the link still loading.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp4nx61y4m0y773wh3-sm-14bcc614.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26TR",
+   "position": 152,
+   "caption": "Refresh invitation link prompt showing the current invite URL with refresh and cancel buttons.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp4d0pcavb1137nfgq-sm-1b6afe19.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26TS",
+   "position": 153,
+   "caption": "Link refreshed confirmation with a green checkmark, the new invite URL and a Done button.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppdnkhk7ja13jhzy7r-sm-3ffd10a2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26TT",
+   "position": 154,
+   "caption": "Referral page offering friends a free two-week Premium trial with a trials counter and invite buttons.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppw814e7zyassjbb96-sm-94917d56.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26TV",
+   "position": 155,
+   "caption": "Referral page with an Invite link copied toast at the top above the free Premium offer.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp6ctya7gh27fdnn41-sm-2ef9bc96.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26TW",
+   "position": 156,
+   "caption": "In-app browser showing a business landing page with a bold headline and a Get in touch button.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pprwy9sm3vyjr41aha-sm-8f10b9fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJ5"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26TX",
+   "position": 157,
+   "caption": "Profile page with avatar, name, premium monthly plan, login status, statistics and last backup time.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp2h0y1vp2pq0h1wjb-sm-5d439fa9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26TY",
+   "position": 158,
+   "caption": "Settings list with skill level, session length and toggles for sounds, vibration, notifications and reminders.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppby1d2bgy6eg6shxj-sm-a307043c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26TZ",
+   "position": 159,
+   "caption": "Support menu listing restore purchase, reset progress, refunds, help, delete account and legal links.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppavj1h6pe82rzt2jx-sm-76bc4be3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSED"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26V0",
+   "position": 160,
+   "caption": "Premium membership details with a gold drop icon, monthly plan badge and benefits list.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp0q9q7f53tp19hgd7-sm-5405ad1e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26V1",
+   "position": 161,
+   "caption": "Scrolled premium membership page listing benefits: unlimited time, ad free and use on all devices.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppnn4vpzexcfd1gkky-sm-10b3a2e4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26V2",
+   "position": 162,
+   "caption": "Premium page section on award-winning design, vocabulary focus and habit-building games with icons.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp3m5mmym7wmq7tz63-sm-9fcffc65.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26V3",
+   "position": 163,
+   "caption": "Premium page end listing companion apps and devices, plus links to terms, privacy policy and help.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp1gbvewhzv45xbvsr-sm-434799d2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26V4",
+   "position": 164,
+   "caption": "Statistics summary showing total words learned, words this session and words in the last 7 days.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppwymva6yma6rvemkw-sm-890264b2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26V5",
+   "position": 165,
+   "caption": "App and device diagnostics info list with version, platform, and user IDs on a purple background.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppjz35tt18br3kyrgc-sm-8207bbff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSH2"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26V6",
+   "position": 166,
+   "caption": "Diagnostics list showing database version, user email, and learning progress statistics.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppm95jnwvd0jjvsrh9-sm-a9c83fe1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSH2"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26V7",
+   "position": 167,
+   "caption": "Language selection list with rounded pill items for choosing the native language.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppma1mq8yv620n3e69-sm-6e7ed80f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26V8",
+   "position": 168,
+   "caption": "Learning topics screen with category cards and progress indicator.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppdxpastn0ew6gdpej-sm-77ac7b8a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26V9",
+   "position": 169,
+   "caption": "Topics feed with personalized learning sections and category cards.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppc33ab57h3yjb19b8-sm-5f2039f9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26VA",
+   "position": 170,
+   "caption": "Saved vocabulary collection list with a search bar and collapsible categories.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppdxbtd1vp5bpn671w-sm-afc1463b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26VB",
+   "position": 171,
+   "caption": "In-app browser showing help center documentation with a search input and category cards.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp6qknhjmqg41cjywf-sm-16aae55d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSJ5"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26VC",
+   "position": 172,
+   "caption": "Confirmation dialog warning about permanent data loss before deleting the account.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp2htd56s304nb7fb5-sm-57876d96.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26VD",
+   "position": 173,
+   "caption": "Welcome onboarding screen with an account deleted notification banner at the top.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp3be1pg246bjxfn15-sm-2cb4f7e8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26VE",
+   "position": 174,
+   "caption": "Account deletion confirmation popup with warning message and action buttons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp71a4ejr5497efn7t-sm-cec12279.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26VF",
+   "position": 175,
+   "caption": "Tutorial overlay featuring a tooltip callout pointing to challenges on the bottom tab bar.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppbaphkgjps25pc4f7-sm-fd473713.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26VG",
+   "position": 176,
+   "caption": "Topics screen featuring a tutorial prompt and hand pointer indicating the start button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp4jrwjrch5kfk8q78-sm-669ede0c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26VH",
+   "position": 177,
+   "caption": "Feedback dialog prompting suggestions with a text input area, send, and cancel buttons.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp3b0hbe5ezzbfg1nk-sm-75c58c0b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26VJ",
+   "position": 178,
+   "caption": "Feedback input dialog with active text entry area and send action button.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppt05vnhq93eqqa0f2-sm-f81172d3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26VK",
+   "position": 179,
+   "caption": "Support options list displayed beneath a green confirmation toast indicating feedback was received.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pph48mqdrsjgf6sdf6-sm-6db19430.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSED"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26VM",
+   "position": 180,
+   "caption": "Legal terms and conditions document with company header on a purple background.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pph0my0zphhvdtdk94-sm-21075ec9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSH5"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26VN",
+   "position": 181,
+   "caption": "Privacy policy document with company header on a purple background.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppt9c4sadt49kpheb0-sm-8fcf66b5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSH3"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26VP",
+   "position": 182,
+   "caption": "Welcome screen featuring an illustrated waving character and a get started button.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp5wr8zabmyrz6gqss-sm-9bbbdb99.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE1"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26VQ",
+   "position": 183,
+   "caption": "Account registration options with email, Apple, Facebook, and Google buttons.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppf2dcefbqppnv7ns1-sm-76a2392b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26VR",
+   "position": 184,
+   "caption": "Login form with email and password text fields and a forgot password link.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp4gt10g6r3b25df29-sm-9d280beb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26VS",
+   "position": 185,
+   "caption": "Login form with email address entered and an empty password field.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppq2qh042tmhxmdndh-sm-7f9bcee4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26VT",
+   "position": 186,
+   "caption": "Login form with completed email and password fields and an active login button.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/pp25zkk5921ptjdyhc-sm-1ee24552.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M67H3F1XDMW90J7NT9ME26VV",
+   "position": 187,
+   "caption": "Login screen showing an animated loading indicator over the password field.",
+   "width": 480,
+   "height": 1033,
+   "small": "media/apps/01M6778BYYAKASJ8ZFDCZR8FYD/ppwmqya6890st9jhcf-sm-e7709103.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  }
+ ]
+}

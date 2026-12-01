@@ -1,0 +1,5889 @@
+{
+ "slug": "coinbase-web",
+ "name": "Coinbase",
+ "platform": "web",
+ "pixlpin_url": "https://pixlpin.com/apps/coinbase-web",
+ "screen_count": 425,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B73",
+   "position": 1,
+   "caption": "Landing page with an email input to sign up, mobile app previews, and a top navigation bar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppdk99a137v2075zkg-sm-90cfe324.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B74",
+   "position": 2,
+   "caption": "Account registration modal with an email input field and third-party login options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppt1a3tqfqnn5txacn-sm-c69b0ae4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B75",
+   "position": 3,
+   "caption": "Sign-up form with an entered email address and an enabled continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp1g7g81rda64j2zpy-sm-0d0dc92f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B76",
+   "position": 4,
+   "caption": "Verification screen displaying an animated dot loader while confirming human identity.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp5pwxwn5wjhee5a5e-sm-5081437b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B77",
+   "position": 5,
+   "caption": "Email verification step with six blank one-time passcode input boxes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppkt982efh4dkabgar-sm-97102066.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B78",
+   "position": 6,
+   "caption": "Email verification step with a six-digit security code entered into input slots.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppj1aj2ezkyd5h7ydr-sm-10d3fb02.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B79",
+   "position": 7,
+   "caption": "Password creation screen with an empty password input and a requirements checklist.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp18da3bbydg93zn1n-sm-c6b8490a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B7A",
+   "position": 8,
+   "caption": "Password creation screen with entered password meeting all listed security requirements.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppx4611s1sexzekkjt-sm-cd0e471b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B7B",
+   "position": 9,
+   "caption": "Password creation form with password strength checklist indicators.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppetjfp4afxkvew350-sm-2b1027d5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B7C",
+   "position": 10,
+   "caption": "Name entry form with text fields for first name and last name.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppmq1vtsmpq7edz8ax-sm-ed4fb97e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B7D",
+   "position": 11,
+   "caption": "Name entry form filled out with an active continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppfn69cc4d394wbtb8-sm-7d699e7d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B7E",
+   "position": 12,
+   "caption": "Phone number entry form with country code selector.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pps690f0thqwb67pyy-sm-77158d20.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B7F",
+   "position": 13,
+   "caption": "Phone number verification form with an entered phone number.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp4gd4580g6b38qpvc-sm-840f60ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B7G",
+   "position": 14,
+   "caption": "Six-digit verification code entry screen with input boxes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppfma2rzw12mhk05ec-sm-054fe58f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B7H",
+   "position": 15,
+   "caption": "Six-digit SMS verification code entry with digits being typed.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppb7d4hvmd1bt8511y-sm-0be10c1d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B7J",
+   "position": 16,
+   "caption": "Onboarding checklist showing setup progress and an agreement checkbox.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppzj6xnfnsn4d5z5b1-sm-fcc7e618.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B7K",
+   "position": 17,
+   "caption": "Account setup checklist with completed account creation and pending verification steps.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp9zd4y7e3cva72f58-sm-8ba7b6d0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B7M",
+   "position": 18,
+   "caption": "Questionnaire form with dropdown menus for purpose, wealth source, and employment status.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp2a3nskjawd2gzydm-sm-33a35dff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B7N",
+   "position": 19,
+   "caption": "Dropdown menu expanded displaying multiple options for intended account usage.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppj36sjgv5rhjc8fjb-sm-21f2efa6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B7P",
+   "position": 20,
+   "caption": "Completed questionnaire form with chosen purpose, funds source, and employment status.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppvtndzafm4vp3c1pk-sm-a39e5559.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B7Q",
+   "position": 21,
+   "caption": "Financial verification form with dropdown fields for annual transfer amount and industry.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8bxp7g2b9pn7ac2p-sm-78e1cfdb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B7R",
+   "position": 22,
+   "caption": "Verification step with selected transfer value and industry options ready for submission.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp3csk9990kdx40msv-sm-d4b0d9ad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B7S",
+   "position": 23,
+   "caption": "Dashboard home screen showing onboarding progress, remaining steps, and a quick-trade panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppn815ng582sh6tpsd-sm-acd87983.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B7T",
+   "position": 24,
+   "caption": "Email notifications opt-in prompt with speech bubble illustrations and Yes or No buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppx16gher9wdj4vs6g-sm-036013c8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B7V",
+   "position": 25,
+   "caption": "Citizenship selection screen with a country dropdown picker and a submit button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp11pn8m3rejq3e69c-sm-9b5af064.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B7W",
+   "position": 26,
+   "caption": "Place of birth form with an empty city text field and country selector.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppqm0yw34bnsedtwfh-sm-992e5a02.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B7X",
+   "position": 27,
+   "caption": "Place of birth form with city entered and active submit button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp3bwekgt4s66nsznd-sm-a6647535.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B7Y",
+   "position": 28,
+   "caption": "Setup checklist showing completed steps and the next identity verification task.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppgsaz97hj1j8m93aw-sm-a5ab4783.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B7Z",
+   "position": 29,
+   "caption": "Document type selection list with driver's license and identity card options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8kcy1vxj8efc7v1t-sm-0381a3a8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B80",
+   "position": 30,
+   "caption": "Upload area for front and back images of a photo ID document.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8tz9zkjq49azrnkq-sm-6710245c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B81",
+   "position": 31,
+   "caption": "Uploaded ID preview screen with front and back document thumbnails and an upload button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp3dbndw4sj1dbxhxr-sm-55a4fa51.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B82",
+   "position": 32,
+   "caption": "Loading screen with animated dots showing document upload progress.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp4fqnz84gyc13za6e-sm-42353099.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B83",
+   "position": 33,
+   "caption": "Verification in progress screen with an ID card badge icon.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppm4fgw48f09vhawhm-sm-4b6a313e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B84",
+   "position": 34,
+   "caption": "Success screen confirming ID verification with a blue checkmark badge and a continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppyn5z5k5hgkb29hsc-sm-e205842e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B85",
+   "position": 35,
+   "caption": "Personal details review form showing pre-filled legal name, birth date, and ID number.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp36p2cdeqd9nk8fkd-sm-4e1f924c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B86",
+   "position": 36,
+   "caption": "Address review form displaying pre-filled street, city, and postal code fields.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pprft5b8zchqs357b0-sm-6087921d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B87",
+   "position": 37,
+   "caption": "Modal overlay showing FAST bank transfer deposit details to set up a fiat wallet.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppetj31sfyzeg485mp-sm-246657ce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B88",
+   "position": 38,
+   "caption": "Modal displaying a PayNow QR code and step-by-step instructions to deposit cash.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pphpzdfttnb2esa579-sm-2027f29a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFN",
+    "01M6B04309G4BRAMZKSNX27AGV"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B89",
+   "position": 39,
+   "caption": "Instructions modal for depositing funds via PayNow QR code with an OK confirmation button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp1w937ean069rw646-sm-62e2ec6f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B8A",
+   "position": 40,
+   "caption": "Processing confirmation dialog stating funds will be credited shortly.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppgxzdwsk0weagc5y8-sm-97b62210.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B8B",
+   "position": 41,
+   "caption": "Onboarding checklist on the dashboard showing completed steps and a prompt to buy crypto.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppvrhqv2pj981xtmx1-sm-c784b4e2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDE",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B8C",
+   "position": 42,
+   "caption": "Crypto dashboard homepage displaying total balance, earning rates, quick promo cards, and market prices.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp4ndht7y77bgtsbn8-sm-92df9372.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B8D",
+   "position": 43,
+   "caption": "Dashboard view showing top movers carousel and suggested educational articles.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp6s2qvvvnc298ecx1-sm-19635893.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B8E",
+   "position": 44,
+   "caption": "Dashboard view showing scrolled top movers carousel with educational content cards below.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp3sc0vg5n5nn6jwjd-sm-a1b36a44.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B8F",
+   "position": 45,
+   "caption": "Home dashboard with educational cards, market ticker banner, quick buy panel, and side navigation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppddvr4fb33swcfbxe-sm-74cc8c76.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B8G",
+   "position": 46,
+   "caption": "Home dashboard displaying portfolio balance chart, balance breakdowns, and quick trade panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp0tqvqq41qnymq46d-sm-c75bf5c2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B8H",
+   "position": 47,
+   "caption": "Asset detail page for Bitcoin with interactive price line chart and trading order widget.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppqra9kab7bdpdv59k-sm-e099fcbf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B8J",
+   "position": 48,
+   "caption": "Asset detail chart with interactive scrubber showing historical price at a selected timestamp.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pph3y9zbpm1bkvexhh-sm-5839584f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B8K",
+   "position": 49,
+   "caption": "Asset detail page showing About Bitcoin summary, bull and bear analysis, and key statistics.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppc6k294ppycjy11jp-sm-a13f53b9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B8M",
+   "position": 50,
+   "caption": "Asset detail page scrolled to the statistics section displaying market cap, volume, and supply.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppf0dpzq93pwtcc3kc-sm-f7ec1d5f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B8N",
+   "position": 51,
+   "caption": "Asset statistics with an active popover tooltip explaining the market cap metric.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppdfbz0zt8ntm1jrzs-sm-e129143c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B8P",
+   "position": 52,
+   "caption": "Modal dialog displaying detailed statistics and historical metrics for an asset.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppvtytdn7tsrdj878k-sm-3d1267e6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B8Q",
+   "position": 53,
+   "caption": "Cryptocurrency detail screen showing Bitcoin price chart, user balance, and a buy panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppewjvmaxygqvj5myg-sm-05724414.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B8R",
+   "position": 54,
+   "caption": "Bitcoin asset details scrolled down to recent transactions and recommended coins.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pptmva9fprw6g3av7x-sm-bc21a50e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B8S",
+   "position": 55,
+   "caption": "Home screen showing an asset search dropdown menu populated with popular cryptocurrencies.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppha268zngfr9d9fha-sm-d056bc99.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B8T",
+   "position": 56,
+   "caption": "Search bar with query entered and dropdown showing matching USD-pegged crypto assets.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp0ej42bc5f0pxt31m-sm-5c3d8347.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B8V",
+   "position": 57,
+   "caption": "USDC detail page displaying performance chart, balance, and order form.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppcm0q32bdcpc3cz0a-sm-2bd41a62.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B8W",
+   "position": 58,
+   "caption": "Dropdown overlay showing a list of recent account activity and price alert notifications.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppcrjt7zgs8t7m646x-sm-a4569a18.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B8X",
+   "position": 59,
+   "caption": "Notification dropdown showing an empty state with a bell illustration for custom alerts.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppfat5c2qny7b2pfs0-sm-f3948db1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B8Y",
+   "position": 60,
+   "caption": "Dashboard with an open notifications popover listing recent account activity and price alerts.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp7b6bdc1sk5b2qnha-sm-3c14b73b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B8Z",
+   "position": 61,
+   "caption": "Notifications popover on the dashboard with a notification dismissed toast banner at the bottom.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp45q4zaqk2a5sve8j-sm-89be2fed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B90",
+   "position": 62,
+   "caption": "Account dashboard with onboarding checklist and a crypto trade widget in the right sidebar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp7j66hvzq3945pk1h-sm-f4ffd091.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B91",
+   "position": 63,
+   "caption": "Order type selection panel in the trade sidebar offering one-time or recurring purchase options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8vdw8pzts8v4k6bz-sm-aee9aa5a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B92",
+   "position": 64,
+   "caption": "Frequency selection list for recurring crypto purchases with options from daily to monthly.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppbsh4zf0z98kqtgef-sm-487c701d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFN",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B93",
+   "position": 65,
+   "caption": "Crypto buy widget set to monthly recurring purchases with an amount entry field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppps98yxw8qwvmsdq7-sm-1929d9d6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B94",
+   "position": 66,
+   "caption": "Dashboard with an onboarding checklist and a cryptocurrency purchase widget in the right panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppabenr3xwt2t83ray-sm-ff95406f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B95",
+   "position": 67,
+   "caption": "Crypto asset selection list in the side panel with search and price changes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppm3qk3yk17gwwckf7-sm-88b7f615.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B96",
+   "position": 68,
+   "caption": "Buy widget with Ethereum selected, recurring frequency option, and purchase amount.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pps5qsf7zjyfqk55er-sm-cc2aecb9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B97",
+   "position": 69,
+   "caption": "Order preview in the side panel detailing Ethereum price, recurring schedule, and total fees.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp0s0ks8bdwpe8m74h-sm-2e174de2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B98",
+   "position": 70,
+   "caption": "Order submitted confirmation in the side panel with promotional banner and done button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppmxvt6ncvvzg0ntbd-sm-e18ca18b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B99",
+   "position": 71,
+   "caption": "Trade successful confirmation in the side panel displaying the amount of Ethereum received.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppenx8vqymtdmmgyvp-sm-b5c804b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSH7"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B9A",
+   "position": 72,
+   "caption": "Dashboard with a side panel for selling cryptocurrency showing an insufficient balance warning.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppysth6qx2s7tmav70-sm-e4367dff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B9B",
+   "position": 73,
+   "caption": "Asset selection side panel displaying available cryptocurrency balances to sell.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp4581g1sh7sdcqngg-sm-26140a80.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B9C",
+   "position": 74,
+   "caption": "Cryptocurrency selling form with entered Ethereum amount and target fiat wallet.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppfq6cgv90hbdsaj84-sm-ccb475d7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFH",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B9D",
+   "position": 75,
+   "caption": "Order preview panel detailing asset amount, exchange rate, fees, and destination wallet.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppzd46qmc2yswzgn5y-sm-829e746b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B9E",
+   "position": 76,
+   "caption": "Order submitted confirmation panel with an illustration and completion message.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pppz5meypdep33eer4-sm-d72c266d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B9F",
+   "position": 77,
+   "caption": "Crypto conversion panel with Bitcoin input amount and Ethereum selected as the target asset.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp01dwts6bjgpc68bj-sm-bc492ef0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B9G",
+   "position": 78,
+   "caption": "Crypto conversion review panel showing conversion rate, fee breakdown, and total received.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppv7nvpjem3awpsm7y-sm-28da4bfc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B9H",
+   "position": 79,
+   "caption": "Order submitted confirmation panel after completing a cryptocurrency conversion.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppsmknkhdc4z0gm9yb-sm-88bb942d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B9J",
+   "position": 80,
+   "caption": "Modal dialog for sending crypto with amount input and recipient selection options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp716h7jy1b81kek90-sm-6d2fbb38.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B9K",
+   "position": 81,
+   "caption": "Network selection dialog showing options such as phone or email, Ethereum, and layer 2 networks.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppknpk365362g9pgwq-sm-e7141fbc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B9M",
+   "position": 82,
+   "caption": "Recipient entry dialog with an input field for entering a phone number or email address.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppnt81szwrg4rwejk2-sm-a5329a26.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B9N",
+   "position": 83,
+   "caption": "Recipient selection modal displaying the entered contact with an add contact option.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppchqan6k9qz5taj42-sm-e8010bb1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B9P",
+   "position": 84,
+   "caption": "Send crypto modal with selected recipient and zero amount ready for entry.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppvte9as8wkgjjh04k-sm-5ccd537f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B9Q",
+   "position": 85,
+   "caption": "Send crypto modal with entered SGD and ETH amount and an active preview send button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppqbejr41r4h1p5hfy-sm-c4a541f3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B9R",
+   "position": 86,
+   "caption": "Transaction review dialog detailing recipient, note, estimated send time, and total amount.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp17692635zw4wezrv-sm-e58a9655.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B9S",
+   "position": 87,
+   "caption": "Loading modal displaying animated dots while processing the crypto transaction.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pph1n019m4p11de6gd-sm-1c31b525.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B9T",
+   "position": 88,
+   "caption": "Modal dialog confirming completed crypto transfer with transaction details and promo banner.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppg5272mp6teye2a2n-sm-5ad50399.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B9V",
+   "position": 89,
+   "caption": "Modal dialog with a text input to write an optional message to the recipient.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp7s1heq66ezeagtr2-sm-3f20a575.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B9W",
+   "position": 90,
+   "caption": "Modal dialog displaying a typed note for the recipient with a Done button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppzwyyan4qjx7vtnaw-sm-f406d576.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B9X",
+   "position": 91,
+   "caption": "Modal dialog displaying crypto send details, recipient, and buttons to edit note or preview send.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppn4bajxx1mvenhamg-sm-4797e099.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B9Y",
+   "position": 92,
+   "caption": "Asset selection dialog to receive cryptocurrency over a dashboard.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppg5d670w6pcapt3th-sm-df2f512e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7B9Z",
+   "position": 93,
+   "caption": "Network selection modal showing available blockchains and estimated transfer times.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp5thgfmjqp40f789b-sm-888e1153.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7BA0",
+   "position": 94,
+   "caption": "Warning modal advising about selecting the correct network to prevent loss of funds.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pprfk53qbzbc0x1rkc-sm-294c38c5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7BA1",
+   "position": 95,
+   "caption": "Warning modal about network selection with the do not show again checkbox selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppbz004cp9we2apw3d-sm-541730b7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7BA2",
+   "position": 96,
+   "caption": "Cryptocurrency receiving modal displaying a QR code and wallet address.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pprghrgs4qfzmw12re-sm-d8fb891f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M6B04309G4BRAMZKSNX27AGV"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7BA3",
+   "position": 97,
+   "caption": "Cryptocurrency receiving modal with a copied to clipboard toast notification.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppj0t7q4jz8ypfkzqq-sm-acc7c46d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M6B04309G4BRAMZKSNX27AGV"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7BA4",
+   "position": 98,
+   "caption": "Modal dialog displaying a crypto receiving address and QR code with an open dropdown menu.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppza16ck1tnbmmj4ae-sm-4d035124.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFN",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGV"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7BA5",
+   "position": 99,
+   "caption": "Confirmation dialog with an illustration explaining how generating a new address works.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppqmjpxv09myjsc8bg-sm-78b9a930.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6EWBV07PRQ7RZ2F2SEC7BA6",
+   "position": 100,
+   "caption": "Crypto receiving modal showing a QR code and address with a toast notification at the bottom.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp2536zxqkawy5kkeg-sm-1c082bad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F7Z",
+   "position": 101,
+   "caption": "Modal dialog over home dashboard to select a fiat wallet for withdrawal.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp910180518w30r45n-sm-3ab2d08b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F80",
+   "position": 102,
+   "caption": "Modal dialog to enter cash out amount with zero entered.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pps7pdn5vf3abys3f4-sm-91a18fdf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F81",
+   "position": 103,
+   "caption": "Cash out modal with amount entered and continue button enabled.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppxcqzgc8vkt9f484h-sm-039b38cf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F82",
+   "position": 104,
+   "caption": "Modal to select a bank account destination for instant or standard cash out.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pppevb5384vd8n2cb2-sm-5e136f5d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F83",
+   "position": 105,
+   "caption": "Destination selection modal with a bank account selected for cash out.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppe0gta0exhwrz0pzz-sm-f37d7346.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F84",
+   "position": 106,
+   "caption": "Cash out preview modal showing destination, fee, arrival time, and total amount.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp4admx8wxv1kssh07-sm-b2a4ba4f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F85",
+   "position": 107,
+   "caption": "Two-factor verification modal with six empty digit input boxes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppfch4f3cw9s546v7h-sm-e5e04a71.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F86",
+   "position": 108,
+   "caption": "Two-factor verification modal with four digits entered into input boxes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppv2t96tn9ra4kj40a-sm-81428237.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSG3"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F87",
+   "position": 109,
+   "caption": "Six-digit verification code input dialog over the home dashboard.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppnj3hd9q3v38ja75r-sm-3c09a918.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F88",
+   "position": 110,
+   "caption": "Confirmation dialog stating cash out request was sent over the home dashboard.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8f916qrx485rx3ra-sm-5873a263.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F89",
+   "position": 111,
+   "caption": "Assets overview page showing crypto balances, current prices, and trade widgets.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp9t27t80dyxx0dxee-sm-5fc00319.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F8A",
+   "position": 112,
+   "caption": "Modal dialog displaying total balance breakdown, trading and cash out availability.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppdp6h7zxk78xxzndc-sm-d3d4164a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F8B",
+   "position": 113,
+   "caption": "Table column customization popover showing checkboxes for balance and current price.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp7rst5kcm79en97f9-sm-c51e6be5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F8C",
+   "position": 114,
+   "caption": "Customize table popover with balance unchecked and current price reordered.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp76ddk72fc9ytkvn9-sm-40bf0581.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F8D",
+   "position": 115,
+   "caption": "Assets table showing only the current price column after customization.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppqm4m55jyj0yh68ax-sm-1a007d3d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F8E",
+   "position": 116,
+   "caption": "Cash asset balance overview with options to deposit, convert, send, or receive funds.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppdzvgkj5xmsevwrgn-sm-06d04c42.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F8F",
+   "position": 117,
+   "caption": "Modal dialog for selecting a cash deposit method, including PayNow and bank transfers.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppw1v13g887xgsjnqd-sm-70bf1c3f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F8G",
+   "position": 118,
+   "caption": "Empty balance alert modal prompting the user to buy crypto to send.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppytvc0483rdq7pp08-sm-efb494e6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F8H",
+   "position": 119,
+   "caption": "Transactions history page with recurring buys overview and a quick trade order form.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp5qmmt8tjn5kzja07-sm-6e0f2eee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFN",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F8J",
+   "position": 120,
+   "caption": "Activity history showing detailed crypto transactions alongside a buy order panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppmehbwjgjyj43h7ax-sm-b1fc7353.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFN",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F8K",
+   "position": 121,
+   "caption": "List of active recurring buys with details on frequency and execution date.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp81gz1btxj6db9kgt-sm-5dff0e7f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F8M",
+   "position": 122,
+   "caption": "Modal detailing a recurring purchase with an option to cancel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppt89qzxrcdwgfpbz0-sm-375304f8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF9",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F8N",
+   "position": 123,
+   "caption": "Empty state screen indicating no recurring buys are configured.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppwjvyn9tc6q51c97h-sm-c46b54e2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F8P",
+   "position": 124,
+   "caption": "Transactions history page with an open modal dialog displaying activity filter categories.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppyge63m0nj9zst2g9-sm-220ed47b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F8Q",
+   "position": 125,
+   "caption": "Transaction filter dialog showing an unselected list of transaction types.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp9d24p3r82xxh06qg-sm-5ee4e24c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F8R",
+   "position": 126,
+   "caption": "Transaction filter dialog with Buys and Sells checked in the transaction type list.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp7trj4v6sf9fdkwkf-sm-3f26c94c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F8S",
+   "position": 127,
+   "caption": "Transactions activity list filtered by type with filter chips above the history table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppswv45cekgkkqabjm-sm-ea7b89ff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F8T",
+   "position": 128,
+   "caption": "Transactions page showing an open asset dropdown menu with unchecked options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp7wtag3ea7m59pq9y-sm-232c66fa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F8V",
+   "position": 129,
+   "caption": "Transactions page with Ethereum checked in the asset filter dropdown menu.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8z2z9sen13r0t61f-sm-89a219fa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F8W",
+   "position": 130,
+   "caption": "Transactions activity table filtered to show only Ethereum buy and sell orders.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppey72bam5pjp3tv97-sm-a4999e8a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F8X",
+   "position": 131,
+   "caption": "Cryptocurrency explore dashboard with top movers, asset price table, and buy panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppe1v83vbmmvm3r41c-sm-f785484a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F8Y",
+   "position": 132,
+   "caption": "Cryptocurrency price listing table with filter options and side trading panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppd5djrzdk9sgz06dd-sm-944669a5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F8Z",
+   "position": 133,
+   "caption": "Promotional landing screen for trading perpetual futures with feature highlights.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp60frg3jskgb2kdc3-sm-2ed96eb4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F90",
+   "position": 134,
+   "caption": "Learning rewards notice showing an empty state illustration prompting account setup.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppdwk2hgwfh2tezvj6-sm-a9898ead.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F91",
+   "position": 135,
+   "caption": "Learning rewards portal displaying cards for available crypto educational tasks.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp5fqhgznr02yctftc-sm-0825572a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F92",
+   "position": 136,
+   "caption": "Educational lesson card about NEAR blockchain with an architecture diagram and take quiz button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp67x9fmzge8qcka1d-sm-5ba78bee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F93",
+   "position": 137,
+   "caption": "Multiple choice quiz question asking what is NEAR with selectable answer options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp6jennn6dwtn494dj-sm-37333c4e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F94",
+   "position": 138,
+   "caption": "Quiz question screen showing a dark banner notification indicating an incorrect answer.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp0hv42tg1r4xyp3xj-sm-5fbd9ed7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F95",
+   "position": 139,
+   "caption": "Reward acknowledgement screen with a checkmark graphic confirming earned crypto reward.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppcdjytjcm7ptk3dsx-sm-cb3470cc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F96",
+   "position": 140,
+   "caption": "Lesson completion summary showing total crypto earned and suggested next actions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp231q0h07dxtkvfvx-sm-e898558d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEG"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F97",
+   "position": 141,
+   "caption": "Quest overview detailing steps to activate a trial, trade with zero fees, and earn rewards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppmj2qh9mstqa2zvmc-sm-9479a3a5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F98",
+   "position": 142,
+   "caption": "Completed quest overview displaying earned BTC reward and a completed state button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp59z4zkx7trj9qt9j-sm-3cfc3389.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEZ"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F99",
+   "position": 143,
+   "caption": "Empty state for task history showing an illustration and a button to view active quests.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppy6m05g9ssxrycemz-sm-369c7e54.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F9A",
+   "position": 144,
+   "caption": "Task history listing completed crypto learning rewards cards with earned amounts.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp1b73d3kt58pxvvyg-sm-d659e1a5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F9B",
+   "position": 145,
+   "caption": "Learning rewards module details for NEAR Protocol with completed lessons list.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppq2excdkyaz2wz4ad-sm-8f019a2e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEZ",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F9C",
+   "position": 146,
+   "caption": "Coinbase One subscription page with monthly and annual plan options and feature highlights.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppwpsw07cvh8zwyw3s-sm-c036d808.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F9D",
+   "position": 147,
+   "caption": "Coinbase One membership page scrolled to expandable frequently asked questions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pphdtvz2p4sv75jsxe-sm-c9addd62.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F9E",
+   "position": 148,
+   "caption": "Frequently asked questions section with an expanded answer explaining membership value.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppdckaq96pvfaq9gy5-sm-697b2cad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F9F",
+   "position": 149,
+   "caption": "Modal prompt over a subscription page offering credit or debit card as an option to add a payment method.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppssy3vnhpfgvn3zsw-sm-13dfd01a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F9G",
+   "position": 150,
+   "caption": "Credit card entry modal showing an inline validation error message requiring the cardholder name.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp1r82sqxc78tr8qa2-sm-8765713c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F9H",
+   "position": 151,
+   "caption": "Card details modal with filled billing information and an enabled Add Card button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppad4s8re6d9y01as1-sm-3781849a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F9J",
+   "position": 152,
+   "caption": "Error modal with a warning icon stating the credit card is not supported, with retry and cancel options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp5nbtm1tfsr4h2hr8-sm-88190fae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F9K",
+   "position": 153,
+   "caption": "Subscription checkout page with billing plan options, selected card, and a join button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp48mg9e7tc4zs7c61-sm-c1279b59.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F9M",
+   "position": 154,
+   "caption": "Payment method selection dialog overlaying a subscription checkout screen.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppnjz2yv4bg4sptxsv-sm-35c31418.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F9N",
+   "position": 155,
+   "caption": "Confirmation modal announcing active membership with a large brand logo.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppn39k45sfhg2b0ggy-sm-7e991f68.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F9P",
+   "position": 156,
+   "caption": "Dashboard displaying active subscription benefits, trial status, and plan management.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp823pv8jzgq1hx9g7-sm-520bde8c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F9Q",
+   "position": 157,
+   "caption": "Dialog detailing zero trading fees benefit status with a progress bar and action button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp54rktvqntvbrz7hf-sm-556d2345.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F9R",
+   "position": 158,
+   "caption": "Modal input field for entering a promotional code on a subscription screen.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppe7ykk839p4kwgz2s-sm-22dc6169.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F9S",
+   "position": 159,
+   "caption": "Promo code text field with entered text and an active Apply button inside a dialog.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppjqytjepxfet4nctk-sm-f46d520a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F9T",
+   "position": 160,
+   "caption": "Promo code input dialog displaying an error message for an invalid code.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppd7t1ssvc33fzwx3h-sm-4aa57d35.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F9V",
+   "position": 161,
+   "caption": "Modal dialog detailing Base network gas benefits with an action to verify a crypto wallet.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppax4473zspg3xd5cd-sm-58012795.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F9W",
+   "position": 162,
+   "caption": "Overview of wallet verification benefits with informational cards and a get verified button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp6mp3tmhd5agpa057-sm-945c86d1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F9X",
+   "position": 163,
+   "caption": "Step-by-step verification instructions and available decentralized app integration options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppvdvm9a7whkc5b5ts-sm-7c61052f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F9Y",
+   "position": 164,
+   "caption": "List of third-party platforms and decentralized protocols supporting account verification.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp4mbes3pqpfkaqs4h-sm-1d19ef81.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3F9Z",
+   "position": 165,
+   "caption": "First step of wallet verification with an explanation and a button to choose a crypto wallet.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp4bshe9n2z4v9gb9h-sm-4cf77b82.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FA0",
+   "position": 166,
+   "caption": "Modal dialog listing supported crypto wallet providers to connect for onchain verification.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp72ad3aq2g2ay3nww-sm-0308311e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FA1",
+   "position": 167,
+   "caption": "Verification options form with checkboxes to select credentials to verify onchain.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppe376t1ndnpmvp584-sm-18db5855.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FA2",
+   "position": 168,
+   "caption": "Verification checklist with multiple credentials selected before confirming onchain proof.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppw3czpxtnh0f1tz8d-sm-6578fb62.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FA3",
+   "position": 169,
+   "caption": "Verification step displaying an error toast alert stating address verification failed.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp75bcatce9fa2zy4y-sm-f5c17fa1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FA4",
+   "position": 170,
+   "caption": "Confirmation dialog warning that verification progress will be lost if cancelled.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppdkwxgvx23vserrnc-sm-67c90e51.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FA5",
+   "position": 171,
+   "caption": "Membership settings showing plan tier, payment method, billing history, and support.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppm2vgs4rnp0xp0psf-sm-4cee695e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FA6",
+   "position": 172,
+   "caption": "Invoice modal over the membership page showing order total, supplier address, and date.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppve31we6zmd9yw1s3-sm-c6aae82c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FA7",
+   "position": 173,
+   "caption": "Modal dialog over membership settings with options to switch between annual and monthly plans.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppht5kbzmemw5tghp0-sm-bf87d354.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FA8",
+   "position": 174,
+   "caption": "Modal confirmation to switch to an annual plan with terms and a call to action button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppj2kfn4vnke8xs6yn-sm-2f236656.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FA9",
+   "position": 175,
+   "caption": "Confirmation modal showing a checkmark and message that the account is switched to the annual plan.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppts1eg7jvtvhf4bf0-sm-bbc13050.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FAA",
+   "position": 176,
+   "caption": "Modal dialog with an option to cancel membership after the current billing cycle ends.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pppzqqrswqy1azfzyq-sm-233572f7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FAB",
+   "position": 177,
+   "caption": "Retention modal asking for confirmation and listing benefits that will be lost upon cancellation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppe5w84b4f729r58ar-sm-e23a2b07.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FAC",
+   "position": 178,
+   "caption": "Success modal confirming membership cancellation with an active end date.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp10rvwm0s6ymq4ztt-sm-348b1f2a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FAD",
+   "position": 179,
+   "caption": "Membership management page showing canceled plan status with a banner to opt back in.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppafx252p9bgxk5q9j-sm-64a1a61c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FAE",
+   "position": 180,
+   "caption": "Dialog modal to disable crypto backup payments on a membership management page.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pprae6zafyvdn0vsv4-sm-e851370f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FAF",
+   "position": 181,
+   "caption": "Confirmation modal showing settings saved with a large checkmark icon.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp2tcr6v9hh19j7xmd-sm-83d78323.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FAG",
+   "position": 182,
+   "caption": "Invite friends page with referral reward details, referral link box, and share button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppac218vm5hwt5js0f-sm-b146d33e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FAH",
+   "position": 183,
+   "caption": "Invite friends referral screen showing copied status on the referral link field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppcg80kq2gx101wrdc-sm-98b68d57.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FAJ",
+   "position": 184,
+   "caption": "Invite friends screen with a share popover showing social media apps.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppcjb5g09dhpf7ynst-sm-50c9a067.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSHZ",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FAK",
+   "position": 185,
+   "caption": "Home dashboard highlighting the advanced trading switch with a blue tooltip callout.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppp0xxgzbj17c1fsht-sm-c5e6a49a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FAM",
+   "position": 186,
+   "caption": "Advanced trading dashboard with candlestick chart, order book, and account restriction notice.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppdad442xjqwmse7tx-sm-3d1ffb17.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FAN",
+   "position": 187,
+   "caption": "Introduction to perpetual futures trading with terms agreement and disclaimer details.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppxds1xad83bekjg0s-sm-86f8f3ef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FAP",
+   "position": 188,
+   "caption": "Experience verification step presenting trading criteria confirmation buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppkxwpnf8s2m06b4jq-sm-9ee11682.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FAQ",
+   "position": 189,
+   "caption": "Place of birth entry form with empty city input field and country dropdown selector.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp6mtnjqazz3kam45n-sm-95a1f469.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FAR",
+   "position": 190,
+   "caption": "Place of birth form with populated city field and an enabled submit button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pprspfgb64j8nw8467-sm-a1999f00.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FAS",
+   "position": 191,
+   "caption": "Investment knowledge assessment showing multiple true/false questions with unselected radio buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppajgabzxbqe6c4w2p-sm-0d1b0846.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FAT",
+   "position": 192,
+   "caption": "Investment knowledge quiz with selected radio options and an enabled continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp6t7sshpr346qhvb8-sm-60e80345.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FAV",
+   "position": 193,
+   "caption": "Risk disclosure screen listing confirmations for high-risk perpetual futures trading.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppz0pe47rx0pmttejw-sm-82f67b68.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FAW",
+   "position": 194,
+   "caption": "Approval success screen with a checkmark badge and options to transfer funds.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppetj7zpbbfr7c7gpj-sm-59ef958d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FAX",
+   "position": 195,
+   "caption": "Advanced crypto trading interface with a candlestick chart and an order form onboarding tooltip.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppsq127svvr72yre82-sm-41a6adf6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FAY",
+   "position": 196,
+   "caption": "Advanced trading dashboard featuring a candlestick price chart, live order book, and order entry panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppap8zmgtjjyw5tmwr-sm-3c64a5d3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSDE",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJE",
+    "01M4YAQY86RV15AGB8FWMYRSJH",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FAZ",
+   "position": 197,
+   "caption": "Trading interface displaying a filled limit order in the open orders table alongside market charts.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppgx3ckfhw1v3chvkr-sm-f91f1929.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FB0",
+   "position": 198,
+   "caption": "Perpetual futures trading dashboard displaying BTC perpetual contract price chart and margin controls.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pps76dm839t1cwgv8d-sm-5c49943c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FB1",
+   "position": 199,
+   "caption": "Crypto trading dashboard with a dropdown menu open to select candlestick chart time intervals.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pppr69jc6wwddf3rw1-sm-6ae5cee3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M6EWH1N7S3AC2P0ETWMW3FB2",
+   "position": 200,
+   "caption": "Crypto trading screen showing an updated 6-hour interval candlestick chart and active market statistics.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppxk58bxek9zqtpbqv-sm-9a5d95bc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEVY",
+   "position": 201,
+   "caption": "Trading chart interface with the time interval dropdown menu open highlighting the active 6-hour period.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppsfj2sj76fc9mxdjs-sm-172e1deb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEVZ",
+   "position": 202,
+   "caption": "Trading view displaying a zoomed-in 1-minute interval candlestick chart with real-time price updates.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp2zt03wr60xj17amy-sm-7b3f42f7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEW0",
+   "position": 203,
+   "caption": "Trading chart interface with a chart type dropdown menu open displaying candle and line options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppprgynzv95gj7hb64-sm-99d523ad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEW1",
+   "position": 204,
+   "caption": "Crypto trading interface displaying a line price chart alongside an order book and trade panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppzg2s96vtn275ytby-sm-500ed601.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEW2",
+   "position": 205,
+   "caption": "Advanced trading view with an open dropdown menu selecting the area chart visualization style.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8s07abw66knvacy9-sm-bb246093.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEW3",
+   "position": 206,
+   "caption": "Crypto trading dashboard displaying a columns price chart with order book and trade controls.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp3rgr4tjhsxvgyysb-sm-4385c604.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEW4",
+   "position": 207,
+   "caption": "Chart settings modal on a trading platform showing candlestick color and price line options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppdzrznyg0bweyefhn-sm-6fead0b5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEW5",
+   "position": 208,
+   "caption": "Chart settings modal showing data modification options including precision and timezone.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppky6ggmr48mkpfadj-sm-e8b59798.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEW6",
+   "position": 209,
+   "caption": "Dropdown menu displaying decimal precision options within the chart settings modal.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppe8eynq202zkhmfp9-sm-be2015f6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEW7",
+   "position": 210,
+   "caption": "Chart settings modal showing precision updated to four decimals.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppssysmgc11hg5hthe-sm-48ceb6bb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEW8",
+   "position": 211,
+   "caption": "Chart settings modal on the canvas tab displaying background, grid lines, and crosshair options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppt4tx72nsw65kfeq9-sm-e7c3308f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEW9",
+   "position": 212,
+   "caption": "Chart settings modal with the watermark option selected on the canvas tab.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppc8wnrhsbk0pzxrhp-sm-ae6d1365.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEWA",
+   "position": 213,
+   "caption": "Chart settings modal showing button visibility and margin inputs under the canvas tab.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppe604fbedq1fvftns-sm-5acb4bdb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEWB",
+   "position": 214,
+   "caption": "Canvas settings dialog displaying margin percentages and navigation controls.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppqzctepf2zj6jva24-sm-236a924e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEWC",
+   "position": 215,
+   "caption": "Chart settings dialog overlaid on an advanced cryptocurrency trading dashboard.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp17j1zhd7s3p43p5r-sm-06708a33.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEWD",
+   "position": 216,
+   "caption": "Advanced crypto trading dashboard showing a candlestick price chart, order book, and buy/sell panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pphbas6wjt5ces0ptg-sm-f40efda5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEWE",
+   "position": 217,
+   "caption": "Trading chart with a snapshot dropdown menu open to copy or download the chart image.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp4bkv89wepaqywf77-sm-53cfc947.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEWF",
+   "position": 218,
+   "caption": "Toast notification confirming the chart image was copied to clipboard over a trading chart.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp17fs8p7k8e9wsc43-sm-09ec13e5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEWG",
+   "position": 219,
+   "caption": "Trading chart interface with an open date-picker modal to jump to a specific date.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppha0frcz7e58hyv7z-sm-814028dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEWH",
+   "position": 220,
+   "caption": "Custom date range modal showing a monthly calendar view for navigating previous months.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp9xaz9pg0614gbkpm-sm-9427ce1e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEWJ",
+   "position": 221,
+   "caption": "Date selection dialog with a specific day chosen on the calendar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppb05p1hq5ay4pg6cj-sm-85d4e24d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEWK",
+   "position": 222,
+   "caption": "Date range picker modal with a time dropdown menu open to select an hour.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp0v7ds50ct9er4g2j-sm-ed87f36c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJF"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEWM",
+   "position": 223,
+   "caption": "Go to date modal displaying the selected date and time before applying.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppe6e41b79baf90k0x-sm-bb9b685c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEWN",
+   "position": 224,
+   "caption": "Advanced trading dashboard displaying a candlestick chart filtered to a specific historical date.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppvpt9fs59jd7zeev7-sm-8f40edef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEWP",
+   "position": 225,
+   "caption": "Advanced crypto trading interface with a candlestick chart, order book, and drawing tools toolbar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppcdgv8547314s7qpy-sm-dcd8543d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEWQ",
+   "position": 226,
+   "caption": "Drawing tools dropdown menu expanded over an advanced candlestick price chart.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pppa35y60wemxrb58m-sm-72239691.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEWR",
+   "position": 227,
+   "caption": "Candlestick price chart with active crosshairs ready for placing a trendline point.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppt6bsb1dpwdfkbf36-sm-f7b3fa94.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEWS",
+   "position": 228,
+   "caption": "Trading chart displaying a starting anchor point for drawing a regression trend line.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp910p94x45kx46ra7-sm-ec6062cf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEWT",
+   "position": 229,
+   "caption": "Candlestick chart showing an extended regression trend channel being drawn across price bars.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppcjkcf3jkre2hwaye-sm-375c473f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEWV",
+   "position": 230,
+   "caption": "Completed regression trend channel on a candlestick chart with a floating tool properties bar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppn36jjfxg9wyc1xt8-sm-3dd36067.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEWW",
+   "position": 231,
+   "caption": "Trading chart displaying an open line-thickness dropdown on the regression trend toolbar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppnp5jzrpwy3jp4ccp-sm-08bcf1cd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEWX",
+   "position": 232,
+   "caption": "Candlestick trading chart showing an applied regression trend line and floating action toolbar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppgedpwhymty5cpnrd-sm-071e25a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEWY",
+   "position": 233,
+   "caption": "Chart view with an open Regression Trend settings dialog showing the Inputs tab configuration.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pprhzx160mf6zedfnw-sm-3474d782.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEWZ",
+   "position": 234,
+   "caption": "Regression Trend modal displaying the Style tab with color swatch pickers and line options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pptb4yp07wmjch9r6r-sm-6afc5bcd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEX0",
+   "position": 235,
+   "caption": "Regression trend settings dialog with an active color-picker palette popover and opacity slider.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppzzmfazthsw6dy88r-sm-154ea870.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEX1",
+   "position": 236,
+   "caption": "Regression trend dialog displaying a selected yellow swatch in the color-picker popover.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp262km4qve2zr4d9z-sm-898545a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEX2",
+   "position": 237,
+   "caption": "Regression trend settings dialog showing the updated yellow base line color preview.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp3azyac15ndpbs2pc-sm-c67b2364.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEX3",
+   "position": 238,
+   "caption": "Candlestick trading chart showing the regression trend line rendered with updated styling.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppwwvbfmdbfd7w1dx5-sm-212f20f2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEX4",
+   "position": 239,
+   "caption": "Candlestick trading chart displaying an annotation options menu with a hide action.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppephcfmenh2m94bmd-sm-220b7399.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M6B04309G4BRAMZKSNX27AH5"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEX5",
+   "position": 240,
+   "caption": "Advanced trading view with a candlestick price chart, order book, and trade placement panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppt91v9mfq1svvmrg1-sm-af880696.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEX6",
+   "position": 241,
+   "caption": "Cryptocurrency price chart showing technical analysis tools on the left toolbar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp15hgx6712jhrjzxs-sm-5551de89.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEX7",
+   "position": 242,
+   "caption": "Trading chart displaying an open flyout menu for drawing brushes, arrows, and shapes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp1de07g9fgnkh7dem-sm-674394ab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEX8",
+   "position": 243,
+   "caption": "Candlestick price chart with the curve drawing tool selected in the left toolbar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppw24605pxs8m65njc-sm-879e0cfc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEX9",
+   "position": 244,
+   "caption": "Candlestick chart showing a drawn curve annotation and a floating formatting toolbar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8zh91yfxh886td96-sm-29852356.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEXA",
+   "position": 245,
+   "caption": "Trading chart showing an annotation floating toolbar with a hover tooltip over the lock button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp3gt4v8gqqdrs3hde-sm-1e80303a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEXB",
+   "position": 246,
+   "caption": "Price chart displaying a locked curve annotation and its floating action toolbar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppq1mjm9zj3gnwvw1d-sm-b5f9bd22.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEXC",
+   "position": 247,
+   "caption": "Cryptocurrency candlestick chart with an active drawing annotation toolbar showing a Remove action.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp0r2457g6r9x6t6xw-sm-ebbe1e6c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEXD",
+   "position": 248,
+   "caption": "Cryptocurrency trading interface with a candlestick chart and order book after removing an annotation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppca77nvx5t7kwhyk6-sm-25887cd0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEXE",
+   "position": 249,
+   "caption": "Candlestick trading chart view with a popover menu showing text and note annotation tools.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppqc59fqjm7rhd38re-sm-15dc380a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M6B04309G4BRAMZKSNX27AH5"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEXF",
+   "position": 250,
+   "caption": "Candlestick chart interface with trading sidebar and active annotation tool selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp0takak5pwew0cgb0-sm-3ab56bbd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEXG",
+   "position": 251,
+   "caption": "Candlestick price chart with crosshair cursor positioned to place an annotation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppzx8xnh4jnfftp542-sm-1981a3e6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEXH",
+   "position": 252,
+   "caption": "Chart view with an open modal dialog for customizing text annotation settings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppts4ke44f7d3sp224-sm-cace208e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEXJ",
+   "position": 253,
+   "caption": "Modal dialog for text annotation with entered text and formatting controls over a chart.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppx27hk01axyz2ajja-sm-e07ff946.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEXK",
+   "position": 254,
+   "caption": "Text annotation modal with highlighted note content placed onto the trading chart.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppj0vt6vfhvrq2acpc-sm-72122fcf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEXM",
+   "position": 255,
+   "caption": "Text annotation modal with color picker options displayed for the chart note.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppwxtez3mjz2x9qzk3-sm-a71be533.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEXN",
+   "position": 256,
+   "caption": "Visibility tab within the text annotation modal showing display checkboxes over chart.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppew275c0gy8kr3sgp-sm-0e37dec0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEXP",
+   "position": 257,
+   "caption": "Candlestick trading chart view with a text annotation styling dialog overlay.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppvdhm70n2d5br7z1p-sm-8fd225e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEXQ",
+   "position": 258,
+   "caption": "Candlestick price chart with a text annotation and an inline floating formatting toolbar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppp4tb9epe8bcm9gh1-sm-372f579e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEXR",
+   "position": 259,
+   "caption": "Text annotation formatting dialog with editable title and font options over a trading chart.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppk5h4kv80q5gq4hmr-sm-1c7d0870.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEXS",
+   "position": 260,
+   "caption": "Dialog for editing chart annotation title over a cryptocurrency trading chart.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp9z980x2m3a7w9z3x-sm-43c74413.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEXT",
+   "position": 261,
+   "caption": "Renamed text annotation dialog titled Watching with font settings over a price chart.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pptm7bm6e082c7xx07-sm-308f4b85.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEXV",
+   "position": 262,
+   "caption": "Visibility tab in chart text dialog showing timeframe range sliders over a trading chart.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppcw45tkt80s3qqmmh-sm-2fb419ed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEXW",
+   "position": 263,
+   "caption": "Adjusting timeframe visibility ranges with dual sliders in a chart settings dialog.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppcq5cvyw86r14dzfy-sm-82a5a61c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEXX",
+   "position": 264,
+   "caption": "Trading chart view displaying an active text annotation on candlestick price data.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppkw481nxf2g2n8582-sm-3cbb7951.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEXY",
+   "position": 265,
+   "caption": "Advanced trading interface displaying a candlestick price chart, order book, and order placement panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppq6pm73babdhf232a-sm-997bbdb0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEXZ",
+   "position": 266,
+   "caption": "Candlestick chart showing an active measurement tool box measuring time and price difference.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp6nztc7mkg7p67b4x-sm-88c0b4c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEY0",
+   "position": 267,
+   "caption": "Trading chart with an expanded measurement box showing negative price change, bars, and volume.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppjqczcjgby6fw6sjp-sm-4083c261.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEY1",
+   "position": 268,
+   "caption": "Advanced trading dashboard showing a completed price measurement box overlay on a BTC chart.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp955gzs10whx61n4b-sm-c691a876.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEY2",
+   "position": 269,
+   "caption": "Advanced trading chart showing BTC-USDC candlesticks and volume indicator bars.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp06st61e42987x6wa-sm-c1cea80e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEY3",
+   "position": 270,
+   "caption": "Trading chart with a tooltip hovering over the hide all drawings tool on the left toolbar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppqba10pwqa877ef8r-sm-032feb7c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEY4",
+   "position": 271,
+   "caption": "Trading chart displaying a dropdown menu with options to hide drawings, indicators, or all.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppnt8n92m7yc3832h4-sm-0722c1f6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEY5",
+   "position": 272,
+   "caption": "Advanced trading dashboard displaying a candlestick chart with volume indicators hidden.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppt4wtk9a3d971qq22-sm-230c3abd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEY6",
+   "position": 273,
+   "caption": "Candlestick trading chart view with an open object tree overlay showing drawing indicators.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp33bgd0h2ndw29brz-sm-ff7ad82a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEY7",
+   "position": 274,
+   "caption": "Object tree popup open over a candlestick trading chart with indicators listed.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppq1pvp5f97bye9d7b-sm-a4b7e4cf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEY8",
+   "position": 275,
+   "caption": "Object tree dialog on a trading chart with the regression trend indicator hidden.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pphp61ff53ffyxh4f7-sm-9feb07c8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEY9",
+   "position": 276,
+   "caption": "Candlestick trading chart view with order book and trade form panels.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pphcbn7xdagyjevvp9-sm-d6ae08a3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEYA",
+   "position": 277,
+   "caption": "Crypto trading interface showing a chart, order book, and limit order buy panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pphf5qm0sazh4jvq62-sm-d726e745.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSFN",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEYB",
+   "position": 278,
+   "caption": "Buy crypto form with a fee summary popover open over the order details.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppjny9p9xcz5q7jdyc-sm-c9d4740e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSFN",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEYC",
+   "position": 279,
+   "caption": "Trading dashboard with an order confirmation button and filled order entry in history.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppjsb40mdpr3arktnb-sm-0ba93fde.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEYD",
+   "position": 280,
+   "caption": "Advanced trading terminal showing depth chart, order book, and order placement panel for BTC-USDC.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppknra0j13az5kc40a-sm-171e3234.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEYE",
+   "position": 281,
+   "caption": "Trading terminal displaying market depth chart and order book for the BTC-USDC trading pair.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp4txg39144xzgt0mf-sm-2246ba0e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEYF",
+   "position": 282,
+   "caption": "Market search popover open over trading chart showing search input and recommended crypto assets.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppcd253byxx69m1qa2-sm-9710c84d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEYG",
+   "position": 283,
+   "caption": "Market search popover overlaid on trading interface with search field and recommended markets list.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp5sykhmx3y1djkhn2-sm-aea55cc8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEYH",
+   "position": 284,
+   "caption": "Market search popover displaying filtered search results for Bitcoin pairs over the trading view.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppg65bb58exnnbm19w-sm-8ba22592.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEYJ",
+   "position": 285,
+   "caption": "Transfer dropdown menu open with options to send crypto, receive crypto, deposit cash, and withdraw.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppf81x079zq6423sk2-sm-7f56226c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFN",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEYK",
+   "position": 286,
+   "caption": "Modal dialog to send cryptocurrency with amount input, asset selection, and recipient lookup.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp13bvgvsb9pf35qk6-sm-ed6aa215.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEYM",
+   "position": 287,
+   "caption": "Portfolio overview with total balance, cash balances, and perpetuals section.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppq09kwn1c9dg9bxbg-sm-43e8c172.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEYN",
+   "position": 288,
+   "caption": "Portfolio overview displaying cash assets and an empty perpetuals position state.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppr7gv5cs40bwpfrg5-sm-495e9d5e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEYP",
+   "position": 289,
+   "caption": "Portfolio cash list highlighting SGD balance with action icons for deposit and withdrawal.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppmpjz5hg6jwv22xgf-sm-d0eab6e3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEYQ",
+   "position": 290,
+   "caption": "Portfolio screen showing a hover tooltip for withdrawing cash from an asset row.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppbnjr8ph2s1z0wtt8-sm-dba2ae98.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEYR",
+   "position": 291,
+   "caption": "Cash out modal dialog with amount input, cash out all option, and continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pphs1g9xfr1mck85cc-sm-a657f10a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEYS",
+   "position": 292,
+   "caption": "Order management table displaying recent crypto limit orders with filter dropdowns.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pptnn4d4hg0jz4rny1-sm-6505ea40.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSH9",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEYT",
+   "position": 293,
+   "caption": "Fee schedule table showing maker and taker trade fee tiers based on 30-day volume.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppdk34bznjaqbf8c7n-sm-b7da16bd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSJJ",
+    "01M6B04309G4BRAMZKSNX27AGJ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEYV",
+   "position": 294,
+   "caption": "Earn dashboard showing staking rewards notice, APY earnings info, and active earning assets.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp5n0sq8bm6a5mkecd-sm-3c500c5d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEYW",
+   "position": 295,
+   "caption": "Earn section listing active earning assets and available crypto assets to buy for staking rewards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pptfa3w3xs779fn5cw-sm-36f7cd02.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEYX",
+   "position": 296,
+   "caption": "Slide-out navigation drawer displaying trade, onchain apps, and developer tools menu options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppxmrg5sp2yac5j9mz-sm-5185d94d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJH",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEYY",
+   "position": 297,
+   "caption": "Decentralized applications directory featuring trending onchain apps and a ranked popular apps list.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pps8e1yjjfqjbakghx-sm-2603a1b7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEYZ",
+   "position": 298,
+   "caption": "Web3 applications list displaying ranked onchain apps across gaming, swapping, and earning categories.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppvcpnm3v0yfmfbkcj-sm-3590920c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEZ0",
+   "position": 299,
+   "caption": "Search input with an autocomplete dropdown showing matching decentralized apps for the query bit.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp2gjgz57kx66cs3hr-sm-4ab7117a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EWQ1EH71Y9AZ4RTSJRJEZ1",
+   "position": 300,
+   "caption": "Web3 app details page for Bit5 with ranking stats, supported networks, ratings, and similar apps.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pppt7n9tkhpzcewe61-sm-58ebc100.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D02",
+   "position": 301,
+   "caption": "Dialog prompting user to select a star rating for an app.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppaa3d9pkxyryfjzw7-sm-a37553e6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D03",
+   "position": 302,
+   "caption": "Rating dialog with four stars selected and an active submit button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppebpd4t2h3ta26g50-sm-9a4eda74.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D04",
+   "position": 303,
+   "caption": "Confirmation message in a dialog stating the rating has been submitted.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp3v7stkdq0qmaw3nj-sm-891ae50f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D05",
+   "position": 304,
+   "caption": "Web3 app directory with an open network filter dropdown menu.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp2kz8v02ye03ct9ng-sm-2d45753b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D06",
+   "position": 305,
+   "caption": "Decentralized app directory filtered by Ethereum network.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppmb82b31s9pw7jg70-sm-c32d1c22.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D07",
+   "position": 306,
+   "caption": "App directory sorted by rating showing highest-rated Ethereum apps.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppdpmchsym1p2gtabe-sm-542cc445.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D08",
+   "position": 307,
+   "caption": "App submission form with contact, name, website, and category fields.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp4tc5xt2e9ng7ra8n-sm-de502fc2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D09",
+   "position": 308,
+   "caption": "App submission form filled with contact, name, and website information.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp368x5nkstyg7hew4-sm-bde9c679.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D0A",
+   "position": 309,
+   "caption": "App category dropdown menu open with category choices like Bridge, Collect, and Earn.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppt00daw76sc78t27m-sm-7855c0de.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D0B",
+   "position": 310,
+   "caption": "App submission form with Manage selected as the app category.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppbpe5ehjvmn6t3yh0-sm-b9efa871.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D0C",
+   "position": 311,
+   "caption": "Form section for selecting supported blockchain networks, SDK integration, and advertising options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp4yfa7fvex6beab98-sm-633604d8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D0D",
+   "position": 312,
+   "caption": "Supported networks checklist with Arbitrum and Polygon checkboxes selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppr5sfatpe8n8dzt4m-sm-e2fcbb99.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D0E",
+   "position": 313,
+   "caption": "Form bottom section showing advertising budget input, privacy checkbox, and disabled submit button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppqj9ecnh6jygg9bzs-sm-35e0d129.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D0F",
+   "position": 314,
+   "caption": "Completed app submission form with entered budget, accepted privacy policy, and enabled submit button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pppk1sbsshfev1ck8x-sm-fb81cb09.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D0G",
+   "position": 315,
+   "caption": "Confirmation modal showing \"Request submitted\" with an envelope illustration over an app submission form.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp1nna5gzcmdvrgrem-sm-cb332343.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D0H",
+   "position": 316,
+   "caption": "Crypto dashboard with an open app launcher dropdown menu listing consumer, business, and developer tools.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp5b0a3r7baxxzwm6t-sm-24d48eff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AH6"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D0J",
+   "position": 317,
+   "caption": "Web3 explore page highlighting a featured NFT drop with mint details and trending onchain experiences.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppjkgx2fsx011638gd-sm-0c4a068b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D0K",
+   "position": 318,
+   "caption": "Web3 wallet dashboard showing connected account points, rank, and trending NFT drops with sidebar navigation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pptmzr5c077d2j9rza-sm-3c5e08a2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D0M",
+   "position": 319,
+   "caption": "Modal prompt with options to sign up or connect an existing Coinbase Wallet over a dark web3 page.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppd0n9wvwwzdd766gq-sm-c1b8486a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D0N",
+   "position": 320,
+   "caption": "Modal selection dialog to choose between Smart Wallet passkey or mobile app wallet.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppmw30nh4hnm5xvf1r-sm-b222daf1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D0P",
+   "position": 321,
+   "caption": "QR code screen for scanning and connecting with the Coinbase Wallet mobile app.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp2bntw50vk0wzda8q-sm-ae28aab8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M6B04309G4BRAMZKSNX27AGV"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D0Q",
+   "position": 322,
+   "caption": "Notice indicating missing Prime access with a button to begin the application process.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pphmz7j8rhrc8sy0bf-sm-93dc9b5e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D0R",
+   "position": 323,
+   "caption": "Organization portal displaying a list of submitted entity applications and their review statuses.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppwc68d43q27tmpegp-sm-7fd037f6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D0S",
+   "position": 324,
+   "caption": "Form step with an input field to enter an organization name.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppg6w6r9g412kt613j-sm-82bffa0d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D0T",
+   "position": 325,
+   "caption": "Form step with a filled organization name field and active save button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppybkehkbpgt137617-sm-15ab346a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D0V",
+   "position": 326,
+   "caption": "Client type selection step displaying categories with radio options and help FAQs.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppnb33entsdh0dk6c0-sm-f8b9895e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D0W",
+   "position": 327,
+   "caption": "Client type selection step with an option selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp97v4pahf5r5yq6dh-sm-b90c9c29.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D0X",
+   "position": 328,
+   "caption": "Client type selection list scrolled to show business options and a continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppan4rmwfe80ewsd4m-sm-d31ee628.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D0Y",
+   "position": 329,
+   "caption": "Business profile form with multiple dropdown selects and helper FAQs.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp2tsfmwkdcn6d00jv-sm-007790b4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D0Z",
+   "position": 330,
+   "caption": "Business questionnaire form with answered fields and a save button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppcvszwv08mrne003d-sm-851b6c3f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D10",
+   "position": 331,
+   "caption": "Application progress dashboard showing completed steps and remaining verification tasks.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppxwqg8g7rsazrde67-sm-fca8ee46.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D11",
+   "position": 332,
+   "caption": "Institutional application checklist page showing partially completed setup sections and progress bar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp7dymmy8jqrkpj4zb-sm-436a31f3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D12",
+   "position": 333,
+   "caption": "Completed application checklist with a submit button and full progress bar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp1x5mv4gymde7n8wy-sm-c8753927.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D13",
+   "position": 334,
+   "caption": "Application submitted confirmation with a clipboard illustration and review status.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp3ndjy9r3166q9byk-sm-cc51eeee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D14",
+   "position": 335,
+   "caption": "Modal dialog to invite an application collaborator by entering an email address.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8n99jc4fskwcc0y4-sm-8cbc5fdc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D15",
+   "position": 336,
+   "caption": "Modal dialog for inviting an application collaborator with an email address entered.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppqk2e7dytmpkdbfmn-sm-6b7478ca.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D16",
+   "position": 337,
+   "caption": "Terms of service acceptance prompt centered on a card.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppx7sw2j299eee5539-sm-3f2977c2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D17",
+   "position": 338,
+   "caption": "Merchant onboarding dashboard with tutorial banner, setup steps, and side navigation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppz7ky4djqsvcj4s52-sm-42fe9ccc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDX"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D18",
+   "position": 339,
+   "caption": "Setup checklist for accepting crypto payments with wallet options and documentation links.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppdaphwvprat8r8v2r-sm-3c0dc14f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSED"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D19",
+   "position": 340,
+   "caption": "Card modal prompting acceptance of terms of service and privacy policy.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppyee7rb6m6xd496ma-sm-5ee9707d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D1A",
+   "position": 341,
+   "caption": "404 page not found error in developer portal with sidebar navigation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppkd9csp7yzzswjg89-sm-824be2b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D1B",
+   "position": 342,
+   "caption": "Expanded popover menu showing onchain developer tools over an error page.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8mdsfdn2zetqf29v-sm-3222eaf4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D1C",
+   "position": 343,
+   "caption": "Developer platform overview page for staking APIs with promotion banner and network cards.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp1zx9z3x015k1t3n1-sm-bb1d991c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D1D",
+   "position": 344,
+   "caption": "Feature highlights grid and wallet integration teaser for staking APIs.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pppdstb9qtf9h52m3w-sm-831f6228.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D1E",
+   "position": 345,
+   "caption": "Documentation overview for Coinbase App APIs with features grid and quick links.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppja7cy2ttgvmnbjc6-sm-4ec4a33f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D1F",
+   "position": 346,
+   "caption": "Home dashboard with an account dropdown menu open showing settings, dark mode switch, and sign out.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppssh70tvvsgbx9x21-sm-148bc6d2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D1G",
+   "position": 347,
+   "caption": "Profile settings page showing personal and contact information sections with edit options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppr4xk4e4bqbx4dkjc-sm-24d5dde7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D1H",
+   "position": 348,
+   "caption": "Account security settings with options to update recovery email, change password, and check security.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppf13z478v0gv3ykzf-sm-e3d3b829.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D1J",
+   "position": 349,
+   "caption": "Statements page with options to download transaction history or generate custom reports.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp0nnagxed96xmgh6j-sm-d695297d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D1K",
+   "position": 350,
+   "caption": "Account activity page listing currently active web sessions and IP addresses in a table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp14b7c1av865696vm-sm-c452c4e6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D1M",
+   "position": 351,
+   "caption": "List of cryptocurrency receiving addresses with quick copy and QR code actions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp26jjrdrgbsk20g6e-sm-bd9cd2f0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D1N",
+   "position": 352,
+   "caption": "Account closure warning page with requirements and an option to permanently close the account.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppb5qcs2f9hqztfpey-sm-cea8250b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D1P",
+   "position": 353,
+   "caption": "User profile settings screen with an open modal dialog prompting to upload a photo.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp01dcs4prb9v51knh-sm-cd1e0130.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D1Q",
+   "position": 354,
+   "caption": "Profile settings showing personal information with a toast confirming profile picture change.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppwamc7j100e8a3rbr-sm-8e1e6ee1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D1R",
+   "position": 355,
+   "caption": "User profile overview displaying contact info, personal info, and address details.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp6m27q121yavqehn7-sm-a9ac6f44.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D1S",
+   "position": 356,
+   "caption": "Security settings page showing two-factor authentication methods and a passkey upgrade banner.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppk0mxh4gk54z28x76-sm-4f0f6078.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D1T",
+   "position": 357,
+   "caption": "Security connections tab showing third-party sign-in options and an empty state for applications.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppp1vpz24s33vqk3bc-sm-ca069b27.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D1V",
+   "position": 358,
+   "caption": "Form prompting entry of a new email address with an input field and a continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppwygt5qtnvq2y67fg-sm-93c4bdfe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D1W",
+   "position": 359,
+   "caption": "Email update form with a filled email address field and an enabled continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp2z65qjanwbcxkvd4-sm-e245d597.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D1X",
+   "position": 360,
+   "caption": "Six-digit verification code input screen to verify the new email address.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppvakxhn8e2ba6s75t-sm-790b5294.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D1Y",
+   "position": 361,
+   "caption": "Security settings page displaying an email update success notification toast.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pphgwy2amfrk3mp621-sm-a0dfda87.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D1Z",
+   "position": 362,
+   "caption": "Account security settings overview showing email and password management options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppyx50eqeb9mxsz7p7-sm-618430e7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D20",
+   "position": 363,
+   "caption": "Password change form with empty fields for new password and password confirmation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp56w5gsn5kn0n9zbg-sm-77d687c8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D21",
+   "position": 364,
+   "caption": "Password change form with filled matching passwords and active continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp31tgg4kdmyr2tr62-sm-14385e5f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D22",
+   "position": 365,
+   "caption": "Account security settings displaying a password update confirmation toast.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppydgg6640011fd4mp-sm-de7ddec0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D23",
+   "position": 366,
+   "caption": "Two-factor authentication settings page showing enrolled SMS phone numbers and security options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppcr1x63scd2zkmh50-sm-2924aedc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D24",
+   "position": 367,
+   "caption": "Confirmation modal prompting to set a secondary phone number as the primary 2FA method.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppf96zf2k64yq34q59-sm-fe33122f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D25",
+   "position": 368,
+   "caption": "Verification modal with six empty input boxes for entering an SMS verification code.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppbwmzqrys6kdzgvsj-sm-6dffb431.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D26",
+   "position": 369,
+   "caption": "Verification modal displaying digits being entered into six code input boxes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8j0stezr2a0tb4gc-sm-6072d838.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D27",
+   "position": 370,
+   "caption": "Two-factor authentication settings screen showing the updated primary phone number.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppy6rfb0xz15jjnkyk-sm-2f766a3b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D28",
+   "position": 371,
+   "caption": "Two-factor authentication settings view with available security methods expanded in a list.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pptbc6kbmd4watk3xs-sm-b9fb5554.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D29",
+   "position": 372,
+   "caption": "Statements page with form controls to configure and generate custom transaction reports.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppem04freb1031dv32-sm-bf4ee76d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D2A",
+   "position": 373,
+   "caption": "Statements page with custom start and end dates entered for report generation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp7y8ssc1fcq1sxge1-sm-ea7f37ab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D2B",
+   "position": 374,
+   "caption": "Statements page displaying a loading button and notification banner while generating report.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8h1sgg8gd10ytpvg-sm-0aadbf91.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D2C",
+   "position": 375,
+   "caption": "Statements page showing a download button for the generated report.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp0c6denh7va25jw3b-sm-b6bc55ff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D2D",
+   "position": 376,
+   "caption": "Confirmed devices security page listing active web sessions and IP addresses.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppndxraxrsqr4xf7a3-sm-f8746926.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D2E",
+   "position": 377,
+   "caption": "Empty state illustration on the confirmed devices page stating no devices are verified.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppqd0k30rv1gyr8hzf-sm-c137404b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D2F",
+   "position": 378,
+   "caption": "Account settings page with navigation menu and notification alert preferences.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8p5rbzm5hw0edecz-sm-abf1a195.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D2G",
+   "position": 379,
+   "caption": "Address book allowlist settings page with a toggle and button to add addresses.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pphn97grwwt281jq0f-sm-3b2e218d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D2H",
+   "position": 380,
+   "caption": "Settings navigation panel showing privacy, API, activity, and trading options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pptpwvyqh5ms7g4xss-sm-b9f20aac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D2J",
+   "position": 381,
+   "caption": "Privacy settings page with an instant sends toggle and personal data request options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppxskgx7g6bz4dr521-sm-3d3d9d02.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D2K",
+   "position": 382,
+   "caption": "Notification dialog modal with delivery channel toggles and an alert preview.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppf6p5radg6dn3zwxz-sm-f476ecd0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D2M",
+   "position": 383,
+   "caption": "Notification dialog modal with push, in-app, and email notification toggles enabled.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppzj2vpgb7cfn6rfn2-sm-b93ff0f0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D2N",
+   "position": 384,
+   "caption": "Notification settings page displaying a confirmation toast after saving changes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pptfhrx4x1f0vgph2j-sm-a7db9123.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D2P",
+   "position": 385,
+   "caption": "Add address modal dialog with currency selector and address input fields over settings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pps3827r3hqhmb9g5z-sm-bdae228a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D2Q",
+   "position": 386,
+   "caption": "Add address modal dialog populated with Ethereum recipient details.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppz4mz6ejcck7xesjg-sm-39fa6ec7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D2R",
+   "position": 387,
+   "caption": "Two-factor verification modal dialog requesting a six-digit code sent via text.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8dtd1k5a6mh2p1ar-sm-73ec1b58.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D2S",
+   "position": 388,
+   "caption": "Two-factor authentication modal dialog with a six-digit code entered in digit fields.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppk3xh1gyaerzn843p-sm-66f0019d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D2T",
+   "position": 389,
+   "caption": "Address book allowlist settings page listing allowed cryptocurrency addresses in a table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppzanrd9sdee0fdw26-sm-d141ce0e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D2V",
+   "position": 390,
+   "caption": "Privacy settings page with options to request data export, deletion, and manage sharing preferences.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppkkhejd21r4m0k1gq-sm-d9a07236.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D2W",
+   "position": 391,
+   "caption": "Modal dialog to request a data export with selectable products and data categories.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp78c2wcykwhzsrjas-sm-08a582c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D2X",
+   "position": 392,
+   "caption": "Modal dialog to request a data export with various data categories checked.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp289z1stzv3tffje4-sm-1e64ee90.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFH",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D2Y",
+   "position": 393,
+   "caption": "Confirmation modal indicating that the data export request was submitted.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppf7jpzerjvvcd2t21-sm-8ec2d720.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D2Z",
+   "position": 394,
+   "caption": "API key management dashboard showing an empty state with a button to create a new API key.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppgr21r4r3yfb4jvn0-sm-14b10503.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D30",
+   "position": 395,
+   "caption": "Modal dialog for creating an API key with inputs for nickname, portfolio, permissions, and IP whitelist.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp2qsdxhk5nzkkm1p1-sm-587a5fd9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D31",
+   "position": 396,
+   "caption": "Modal dialog filled with API key details including nickname, portfolio selection, and permissions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppfbqjcnbczg2st7na-sm-73cddcec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D32",
+   "position": 397,
+   "caption": "Modal dialog prompting the user to complete two-factor authentication to continue creating an API key.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppvsfmtgnt2v896ydr-sm-7215e233.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D33",
+   "position": 398,
+   "caption": "Two-factor authentication modal with six input boxes for entering an SMS verification code.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pppp1wx1w6b3g2sjm4-sm-7edadfdc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D34",
+   "position": 399,
+   "caption": "Two-factor authentication modal displaying a six-digit SMS verification code entered in boxes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppw49xbn44tr7bfxpc-sm-5c7f1d8d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M6EWY5PQMYTVV57VWCDT2D35",
+   "position": 400,
+   "caption": "Modal dialog showing generated API credentials and private key to copy before saving.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppzsa1dggy5y2c9azw-sm-2a566a16.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6EWZXQ8Z7E5MQVKHV4MHTN3",
+   "position": 401,
+   "caption": "API key management dashboard displaying the active key in a table with a success toast notification.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp6sh8s0g6m4hkqe9m-sm-ca1e892b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6EWZXQ8Z7E5MQVKHV4MHTN4",
+   "position": 402,
+   "caption": "Modal displaying newly created API credentials with private key and copy options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pprampfr1318bp5qpj-sm-acc240c2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6EWZXQ8Z7E5MQVKHV4MHTN5",
+   "position": 403,
+   "caption": "API key confirmation modal showing a copied confirmation tooltip on the private key field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppywrn6r0anzhd05cb-sm-f2db5ad7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6EWZXQ8Z7E5MQVKHV4MHTN6",
+   "position": 404,
+   "caption": "Account menu popover displaying settings options and a dark mode toggle.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppng803198pmrpch0m-sm-c9a93334.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EWZXQ8Z7E5MQVKHV4MHTN7",
+   "position": 405,
+   "caption": "Dashboard home view showing watchlisted crypto prices, educational guides, and top market movers.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppbr1pcakfvnmvzxnq-sm-6c156e47.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M6EWZXQ8Z7E5MQVKHV4MHTN8",
+   "position": 406,
+   "caption": "Trading overview showing a table of cryptocurrencies alongside a buy, sell, and convert module.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppm7eg547fysh8g2zm-sm-51b635ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFN",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M6EWZXQ8Z7E5MQVKHV4MHTN9",
+   "position": 407,
+   "caption": "Asset detail page with a Tether price chart and an exchange panel on the right.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppcr2t0ne3yvvynme3-sm-5e7123a1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWZXQ8Z7E5MQVKHV4MHTNA",
+   "position": 408,
+   "caption": "Cryptocurrency details view with price history chart, market statistics, and trade panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pps1t5kb94tm5hgrbm-sm-de6f27e1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M6EWZXQ8Z7E5MQVKHV4MHTNB",
+   "position": 409,
+   "caption": "Interactive price chart with a timestamp tooltip showing crypto stats and trade widget.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp0jfznr82f8kbj1mk-sm-89318637.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6EWZXQ8Z7E5MQVKHV4MHTNC",
+   "position": 410,
+   "caption": "Sign-in card with an email input field and alternative login options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp8wt57q1gfn0t9mve-sm-d33c3473.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6EWZXQ8Z7E5MQVKHV4MHTND",
+   "position": 411,
+   "caption": "Sign-in card displaying a filled email address and a continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppv389bbqswayrjypf-sm-3a95e410.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6EWZXQ8Z7E5MQVKHV4MHTNE",
+   "position": 412,
+   "caption": "Password entry form with an account identifier and forgot password link.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppmtssk7mhcy6mrmam-sm-bcd3d701.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6EWZXQ8Z7E5MQVKHV4MHTNF",
+   "position": 413,
+   "caption": "Password field populated with masked characters and a continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pphg0c0eqhq46g0e06-sm-edaf634b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6EWZXQ8Z7E5MQVKHV4MHTNG",
+   "position": 414,
+   "caption": "Six-digit verification code entry card with a resend countdown timer.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp0gp0fynd7ta54vbc-sm-4dd73c89.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6EWZXQ8Z7E5MQVKHV4MHTNH",
+   "position": 415,
+   "caption": "Six-digit verification code input boxes with entered numbers.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppw1egt2h0910wa36j-sm-c9b6debb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6EWZXQ8Z7E5MQVKHV4MHTNJ",
+   "position": 416,
+   "caption": "Passkey setup prompt with a key illustration and action buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppg83ch6vjxg4qdax3-sm-ae4630e0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6EWZXQ8Z7E5MQVKHV4MHTNK",
+   "position": 417,
+   "caption": "Home dashboard with asset prices, top market movers, articles, and a sidebar navigation.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppgdt8w5aj3xxs3agd-sm-d46c9b5a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M6EWZXQ8Z7E5MQVKHV4MHTNM",
+   "position": 418,
+   "caption": "Email entry card to request a password reset link with options to cancel or reset using SMS.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppth2qmz69vwnhsbv7-sm-91ec06c7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M6EWZXQ8Z7E5MQVKHV4MHTNN",
+   "position": 419,
+   "caption": "Password reset email submission form with a loading spinner inside the primary button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp7zxn6dqmdvp7tc6q-sm-d9f693c8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M6EWZXQ8Z7E5MQVKHV4MHTNP",
+   "position": 420,
+   "caption": "Notice confirming password reset instructions were sent to the user's email address.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppdj1wh7xv0xdv8xjk-sm-1f69d465.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M6EWZXQ8Z7E5MQVKHV4MHTNQ",
+   "position": 421,
+   "caption": "Password creation form with requirement rules and empty new and confirm password inputs.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp91tkv86y8eb7cs2f-sm-1d198c99.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M6EWZXQ8Z7E5MQVKHV4MHTNR",
+   "position": 422,
+   "caption": "New password input form showing a low password strength meter indicator.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp6xvsjentzfk9avk6-sm-bca29d97.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M6EWZXQ8Z7E5MQVKHV4MHTNS",
+   "position": 423,
+   "caption": "New password input form displaying a moderate password strength bar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/pp6pfj5r7q9fz9j6tn-sm-39e31704.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M6EWZXQ8Z7E5MQVKHV4MHTNT",
+   "position": 424,
+   "caption": "Password form displaying an inline error that password confirmation does not match.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppq0cz8rtmqtcratxw-sm-5f050d80.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M6EWZXQ8Z7E5MQVKHV4MHTNV",
+   "position": 425,
+   "caption": "Password reset form with matching fields filled out and an active Update button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4YVNYY8QT8X9QMCY7T3FP/ppfdt80npfhpd0mg96-sm-6efc7bd4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  }
+ ]
+}

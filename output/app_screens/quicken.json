@@ -1,0 +1,5913 @@
+{
+ "slug": "quicken",
+ "name": "Quicken",
+ "platform": "web",
+ "pixlpin_url": "https://pixlpin.com/apps/quicken",
+ "screen_count": 423,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0H7",
+   "position": 1,
+   "caption": "Marketing landing page with a net worth phone mockup and two plan cards offering free 7-day trials.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp7fv1gyjkdv4m6tah-sm-f8c88149.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0H8",
+   "position": 2,
+   "caption": "Empty account creation form for name and email beside an order summary with a discounted subscription.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pphcaxyqhr9495f7dy-sm-9262464e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0H9",
+   "position": 3,
+   "caption": "Account creation form filled with first name, last name and email next to a subscription order summary.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp93xsa2e0xf7sa96n-sm-af8c9869.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0HA",
+   "position": 4,
+   "caption": "Sign-up step asking for email, mobile phone and password with an order summary panel on the left.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppjpbv6zdzm3dhcrqg-sm-d3f81a28.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0HB",
+   "position": 5,
+   "caption": "Filled sign-up form with email, phone and masked password plus a show-password toggle.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp9m7g811q35r30day-sm-cb449377.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0HC",
+   "position": 6,
+   "caption": "Email verification step with an empty 6-digit code field showing a red validation error.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppxttj7z0qyz4cyyqq-sm-a98c3ed3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0HD",
+   "position": 7,
+   "caption": "Email verification step with a 6-digit code entered and a submit button beside an order summary.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppaxyy7tx9ptmd796m-sm-ebfd8231.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0HE",
+   "position": 8,
+   "caption": "Secure checkout with card or PayPal toggle, card form, order summary and an add-on upsell.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppfqr64pdzg8aawyqx-sm-af43cf04.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0HF",
+   "position": 9,
+   "caption": "Checkout page with order summary, Credit/Debit or PayPal payment toggle and a Confirm order button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppqhnrzy6ny5nr13ke-sm-7826ae97.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0HG",
+   "position": 10,
+   "caption": "Empty finance dashboard with account categories, net worth prompt and empty transaction and bill widgets.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppw6mks3w7dsmd1dcw-sm-7472d87a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0HH",
+   "position": 11,
+   "caption": "Finance dashboard with account tree, net worth area chart, recent transactions and upcoming bills cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppqyw2qxbm4zx1q981-sm-5660b839.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0HJ",
+   "position": 12,
+   "caption": "Dashboard widgets with income and spending bar charts, spending category donut chart and recurring prompt.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppqj392v42cznc9sf0-sm-d70c69f4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0HK",
+   "position": 13,
+   "caption": "Dashboard section with spending plan donut, planned spend budgets and savings goal progress cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppcmfpwbns5gnd6nnh-sm-b343fca6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0HM",
+   "position": 14,
+   "caption": "Dashboard with spending watchlist cards, top stock holdings list and investments line chart.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppbx75f7dfx38qdzv5-sm-1c288294.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0HN",
+   "position": 15,
+   "caption": "Dashboard bottom with holdings, investments chart, achievement badges with streak progress and credit score.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp94wx3pwrgs4pbwmh-sm-04b4ffb3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0HP",
+   "position": 16,
+   "caption": "Add account dialog with institution search, a grid of popular bank logos and manual account options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppbaa55h5e21jdzneb-sm-e0b8acde.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0HQ",
+   "position": 17,
+   "caption": "Add manual account dialog with an empty account type dropdown and a disabled Continue button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppx7vadbp8hqxjzgm3-sm-4f3561dc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0HR",
+   "position": 18,
+   "caption": "Add manual account dialog with an open account type menu listing banking, credit, investments and more.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pppkcn61wgcabnrsde-sm-f907abd4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0HS",
+   "position": 19,
+   "caption": "Nested dropdown submenu showing banking account types like checking, savings and money market.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp17z093h8ne74e7r5-sm-7da2d195.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0HT",
+   "position": 20,
+   "caption": "Manual account form with savings type selected and empty name, opening balance and date fields.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp69az0t3hf3nxwf03-sm-5ed9e7e5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0HV",
+   "position": 21,
+   "caption": "Completed manual savings account form with a name, $20 opening balance, date and active Continue button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp90599mgpr449k81x-sm-a0a28247.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0HW",
+   "position": 22,
+   "caption": "Finance dashboard with an accounts sidebar listing a new savings account, net worth chart and empty cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pptp7zjzyrsfs1vry9-sm-f844d775.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0HX",
+   "position": 23,
+   "caption": "Add account dialog with a financial institution search field showing autocomplete bank results.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp4ctdftytmvcewjrw-sm-5322dbd7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0HY",
+   "position": 24,
+   "caption": "Add account dialog showing no matching results for a bank search above a grid of popular institutions.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppbrqbxn8xwkq7zfex-sm-249fc270.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0HZ",
+   "position": 25,
+   "caption": "Consent dialog explaining a data connection through a third party with expandable privacy points.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pptn57yqbp6f3cqwh4-sm-19181091.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0J0",
+   "position": 26,
+   "caption": "Dialog with brokerage sign-in instructions and a sign in button to authorize account access.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppg4bc1xk3ca7vm3ss-sm-4915af80.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0J1",
+   "position": 27,
+   "caption": "Add manual account dialog with an empty account type dropdown and a disabled Continue button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppkbbc4qts2bx7rc88-sm-18c3ace5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0J2",
+   "position": 28,
+   "caption": "Add account dialog with a cascading menu of account categories and investment types like Brokerage and IRA.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppcj61v3hz6atcymgz-sm-6def29ec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0J3",
+   "position": 29,
+   "caption": "Add manual account dialog with Brokerage selected and an empty account name field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp69cbxa8ywk10phgt-sm-5075ce75.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0J4",
+   "position": 30,
+   "caption": "Add manual account dialog with a filled-in account name and an enabled Continue button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppjjva4s7bpebqw2mw-sm-5148b620.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0J5",
+   "position": 31,
+   "caption": "Finance dashboard with an accounts sidebar, net worth line chart and empty transaction and bills cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp70amax5k8n6f15zb-sm-e0f33dea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0J6",
+   "position": 32,
+   "caption": "Track assets dialog listing real estate, automobile and other asset options with a pie chart illustration.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppq3fb4jxf5xggxvz2-sm-589dbd84.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0J7",
+   "position": 33,
+   "caption": "Real estate asset dialog with an address field, house illustration and an add manually link.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppgvy6ajkqs28aj79y-sm-f34a2bb8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0J8",
+   "position": 34,
+   "caption": "Address field filled in with a dropdown suggestion to add the property address manually.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp642fbt4pxjw40sny-sm-0aac89e0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0J9",
+   "position": 35,
+   "caption": "Property details form with account name and an empty estimated value field and Confirm button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp46d2abffrbxak1xm-sm-a00413e2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0JA",
+   "position": 36,
+   "caption": "Property details form filled with an estimated home value of $1,500,000 ready to confirm.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppjt925epkq6cxqdc8-sm-b824845d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0JB",
+   "position": 37,
+   "caption": "Transactions page with an accounts sidebar showing the new real estate asset and a transaction table.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppp3y0bzw5dv50w272-sm-9a170057.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0JC",
+   "position": 38,
+   "caption": "Add manual account dialog with an empty account type dropdown over a dimmed dashboard.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp79ns90nkx9pnz5q2-sm-c9c2562a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0JD",
+   "position": 39,
+   "caption": "Account type dropdown with a nested submenu of liability loans, Mortgage highlighted, in a modal.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppvhjvz368vycvznnd-sm-78eedf29.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0JE",
+   "position": 40,
+   "caption": "Mortgage account form in a modal with account name, opening balance and date fields.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppt43b2sw28szqms66-sm-4a8acb53.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0JF",
+   "position": 41,
+   "caption": "Calendar date picker opened under the date field of a filled-in mortgage account form.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pppzt6rk6w0vz07ny0-sm-be974b2d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0JG",
+   "position": 42,
+   "caption": "Completed mortgage account form with name, opening balance and date, Continue button enabled.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppmts74qr3q5rhycy7-sm-b659f102.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0JH",
+   "position": 43,
+   "caption": "Finance dashboard with an accounts list including the new home loan, net worth chart and summary cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp86hnfwxncy4twqxz-sm-ec40155b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0JJ",
+   "position": 44,
+   "caption": "Customize Dashboard side panel listing dashboard sections with toggles, drag handles and reorder arrows.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp5jzaj421hszehysx-sm-b0ed97c7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0JK",
+   "position": 45,
+   "caption": "Customize Dashboard panel with Net Worth, Recent Transactions and Bills & Income toggled off.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppa3zfbw4ggr1jx6eh-sm-44972198.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0JM",
+   "position": 46,
+   "caption": "Finance dashboard with account balances, income and spending charts, spending categories and recurring cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppcyp58wqh9yyn6cqd-sm-bbe4af43.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0JN",
+   "position": 47,
+   "caption": "Customize Dashboard panel with the Bills & Income row being dragged to a new position.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppc4qqxeedm3s76c66-sm-57cb32e6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSHW",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0JP",
+   "position": 48,
+   "caption": "Customize Dashboard panel with Bills & Income moved to the top of the section list.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppdk8pgz86g9ttqxen-sm-49125784.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSHW",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0JQ",
+   "position": 49,
+   "caption": "Customize Dashboard panel with Recent Transactions moved above Net Worth using arrow controls.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppyd0yka8d9dandmqm-sm-9ff5a992.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSHW",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0JR",
+   "position": 50,
+   "caption": "Finance dashboard with reordered Bills & Income and Recent Transactions cards above a net worth chart.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp10v116sdea7mvnrw-sm-f2eb39fa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0JS",
+   "position": 51,
+   "caption": "Finance dashboard with an expanded side navigation menu and empty net worth and transaction cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp6j7x03qb4tdn55sv-sm-7752e2fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0JT",
+   "position": 52,
+   "caption": "Transactions page with an account balance sidebar and a table of opening balance entries.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppxjwamdd9rx245apb-sm-cbb99e9b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0JV",
+   "position": 53,
+   "caption": "Transactions page with a scrolling row of upcoming bill reminder cards above a transaction table.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp6f5bh85xhpnprgv9-sm-1b70ddf9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ",
+    "01M4YAQY86RV15AGB8FWMYRSJN",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0JW",
+   "position": 54,
+   "caption": "Spending tab with a donut chart breaking down total expenses by category over 12 months.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppq2ry5wsczrtjygde-sm-5b32e502.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0JX",
+   "position": 55,
+   "caption": "Spending tab showing expenses by category as a horizontal bar chart with amounts.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp020w0kp100668kc9-sm-94d95139.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0JY",
+   "position": 56,
+   "caption": "Horizontal bar chart of spending categories with a tooltip showing the Dining & Drinks total.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppt9ra8971zxrjt38d-sm-c05ab067.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0JZ",
+   "position": 57,
+   "caption": "Monthly column chart of expenses over time, color-coded by spending category.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppmzwrnrtf1rffmcd3-sm-48369c4e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0K0",
+   "position": 58,
+   "caption": "Income tab with a donut chart showing total income by category over the last 12 months.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppn087z2fkjecng981-sm-0d21cc3c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0K1",
+   "position": 59,
+   "caption": "Create transaction dialog with payee, amount, date, account, category and tags fields over a transactions page.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp9yyk327sdevtzj9m-sm-f3ea3946.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0K2",
+   "position": 60,
+   "caption": "Create transaction dialog with status set to Pending and a flag marked, form fields still empty.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppzgz6w2khv57hwmr6-sm-a7864466.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0K3",
+   "position": 61,
+   "caption": "Filled create transaction dialog with payee Jane Smith, $6.50 amount and Books category, Create enabled.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppvmj5qz56wncavdtn-sm-29722c0d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0K4",
+   "position": 62,
+   "caption": "Create transaction dialog scrolled down with Reports exclusion checked and a check number field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppx2dtkakfbt6zby2y-sm-475277f1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0K5",
+   "position": 63,
+   "caption": "Transactions page with account sidebar, reminder cards, activity table and a transaction created toast.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppdprywvw1yp9fgc89-sm-cb033a24.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0K6",
+   "position": 64,
+   "caption": "Track a refund dialog with payee, amount, expected date, category, notes and attachment fields.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppz3snetz54hnbz2ks-sm-3372a1a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0K7",
+   "position": 65,
+   "caption": "Create transaction dialog with a refund tracking created toast and undo action at the bottom.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppbswefhpr4v3qjsrp-sm-e8e6f903.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0K8",
+   "position": 66,
+   "caption": "Empty create transaction dialog with payee, date, amount, account, category, tags, note and attachment fields.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp6y8wtey2y8y4fz3x-sm-5ca67615.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0K9",
+   "position": 67,
+   "caption": "Create transaction dialog filled with a mortgage payee, $5,000 amount, category and a tax related tag.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppcfqxmhjz8dbn1y11-sm-31f0e6c8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0KA",
+   "position": 68,
+   "caption": "Create transaction dialog showing a $5,000 payment split into mortgage principal and interest categories.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp8ve3712k74ygnwxx-sm-54b34db4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0KB",
+   "position": 69,
+   "caption": "Scrolled transaction dialog with split categories, empty note, attachment upload and check number fields.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppn9586k8x3dn1vcnx-sm-b3435807.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0KC",
+   "position": 70,
+   "caption": "Transaction dialog with a note entered, a PDF attachment uploaded and check number 001 filled in.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppknk8z18ecwns64bd-sm-3907c9df.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0KD",
+   "position": 71,
+   "caption": "Create transaction dialog with the flag turned red on a split mortgage payment.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp693tjq2h9dsaybx7-sm-a6e27836.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0KE",
+   "position": 72,
+   "caption": "Create transaction dialog with status changed to pending on a flagged, split mortgage payment.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppc845key4pjdykxyr-sm-3790b580.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0KF",
+   "position": 73,
+   "caption": "Mark as bill or recurring dialog offering new recurring bill, link to existing bill or one-time bill options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp0xv74znjkpzgdwre-sm-e5f15f54.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0KG",
+   "position": 74,
+   "caption": "Loading dialog creating a recurring series with a purple reminder tooltip and a transaction-created toast.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppd8d03kmc63ghgn2m-sm-8461ce56.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0KH",
+   "position": 75,
+   "caption": "Create series dialog with name, recurring amount, account, category, frequency summary and bill connect.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppbgw7fh67dkxmpvsg-sm-1061a1e1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0KJ",
+   "position": 76,
+   "caption": "Scrolled create series dialog showing bill type dropdown and exclude-from checkboxes for spending plan and reports.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppzf35jvvgw7j5t3rw-sm-777477ec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0KK",
+   "position": 77,
+   "caption": "Frequency tab of a create series dialog with start and end dates, day-of-month toggle and selected day chip.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pprkphgj9xmj191dz9-sm-3bec0f8b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0KM",
+   "position": 78,
+   "caption": "Preview of the next six monthly occurrences, each with date and $5,000 amount, in a create series dialog.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp7x5he3s745zp37z5-sm-e8c6015e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0KN",
+   "position": 79,
+   "caption": "Bill Connect tab with a bill illustration and a button to connect a biller for automatic reminder updates.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppp45zfazy374f7v5f-sm-bdcc04f8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0KP",
+   "position": 80,
+   "caption": "Confirmation dialog for a new monthly mortgage reminder with next date, edit link and connect biller banner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp7tty70ajpzmzab2d-sm-a6b8fd7a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0KQ",
+   "position": 81,
+   "caption": "Transactions page with account sidebar, a row of upcoming reminder cards and a transaction activity table.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp3z15zrvfk5y8kpxh-sm-e97b8da6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0KR",
+   "position": 82,
+   "caption": "Split transaction dialog for a mortgage payment with two empty category splits and $5,000 left to split.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppa8bex9hmntmc4xw0-sm-479e1a36.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0KS",
+   "position": 83,
+   "caption": "Split transaction dialog with mortgage principal and interest amounts filled in and nothing left to split.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pphx7svdcn1t5kwdmk-sm-dd3e074a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0KT",
+   "position": 84,
+   "caption": "Split transaction dialog with a more-options menu open on a split listing tags, exclusions and note.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppyvpew650wrctner8-sm-5450eccf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0KV",
+   "position": 85,
+   "caption": "Split transaction dialog with an Exclusions dropdown added below the second mortgage interest split.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp66xzsf14qgdednyj-sm-68e913a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0KW",
+   "position": 86,
+   "caption": "Exclusions dropdown with unchecked options to exclude a split from the spending plan or reports.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppems9jyf0afecq6n2-sm-e7f31a17.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0KX",
+   "position": 87,
+   "caption": "Exclusions dropdown with Spending Plan checked to exclude the mortgage interest split from budgeting.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp9nkynat2jzrjh6cf-sm-9bcb87a2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0KY",
+   "position": 88,
+   "caption": "Split transaction dialog with both mortgage splits set and an exclusion icon shown on the second split.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppmdnenepq9bakrwt2-sm-70a5b340.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0KZ",
+   "position": 89,
+   "caption": "Create transaction dialog summarizing two assigned splits, a note, a PDF attachment and exclusion settings.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppx2mn0pw44ty6ypfb-sm-1268f3b3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0M0",
+   "position": 90,
+   "caption": "Transactions page with a reminder card menu open listing edit, mark as paid and dismiss options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppf9w5b1yk3ptrfxve-sm-d19c1ac1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0M1",
+   "position": 91,
+   "caption": "Transactions page with upcoming mortgage reminder cards and a pending payment added to the activity table.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppdwc06evesayxkqpx-sm-033be479.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0M2",
+   "position": 92,
+   "caption": "Dismiss reminder confirmation dialog with cancel and dismiss buttons over a blurred transactions page.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppvdr8zwn1wxbmyqz5-sm-e9332559.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0M3",
+   "position": 93,
+   "caption": "Transaction activity table grouped by pending and month with a search field, filter and new button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppbwja426gdq6rh2h8-sm-42b2006e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0M4",
+   "position": 94,
+   "caption": "Transaction search results for \"home\" showing one mortgage transaction and a total found summary.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pppf2x416zaa7exgck-sm-19ae871b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0M5",
+   "position": 95,
+   "caption": "Transactions table with a filter popover open on Categories, showing a checkbox list of spending categories.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppb196f05e9gxe5j9j-sm-2efe7d2f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0M6",
+   "position": 96,
+   "caption": "Filter popover with Balance Adjustment category checked and listed in a selected filters summary column.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp8h5z0ega81730pa5-sm-779ab051.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0M7",
+   "position": 97,
+   "caption": "Advanced filter options with radio buttons for bills, reports, spending plan and review status.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp8s193ry1a7nj9mb9-sm-85c3c204.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0M8",
+   "position": 98,
+   "caption": "Advanced filters with three radio options chosen and four active filters listed in the summary column.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp6m6g92ag9y59j0q4-sm-35779715.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0M9",
+   "position": 99,
+   "caption": "Empty transactions table after filtering, with a box illustration, date range dropdown and Reset Filters button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp2qf0w00tp0er4q0q-sm-63f7c216.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M6E8NV2A6NTDATS03BY7M0MA",
+   "position": 100,
+   "caption": "Import data dialog with tabs and import source options for Mint, Personal Capital, Apple Card and CSV.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp1rm0pw01h9347f80-sm-e1cb4929.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DNP",
+   "position": 101,
+   "caption": "CSV import dialog with step-by-step instructions, an account picker and a sample spreadsheet table.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppxdyeknvttn064r6e-sm-e869d7a7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DNQ",
+   "position": 102,
+   "caption": "CSV import instructions scrolled to a drag and drop upload area with a Browse button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppdnc5tdpck0tqz84a-sm-a88915b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DNR",
+   "position": 103,
+   "caption": "CSV import dialog with an attached file, a delete icon and an enabled Import button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppjdmr519ctspcbbyg-sm-6ae2e143.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DNS",
+   "position": 104,
+   "caption": "Import dialog with a spinner and a note to keep the window open while transactions import.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp9m34jhxhkfqsp038-sm-ee9b05b3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DNT",
+   "position": 105,
+   "caption": "Success dialog with a checkmark illustration confirming transactions were imported into savings.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppxvp083xykz2taymm-sm-0626251f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DNV",
+   "position": 106,
+   "caption": "Transactions table grouped by month with an accounts sidebar, search, filter and tabs.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppy6ayvat49a36641e-sm-50099adc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DNW",
+   "position": 107,
+   "caption": "Transaction activity table with pending, May and January groups beside an accounts sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppnk10aqanq16jhbas-sm-5418c1b3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DNX",
+   "position": 108,
+   "caption": "Transaction table grouped by month and pending, sorted by date, beside an accounts sidebar with balances.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pprhkr13e8j2jrbqtc-sm-52efdbe9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DNY",
+   "position": 109,
+   "caption": "Transaction table with a sort arrow and column menu appearing on hover over the Payee header.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppptzb6d6cnxmaw3cz-sm-14d65e57.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DNZ",
+   "position": 110,
+   "caption": "Transactions table re-sorted alphabetically by payee, with the month grouping removed.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppwxvgc1w231p3yqw6-sm-2111bfec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DP0",
+   "position": 111,
+   "caption": "Column settings menu with checkmarks for visible columns and display options over a transaction table.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp4gbfm5nktm45879z-sm-ea49d1b4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DP1",
+   "position": 112,
+   "caption": "Column menu with more columns ticked, adding Check #, Flag and Status columns to the transaction table.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppe5tekhhdzgh2tnqy-sm-2fd93a27.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DP2",
+   "position": 113,
+   "caption": "Transaction table showing the newly added Check #, Flag, Status and Recurring columns.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppz25etc0em7p4aqr2-sm-11d56b2c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DP3",
+   "position": 114,
+   "caption": "Transactions table with an accounts sidebar, a pending transaction row and monthly grouped balance adjustments.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp7fqepy2gssc1m8f0-sm-b8bce6f3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DP4",
+   "position": 115,
+   "caption": "Transactions table with one pending row checked and bulk edit, review and download actions in the toolbar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppseqrj4mwtdh6ns57-sm-c2f12f20.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DP5",
+   "position": 116,
+   "caption": "Transactions table after an update, with a 'Transaction updated' toast offering Undo at the bottom.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppbdnzgq6v0mvsgv98-sm-24989e47.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DP6",
+   "position": 117,
+   "caption": "Full-width transactions page with the accounts sidebar collapsed, total balance card and empty reminders.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppty8hpt63svwfqncb-sm-876a66c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DP7",
+   "position": 118,
+   "caption": "Empty net worth dashboard with a flat line chart and a welcome popover offering a quick tour.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pprgfba2338mrj84eq-sm-80c2dba0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DP8",
+   "position": 119,
+   "caption": "Net worth dashboard with a 6-month line chart, asset accounts list and a debt-to-asset ratio meter.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp8c07d7mdvrnwapj7-sm-55234f91.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DP9",
+   "position": 120,
+   "caption": "Net worth area chart switched to the all-time range with an all-time change and asset accounts.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp93pgbzeke4vb3vyv-sm-931d2912.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCS",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DPA",
+   "position": 121,
+   "caption": "Expanded assets and debt account groups beside an asset breakdown bar and debt-to-asset ratio card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pprfzervvzafs71cw2-sm-582116a4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DPB",
+   "position": 122,
+   "caption": "Asset breakdown shown as a percentage donut chart next to expanded asset and debt accounts.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppwwzh3sqkhcrzhkmr-sm-0231e0af.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DPC",
+   "position": 123,
+   "caption": "Debt tab of the breakdown card showing a donut chart of total debt from a home loan.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppjyeecr2svapn9j15-sm-e0ec2b26.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DPD",
+   "position": 124,
+   "caption": "Net worth dashboard with a line chart and a tour popover explaining how to choose included accounts.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp313qb4k6fqjt0902-sm-a1eec60a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DPE",
+   "position": 125,
+   "caption": "Net worth page with the final tour step popover previewing a new net worth card on the dashboard.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp0m5gsr6w2svkdgqt-sm-d9f46deb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DPF",
+   "position": 126,
+   "caption": "Net worth dashboard with an empty balance chart, account groups and a debt to asset ratio card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp5bdzgws3cfps805w-sm-0a96f51f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DPG",
+   "position": 127,
+   "caption": "Net worth dashboard with an overflow menu open showing view included accounts and hide cents options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppcchkr6b0pdd74mss-sm-05af2497.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DPH",
+   "position": 128,
+   "caption": "Side panel listing accounts with checkboxes to include or exclude them from net worth.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp8en0wrcsvm4sgett-sm-a71c96eb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DPJ",
+   "position": 129,
+   "caption": "Included accounts side panel with each account group expanded to show its individual checked accounts.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppbjxs1tz4d9f7sqjf-sm-31a04191.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DPK",
+   "position": 130,
+   "caption": "Included accounts side panel with brokerage and real estate unchecked, showing 2 of 4 accounts included.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppybn0trzekjpyb2av-sm-5dda08e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DPM",
+   "position": 131,
+   "caption": "Net worth dashboard updated to 2 of 4 accounts, showing a negative balance and a critical debt ratio.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppkjmp9jc06b1m5avy-sm-b8a6a3f7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DPN",
+   "position": 132,
+   "caption": "Net worth dashboard with a line chart and an open graph view dropdown offering total net worth or assets vs. debt.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppvb3sfe7m21n1vmbh-sm-4aecc65b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DPP",
+   "position": 133,
+   "caption": "Net worth bar chart comparing assets and debt over all time, with account balances and debt-to-asset ratio below.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp1y9z00z65h1x868h-sm-467e52b9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DPQ",
+   "position": 134,
+   "caption": "Assets vs. debt bar chart with a hover tooltip showing May 5 asset, debt and net worth values.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp80tyxnxz65e35n6m-sm-eadf4970.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DPR",
+   "position": 135,
+   "caption": "Welcome dialog introducing the spending plan with a plus-minus illustration and a See how it works button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp41h7enz5b591bknb-sm-8f48ad8e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DPS",
+   "position": 136,
+   "caption": "Monthly spending plan showing included income items, a donut of money left and a setup progress banner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp4py5hhcwszg00std-sm-6ad069d8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DPT",
+   "position": 137,
+   "caption": "Bills section of a monthly budget listing paid regular bills and an empty subscriptions group.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp1zyd7brhq6najn4a-sm-3e0d1d1b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DPV",
+   "position": 138,
+   "caption": "Budget bills view with collapsed groups and an excluded bills info banner explaining transfers.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppr6wbq28321kmj3db-sm-cd9422c7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M6B04309G4BRAMZKSNX27AGJ"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DPW",
+   "position": 139,
+   "caption": "Planned spend categories with progress bars of spent versus budgeted amounts and rollover totals.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppvjh8xmx7fpx2anwx-sm-d4038344.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DPX",
+   "position": 140,
+   "caption": "Other spend section with a category bubble chart above a searchable transaction activity table.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp5k4gbbp0m15d21qx-sm-68371211.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DPY",
+   "position": 141,
+   "caption": "Transaction activity table for other spending with date, account, payee, category and amount columns.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppkbqadqwnaczdd2fs-sm-2b32014e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DPZ",
+   "position": 142,
+   "caption": "Savings goals in a monthly budget listing emergency fund, home and trip goals with contribution status.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppfksh4jt7231qrkra-sm-4a469cec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQ0",
+   "position": 143,
+   "caption": "Modal explaining that transactions are grouped into Income, Bills, Planned Spend and Other Spend, with a donut chart.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppe1gc0pfmb3h2gndx-sm-4d2a6e89.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQ1",
+   "position": 144,
+   "caption": "Modal showing income minus bills and spending equals money left this month, with a Get started button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pppg00rn93djzd43zm-sm-604b7628.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQ2",
+   "position": 145,
+   "caption": "Modal warning no accounts are connected, with a bank illustration and Connect accounts or Skip options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp2s111f1j5gewwyn2-sm-cd32aa49.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQ3",
+   "position": 146,
+   "caption": "Modal with a money bag illustration asking to verify the income transactions to include each month.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppmkxe13fbmn84bdyq-sm-2c0d039d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQ4",
+   "position": 147,
+   "caption": "Modal saying no recurring income was found, offering to connect accounts or add income manually.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppkhdm8me44afh11gy-sm-f8450036.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQ5",
+   "position": 148,
+   "caption": "Success modal with a green checkmark saying non-recurring income will be added next.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp20q0y9enk428mwtn-sm-f8b6a75a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQ6",
+   "position": 149,
+   "caption": "Modal asking how to handle future non-recurring income, with manual or automatic include options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppmtd4g6a14nr9gdyd-sm-ca3470ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQ7",
+   "position": 150,
+   "caption": "Spending plan with income, bills and spend categories, an empty income panel and a confetti progress banner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pprsbrkae8c1dzd6ay-sm-253e8a03.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQ8",
+   "position": 151,
+   "caption": "Monthly spending plan with empty income state, category list, donut chart and a setup progress banner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp8gqxrfkesjc9a7gn-sm-0a5c82d1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQ9",
+   "position": 152,
+   "caption": "Spending plan with other spend transactions table, category totals and a setup complete banner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppkzz6ye2fy4dhj45v-sm-a2286123.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQA",
+   "position": 153,
+   "caption": "Add income dialog listing a transaction to make recurring, with search and an add manually link.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pphma4rzwqwzca4gfg-sm-958c183a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQB",
+   "position": 154,
+   "caption": "Add income dialog with a selected transaction checked and the create button enabled.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppqx3grpvvq4gpk6xs-sm-75c0a4d6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQC",
+   "position": 155,
+   "caption": "New recurring income dialog showing amount, every-two-weeks frequency, next reminder and an edit link.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppv0xj148k3fhy9c6t-sm-3a8ee843.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQD",
+   "position": 156,
+   "caption": "Add income dialog with transaction search, empty result illustration and an add manually link.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp63xzfjf9t1d05jr0-sm-e513667a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQE",
+   "position": 157,
+   "caption": "Empty recurring income series form with amount, account, category, tags and repeat schedule fields.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppetgfksdemee3mxw0-sm-07ba6266.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQF",
+   "position": 158,
+   "caption": "Recurring series form with a tag field showing a dropdown option to create a new tag.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppccvmh2qwzd9t2kbr-sm-9762b3e1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQG",
+   "position": 159,
+   "caption": "Filled recurring income form with amount, dividend category and a Stock Income tag chip.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp2xzwevyeqnm5ysw3-sm-ecf91cb5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQH",
+   "position": 160,
+   "caption": "Frequency tab of a series dialog with every 2 weeks interval, start date and weekday chips.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pprx8e261tntdewj3v-sm-8c14810e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQJ",
+   "position": 161,
+   "caption": "Yearly recurrence settings with month chips, day of month toggle and a selected 6th day.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppk538x9apwrv13hkq-sm-29c33af1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQK",
+   "position": 162,
+   "caption": "Recurrence set to every 1 year in May on the 6th, with month chips and day selector.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppp68rpd6qbbqjasha-sm-b4bb261d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQM",
+   "position": 163,
+   "caption": "Yearly recurrence changed to December on the 30th, with the summary line updated below.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppaw9btgn9c7zzjeed-sm-04944d7f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQN",
+   "position": 164,
+   "caption": "Create series dialog previewing the next six yearly income occurrences with Cancel and Create buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppzde133crb1qnqwa6-sm-bb558602.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQP",
+   "position": 165,
+   "caption": "New recurring transaction dialog with yearly amount and next reminder date, plus an undo toast.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppzzskz0p4g2ra50vj-sm-06545d2e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQQ",
+   "position": 166,
+   "caption": "Spending plan income view with a dropdown menu offering add income and set custom amount options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pps4zzrd88vfed7qzf-sm-566152fb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQR",
+   "position": 167,
+   "caption": "Dialog for entering a custom monthly income amount with an empty amount field and expected income.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp1vmnj8y7n0kjccjn-sm-8878d104.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQS",
+   "position": 168,
+   "caption": "Custom income amount dialog filled with $235 above the expected $300 monthly income.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppbtv1pdwsce7rf1wd-sm-94fc2c36.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQT",
+   "position": 169,
+   "caption": "Spending plan showing a $235 custom income amount, dimmed income items and a donut of money left.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pppfcey0xyycevvjjz-sm-7c85d017.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQV",
+   "position": 170,
+   "caption": "Spending plan with an empty bills section, an add bills button and a setup progress banner at the bottom.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pphqn8askp4f825p25-sm-ec1cfb62.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQW",
+   "position": 171,
+   "caption": "Dialog with a calendar and bill illustration explaining that bills will be deducted from income.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppypenvs7mfnht3qk0-sm-c463cc6b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQX",
+   "position": 172,
+   "caption": "Dialog listing a detected recurring mortgage bill with a checkbox, monthly total and add bills button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pps08vcev36t50bhzh-sm-a2c969e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQY",
+   "position": 173,
+   "caption": "Success dialog with a green 3D checkmark confirming bills were added to the spending plan.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppqreks0x21yfrbw53-sm-3b2261c3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DQZ",
+   "position": 174,
+   "caption": "Spending plan showing included regular bills, collapsed categories, a red donut chart and confetti progress banner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pps31e59437km8rb7w-sm-36837b0c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DR0",
+   "position": 175,
+   "caption": "Intro dialog for adding a planned spend, with a wallet illustration and a Continue button over a dimmed budget.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppgbsw8ht3304nyp11-sm-bc6316e2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DR1",
+   "position": 176,
+   "caption": "Empty add planned expense form with recurring or one-month options, category dropdown and rollover toggle.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppvdrcjjdka2ey5v5x-sm-fb41f5d3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DR2",
+   "position": 177,
+   "caption": "Planned expense form filled for one-month Amazon shopping with a $145 target and average spending hint.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppfeqq6tkg4bcgww9d-sm-e378090c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DR3",
+   "position": 178,
+   "caption": "Monthly spending plan with income, bills and planned spend totals, a donut chart and a setup progress banner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppxpfteemvqn880gkd-sm-f28d52c2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DR4",
+   "position": 179,
+   "caption": "Add planned expense dialog with Gas & Fuel category selected and an empty target amount.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp9tdsfq4qwpx3nrq3-sm-5b1a7fd8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DR5",
+   "position": 180,
+   "caption": "Recurring Gas & Fuel planned expense dialog with a $270 target amount entered and Create enabled.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppqe84zpwnksh5gn4j-sm-27a4d0af.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DR6",
+   "position": 181,
+   "caption": "Planned expense dialog with rollover toggled on, showing opening rollover amount and start date fields.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pptsaz8r2r798bjx5j-sm-1abd7149.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DR7",
+   "position": 182,
+   "caption": "Spending plan listing Amazon, Gas & Fuel and Groceries budgets with progress bars and rollover amounts.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppyg6ng9vnyks3qzk8-sm-8e581bb7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DR8",
+   "position": 183,
+   "caption": "Monthly spending plan with category summary on the left and planned expenses shown as a grid of cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppp54vaasvnxkj7qf9-sm-833bddb8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DR9",
+   "position": 184,
+   "caption": "Planned spend expense cards in grid view scrolled to show groceries, restaurants, health and a new expense tile.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp7y05knaa1v9ere5e-sm-c6e525b9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DRA",
+   "position": 185,
+   "caption": "Planned spend list with an overflow menu open offering add expense, release unspent funds and auto-release.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppf96xt57102rpz1ys-sm-654fc9b2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DRB",
+   "position": 186,
+   "caption": "Confirmation dialog asking to turn on automatic release of unused funds at the end of each month.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppqy6kk92z4btbfbn9-sm-e7c71594.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DRC",
+   "position": 187,
+   "caption": "Planned spend list with a toast confirming auto-release was turned on, with an undo option.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppn17vepmte1wsk3g4-sm-1b9a1fe5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DRD",
+   "position": 188,
+   "caption": "Modal introducing Other Spend tracking with a shopping bag and wallet 3D illustration and a Got it button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppgwdtawfsakqk2521-sm-a0250641.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DRE",
+   "position": 189,
+   "caption": "Other spend breakdown with a transaction table and a banner announcing the spending plan setup is complete.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppkqzck0k1z6sskhtn-sm-2f80d016.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DRF",
+   "position": 190,
+   "caption": "Empty savings goals page with a target illustration, explanation of a virtual savings account and Create Goal button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp8b2qk7fwk41pcsva-sm-d174727d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DRG",
+   "position": 191,
+   "caption": "Grid of savings goal cards with progress bars, saved amounts, targets and an add new goal card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pprvdmpj1cqdxdbf66-sm-35a205b9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DRH",
+   "position": 192,
+   "caption": "Savings goals by account with balance summary and donut chart splitting money across goals.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp4b4efbdw29qsf514-sm-f52a4a67.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DRJ",
+   "position": 193,
+   "caption": "Create goal dialog asking what you are saving for, with a grid of illustrated category tiles.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppg7pcjpjystspsdq9-sm-5274c9db.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DRK",
+   "position": 194,
+   "caption": "Goal details dialog with name and amount fields, a saved-in account dropdown and amount saved.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp14bm5vyy6sfhy85w-sm-0a0c3416.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DRM",
+   "position": 195,
+   "caption": "Goal details dialog filled in with a Norway Trip name and a $55,000 target amount.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppmh70qe8xfpssx1sz-sm-41b53ee2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DRN",
+   "position": 196,
+   "caption": "Target date dialog with month and year selects, monthly contribution and a savings projection chart.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pphhfy7kk050c8nx87-sm-0c90a983.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DRP",
+   "position": 197,
+   "caption": "Target date dialog with a later end date, projection chart and suggestions to finish the goal early.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppnqs9crs8x2wbjvkm-sm-6005f79f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DRQ",
+   "position": 198,
+   "caption": "Target date dialog set to December 2031 with $820 monthly contribution and an on-time projection chart.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppk7xg5y4bbq96t0xx-sm-fc6e6eaa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DRR",
+   "position": 199,
+   "caption": "Confirmation dialog summarizing goal amount, monthly contribution, end date and a spending plan choice.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppfgs0ae289ynasfjs-sm-9f0e52e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E9412RM0KZ9RFBEKH75DRS",
+   "position": 200,
+   "caption": "Savings goals page with the new Norway Trip goal card and a toast announcing an earned badge.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp2hdz7vzky02qkkg7-sm-7783983c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTCQ",
+   "position": 201,
+   "caption": "Savings goals overview with a Norway Trip goal card at 0% progress and a new goal card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp8w4bv2bm9s93jhgr-sm-3e7b2d4d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTCR",
+   "position": 202,
+   "caption": "Savings goal detail at 0% with an empty contributions area, beach illustration and a Contribute button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppgnwst0yxg3e88hjt-sm-ee165cac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTCS",
+   "position": 203,
+   "caption": "Contribute to goal dialog with monthly target stats, an empty amount field and an account dropdown.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppj69yz6egvz1emcyh-sm-12145d54.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTCT",
+   "position": 204,
+   "caption": "Contribute to goal dialog with a $1,450 amount entered and a source account showing its balance.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppj85trxcakat6rbzd-sm-5f97dc13.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTCV",
+   "position": 205,
+   "caption": "Success dialog with a smiling star illustration saying you're one step closer to your goal.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pppzj661nkcrt7a9v1-sm-1a86827c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTCW",
+   "position": 206,
+   "caption": "Savings goal detail at 3% with $1,450 saved, monthly contribution stats and balance by account.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppagc9mvd2w2x4xvf9-sm-af705a01.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTCX",
+   "position": 207,
+   "caption": "Savings goals dashboard of goal cards with progress bars, one with a menu open to edit, contribute, withdraw or delete.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp29w1vc711kpvpysk-sm-cdcc6d02.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTCY",
+   "position": 208,
+   "caption": "Withdraw from goal dialog asking where the money is going, with options to spend or withdraw for something else.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp7y57887tb54asmve-sm-7211370a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTCZ",
+   "position": 209,
+   "caption": "Withdrawal dialog for a trip goal showing saved and available amounts with an empty amount field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppbbmsda1m419eeynm-sm-582ee288.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTD0",
+   "position": 210,
+   "caption": "Withdrawal dialog with $25 entered as the amount to withdraw from a trip savings goal.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppstezcwny1xhfzw4j-sm-c2bb5156.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTD1",
+   "position": 211,
+   "caption": "Savings goals dashboard of goal cards with progress bars, showing the trip goal reduced after a withdrawal.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pptxnama7eqhwr86bb-sm-266edd7c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTD2",
+   "position": 212,
+   "caption": "Bills and income overview with a 30-day summary, upcoming reminders list and a monthly calendar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppx4f8aexkk6x8vffx-sm-a48cc072.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFV"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTD3",
+   "position": 213,
+   "caption": "Bills overview showing past-due and upcoming reminders beside a calendar and an all past due panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppv30ck7ec7r458fym-sm-1d1f70ce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTD4",
+   "position": 214,
+   "caption": "Bills calendar with a hover popover listing transactions due on a selected day.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppvdgjdbytxm6rzzzq-sm-9422dc2d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTD5",
+   "position": 215,
+   "caption": "Cash flow line chart for the next month with an account selection panel and reminders below.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppjrdpcdaz992svwr7-sm-bb032f5b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTD6",
+   "position": 216,
+   "caption": "Cash flow chart with the savings account unchecked in the account selection panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp6wfpns2rwvyj66vh-sm-e4258e84.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTD7",
+   "position": 217,
+   "caption": "List of active recurring series with amounts, frequency and yearly totals, filtered by type tabs.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppy9rn3hn0ya9a6g0k-sm-86e14193.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTD8",
+   "position": 218,
+   "caption": "Recurring income series list filtered to the Income tab with frequency and yearly amounts.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp1p0f36dm9sqkwj4h-sm-9f9045c3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTD9",
+   "position": 219,
+   "caption": "Canceled tab of recurring series showing one canceled cashback reward entry.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp785x0ytew2j93tg2-sm-39f857e5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTDA",
+   "position": 220,
+   "caption": "Refunds tab with an expected Uber refund card and an empty completed section with an illustration.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppqvzwwjz9de35drc1-sm-527e93c3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTDB",
+   "position": 221,
+   "caption": "Add a bill or paycheck dialog listing transactions to make recurring, with a search field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppg1njgd16vv8sw7dn-sm-6f0e3132.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTDC",
+   "position": 222,
+   "caption": "Add a bill or paycheck dialog with a cashback transaction selected and the Create button active.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp4xe023n9bye0y3pz-sm-c3ba6925.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTDD",
+   "position": 223,
+   "caption": "New recurring confirmation dialog showing a $25 cashback reward every 2 weeks and next reminder date.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp7x7gcwe6fer3fp0b-sm-d88b1b70.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTDE",
+   "position": 224,
+   "caption": "Bills and income overview with income and expense summary, upcoming reminders list and a monthly calendar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp1gmxrxdcnzz9kda1-sm-4789afbf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFV"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTDF",
+   "position": 225,
+   "caption": "Recurring bills and income list with a row action menu open showing edit, view, delete and end series.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppgcdmrr344jr1v88c-sm-b4adb942.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTDG",
+   "position": 226,
+   "caption": "Recurring income detail modal with a six-month bar chart, average line, upcoming payment and history.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp7z8ebvx2f27ava5k-sm-da04c54e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTDH",
+   "position": 227,
+   "caption": "Recurring series detail modal with an options menu open listing edit, delete and end series.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppwv025jx3apr0zs22-sm-24fdf2ad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTDJ",
+   "position": 228,
+   "caption": "End series confirmation dialog explaining history is kept, with Cancel and End Series buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pphvnckdptrrqzjg7r-sm-c802d9ea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTDK",
+   "position": 229,
+   "caption": "Ended recurring series modal marked Canceled, with a gray bar chart and payment history.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pppqy8fs1ntge3bvat-sm-eb554f30.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTDM",
+   "position": 230,
+   "caption": "Retirement planner with input form, welcome banner and projection area chart of savings by age.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppjzgbfr6x9k6cgw32-sm-300bdc56.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTDN",
+   "position": 231,
+   "caption": "Basic retirement planner form beside an area chart projecting investment value until life expectancy.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppggsp53v9vdm0q9yw-sm-c2ad1e54.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTDP",
+   "position": 232,
+   "caption": "Advanced retirement planner with taxed and tax-deferred balances and an updated projection chart.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppw9d5cwv4482gxd03-sm-23eb95f5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTDQ",
+   "position": 233,
+   "caption": "Scrolled advanced planner form showing inflation, returns and tax rates next to a retirement chart.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppv1ce9ps9twmykddt-sm-563b74d1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTDR",
+   "position": 234,
+   "caption": "Credit score tab with a gauge illustration, free score message and Get Started button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppcysagjat6yw18v3c-sm-55fcff33.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTDS",
+   "position": 235,
+   "caption": "Retirement planner with the age field focused for editing beside a projection area chart.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppahzyp0tkx96j1qw0-sm-3b76a47b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSG5",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTDT",
+   "position": 236,
+   "caption": "Updated retirement projection showing savings running out shortly after retiring at 60.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppread781gcp5wdk68-sm-f82523f8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTDV",
+   "position": 237,
+   "caption": "Retirement projection chart switched to inflation-adjusted dollars with the checkbox ticked.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppn90b68kpca6zrjag-sm-105eb5f5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTDW",
+   "position": 238,
+   "caption": "Credit score setup dialog with empty fields for name, phone, birth date, address and a consent checkbox.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppwhz56n0ba2ht8hew-sm-7d511eda.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTDX",
+   "position": 239,
+   "caption": "Credit score setup dialog filled with name, phone and birth date, with the identity consent box checked.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppaqtkyba8m9bq82kn-sm-3a3937ec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTDY",
+   "position": 240,
+   "caption": "Credit score dialog scrolled to address fields, a masked social security number and an unchecked terms box.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppdqax3y0tq5g3rw7j-sm-d20df147.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTDZ",
+   "position": 241,
+   "caption": "Credit score dialog with completed address and SSN fields, terms accepted and the Continue button enabled.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp7fm3dffke0zgdx80-sm-fbd6c19e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTE0",
+   "position": 242,
+   "caption": "Dialog confirming a verification link was texted to a masked phone number, with a resend countdown.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppmb4r8nnnpzy4a6zk-sm-5bc3e95a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTE1",
+   "position": 243,
+   "caption": "Verification initiated message with a credit report and magnifying glass illustration.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp8pxwx82451dbm5r2-sm-befd1e10.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTE2",
+   "position": 244,
+   "caption": "Registration failed dialog with Home and Retry buttons and an error toast at the bottom.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppjkppcn8t7tz1b1pk-sm-63bfd7f5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTE3",
+   "position": 245,
+   "caption": "Empty investment portfolio with zero market value, a related news carousel and an empty holdings table.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppfnz4t7dd6x6bbfsv-sm-f4210b4c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTE4",
+   "position": 246,
+   "caption": "Investment portfolio with market value, total gain, related stock news and a holdings table of stocks.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp4q7sm6whc9z41a7p-sm-71e10d9c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTE5",
+   "position": 247,
+   "caption": "Investment balances area chart over one month with date range toggles and an accounts table below.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp7f310az14rzar1r9-sm-c12f8db1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTE6",
+   "position": 248,
+   "caption": "Investment performance tab showing a not enough data message with a sad star illustration.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppvstafgbgjn2rk7ge-sm-02ff7f7b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTE7",
+   "position": 249,
+   "caption": "Investment transactions with a reminder card and an empty activity table with reset filters option.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pprbp3pkk5az3jc17f-sm-053e5b43.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTE8",
+   "position": 250,
+   "caption": "Investment transaction activity table listing a dividend, a sell and a buy grouped under May 2026.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppbrxvt8c3ska0nhs2-sm-2c8b4623.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTE9",
+   "position": 251,
+   "caption": "Add holding dialog with account picker, stock or cash toggle, share fields and a gain summary.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp7r767y3wa2ey0qqd-sm-ec448be6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTEA",
+   "position": 252,
+   "caption": "Company name field showing ticker search suggestions for TSLA in an add holding dialog.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppfk9n6gqstd942cvb-sm-003d4e8a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGH"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTEB",
+   "position": 253,
+   "caption": "Add holding dialog with Tesla selected and current price per share filled in automatically.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp3xvdarekbpnvrfq4-sm-a402c23f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTEC",
+   "position": 254,
+   "caption": "Completed holding form with 25 shares, total cost and calculated value and gain summary.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp59he2ygb2f7kyemw-sm-3307aca5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTED",
+   "position": 255,
+   "caption": "Investment portfolio with market value stats, a holdings table and a holding created toast.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp4z7w71hg24sd14n0-sm-48309ed4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTEE",
+   "position": 256,
+   "caption": "Add holding dialog on the Cash tab with an empty total cash amount field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp99syy0capq1echrg-sm-ae7a8871.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTEF",
+   "position": 257,
+   "caption": "Cash tab of add holding dialog with 1500 entered as total cash and an active Add button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp1kn3s9e43f3qm8jk-sm-7d42f65e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTEG",
+   "position": 258,
+   "caption": "Portfolio holdings table listing Tesla stock and a new cash row, with a cash holding created toast.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppses7fjkgvz59xpy1-sm-098b5c02.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTEH",
+   "position": 259,
+   "caption": "Stock holding detail with market value, account breakdown, donut chart, and price chart with market stats.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp9m11qye7bem54h8r-sm-d4157991.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTEJ",
+   "position": 260,
+   "caption": "Stock holding detail with a hover tooltip on the price chart showing a date and closing price.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppsq52651fqawkgb3b-sm-0837ae27.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTEK",
+   "position": 261,
+   "caption": "Scrolled holding detail showing account breakdown, price chart tooltip, market stats, and related news.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppmqm59gqs7pnbjsmt-sm-963cbce6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTEM",
+   "position": 262,
+   "caption": "Detailed market stats dialog with a daily candlestick chart, volume bars, and drawing tools.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp1whw0ds7ywecjst1-sm-de899a31.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTEN",
+   "position": 263,
+   "caption": "Market stats dialog showing an all-time monthly stock chart with earnings and dividend markers.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pppz9twzggexqzvgmz-sm-73658149.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTEP",
+   "position": 264,
+   "caption": "Empty create transaction dialog with account, type, security, shares, price, and commission fields.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp9nqga4m4qdsfyt3h-sm-a0c15256.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTEQ",
+   "position": 265,
+   "caption": "Filled create transaction dialog for buying Tesla shares with a tag chip and total amount.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp70zdz94gc8pttp04-sm-059db1be.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTER",
+   "position": 266,
+   "caption": "Investment transaction activity table with the new Tesla buy row and a transaction created toast.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp041mmg1bm2qxzm5h-sm-c8af16d1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTES",
+   "position": 267,
+   "caption": "Empty spending watchlist page with a magnifying glass illustration and a Create a Watchlist button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp0tjx10f2r3nrr8ks-sm-a31991b7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTET",
+   "position": 268,
+   "caption": "Grid of spending watchlist cards showing monthly averages, yearly totals, projected spend and targets.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppxe0ddgnwqxp12zq3-sm-60d76218.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTEV",
+   "position": 269,
+   "caption": "Intro dialog explaining watchlists with three tiles for tracking spending by category, payee or tag.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp41yqg36ekmk35wnp-sm-a0688af1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTEW",
+   "position": 270,
+   "caption": "Intro dialog with a sample Coffee Shops card showing monthly average, year-to-date, projected and target spend.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppx3abrz6s7vetee20-sm-f31e9c71.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTEX",
+   "position": 271,
+   "caption": "Intro dialog with a sample bar chart of twelve months of coffee shop spending and a target line.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pppv6qr6mvk7cq3vyj-sm-0de9d690.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTEY",
+   "position": 272,
+   "caption": "Create watchlist dialog with options to track spending by category, payee or tag.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppamsfv42xxv8n3mxv-sm-8153701a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTEZ",
+   "position": 273,
+   "caption": "Watchlist form by category with an emoji picker, empty name field, category dropdown and target options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppyn6t9f5jrq4fz77h-sm-f081070a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTF0",
+   "position": 274,
+   "caption": "Category watchlist form with the name All Shopping entered and the target left unset.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppbm9kgarpc6jz2wgp-sm-4297cafb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTF1",
+   "position": 275,
+   "caption": "Emoji picker popover with search and category tabs open over the create watchlist form.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pppkqbypxp54nbw7xm-sm-b7ca9739.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTF2",
+   "position": 276,
+   "caption": "Category watchlist form with a shopping bag emoji chosen and the name All Shopping filled in.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppaq2w2x3heg2rdj8a-sm-414b9901.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTF3",
+   "position": 277,
+   "caption": "Create watchlist dialog with a category dropdown listing spending categories with checkboxes.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp680cr2f070g38fbq-sm-a6399565.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTF4",
+   "position": 278,
+   "caption": "Category dropdown filtered by the search term \"shop\" inside a create watchlist dialog.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppffsfsakkr0006pra-sm-b3c50906.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTF5",
+   "position": 279,
+   "caption": "Shopping category and its subcategories checked in a dropdown, with a selected chip and confirm button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppaegvzx4783j0k2az-sm-0d6fa6c1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGH"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTF6",
+   "position": 280,
+   "caption": "Watchlist creation form with name, chosen category chip and a target option set to don't set.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pperjst19d0jb931bq-sm-43fa4035.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTF7",
+   "position": 281,
+   "caption": "Watchlist form with the target set option selected and an empty amount field shown.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppfna0z96k8ktssaw4-sm-aa095d10.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTF8",
+   "position": 282,
+   "caption": "Watchlist form with a $300 spending target entered and a create button ready.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp6kgdp54yghazvtz3-sm-a4645c9f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTF9",
+   "position": 283,
+   "caption": "Success dialog with a thumbs-up 3D illustration confirming the shopping watchlist was created.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppkb6g3jtt3vaveh6n-sm-c4f90813.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTFA",
+   "position": 284,
+   "caption": "Spending watchlist page with a shopping card showing averages, totals and target beside a new watchlist card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp25v021hvy1eejfqz-sm-5315f361.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTFB",
+   "position": 285,
+   "caption": "Reports hub with a grid of report type tiles and an empty saved reports panel with an illustration.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp9tqspjpnjg36m66r-sm-537c4eab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTFC",
+   "position": 286,
+   "caption": "Reports hub with report type tiles and a saved reports list in the right panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppfqzhp2p30zg2m72r-sm-f295162f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTFD",
+   "position": 287,
+   "caption": "Spending report with a donut chart of expenses by category, date range filter and a save button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppge99cqchfhyb9b0p-sm-2d3735dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTFE",
+   "position": 288,
+   "caption": "Table of expense transactions grouped by nested categories with dates, payees, tags and totals.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppqp4kcvz9mxv7ms5f-sm-84a796b5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ",
+    "01M6B04309G4BRAMZKSNX27AGP"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTFF",
+   "position": 289,
+   "caption": "Spending report with a date range popover showing preset ranges and a two-month calendar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppk0rp6ewf197z16gf-sm-ca067a4a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTFG",
+   "position": 290,
+   "caption": "Date range popover with Month to date preset selected and May 1 to May 8 highlighted on the calendar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppt75dbb8n3aj60pk7-sm-8f7aad60.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTFH",
+   "position": 291,
+   "caption": "Spending report with a donut chart of total expenses by category and a transactions table below.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp2wgmnekjgx7gnh4d-sm-bca66e48.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTFJ",
+   "position": 292,
+   "caption": "Filters popover on a spending report with filter categories and an account checklist with search.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppqrj61dxxvmgw3b7a-sm-d60ee138.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTFK",
+   "position": 293,
+   "caption": "Filters popover with one account checked and a selected filters summary column beside the list.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp5fhnvfvk0xzv742z-sm-b9d76e69.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M6B04309G4BRAMZKSNX27AGQ",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTFM",
+   "position": 294,
+   "caption": "Spending report with one account filter applied, a filter count badge and an expenses donut chart.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp5cs8px8gqqhar1bq-sm-500ad743.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTFN",
+   "position": 295,
+   "caption": "Spending report switched to a daily bar chart of total expenses grouped by payee.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppg5zv9m7gc5vjp06x-sm-67315349.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTFP",
+   "position": 296,
+   "caption": "Expense summary table grouped by payee with totals, filtered by account and month to date.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppa3t8dxa1kmtdw6x8-sm-09469999.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTFQ",
+   "position": 297,
+   "caption": "Save report dialog with a prefilled report name field over a blurred spending report.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppvrq03h9fbdxvcbe7-sm-4d02423a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTFR",
+   "position": 298,
+   "caption": "Save report modal with a custom report name typed in, plus Cancel and Save buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp2xb23bbxhdfjqyw4-sm-68278d6d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTFS",
+   "position": 299,
+   "caption": "Saved spending report showing total expenses, a donut chart of categories and a transactions table.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp669pq52n73wz1hpf-sm-28a76806.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E9FZBTJZ6A20DKB02SXTFT",
+   "position": 300,
+   "caption": "Spending report with an overflow menu open offering save as new report, export and print.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppdpcjfmxvd7g2xhsd-sm-7c57fd57.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN4S",
+   "position": 301,
+   "caption": "Nested export submenu with PDF and CSV options beside a report actions menu on a spending report.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp8saqepck0ms9rmx5-sm-95bb3174.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN4T",
+   "position": 302,
+   "caption": "Spending report with a toast confirming the export is complete and saved to the downloads folder.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppe4tfb5666rgawck0-sm-fb5ef62b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN4V",
+   "position": 303,
+   "caption": "Income and expense report with a monthly bar chart, net income trend line and category summary table.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppm90fga6dnn353y2t-sm-aad48907.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN4W",
+   "position": 304,
+   "caption": "Income and expense bar chart with a hover tooltip showing January income, expenses and net income.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppraakqh6j5bc4vy7h-sm-691f13d3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSFQ"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN4X",
+   "position": 305,
+   "caption": "Monthly finance summary showing total income, expenses and net income with a 3D star illustration.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppn4c7va639ejg435q-sm-2cd9e332.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN4Y",
+   "position": 306,
+   "caption": "Report search palette listing income and spending summary reports over a blurred reports page.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppw0c2t948sahx95p1-sm-81dcbe5a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M6B04309G4BRAMZKSNX27AH0"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN4Z",
+   "position": 307,
+   "caption": "Report search palette filtered by the query 'income' showing matching income summary reports.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pprabnsgjsa23pwrj6-sm-5dd8cb85.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M6B04309G4BRAMZKSNX27AGN",
+    "01M6B04309G4BRAMZKSNX27AH0"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN50",
+   "position": 308,
+   "caption": "Finance dashboard with account balances, net worth chart, empty transactions and an assistant tooltip.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppdzgj73j7cam7kn20-sm-f70412c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN51",
+   "position": 309,
+   "caption": "Welcome dialog introducing the AI assistant's features with a consent note and a Continue button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp18evrrqbyqjacrme-sm-db903821.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN52",
+   "position": 310,
+   "caption": "AI assistant side panel with a greeting, ask-anything field and suggested prompt chips over a dashboard.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppkhfw3ybmphgqjtnv-sm-11c96b00.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN53",
+   "position": 311,
+   "caption": "AI assistant panel replying to a bill review prompt with findings about a duplicate mortgage bill.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp7tytm6rrqawr02kr-sm-4c02e3d3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN54",
+   "position": 312,
+   "caption": "Completed AI assistant answer on duplicate bills with feedback, copy and read-aloud actions.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppjyct9kn1r3f73tdv-sm-9984c1e2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN55",
+   "position": 313,
+   "caption": "AI assistant chat panel over a finance dashboard with a feedback popover offering reason chips and a comment box.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppkdw7st52mm7hg1ry-sm-4b507043.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN56",
+   "position": 314,
+   "caption": "Assistant feedback popover with the \"Easy to understand\" chip selected and an active Submit button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp74ym18qabja8q96v-sm-c6819cfb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN57",
+   "position": 315,
+   "caption": "AI assistant chat panel showing a \"Thank you for your feedback\" note under a reply about recurring bills.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppwfhe6qhdw0z807r5-sm-1e0425bd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN58",
+   "position": 316,
+   "caption": "AI assistant reply on recurring bills with a \"Message copied to clipboard\" toast at the top right.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppgcqfbbr0g083hx6h-sm-cf65d93b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN59",
+   "position": 317,
+   "caption": "AI assistant reply on duplicate mortgage bills with the read-aloud speaker control toggled on.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppvbr7vy4j7jss8f8z-sm-c68d9e01.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN5A",
+   "position": 318,
+   "caption": "AI assistant sidebar listing past conversations under a New Chat button, over a finance dashboard.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pprsnaba7atkxpwnts-sm-7f59dd21.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN5B",
+   "position": 319,
+   "caption": "Notifications popover with a green bell illustration saying all caught up over an empty finance dashboard.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppejpj7wpcafd46wjk-sm-b319356a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN5C",
+   "position": 320,
+   "caption": "Notifications popover showing an earned badge alert with a Clear All link over a net worth dashboard.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppbfzdarnn6mxjdrny-sm-47e8676f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN5D",
+   "position": 321,
+   "caption": "Finance dashboard with empty account widgets and a help center dropdown showing a share screen option.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp5g0zgscn8qdvnb8d-sm-6e3cb524.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN5E",
+   "position": 322,
+   "caption": "Consent dialog asking permission for an AI agent to view the screen for support, with Cancel and I agree.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppjnyccc9bwkv16k4z-sm-b0e6f722.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN5F",
+   "position": 323,
+   "caption": "Dialog displaying a six-digit screen share support code over a blurred dashboard.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppk81scptq8avwp84r-sm-eff2ca7d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSED"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN5G",
+   "position": 324,
+   "caption": "Finance dashboard with an account menu dropdown open showing Quicken ID, appearance and sign out options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp3j75zmkb5babx6k3-sm-df96b1a5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN5H",
+   "position": 325,
+   "caption": "Account overview with sidebar navigation and cards for subscriptions, payments, security and personal info.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppwrkhvm7s517bv8an-sm-7f501c16.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE4"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN5J",
+   "position": 326,
+   "caption": "Account overview cards with a download section linking to desktop and mobile app stores.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppvzbvepq1crw8yph5-sm-b2a028f7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN5K",
+   "position": 327,
+   "caption": "Subscriptions page showing a free trial plan with renewal date and a recommended add-on offer.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp7g1p2jp9kdfe02sn-sm-5df7b09e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN5M",
+   "position": 328,
+   "caption": "Payments page with a saved PayPal method, payment history and upcoming payments.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp55es90y3hpes0fad-sm-1078c771.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN5N",
+   "position": 329,
+   "caption": "Sign-in and security settings showing ID email, phone, password and security codes with change links.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppy4n4s4a7gkqmhrcp-sm-c17d13f3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN5P",
+   "position": 330,
+   "caption": "Personal info page with name and address fields and change links above a site footer.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppmg443extgb3gg6se-sm-5d3ec1dc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN5Q",
+   "position": 331,
+   "caption": "Manage subscription dialog showing a free trial plan with price, renewal date and change or cancel links.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppxvhwtde0hfpxvh8g-sm-ab1b96f8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEQ",
+    "01M6B04309G4BRAMZKSNX27AGJ"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN5R",
+   "position": 332,
+   "caption": "Cancel renewal dialog listing services lost on expiry with cancel and keep renewal on buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp7azbq1w8z6hq822c-sm-f14aaa80.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN5S",
+   "position": 333,
+   "caption": "Subscriptions page with a renewal canceled banner, expiry date and resume subscription button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp42rkb90g62sncned-sm-c4e52d94.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN5T",
+   "position": 334,
+   "caption": "Payment method dialog with card and PayPal tabs and empty card number, CVV, name and zip fields.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp73wn9memhmtjn7ns-sm-a59ee6a8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN5V",
+   "position": 335,
+   "caption": "Payment method dialog with filled card number, CVV, expiry date and zip code ready to save.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppkttngqxay6jnp5tf-sm-50ab1bed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN5W",
+   "position": 336,
+   "caption": "Payment method dialog with a red error banner asking to check card details or try another card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp0aeg9ftxkw8dhvqz-sm-20cd9f1e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN5X",
+   "position": 337,
+   "caption": "Change password dialog with empty new and current password fields and a code delivery method dropdown.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppvspfve8khgjg2tgg-sm-745e9e5a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN5Y",
+   "position": 338,
+   "caption": "Change password dialog with masked new and current passwords filled in and email chosen for the code.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppgjev8yvg08yaq8n2-sm-45389815.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN5Z",
+   "position": 339,
+   "caption": "Change password dialog asking for a 6-digit code sent by email, with a resend code link.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppfke36h2acgyrpzqt-sm-4b3d09b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN60",
+   "position": 340,
+   "caption": "Change password dialog with a 6-digit verification code entered and an active submit button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppt3560shgxadrjbym-sm-e1dab0d5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN61",
+   "position": 341,
+   "caption": "Sign in page with an email ID field, continue button and a create account option.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pppvhbzrbctp6yhv6b-sm-0c1e6484.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN62",
+   "position": 342,
+   "caption": "Change security codes dialog with a delivery method dropdown and an empty current password field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pptyyd5knkqesn4tjn-sm-1aa42bb9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN63",
+   "position": 343,
+   "caption": "Change security codes dialog with text message chosen and the current password entered.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppd6px6cnhknmv9xwr-sm-7dd7e6c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN64",
+   "position": 344,
+   "caption": "Sign in and security settings with a success banner and change links for ID, password, phone and codes.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pptkz4fkxy62nrjz51-sm-770cbae2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN65",
+   "position": 345,
+   "caption": "Change Name dialog with first and last name fields over an account personal info page.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppq9mk1nej5j6ctfw0-sm-725894ea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN66",
+   "position": 346,
+   "caption": "Change Name dialog with the first name edited to Sammy and a Submit button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppyxtr7151heb779v5-sm-effb66ff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN67",
+   "position": 347,
+   "caption": "Personal info page showing updated name and address with a name changed success banner and side menu.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppnbtr39spzhp0tgzf-sm-22ecc70e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN68",
+   "position": 348,
+   "caption": "Achievements page with earned and locked badge rows and an up next list with progress bars.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pptegvqkw1wwctx3pa-sm-63222620.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN69",
+   "position": 349,
+   "caption": "Scrolled achievements page with savings, bill payment and net worth badge milestones, one earned.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppm5g2xwm7xtxc8ybd-sm-13205fb5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN6A",
+   "position": 350,
+   "caption": "Dark finance dashboard with account balances, a net worth area chart, recent transactions and bill cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppcb8nv4p9x1pjy3dz-sm-3a97f5b5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN6B",
+   "position": 351,
+   "caption": "Monthly spending plan with income, bills and goal categories, a list of upcoming income and a donut chart.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp1drtcf5j5vs7v8jz-sm-72e59e76.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN6C",
+   "position": 352,
+   "caption": "Savings goals shown as cards with progress bars, saved amounts, targets and a new goal tile.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppft55tz5bzfqcahx5-sm-3f4238a4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN6D",
+   "position": 353,
+   "caption": "Bills and income overview with a 30-day summary, upcoming reminders list and a monthly calendar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppf71g5kknf02h0pnk-sm-cbd28b8d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN6E",
+   "position": 354,
+   "caption": "Spending watchlist with category cards showing monthly averages, yearly totals and targets.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp88tcnrjfg6w0mavh-sm-2b7fdbc3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN6F",
+   "position": 355,
+   "caption": "Spending report with a category donut chart, filters and a table of expense transactions.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp8jfpvh6v6z96p4w5-sm-e6c6b0cc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSJD",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN6G",
+   "position": 356,
+   "caption": "General settings with appearance options for light or dark mode, privacy mode and AI assist toggles.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppaa0jn7504tjbhrnh-sm-022b5050.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN6H",
+   "position": 357,
+   "caption": "Finance dashboard with masked balances, a net worth chart, recent transactions and a privacy mode banner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp407h0yz7c88h1w3w-sm-94977a85.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN6J",
+   "position": 358,
+   "caption": "Monthly spending plan with category totals hidden by privacy mode, upcoming income list and a donut chart.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp5nzb5dahsd6ca3ge-sm-fa645765.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN6K",
+   "position": 359,
+   "caption": "Spending watchlist grid of category cards with masked averages, totals and targets, plus a new watchlist tile.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppsdg29fqv96awj3gr-sm-cd255b9e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN6M",
+   "position": 360,
+   "caption": "Sign in card with an email field, continue button, forgot ID link and create account option.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp6v5z9bve655ybwa9-sm-441640b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN6N",
+   "position": 361,
+   "caption": "Finance dashboard with net worth chart and account balances, with a settings dropdown menu open at top right.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppdvp81j0ck23sw79h-sm-6caa951f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN6P",
+   "position": 362,
+   "caption": "General settings page with account details, light or dark appearance choice, privacy mode and AI assistant toggles.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppbxqsvkynd80168v2-sm-3f43f7f4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN6Q",
+   "position": 363,
+   "caption": "Account settings listing manual financial accounts with options to add an account or link institutions.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppbn3dxb9sd7r544qf-sm-c5981631.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN6R",
+   "position": 364,
+   "caption": "Tags shown as chips above a table of expense categories with add tag and add category buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp8gsekq0mfjnxkpwb-sm-0ce272dc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN6S",
+   "position": 365,
+   "caption": "Notification settings with a pause all toggle and per-alert toggles for email, push and in-app delivery.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp526nkvecxzbg6yv7-sm-aab56bbc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN6T",
+   "position": 366,
+   "caption": "Recurring transactions list with tabs for bills, subscriptions, income and transfers, plus next payment dates.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pph505q864vk15fpbn-sm-0b2d2f73.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSEH"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN6V",
+   "position": 367,
+   "caption": "Empty rules page with a checklist illustration, search field and a button to create the first rule.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppaykzh7506kpxbh7g-sm-80aeaac5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN6W",
+   "position": 368,
+   "caption": "Spaces and sharing page showing one active financial space card with an invite link.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppgns6h0z6n1fptnwe-sm-d54d07fe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN6X",
+   "position": 369,
+   "caption": "General settings with account details, light/dark appearance options, privacy and AI toggles, and early access switch.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppkb7xaxr6wswtwh4q-sm-31322c93.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN6Y",
+   "position": 370,
+   "caption": "Manual accounts list with an open overflow menu offering edit, exclude, mark as closed and delete options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppqfp1vytebh9e7tv4-sm-afe29404.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN6Z",
+   "position": 371,
+   "caption": "Delete account confirmation dialog warning that the home loan's data and transactions will be removed.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppgs2tsvj54w02q70c-sm-210e2b9b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN70",
+   "position": 372,
+   "caption": "Success dialog confirming the account was deleted, with an Okay button over a blurred settings page.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppdxxfa2xrxf0bgd7e-sm-f0bdd631.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN71",
+   "position": 373,
+   "caption": "Accounts settings listing remaining manual accounts with link institution and add account buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp3e7ayz6n3wqrc8tt-sm-47fd908c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN72",
+   "position": 374,
+   "caption": "Tag chips with the Bakery tag in inline edit mode above a categories table in settings.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppqa354nkt4817bpwa-sm-1249b348.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AH2"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN73",
+   "position": 375,
+   "caption": "Tag chip being renamed inline to Bakery & Coffee with a checkmark to confirm the edit.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp21kxj81hcq9fbnyf-sm-f95d3a06.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AH2"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN74",
+   "position": 376,
+   "caption": "Unsaved tag dialog asking whether to save changes, with Cancel and Save buttons over a blurred page.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppdzxwg1t05bpxr04h-sm-3ed2d356.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN75",
+   "position": 377,
+   "caption": "Tags and categories settings with the renamed Bakery & Coffee tag and a Tag updated toast with Undo.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp5xbtdm0ak37c2tym-sm-09c12831.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN76",
+   "position": 378,
+   "caption": "Empty Create Category dialog with name field, parent category dropdown, type toggle and tax switch.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pphac546sq7syfz2ms-sm-222bd957.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN77",
+   "position": 379,
+   "caption": "Create Category dialog filled in with Birthday Gift as a subcategory of Personal Income.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppmy0rr8bqdmpn1rrg-sm-fc3969eb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN78",
+   "position": 380,
+   "caption": "Tags and categories settings page with a Category created toast and Undo action at the bottom.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp8r3mbz8fg9btca4j-sm-deb20274.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN79",
+   "position": 381,
+   "caption": "Categories table with Personal Income expanded and the new Birthday Gift subcategory highlighted.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppt9xdqnk9d6rx4sxx-sm-7fc0d89d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN7A",
+   "position": 382,
+   "caption": "Notification settings with pause all notifications switched on and every alert toggle greyed out.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppz0x3q8t6e6bav9np-sm-282ad7fe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN7B",
+   "position": 383,
+   "caption": "Notification settings with an inline amount field for a low spending balance alert and Save button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp5kwsps5ag7eby3sz-sm-76221bc2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN7C",
+   "position": 384,
+   "caption": "Low spending alert threshold being edited to $5 inline, with Save and Cancel buttons below.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppfx1ztmeqdxhc0228-sm-917adb8c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN7D",
+   "position": 385,
+   "caption": "Notification settings with a toast confirming settings were updated and an Undo option.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppjnzqaw0esma5er8d-sm-d5083adc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN7E",
+   "position": 386,
+   "caption": "Notification list with per-alert email, push and in-app channel chips selected and some alerts turned off.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppr7tscpf5r8w5xdzj-sm-38d480f3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN7F",
+   "position": 387,
+   "caption": "Rule builder with two columns of checkbox conditions and actions, plus a tooltip hint at the top.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp9mktyw0nzf59hp5w-sm-b9e45536.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN7G",
+   "position": 388,
+   "caption": "Rule builder with payee and amount conditions expanded, showing radio options, dropdowns and empty fields.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppd0nv5epkjnvp995w-sm-136ddbde.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN7H",
+   "position": 389,
+   "caption": "Rule conditions filled in with a payee keyword chip and an expense amount greater than $2.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppyygb7tvjp7s5b3c8-sm-c3f67a63.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN7J",
+   "position": 390,
+   "caption": "Rule builder with actions expanded: an empty rename field, exclude-from checkboxes and mark as reviewed.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pph6knpr7cq7bfgxqb-sm-b229a46a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN7K",
+   "position": 391,
+   "caption": "Rule builder with the rename payee field filled in as Jane Smith and exclude options shown.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp48mq65dx0nzvyghs-sm-8a54e9ca.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN7M",
+   "position": 392,
+   "caption": "Scrolled rule actions with Reports excluded and the Reviewed radio option selected.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppgfw9w43a1qnsr3md-sm-2fac7e4f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN7N",
+   "position": 393,
+   "caption": "Rule review summary of conditions and changes, with an unchecked apply-to-existing option and no matches.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppr6g7vwdj7fy1zw11-sm-069fd90d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN7P",
+   "position": 394,
+   "caption": "Rule review summary with apply rule to existing transactions checked before creating the rule.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppycsyhp8cnzp9kw0e-sm-a89437dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN7Q",
+   "position": 395,
+   "caption": "Rules settings page with a table of transaction match conditions and the changes each rule applies.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppmhhjq1k50kztks3f-sm-335abbb3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN7R",
+   "position": 396,
+   "caption": "Spaces and sharing settings with a financial space card and an options menu to update or invite members.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp5t757bn5gas1v6fp-sm-79567791.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN7S",
+   "position": 397,
+   "caption": "Edit space dialog with name and ZIP code fields beside a small illustration, with Cancel and Update buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppqpcct8wtn3e9352f-sm-55ed249b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN7T",
+   "position": 398,
+   "caption": "Edit space dialog with an updated space name and ZIP code field ready to save with the Update button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp18g93v982pxq06e6-sm-b708344b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN7V",
+   "position": 399,
+   "caption": "Spaces and sharing settings showing a single financial space card with an invite link and options menu.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppb2zz3hc153kc0hxz-sm-09f5dc46.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6E9VBTZ170QVK0FHVBCCN7W",
+   "position": 400,
+   "caption": "Invite member dialog with empty first name, last name and email fields and a note on shared access.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppqssp4svxrbeg4m9t-sm-5a537afc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M6E9XT4TX4MS9SF1P2XK07X9",
+   "position": 401,
+   "caption": "Invite member dialog filled in with the name Samantha Lee and an email address, ready to send.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pptd539b2axakzpmwf-sm-d8c4319e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M6E9XT4TX4MS9SF1P2XK07XA",
+   "position": 402,
+   "caption": "Invite sent confirmation dialog saying Samantha was invited and the link expires in 7 days.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp6jma25p19g91ff51-sm-df8f138a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M6E9XT4TX4MS9SF1P2XK07XB",
+   "position": 403,
+   "caption": "Spaces and sharing settings page with a single financial space card and an invite link.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppjrksnnkze071jqxx-sm-1f404ea3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEW"
+   ]
+  },
+  {
+   "id": "01M6E9XT4TX4MS9SF1P2XK07XC",
+   "position": 404,
+   "caption": "Spaces and sharing settings with a space card menu open showing switch, update, invite and manage members.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp3hw70pjkkz53tnhq-sm-81f74b43.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6E9XT4TX4MS9SF1P2XK07XD",
+   "position": 405,
+   "caption": "Manage users dialog listing the owner and an invited member with role, permission and status.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppb85y93atw1sj6mq1-sm-d6fa4ee9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSEW",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6E9XT4TX4MS9SF1P2XK07XE",
+   "position": 406,
+   "caption": "Sign-in card with an email field, Continue button and a Create account option.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppeecrcvqef61wktfe-sm-959e6d2a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6E9XT4TX4MS9SF1P2XK07XF",
+   "position": 407,
+   "caption": "Password entry step with an empty-field error, Keep me signed in checkbox and Sign in button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppv5ws43tjyq897gk7-sm-24b0b5df.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M6E9XT4TX4MS9SF1P2XK07XG",
+   "position": 408,
+   "caption": "Welcome dialog over a blurred dashboard offering to start a feature tour or skip it.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pptyyw5y4wz6d22r81-sm-4d69075f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDX"
+   ]
+  },
+  {
+   "id": "01M6E9XT4TX4MS9SF1P2XK07XH",
+   "position": 409,
+   "caption": "Finance dashboard with a step 1 of 4 tour tooltip explaining the spending plan budget tool.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppge5ctsjzpv71046h-sm-5f156fb6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M6E9XT4TX4MS9SF1P2XK07XJ",
+   "position": 410,
+   "caption": "Tour completion dialog with a 3D green checkmark and a Get started button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp8a7dfme7a9px986e-sm-aac63feb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6E9XT4TX4MS9SF1P2XK07XK",
+   "position": 411,
+   "caption": "Dashboard with a popover tip noting notifications, help, settings and profile moved to the top right.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp7sb0vqc1st4k26c2-sm-13e05581.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M6E9XT4TX4MS9SF1P2XK07XM",
+   "position": 412,
+   "caption": "Personal finance dashboard with accounts, a net worth chart, recent transactions and upcoming bills.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp213bc1hb12v48bhn-sm-6611a71a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6E9XT4TX4MS9SF1P2XK07XN",
+   "position": 413,
+   "caption": "Sign-in card with an email address field, Continue button and a create account option.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp3d007p7m8pkfaqpr-sm-8fc19404.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6E9XT4TX4MS9SF1P2XK07XP",
+   "position": 414,
+   "caption": "Sign-in password step with an empty field highlighted in red and a 'Please enter your password' error.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp5cztgwnh1vyfphvm-sm-cd968f5e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M6E9XT4TX4MS9SF1P2XK07XQ",
+   "position": 415,
+   "caption": "Sign-in password step with a masked password, a show-password eye icon and a Sign in button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp68q0gzxm79yvqnfd-sm-5c5a519f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6E9XT4TX4MS9SF1P2XK07XR",
+   "position": 416,
+   "caption": "Sign-in password field with the password shown as plain text after tapping the eye icon.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pptcmezey9wd3qk915-sm-95ac3f9e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6E9XT4TX4MS9SF1P2XK07XS",
+   "position": 417,
+   "caption": "Two-step verification asking for a 6-digit emailed code, with text and call code alternatives.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppq4820sy4atpfg9v8-sm-c302c38d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6E9XT4TX4MS9SF1P2XK07XT",
+   "position": 418,
+   "caption": "Two-step verification with a 6-digit code entered and a Submit button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppncexvx9a8aq7fdz3-sm-d9e130b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6E9XT4TX4MS9SF1P2XK07XV",
+   "position": 419,
+   "caption": "New net worth feature announcement dialog with chart previews over a blurred dashboard.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pphvv1jkebpb3jkbyb-sm-22e42b16.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6E9XT4TX4MS9SF1P2XK07XW",
+   "position": 420,
+   "caption": "Account help form asking for an email address to receive a verification code, with Send Code and Back buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp3ge2ddcnvxqgw74v-sm-dc6946dc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M6E9XT4TX4MS9SF1P2XK07XX",
+   "position": 421,
+   "caption": "Empty password reset form with fields for a 6-digit email code, new password and password confirmation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppekevyyjfd2xzb0vz-sm-bdabed53.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M6E9XT4TX4MS9SF1P2XK07XY",
+   "position": 422,
+   "caption": "Password reset form filled in with a 6-digit code and a masked new password entered twice.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/pp8991ek228dvfm1rf-sm-de6e5660.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M6E9XT4TX4MS9SF1P2XK07XZ",
+   "position": 423,
+   "caption": "Sign-in form with a green password updated notice, an email field, Continue and Create account buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZBWXS75A93FE0XEDZZHS9/ppejh6k4g1p3rgkh6c-sm-d9b65b48.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  }
+ ]
+}

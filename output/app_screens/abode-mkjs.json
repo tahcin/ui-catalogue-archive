@@ -1,0 +1,3043 @@
+{
+ "slug": "abode-mkjs",
+ "name": "Abode",
+ "platform": "mobile",
+ "pixlpin_url": "https://pixlpin.com/apps/abode-mkjs",
+ "screen_count": 218,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6RH",
+   "position": 1,
+   "caption": "Intro carousel screen introducing real-time social widgets with cartoon characters.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppm5rt1e8v19tbczpm-sm-c8bef7a1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6RJ",
+   "position": 2,
+   "caption": "Intro carousel slide explaining daily scrapbook memories with an illustrated character.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppmkn5659aw2tdb8yt-sm-5cc1ada4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6RK",
+   "position": 3,
+   "caption": "Final intro slide prompting user to start building their abode with a phone sign-in button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppbzjsmjxs06g327sb-sm-a4161e1e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6RM",
+   "position": 4,
+   "caption": "Phone number input screen with a country flag prefix and number keypad.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppzr3y9ewrfgp1gj58-sm-03f5e734.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6RN",
+   "position": 5,
+   "caption": "Phone number entry screen with a US number filled in and numeric keypad visible.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppyhb5v08dz3g0h2wz-sm-cde59203.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6RP",
+   "position": 6,
+   "caption": "SMS verification screen prompting to enter the code sent with a resend countdown.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppxax97cm9aakwcerm-sm-2a50b84c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6RQ",
+   "position": 7,
+   "caption": "Verification code screen with four digits entered and a resend timer counting down.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pptc1v8g1k5amnw7fb-sm-e1995361.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6RR",
+   "position": 8,
+   "caption": "Name entry screen asking for a name or nickname with an onscreen keyboard.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppdpsb1jn2th8mktdc-sm-64500264.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6RS",
+   "position": 9,
+   "caption": "Name entry screen with text field, virtual keyboard, and next button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppcvmtfpb5mkra7ce5-sm-89c66752.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6RT",
+   "position": 10,
+   "caption": "Birthday selection screen with a scroll date picker and festive character illustrations.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppyg4vwk5mm34t2g3f-sm-8d53cc41.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6RV",
+   "position": 11,
+   "caption": "Birthday picker set to February 1995 with celebratory illustrations below.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp17kemrbyrtfc1vva-sm-21c278db.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6RW",
+   "position": 12,
+   "caption": "Intro screen for creating a selfie sticker featuring example photo cutouts.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppkhe56ck10t4ngr8y-sm-35065d24.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6RX",
+   "position": 13,
+   "caption": "Camera permission prompt overlay asking for access to take photos.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp8m44f6v6k1zb8dbv-sm-aec4bfa1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6RY",
+   "position": 14,
+   "caption": "Camera capture interface displaying a face detection status indicator.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp82v5270w6vfdmx5q-sm-eab1484a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6RZ",
+   "position": 15,
+   "caption": "Selfie camera viewfinder showing detected face with a green perfect indicator.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppdd3t9svq16my3am3-sm-815ce6c7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6S0",
+   "position": 16,
+   "caption": "Preview screen displaying the generated cutout selfie sticker with retake and next options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppf8h628fry0zwj9e5-sm-222fa4d6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6S1",
+   "position": 17,
+   "caption": "Notification prompt with headline and an action button to enable notifications.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp4ev9wdp4pfqfxr60-sm-f930a00a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6S2",
+   "position": 18,
+   "caption": "Feature intro for live widgets with options to use an invite code or create a new group.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppy3dbcn5c7sx0w0e6-sm-eac1b9bf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6S3",
+   "position": 19,
+   "caption": "Avatar customization showing an emoji preview with skin tone selector and emoji sticker options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppfp9kmbgg7hdagxjd-sm-b9b6877c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6S4",
+   "position": 20,
+   "caption": "Emoji avatar picker with skin tone changed to a fair tone in a bottom sheet overlay.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppvrh3hdfnjgne91n8-sm-69c51fe0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6S5",
+   "position": 21,
+   "caption": "Scrolled list of emoji sticker characters in a bottom sheet with a save button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pphdfv803zy3nf2443-sm-37422f9a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6S6",
+   "position": 22,
+   "caption": "Welcome screen presenting virtual home preview cards with invite code and creation buttons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppygjca0amrn883naf-sm-df86c120.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6S7",
+   "position": 23,
+   "caption": "Name selection screen displaying swipeable word cards with randomizer and Next buttons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pppqr8a8jqcvphk9pc-sm-a854fbcb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6S8",
+   "position": 24,
+   "caption": "Name selection screen displaying updated word combinations on swipeable cards.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppx7qyfbkxsr4mmnhc-sm-6805bad9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6S9",
+   "position": 25,
+   "caption": "Name selection step with Roasty and Gang cards chosen and a primary Next button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppp9xe9ahc46t5vcdj-sm-440a601f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6SA",
+   "position": 26,
+   "caption": "Avatar selection screen featuring a large circular preview and a grid of icon options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp6mshzp89rtxkn4xf-sm-ace6ae10.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6SB",
+   "position": 27,
+   "caption": "Avatar selection screen showing a green character selected in the preview circle.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp06bf858bjgk4ntjn-sm-457c9018.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6SC",
+   "position": 28,
+   "caption": "Theme selection interface with rounded color chips including Bloom selected by default.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppfa18696yx94e76f7-sm-bd14e337.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6SD",
+   "position": 29,
+   "caption": "Theme selection screen highlighting the coral Milo theme with a color-matched Next button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppnwgnqnthm3h18jfk-sm-d4cbd90c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6SE",
+   "position": 30,
+   "caption": "Invite options screen with an illustration and buttons to send a link or copy an invite code.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppgckzy3dyp7nngtc5-sm-73081c75.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6SF",
+   "position": 31,
+   "caption": "Invite code display screen with QR and share icons, and a confirmation button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp53p4c0a8fa7d2t7a-sm-36d188d6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6SG",
+   "position": 32,
+   "caption": "Tutorial dialog welcoming the user with an illustration and page control indicators.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppwynasws4k30ky1h4-sm-73a267ec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6SH",
+   "position": 33,
+   "caption": "Feature walkthrough popup highlighting chat functionality with carousel page indicators.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppgkz3e48yfs15rzxj-sm-2f169110.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6SJ",
+   "position": 34,
+   "caption": "Widget selection screen prompting to add the first magnet with horizontally scrolling cards.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppt651b5j5db122dgc-sm-bb36780a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6SK",
+   "position": 35,
+   "caption": "Pre-permission prompt to allow contacts access to find and invite friends.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppw40skx2f3vz3mzrf-sm-7ed5862d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6SM",
+   "position": 36,
+   "caption": "System dialog requesting permission to access device contacts.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp0ypk986rxymch4w4-sm-968a82be.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6SN",
+   "position": 37,
+   "caption": "System modal to choose between selecting specific contacts or sharing all contacts.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppassvb630v4afvf8k-sm-0e809a16.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEF",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6SP",
+   "position": 38,
+   "caption": "Contacts list with invite buttons next to each friend and a search bar.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pppztgm8cb7cmqa4ja-sm-aa4bcb47.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6SQ",
+   "position": 39,
+   "caption": "Text message compose overlay with a pre-filled invitation link and keyboard.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pptcz7h6y0pqr7dx4s-sm-94250393.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6SR",
+   "position": 40,
+   "caption": "Sent invitation message preview in a native messaging conversation view.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppm63a6s33sme2eqf0-sm-a6a4277b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6SS",
+   "position": 41,
+   "caption": "Stylized QR code for copying and sharing an invitation code.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppg43bvz0dk18vxa9w-sm-83344c9c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFF",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6ST",
+   "position": 42,
+   "caption": "Empty shared space with prompt to add widgets and an embedded chat input bar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppwmj4hqypzzc79kdf-sm-89b7453b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6SV",
+   "position": 43,
+   "caption": "Welcome modal inside the chat drawer introducing messaging, GIFs, and games.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppn8jf2cf6ykn78jjt-sm-48e1c2b2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSES"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6SW",
+   "position": 44,
+   "caption": "Shared home canvas displaying health, doodle, location, and photo album widget cards.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp4wwxy9d0cgyw54y9-sm-cfcaa127.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6SX",
+   "position": 45,
+   "caption": "Feed of interactive widget cards including a to-do list, virtual pet, and word game.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp01pj9hcmnpc9x0pq-sm-c00e4311.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6SY",
+   "position": 46,
+   "caption": "Interactive space view featuring food trivia score, a movie poll, and mini game widgets.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp2vmyjcqr73ax2qr0-sm-d12ec03d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6SZ",
+   "position": 47,
+   "caption": "Expanded group chat sheet displaying activity history logs and an input bar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppvk36cddyea35kw84-sm-0046d3c2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6T0",
+   "position": 48,
+   "caption": "Chat feed showing a daily recap summary card followed by friend activity updates.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pphpc1hc4gan0nb2q0-sm-6c3f7963.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSHG"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6T1",
+   "position": 49,
+   "caption": "Skeleton placeholder cards loading in a grid under an Add Magnet header.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppx8aanj13w2tc21d7-sm-f93d9692.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDC",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6T2",
+   "position": 50,
+   "caption": "Grid of widget magnet cards with Add buttons and brief descriptions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppa66s8rhde606k6yj-sm-81c9a2ed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6T3",
+   "position": 51,
+   "caption": "Scrollable catalog of widgets showing options like Lexico, Pet, and Grid Master.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppxtcq66k3mysg2txp-sm-5eca92c4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6T4",
+   "position": 52,
+   "caption": "Widget options in a grid including Grid Master, Album, Live Location, and Doodle.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppp40jkzrg9qpzvafa-sm-775938e2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6T5",
+   "position": 53,
+   "caption": "End of the widget directory showing Doodle, Health, and a Coming Soon Pinned Photo card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp5nvhz03mhwd0axvx-sm-e34064e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6T6",
+   "position": 54,
+   "caption": "Modal card explaining the Note widget feature with instructions and an Add button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp5na2f9c532qffwdh-sm-aa99aa0f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6T7",
+   "position": 55,
+   "caption": "Shared group canvas showing a blank note card, group header, and chat bar at the bottom.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppq5y3k1wa0vbh72hc-sm-9d678509.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSHK"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6T8",
+   "position": 56,
+   "caption": "Blank note editor sheet open with title bar and placeholder text ready for input.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp4xaafmyf5d4kyzj2-sm-4431a37d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHK"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6T9",
+   "position": 57,
+   "caption": "Note editor with keyboard open, showing typed text and rich text formatting options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pptzt9sv3hzz8p9qn4-sm-ec5c05eb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHK"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6TA",
+   "position": 58,
+   "caption": "Note editor with selected word showing iOS context menu actions and formatting toolbar.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppqvzjpr25awktb2qj-sm-36bbd625.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHK"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6TB",
+   "position": 59,
+   "caption": "Note editor showing text selection with bold styling active on the formatting toolbar.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp0bqe545mnc1396y5-sm-e6af0eb8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHK"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6TC",
+   "position": 60,
+   "caption": "Note editor populated with multi-line formatted text above the open software keyboard.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pphhe37gnydwt6352b-sm-dc879d8f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHK"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6TD",
+   "position": 61,
+   "caption": "Shared board canvas displaying the newly created note widget with formatted text.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp53xe6ynzxz14yzzy-sm-5f48b994.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSHK"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6TE",
+   "position": 62,
+   "caption": "Note view with an open dropdown menu showing Edit and Delete options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppsq0qh9d2cewna2w9-sm-35867769.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSHK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6TF",
+   "position": 63,
+   "caption": "Rename Note popup modal over note background with a text field, color swatches, and update button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppee1sjbevyen7xpfc-sm-90ccbf51.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSHK"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6TG",
+   "position": 64,
+   "caption": "Typing a new note title in a popup modal with software keyboard visible.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppm18awjanhtmb7x1p-sm-bee5c028.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6TH",
+   "position": 65,
+   "caption": "Selecting a red color swatch for a note in a rename dialog modal.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppaqzme6jkff3yhgbw-sm-fd96bd26.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6TJ",
+   "position": 66,
+   "caption": "Note detail page displayed with a light pink background and chat input bar at the bottom.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppka7ew85h6dcvcnmw-sm-b2e09856.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSHK"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6TK",
+   "position": 67,
+   "caption": "Grid of shared widgets showing Ascend game and Dinner note cards.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppx5mvm4xgk159ee2k-sm-8e815bae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6TM",
+   "position": 68,
+   "caption": "Ascend activity detail with Start Your Ascent button and participant list.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppcw5ct6w7hfhkn9mg-sm-83e38ce2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSHE"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6TN",
+   "position": 69,
+   "caption": "Create a poll popup with color circles, question input, and option entry fields.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pphzht2msjxa6s4xkp-sm-28e10d65.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6TP",
+   "position": 70,
+   "caption": "Poll creation modal with question typed and keyboard visible.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppm86mb0e3vvjnc6xv-sm-f606084f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6TQ",
+   "position": 71,
+   "caption": "Typing a poll option on the create poll form with on-screen keyboard.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppjs43sv83mrvx3ds2-sm-2f867928.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6TR",
+   "position": 72,
+   "caption": "Adding a second option to the poll with active Create button and keyboard visible.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppbp7hgvwby6v8mdgv-sm-18142d02.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6TS",
+   "position": 73,
+   "caption": "Completed poll setup with question and three options ready to create.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppbtwtsg46z7ysknd1-sm-1dabb2c2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6TT",
+   "position": 74,
+   "caption": "Group widget board showing active poll widget alongside other shared widgets.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppttdb83hfyna3g9gt-sm-440995d3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6TV",
+   "position": 75,
+   "caption": "Swiping left on a poll option to show the red delete trash icon.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppyq8c9s4wkvgkqvc6-sm-8826aa4c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6TW",
+   "position": 76,
+   "caption": "Create poll sheet displaying the updated options list after removing an item.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppvxb54af27r88k9ss-sm-eb979972.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6TX",
+   "position": 77,
+   "caption": "Poll view titled tonight's movie with four selectable radio button options and a chat input bar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppjxpwj2rvsv5p5e90-sm-4668a9a2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSHM"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6TY",
+   "position": 78,
+   "caption": "Poll screen showing a submitted answer with a highlighted radio button and avatar vote indicator.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppm2bqm90ecfce52hx-sm-fa431d4f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSHM"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6TZ",
+   "position": 79,
+   "caption": "Group widget feed displaying cards for a movie poll, mini game, and dinner note.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp9mvagc6p7s6fb52p-sm-ea7957a1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6V0",
+   "position": 80,
+   "caption": "Bottom sheet to create a trivia game widget with category and difficulty selection.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppmc9jnzcs1xyts9g8-sm-843cfc17.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF6",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6V1",
+   "position": 81,
+   "caption": "Category selection in a trivia creation sheet, showing History, Science, and Food.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp5ht4bwk7yjac0n8r-sm-275922e3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF6",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6V2",
+   "position": 82,
+   "caption": "Food category selected in the trivia creation sheet with difficulty set to Easy.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppmfw0v9gtshtp1aft-sm-c5e96fd9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF6",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6V3",
+   "position": 83,
+   "caption": "Pro difficulty option selected for Food trivia in a creation bottom sheet.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppf5dssf41kmek88e2-sm-2f88794e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF6",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6V4",
+   "position": 84,
+   "caption": "Shared group board displaying interactive widgets, polls, and a bottom chat input bar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppbvyrbvt312cygrxh-sm-2241b36e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSHG",
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6V5",
+   "position": 85,
+   "caption": "Start screen for a Food trivia game at Pro difficulty with a start prompt button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppkjbn9d56swkk1abd-sm-6732eed2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6V6",
+   "position": 86,
+   "caption": "Group dashboard featuring a Lexico word game widget, trivia score card, and live polls.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppvzdsdsfzgkpmrb5y-sm-e15b19ff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSHG",
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6V7",
+   "position": 87,
+   "caption": "Lexico word puzzle interface showing five letter slots and an on-screen keyboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppe0m92p4s96qgry4q-sm-6de8a553.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSF6"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6V8",
+   "position": 88,
+   "caption": "Modal dialog to choose an egg to incubate with an illustration and an action button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pprxntjeh00cjk4s7j-sm-849cb97d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6V9",
+   "position": 89,
+   "caption": "Home grid of interactive widget cards with an incubating pet egg card and a bottom chat input.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp0f81hz476y3s56e4-sm-1f43563a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6VA",
+   "position": 90,
+   "caption": "Detailed view of the incubating egg in a landscape background with notification status text.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pphadnyky2q6bw1ndh-sm-dbc2b3ba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6VB",
+   "position": 91,
+   "caption": "Home grid showing widgets with the pet egg beginning to crack and peek out.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp8rdagvjhah4wdtwa-sm-4dad3888.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6VC",
+   "position": 92,
+   "caption": "Interactive hatching screen prompting the user to shake the device to hatch the cracked egg.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppmymjdxjwgedx228d-sm-6aee7c09.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFH"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6VD",
+   "position": 93,
+   "caption": "Pet care view with status bars for health and happiness, thought bubbles, and interaction buttons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppgxbqct567qhn2h5k-sm-662feb36.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSG5"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6VE",
+   "position": 94,
+   "caption": "Night view of the pet screen showing health and mood bars and care action buttons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppxp0g5pjk1p1wtheq-sm-d7019b9b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6VF",
+   "position": 95,
+   "caption": "Home grid displaying the newly hatched pet in its dedicated widget tile.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp7ec42kre530qpdn2-sm-b852dd7a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6VG",
+   "position": 96,
+   "caption": "Group dashboard featuring colorful interactive widgets, a persistent bottom chat bar, and active member avatars.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppszepk43yza56zn7p-sm-95f3ce42.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6VH",
+   "position": 97,
+   "caption": "Grid Master interactive magnet view with yellow and red sections and Ready Up action buttons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppzqns8zg4jbz9c6qt-sm-e91e7f47.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6VJ",
+   "position": 98,
+   "caption": "Home screen showing an empty Todo List widget placed alongside game and pet cards.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp5z1vqtsjckd1zwvw-sm-55623967.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6VK",
+   "position": 99,
+   "caption": "Empty Todo List card detail with an Add new button and a bottom chat input bar.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppsn3d1643fqfaxqsm-sm-a2c0a502.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M8E65RH4ERQ6T0GRS9DCB6VM",
+   "position": 100,
+   "caption": "Task creation view with the on-screen keyboard typing a new to-do entry.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppkb2wxfy30nta0m1n-sm-f1e83cba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEYE",
+   "position": 101,
+   "caption": "Todo List editing view listing multiple drafted tasks with the keyboard active for adding more.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp204km1b3rc5njjpz-sm-0eaca472.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEYF",
+   "position": 102,
+   "caption": "Home grid showing the populated Todo List widget alongside companion cards and chat bar.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp6r1tcca0ywk4mw9v-sm-f34f6398.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEYG",
+   "position": 103,
+   "caption": "Todo list widget view with uncompleted tasks and an add new item button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppng0549pvbcxeapa4-sm-a171e201.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEYH",
+   "position": 104,
+   "caption": "Todo list with one task item checked off as completed.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp4j4hbr6h1qtc7d3z-sm-35e77780.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEYJ",
+   "position": 105,
+   "caption": "Shared home board displaying widget cards including a todo list, mini-game, and pet.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppygx3gecmznfcwqqf-sm-99ee42c9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEYK",
+   "position": 106,
+   "caption": "Grid of widget options to add, including Album, Live Location, Doodle, and Health.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppsm6fb3yh7zy0qpem-sm-0966f77e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEYM",
+   "position": 107,
+   "caption": "Dashboard with widgets including an empty album card, to-do list, pet, and game.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppegqrhspfxgxn9f5c-sm-493824e5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEYN",
+   "position": 108,
+   "caption": "Empty state for an album with a cloud illustration and an add photos button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pptcptz0ez3qj56mg4-sm-ddcc8880.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEYP",
+   "position": 109,
+   "caption": "System photo picker gallery displaying selected images and videos.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppax58w08scbkcxzvz-sm-a7e28a17.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEYQ",
+   "position": 110,
+   "caption": "Album canvas displaying three freely positioned photo cards.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppqgg7377ctej3jqhs-sm-28de4172.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEYR",
+   "position": 111,
+   "caption": "Shared photo album widget preview with an image of a table setting, avatar, and comment bar.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp75nknx2pkp2e9qda-sm-a57c4632.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHM"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEYS",
+   "position": 112,
+   "caption": "Album canvas displaying arranged photos with an add photo button below.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppb7amtrn3eatyq5az-sm-d0ff101e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCS",
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEYT",
+   "position": 113,
+   "caption": "Home screen showing the updated album widget with a cover photo and count indicator.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pptngcr5aj37ncv9sv-sm-17ce01ae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEYV",
+   "position": 114,
+   "caption": "Text field and keyboard open below a preview card of a photo album to write a comment.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppp2yw8da64w5vw9zh-sm-014b1fcf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHB"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEYW",
+   "position": 115,
+   "caption": "Caption typed into the input field below a photo album preview card with the keyboard visible.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp5emgqetgcan1egd9-sm-0a062023.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHB"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEYX",
+   "position": 116,
+   "caption": "Photo album canvas displaying scattered pictures, an add photo button, and a comment bubble.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp23kba2jez5fbhfx0-sm-17cc92fc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCS",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEYY",
+   "position": 117,
+   "caption": "Group chat stream displaying activity history and a shared photo album card with a comment.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppd3n784ezp46dz6z0-sm-07807cbe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSHG"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEYZ",
+   "position": 118,
+   "caption": "Group widget dashboard displaying cards for map, photos, to-dos, games, and a pet status.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppks54pdjsm010e39d-sm-bd973312.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZ0",
+   "position": 119,
+   "caption": "Live location map view with an enable location button and a bottom sheet for people and places.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pph0ra9jpf9pajjxzq-sm-fb9c02d1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZ1",
+   "position": 120,
+   "caption": "Street map showing user position, a button to start sharing location, and a bottom sheet list.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppdz7vhd724xt7egxh-sm-24617754.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZ2",
+   "position": 121,
+   "caption": "Live location map displaying a friend avatar pin and a bottom sheet showing friend distance.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppdkz7y9az1pechshd-sm-5c3b21d6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCS",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZ3",
+   "position": 122,
+   "caption": "Live location map view displaying an active location pin, friend list bottom sheet, and chat bar.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pps608nxgpzky49ncm-sm-bfa7d4dc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZ4",
+   "position": 123,
+   "caption": "Live location map interface with an option to start sharing location and a bottom sheet for contacts.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppfrn0rq8wwk91k7x7-sm-0427f529.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZ5",
+   "position": 124,
+   "caption": "Live location map view with an empty places bottom sheet prompting to tap and hold to drop a pin.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pptdqssvtek5jmqyze-sm-a34eb874.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZ6",
+   "position": 125,
+   "caption": "Zoomed-in map screen with a bottom sheet prompt to drop a pin.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp7jy3xstj2d0d3vta-sm-738c4a59.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZ7",
+   "position": 126,
+   "caption": "Bottom sheet modal for naming and selecting a color for a dropped map pin.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp6np5nh5xafspwx78-sm-8c0037a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZ8",
+   "position": 127,
+   "caption": "Custom name entry with an active keyboard while creating a map pin.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppfyyrqg9dv62n3yxp-sm-a4da819d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZ9",
+   "position": 128,
+   "caption": "Form with a custom name entered and yellow color selected to add a new pin.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pptza0hbkzmc4cv0a6-sm-ac7eb821.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZA",
+   "position": 129,
+   "caption": "Bottom sheet list displaying saved places with distances and pin icons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp1h27eqn6sj0ghhtp-sm-1305aca1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZB",
+   "position": 130,
+   "caption": "Map view with a placed marker and horizontal place cards at the bottom.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppaxk1jpm35yj5jy5q-sm-f636ce6b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZC",
+   "position": 131,
+   "caption": "Overview map showing multiple location pins and bottom place shortcut cards.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppme3ewfv84qh1se97-sm-ac6f9201.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZD",
+   "position": 132,
+   "caption": "Shared home screen with widget cards for doodle, map, album, and todo list, above a chat input bar.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pptke1p6n14xy679df-sm-d132606d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZE",
+   "position": 133,
+   "caption": "Canvas introduction with a cloud illustration and a New Doodle action button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppj2f60nbegw06nrj8-sm-06a1bcfa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZF",
+   "position": 134,
+   "caption": "Blank drawing canvas with tool selectors and a color palette at the bottom.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppn7dc579ergt0d6ed-sm-9e4e8150.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSFB"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZG",
+   "position": 135,
+   "caption": "Drawing canvas displaying a sketched heart with pen tools and color swatches.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp70sr0yxvqcedpps2-sm-fcabcd7c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSFB"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZH",
+   "position": 136,
+   "caption": "Drawing canvas showing a stroke thickness slider below pen controls.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp5jmxtt6h2dm53aq8-sm-8f27f2f2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSFB"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZJ",
+   "position": 137,
+   "caption": "Drawing canvas with a thicker heart drawn alongside a thinner one and an active thickness slider.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppjbd4nyn12vdsdd9z-sm-2b6c5f18.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSFB"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZK",
+   "position": 138,
+   "caption": "Drawing canvas showing two sketched hearts with color swatches displayed below.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp3577phwwf0985zqs-sm-68f6a9f8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSFB"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZM",
+   "position": 139,
+   "caption": "Drawing canvas displaying two hearts with an active color selection state.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp89yqk194s6ckjnmq-sm-c18a63c9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSFB"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZN",
+   "position": 140,
+   "caption": "Doodle magnet detail with a New Doodle button and chat bar overlay at the bottom.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppvt74n2k9cnxhq7yp-sm-08fb7788.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSHM"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZP",
+   "position": 141,
+   "caption": "Shared group board displaying a grid of widgets including a doodle, photo album, map, and to-do list.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppvwfs78tz3fk8dk87-sm-0def2f97.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZQ",
+   "position": 142,
+   "caption": "Shared home board displaying widget cards for health, doodles, photos, and tasks with a bottom chat input.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppxq9r9wr32yf81jqn-sm-fc9a472b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZR",
+   "position": 143,
+   "caption": "Modal card explaining activity tracking with an illustration and continue button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppdcshp6mmtdsj2rej-sm-b30b7c45.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZS",
+   "position": 144,
+   "caption": "Modal prompt introducing automatic syncing with Apple Health and tracking progress.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppgdzzg3sf5kmyvqjw-sm-c3c6471a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZT",
+   "position": 145,
+   "caption": "Apple Health access request screen with toggles for activity, sleep, and steps turned off.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pparzvvznhgaa9qd1g-sm-a4b6d7b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZV",
+   "position": 146,
+   "caption": "Apple Health authorization screen with switches for activity, sleep, and steps enabled.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp25dp47vpmgrj3nwf-sm-3945a7d7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZW",
+   "position": 147,
+   "caption": "Confirmation modal showing characters with a message that challenge progress is all set.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp814xcn6ea9gr4mvt-sm-142f8a42.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZX",
+   "position": 148,
+   "caption": "Health activity dashboard showing step count, calories, active time, and challenge cards.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppa8hs3x3s3kcp7jd0-sm-c25a170d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZY",
+   "position": 149,
+   "caption": "List of health challenge templates displayed in a sheet with a create button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppts8p9ygwh0jqx2y2-sm-e3f03884.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSEZZ",
+   "position": 150,
+   "caption": "Daily steps challenge card selected with a highlighted border and create button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pppea2kpb4zk5zkgqn-sm-22227b4e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF00",
+   "position": 151,
+   "caption": "Health overview with step count, activity stats, and an active daily steps challenge card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp6kxcv8xcpxzc9628-sm-fa93ebaf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF01",
+   "position": 152,
+   "caption": "Health dashboard displaying 447 steps with active challenge rankings updated.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppx0pfpe83gkek1rff-sm-22015f6e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHE"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF02",
+   "position": 153,
+   "caption": "Daily steps challenge detail with circular progress ring at zero steps and friend rankings.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp5cwd56bw9bpv2mf6-sm-0dee8bb0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSHE"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF03",
+   "position": 154,
+   "caption": "Daily steps detail showing an active circular progress indicator with step count and rankings.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pph9p60s8zcy94c7hj-sm-fff822a2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSG3",
+    "01M4YAQY86RV15AGB8FWMYRSHE"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF04",
+   "position": 155,
+   "caption": "Daily steps history tab displaying a vertical bar chart of past steps and current rankings.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp9ndhh33w45gv8n4z-sm-07fc6494.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSHE"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF05",
+   "position": 156,
+   "caption": "Challenge selection list in an overlay sheet with options like Sleep Squad, Daily Move Gang, and custom.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp1b9p28btp70c8b9v-sm-1aeb8ce3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF06",
+   "position": 157,
+   "caption": "Selected Create your own challenge option highlighted with a red outline inside a modal sheet.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp272z9pgdaw4xfh8n-sm-ae254391.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF07",
+   "position": 158,
+   "caption": "Configuring a custom calories challenge with goal type, frequency, and a slider control.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppqkfftcz9rax3p3ws-sm-5ba102d1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF08",
+   "position": 159,
+   "caption": "Setting custom calorie goal to 600 kcal using a horizontal slider in an overlay sheet.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppbma5y64t9k3khgjs-sm-ce863de0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF09",
+   "position": 160,
+   "caption": "Configuring a daily steps challenge target of 10,000 steps with an illustrated graphic.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pprx93tbn39p9tqrxm-sm-52fad5e3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSCY",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF0A",
+   "position": 161,
+   "caption": "Health overview displaying daily steps count, calories, activity, and an active challenges leaderboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp82tyq7c1qcw6bg7t-sm-1c5515e4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSHE"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF0B",
+   "position": 162,
+   "caption": "Widgets dashboard with an overlay announcing upcoming stickers customization.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pppncry677paxvr43v-sm-be5db0b9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF0C",
+   "position": 163,
+   "caption": "Group board of widget cards with a selected card and a floating delete icon.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp6jmm9dgjn4q0ns36-sm-e2c1c7e4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSHW"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF0D",
+   "position": 164,
+   "caption": "Widget board showing a card being dragged across the screen with a delete target below.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp9djhbs6gv94ws31b-sm-c6d4e68b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSHW"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF0E",
+   "position": 165,
+   "caption": "Group widget board showing repositioned card widgets after moving an item.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppgsymsxwa3pdyhn39-sm-ad978b40.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSHW"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF0F",
+   "position": 166,
+   "caption": "Group board adjusting layout positions with rearranged interactive cards.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pprx48rq5ngyrm66pe-sm-51825a98.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSHW"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF0G",
+   "position": 167,
+   "caption": "Rearranged group board with cards for a mini-game, movie poll, and dinner prompt.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pprzp5wx9y6m0f65s4-sm-c0f82831.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF0H",
+   "position": 168,
+   "caption": "Chat conversation with an open keyboard and message input field.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp56n3krc446kktt9t-sm-06049e66.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSES"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF0J",
+   "position": 169,
+   "caption": "Chat conversation displaying a sent message with an open keyboard.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppd4z64sqmkxfz7zej-sm-5cf266d1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF0K",
+   "position": 170,
+   "caption": "Chat screen with an action sheet prompt to choose Camera or Photo Library.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppd3mkmrj2fp4rc6zw-sm-800c8fad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSJK"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF0M",
+   "position": 171,
+   "caption": "Photo gallery grid showing images and videos for selection.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp4tdvemjt8xykbhad-sm-3e7ce967.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF0N",
+   "position": 172,
+   "caption": "Chat screen displaying a sent photo message with an active keyboard.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppp22s95xsvc7xdggn-sm-e11172ae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF0P",
+   "position": 173,
+   "caption": "Chat screen with an open GIF selector and search bar.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp9fk3e1j4v4n1kprv-sm-b01e468c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF0Q",
+   "position": 174,
+   "caption": "Searching for GIFs with an active keyboard and search results grid.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp3r3g0a0wg2v1sph8-sm-66a84b89.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF0R",
+   "position": 175,
+   "caption": "Chat conversation showing sent text, photo, and GIF messages.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp6z9vrjtjj0t6ayvz-sm-8012b57b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSES"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF0S",
+   "position": 176,
+   "caption": "Chat thread showing shared photo, animated sticker, and an audio recording in progress.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppydt9tckfk52mag1y-sm-d6a3dfaa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSJ4"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF0T",
+   "position": 177,
+   "caption": "Chat thread displaying shared photo, GIF, and a voice recording bubble.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppf99svesa34c6wf9r-sm-d1259c4a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF0V",
+   "position": 178,
+   "caption": "Chat conversation showing sent media and an incoming text message.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppmc3btxbead0xwjcs-sm-2d50ef06.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF0W",
+   "position": 179,
+   "caption": "Chat conversation showing photo, GIF, audio message, and incoming replies.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp73zywemzmadkpwvb-sm-05f68302.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF0X",
+   "position": 180,
+   "caption": "Group profile modal showing score, action buttons, and joined groups list.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppvxd4wbg6ff231db9-sm-25f1470c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEW",
+    "01M4YAQY86RV15AGB8FWMYRSHD"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF0Y",
+   "position": 181,
+   "caption": "Group profile popup displaying top ranking badge and quick action options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppf94s4eyf972k4trd-sm-ba73aabc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEW",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF0Z",
+   "position": 182,
+   "caption": "Invite modal displaying a group access code and a list of contacts with invite buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppsjh0y6jjzn1c89mr-sm-0fe98c07.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSFF"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF10",
+   "position": 183,
+   "caption": "Leaderboard modal displaying ranking score and a list of leading group scores.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppq3hw2psnfrvzpr71-sm-7f85bbbe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSHE"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF11",
+   "position": 184,
+   "caption": "Empty memories screen showing a date picker carousel and an illustration indicating no memories found.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppk54fejxcpr7j9ytd-sm-af01114c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF12",
+   "position": 185,
+   "caption": "Memories overview for a selected date showing a daily recap card and activity message logs.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppdt013neep1baz5k3-sm-89368d90.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF13",
+   "position": 186,
+   "caption": "Daily recap detail page highlighting activity summaries, member avatars, and title badges.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pppm5y2k8bvwyhe0za-sm-30026f1a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF14",
+   "position": 187,
+   "caption": "Daily activity timeline detailing logged notes, score updates, and shared todo items.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppwjj38tag0fw9yvjj-sm-8598a081.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF15",
+   "position": 188,
+   "caption": "Chat conversation history within memories showing shared photos, animated GIFs, and messages.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp45d1247tkq4q3rg3-sm-b2e74752.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF16",
+   "position": 189,
+   "caption": "Shared home screen grid featuring interactive widgets for notes, pet, photo album, and polls.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp8atnbyeejk1ydawf-sm-a2b3512d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF17",
+   "position": 190,
+   "caption": "Invite code entry input screen with a software keyboard and disabled submission button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp6vc7j1ry3pqzb7vb-sm-e9124684.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFH"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF18",
+   "position": 191,
+   "caption": "Filled invite code screen showing target group name and an active join button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppqwq8z654b1039wb9-sm-5a2a56e2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFH"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF19",
+   "position": 192,
+   "caption": "Empty state welcoming the user to add their first widget magnet with preset options.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp78ndgkf30h8yyt13-sm-2e79e71a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF1A",
+   "position": 193,
+   "caption": "Settings card overlay displaying member list and options to customize or leave.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppa6tgxj9977kpy0j2-sm-2cd71133.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEW"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF1B",
+   "position": 194,
+   "caption": "Group settings modal with a user options dropdown menu showing Nickname and Kick options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppweq0dnf8t45a97kg-sm-8daed800.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF1C",
+   "position": 195,
+   "caption": "Form to set a member nickname with an avatar, text input, and an active software keyboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppm56310rk87he8j1z-sm-d1b82368.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF1D",
+   "position": 196,
+   "caption": "Nickname input screen with text entered, save button, and open keyboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppgvda5k2m4dhwbcf9-sm-5caa25c7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF1E",
+   "position": 197,
+   "caption": "Nickname entry screen with entered text, a save button, and an onscreen keyboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp9akpk8z0zf4z2vwr-sm-d24ca568.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF1F",
+   "position": 198,
+   "caption": "Settings screen displaying member list and customization options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppe9q92t077n9e2rns-sm-833b4998.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF1G",
+   "position": 199,
+   "caption": "Confirmation alert dialog asking to kick a member from the group.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppswahpdf96pb07h80-sm-b2ddf176.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M8E74AAN6V83DG2YA92HSF1H",
+   "position": 200,
+   "caption": "Group settings screen showing the updated member list after removing a user.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppw3vxnkytngvvsfxz-sm-a93c5cdb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8E78WB8PY55ZJE1D2409QWK",
+   "position": 201,
+   "caption": "Stock photo selection grid displaying various images to choose as an icon.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppjykq5j2xgy1temrf-sm-aef63c05.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8E78WB8PY55ZJE1D2409QWM",
+   "position": 202,
+   "caption": "Home dashboard with widgets for health, doodles, map location, album, and to-do list.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppfsxrydyx82srh8hk-sm-d9632f20.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M8E78WB8PY55ZJE1D2409QWN",
+   "position": 203,
+   "caption": "Notification settings modal over home screen with segmented controls and toggle switches.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp5d1a2j0qksbkhqfe-sm-6d7fb12c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M8E78WB8PY55ZJE1D2409QWP",
+   "position": 204,
+   "caption": "Notification settings popup with Smart alert mode selected in a segmented control.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppg3q1e3ysahzf4qn1-sm-d460715e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M8E78WB8PY55ZJE1D2409QWQ",
+   "position": 205,
+   "caption": "Notification preferences dialog with Morning Summary toggle switched off.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppwa22j5yky6ksyv3g-sm-98f8dbf4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M8E78WB8PY55ZJE1D2409QWR",
+   "position": 206,
+   "caption": "Group settings modal with member list and options for renaming, icon, and leaving.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp20vj5taqfgkw44zb-sm-9459b575.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEW"
+   ]
+  },
+  {
+   "id": "01M8E78WB8PY55ZJE1D2409QWS",
+   "position": 207,
+   "caption": "Confirmation alert asking if the user is sure they want to leave the group.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppr5fdma4r0tsyvhna-sm-def10d90.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M8E78WB8PY55ZJE1D2409QWT",
+   "position": 208,
+   "caption": "Account profile and settings menu with personal info, toggles for notifications, and support links.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppat7d8zbt7vk90y5p-sm-3a6ff92a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8E78WB8PY55ZJE1D2409QWV",
+   "position": 209,
+   "caption": "Settings screen showing account management options including log out and delete account.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp4nptzag67h41aea8-sm-039e7c6e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M8E78WB8PY55ZJE1D2409QWW",
+   "position": 210,
+   "caption": "App icon selection sheet displaying a grid of custom 3D and illustrated icon options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppaha5bjvxcm2vtkec-sm-044e4165.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8E78WB8PY55ZJE1D2409QWX",
+   "position": 211,
+   "caption": "Scrolled app icon selection sheet displaying additional 3D icon choices.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppsnkg2fxm0n4fpeh7-sm-17bcc3ce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8E78WB8PY55ZJE1D2409QWY",
+   "position": 212,
+   "caption": "System alert dialog confirming that the app icon has been successfully changed.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppxx6pw9ktx1qcfmev-sm-559bf766.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M8E78WB8PY55ZJE1D2409QWZ",
+   "position": 213,
+   "caption": "App icon picker sheet showing the newly selected custom icon highlighted with a border.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppjt1z9x5abz62dgvf-sm-20bf0f4c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M8E78WB8PY55ZJE1D2409QX0",
+   "position": 214,
+   "caption": "Photo widgets in various sizes displaying landscape pictures shared by friends.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppq2qy69bw4jf12h3a-sm-c6494ebd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  },
+  {
+   "id": "01M8E78WB8PY55ZJE1D2409QX1",
+   "position": 215,
+   "caption": "Note widgets in three sizes displaying a dinner question and food response.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppqdbjrpb67h8dn81n-sm-a1e54957.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHK",
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  },
+  {
+   "id": "01M8E78WB8PY55ZJE1D2409QX2",
+   "position": 216,
+   "caption": "To-do list widgets in three sizes showing checklist items with checked boxes.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/pp9fffvxme3t1tna2e-sm-aec36184.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  },
+  {
+   "id": "01M8E78WB8PY55ZJE1D2409QX3",
+   "position": 217,
+   "caption": "Drawing widgets in two sizes displaying a hand-drawn sketch sent by a friend.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppnfggqr8cqx4wcj7t-sm-7877add1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSFB",
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  },
+  {
+   "id": "01M8E78WB8PY55ZJE1D2409QX4",
+   "position": 218,
+   "caption": "Illustrated character widgets in three sizes featuring a blue creature in a landscape.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M8E56DFZ1NWTN9EFQR2JXGMW/ppjmx051bamyzvmwxd-sm-275ba574.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSJC"
+   ]
+  }
+ ]
+}

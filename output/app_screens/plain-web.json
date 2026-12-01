@@ -1,0 +1,4509 @@
+{
+ "slug": "plain-web",
+ "name": "Plain",
+ "platform": "web",
+ "pixlpin_url": "https://pixlpin.com/apps/plain-web",
+ "screen_count": 332,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0970",
+   "position": 1,
+   "caption": "Marketing homepage hero with a large green headline, demo and trial buttons, and a product preview below.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp406hr88nj8c665bn-sm-cbd963cd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0971",
+   "position": 2,
+   "caption": "Split-layout free trial signup form asking for a work email and referral source beside a benefits list.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppt58p77wsp8fqaskr-sm-546bd7de.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0972",
+   "position": 3,
+   "caption": "Free trial signup form filled with a blurred email and \"social media\" as the referral source.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp6gxp4ft3vk5qqxwm-sm-b1963cd7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0973",
+   "position": 4,
+   "caption": "Centered sign up card with a Continue with Google button and a sign in link.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pprhngnqecqhsgp8pp-sm-fba0e3b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0974",
+   "position": 5,
+   "caption": "Empty state saying there are no active workspaces, with a button to create a new workspace.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppjxq4p2hh2phf7myf-sm-0c37ecfc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0975",
+   "position": 6,
+   "caption": "Workspace naming form with empty public name and internal name fields and a save and continue button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pph9j7qamrt0j1hw0q-sm-1e53e1bf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0976",
+   "position": 7,
+   "caption": "Workspace naming form filled in with a blurred public name and \"Product Design\" as the internal name.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppc3afadqk7g50h64h-sm-1f319049.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0977",
+   "position": 8,
+   "caption": "Empty support inbox with a getting started checklist of setup cards and a feature announcement popover.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppp50nt683j0m73404-sm-d4b57eea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0978",
+   "position": 9,
+   "caption": "Support inbox with an empty thread list and a getting-started card to connect a channel, add integrations or read docs.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppe8xdv1xzr2e7335m-sm-e75520ae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M6B04309G4BRAMZKSNX27AGJ"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0979",
+   "position": 10,
+   "caption": "Slack authorization page asking to allow access, with a workspace selector and a list of app permissions.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppw36r71dm25199zy8-sm-1c490fd8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E097A",
+   "position": 11,
+   "caption": "Support inbox showing an empty thread list with an inbox zero message.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp3hyv1mg84pqjv2tx-sm-63ad4082.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E097B",
+   "position": 12,
+   "caption": "Empty personal thread queue with an inbox icon, explanation text and a set up your queue button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppn4zsfjyzz5grwdz4-sm-7da60fef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E097C",
+   "position": 13,
+   "caption": "Task list with My tasks, All tasks and Done tabs, two tracking tasks with checkboxes and assignees.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pptbnqcym9k8c8pa7n-sm-229e3573.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E097D",
+   "position": 14,
+   "caption": "Unassigned support threads listed by customer with subject, preview message and time received.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp39esszgxr945a86y-sm-cadc7877.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF0"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E097E",
+   "position": 15,
+   "caption": "Empty saved views page with a no saved views message and Create view buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp7112az5rh86zvjdp-sm-d0677fc0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E097F",
+   "position": 16,
+   "caption": "Empty companies table with ARR and account owner columns, a search field and a Create company button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp1fzzj9fj55a36wgq-sm-78560017.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E097G",
+   "position": 17,
+   "caption": "Support threads grouped under no labels, with priority, time received and a manage labels option.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppw95h96z9xt0ta9h7-sm-a63763c4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSF0"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E097H",
+   "position": 18,
+   "caption": "Support inbox listing four customer threads under a Todo filter, with a sidebar of views and channels.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppmsq1qzqfvbhy92wn-sm-00866b65.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M6B04309G4BRAMZKSNX27AGW"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E097J",
+   "position": 19,
+   "caption": "Support inbox with the All threads menu expanded into status filters like First response and Waiting.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppsenhcwb1xv4p8438-sm-13bc6d4f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSDE",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJH",
+    "01M4YAQY86RV15AGB8FWMYRSJJ",
+    "01M6B04309G4BRAMZKSNX27AGP",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E097K",
+   "position": 20,
+   "caption": "Three-column support ticket view with thread list, customer email, AI summary and ticket details panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppbwhqt76yn069mkfq-sm-7c9e2264.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M6B04309G4BRAMZKSNX27AGX",
+    "01M6B04309G4BRAMZKSNX27AH3"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E097M",
+   "position": 21,
+   "caption": "Support ticket detail with customer message, status history, AI summary and a details sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppx24ke3tsrb1wphnd-sm-b7de709f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E097N",
+   "position": 22,
+   "caption": "Support inbox thread list with a filters dropdown listing attributes like assignee, label, priority and channel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppbf3mjxrk9wqmx9b4-sm-db48ec68.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E097P",
+   "position": 23,
+   "caption": "Assignee filter submenu with a search field and checkboxes for users, machine users and inactive assignees.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp7atpj0wgsqdrkghp-sm-c51e3aca.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E097Q",
+   "position": 24,
+   "caption": "Participant filter submenu with Alex checked and a filter chip applied above a single urgent thread.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppxh9sdf3art02qad0-sm-52df39ae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E097R",
+   "position": 25,
+   "caption": "Priority filter submenu listing urgent, high, normal and low options beside an applied assignee filter.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppbfpqs0qfbxj5whvb-sm-9e02d3ba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E097S",
+   "position": 26,
+   "caption": "Urgent priority checked in a filter submenu, adding a second filter chip with a match-all toggle.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppt0k0hrfrzd39zmr2-sm-066abd10.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E097T",
+   "position": 27,
+   "caption": "Created-at filter opening a month calendar picker beside the filters menu in a support inbox.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pphjwbkbczdrp5t5k6-sm-e578d767.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E097V",
+   "position": 28,
+   "caption": "Calendar picker with June 5 selected, adding date-range filter chips to the thread list.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppx4grqmqfnenz9cxp-sm-355f152c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E097W",
+   "position": 29,
+   "caption": "Support thread list narrowed to one urgent thread under a row of assignee, priority and date filter chips.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppkdv9cxcyfxe65na0-sm-17352b9c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E097X",
+   "position": 30,
+   "caption": "Support thread list in table view with a display popover for group by, sort by and properties.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppmqx5k48bf8fw87z2-sm-53cd32dc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E097Y",
+   "position": 31,
+   "caption": "Support threads shown as a kanban board by status, with the display popover set to board view.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppbafs7pnd6jy5yj0w-sm-c6baba4c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M6B04309G4BRAMZKSNX27AGQ",
+    "01M6B04309G4BRAMZKSNX27AH1"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E097Z",
+   "position": 32,
+   "caption": "Ticket board with a group-by dropdown listing priority, status, company, label, tier and assignee.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp7mggnbrvd0kcpv1p-sm-c6ae0ff1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK",
+    "01M6B04309G4BRAMZKSNX27AH1"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0980",
+   "position": 33,
+   "caption": "Support ticket board grouped into urgent, high and normal priority columns with the display popover open.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppbrps0230npdngmk1-sm-921bc2ce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M6B04309G4BRAMZKSNX27AGQ",
+    "01M6B04309G4BRAMZKSNX27AH1"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0981",
+   "position": 34,
+   "caption": "Properties popover with toggles for which thread fields appear on support board cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppyrw5bkcnaz92gjvz-sm-628769dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M6B04309G4BRAMZKSNX27AGQ",
+    "01M6B04309G4BRAMZKSNX27AH1"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0982",
+   "position": 35,
+   "caption": "Properties popover with several fields switched off, and board cards now showing only titles.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pphcrxcnf52kdx6jwt-sm-4330859d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M6B04309G4BRAMZKSNX27AGQ",
+    "01M6B04309G4BRAMZKSNX27AH1"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0983",
+   "position": 36,
+   "caption": "Support threads on a kanban board grouped by priority, with compact cards showing only titles.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppwzrf2phxacbpw0qr-sm-358284f5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M6B04309G4BRAMZKSNX27AH1"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0984",
+   "position": 37,
+   "caption": "Support thread view with a dropdown menu offering to copy the thread reference, ID or link.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppdva41ks5bhspxjbh-sm-9497912f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSHZ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0985",
+   "position": 38,
+   "caption": "Support thread view with a dark toast confirming the thread link was copied.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppxm1024dqh5d3kdh9-sm-30ed41a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSES"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0986",
+   "position": 39,
+   "caption": "Support thread with the AI summary collapsed into a single line below the activity log.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppmm6b3hzdj5h7t6f1-sm-9a3d6705.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0987",
+   "position": 40,
+   "caption": "Three-pane support inbox with a thread list, an email conversation with an empty reply box, and thread details.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp4fhyytkqffb7m66w-sm-ef96a0ce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0988",
+   "position": 41,
+   "caption": "Email reply composer opened with To and Cc fields under a support thread's activity history.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp5etkkznb2ny3nppj-sm-9d7eb8c4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0989",
+   "position": 42,
+   "caption": "Email reply composer with a recipient added to the Cc field in a support ticket thread.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppcxbgjyf4a0n7n8am-sm-e814ebdf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E098A",
+   "position": 43,
+   "caption": "Reply composer filled with a subject and a long apology message to a customer about a delayed order.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppd3192pf5545xazra-sm-0e6a6ca7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E098B",
+   "position": 44,
+   "caption": "Edited email reply with a tracking link code block and attached PDF and image files ready to send.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pprw08b1cnw77gwnp7-sm-0dda9e2c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSF0"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E098C",
+   "position": 45,
+   "caption": "Sent email reply with attachments shown in the thread, and the status changed to waiting for customer.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppvp4cwebhe12qfrnw-sm-c829b467.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E098D",
+   "position": 46,
+   "caption": "Snippets popover over the reply composer listing saved reply templates and a new snippet option.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppx69y6q8b8pc47c29-sm-59c3b560.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M6B04309G4BRAMZKSNX27AGH"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E098E",
+   "position": 47,
+   "caption": "Reply composer with a tracking link snippet inserted into the middle of the email message.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp1pbvc77jzcnprg7b-sm-d243f269.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF0"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E098F",
+   "position": 48,
+   "caption": "Support inbox with an email reply composer showing an attached PDF file and image thumbnail above the toolbar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppvb335ew53q56adm0-sm-7107dcdd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E098G",
+   "position": 49,
+   "caption": "Email reply composer in a support thread with one sentence highlighted for formatting.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp4ybak1z8ztgbhymh-sm-bed3bdb6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E098H",
+   "position": 50,
+   "caption": "Support email composer with selected text and a formatting toolbar for bold, italic, lists, link and code.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppwz0ymh6zxjy5mv8a-sm-a5adfd32.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E098J",
+   "position": 51,
+   "caption": "Email reply with a bolded line and highlighted placeholder link while the formatting toolbar stays open.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppj2t09pyxngge9433-sm-efaca39c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E098K",
+   "position": 52,
+   "caption": "Support email reply with a bold heading and a tracking link placeholder formatted as a dark code block.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppcsm6ctr2myp2hj9x-sm-96bffcb3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E098M",
+   "position": 53,
+   "caption": "Email reply composer with a slash typed at the end of the message to call an AI command.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp3srvea6wkamwe1y7-sm-56145f20.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E098N",
+   "position": 54,
+   "caption": "Email reply composer with a \"/make it shorter\" AI prompt typed below the message.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppqjwhn3y4317avemm-sm-2d7d2a30.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E098P",
+   "position": 55,
+   "caption": "Three-column support inbox with an email thread and an empty yellow internal note composer.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppcng53hvte62rqt5x-sm-20f43bed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E098Q",
+   "position": 56,
+   "caption": "Support thread with an internal note typed into the yellow composer, ready to submit.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pps2nnhqbv1rfbyw1d-sm-52642885.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E098R",
+   "position": 57,
+   "caption": "Support thread timeline showing a newly added yellow internal note hidden from the customer.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp0h23ne6q1dzrvww8-sm-56c4066b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSHB"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E098S",
+   "position": 58,
+   "caption": "Support thread with an AI assistant side panel offering suggested prompts and a message box.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppzxjwf4fvnz9s76kf-sm-148f12a2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E098T",
+   "position": 59,
+   "caption": "AI assistant panel thinking after a question about how to resolve the open support thread.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp9gtjzemx985nah1k-sm-2a9f29ad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E098V",
+   "position": 60,
+   "caption": "AI assistant panel with a detailed answer outlining the thread problem and next steps to take.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppv2n09whbfe8t686a-sm-1f6c51b0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E098W",
+   "position": 61,
+   "caption": "Support inbox with a customer email thread, AI summary card and ticket details sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppthrvb1v3vzphp0b9-sm-53f19823.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSF0"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E098X",
+   "position": 62,
+   "caption": "Support inbox with a thread open and a more-actions menu offering merge, lock and copy as markdown.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pphtp1107b1gge0bk0-sm-b1bb8df3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E098Y",
+   "position": 63,
+   "caption": "Merge threads dialog with a parent thread picker, the child thread and a note on what will happen.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppdvj3k1px3tbwymxp-sm-756f0d84.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFH",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E098Z",
+   "position": 64,
+   "caption": "Merge threads dialog with a parent ticket chosen and the merge button enabled.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppx2dqgv5k4kqagxrv-sm-016825b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFH"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0990",
+   "position": 65,
+   "caption": "Merged support thread marked as ignored, with an activity log and a link to the parent thread.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp3k3vqmq140504ach-sm-76b3bcc5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0991",
+   "position": 66,
+   "caption": "Lock thread dialog warning that locking can't be undone, with cancel and a red lock button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppft79x1s30qdna28r-sm-6c5d94a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0992",
+   "position": 67,
+   "caption": "Support thread marked done and locked, with a success toast and a locked banner in the timeline.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp2reer11kb9wmtfpv-sm-c58656fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF0"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0993",
+   "position": 68,
+   "caption": "Support thread with a searchable status dropdown listing states from needs response to done.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppb02dhn1kvajhvrr9-sm-4aa3c311.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGH"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0994",
+   "position": 69,
+   "caption": "Support thread after the status changed to done, with a green done banner and updated details panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp04jrrhcx79sjnqf1-sm-7071a6b5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF0"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0995",
+   "position": 70,
+   "caption": "Three-pane support inbox with a priority dropdown open in the thread details panel showing Urgent to Low.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppc7xjx373rh21g4b8-sm-89cefba1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0996",
+   "position": 71,
+   "caption": "Support thread with priority set to Urgent, shown in the thread list, details panel and activity log.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pptj3nkn4cnvvqmxpw-sm-b2425269.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0997",
+   "position": 72,
+   "caption": "Labels dropdown with search and checkbox options opened from a support thread's details panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppz393pgqnaxagr704-sm-c9572884.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0998",
+   "position": 73,
+   "caption": "Labels dropdown with Project and Brand Kit checked, and the chosen labels shown on the support thread.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp7t19acz1jqsf5dn7-sm-22cb40db.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E0999",
+   "position": 74,
+   "caption": "Support thread details with Project and Brand Kit labels added, next to the activity log and thread list.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppd3sbh25b1ba8fqvp-sm-fc468b8b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E099A",
+   "position": 75,
+   "caption": "Filtered thread list and ticket details showing a VIP thread tier added to the support thread.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppmqefd3fd47j8v6j7-sm-478f04ab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E099B",
+   "position": 76,
+   "caption": "Support thread timeline with a link task side panel searching tasks and an option to create a new task.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp5df0efeyrytdswae-sm-2683d3b8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E099C",
+   "position": 77,
+   "caption": "Support thread detail with sidebar showing status, assignee, labels and a newly linked task.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp3grh21f871t32ypf-sm-336113f3.webp",
+   "large": null,
+   "terms": [
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E099D",
+   "position": 78,
+   "caption": "Hover card previewing a linked task with its description, assignee and related threads.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppqjfpe2z2c4n4a5a4-sm-cdc8abd8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E099E",
+   "position": 79,
+   "caption": "Customer sidebar with a menu option to add a company to the thread's customer.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppvn2w52g5ws8ztt84-sm-3d1510a5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E099F",
+   "position": 80,
+   "caption": "Company submenu with a search field, create new company option and an existing company.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pppf1yqd80wcdwg116-sm-ed1545f7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E099G",
+   "position": 81,
+   "caption": "Confirmation dialog warning that the customer's email domain does not match the company domain.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp6m8fc4fq0828xsa8-sm-1ba8839a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E099H",
+   "position": 82,
+   "caption": "Support thread sidebar showing the added company with account owner, tier, Slack channels and domain.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppemygt8jntqt915aw-sm-49f03c0d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEW"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E099J",
+   "position": 83,
+   "caption": "Support thread view with a customer actions menu open showing rename, copy ID, delete and mark as spam.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp7afypk3g9t4recht-sm-8989594a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E099K",
+   "position": 84,
+   "caption": "Rename customer dialog with a full name field prefilled with the current name over a dimmed thread.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp9dcz8ypvczstr6hf-sm-c0170a60.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E099M",
+   "position": 85,
+   "caption": "Rename customer dialog with a new full name typed in and Save and Cancel buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppwyhzm50yxw5hdvkf-sm-7caabbfb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E099N",
+   "position": 86,
+   "caption": "Support thread with a dark Customer renamed toast and the updated name shown in the customer sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pptaep5zr9bvd68v44-sm-ee282649.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSES"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E099P",
+   "position": 87,
+   "caption": "Change customer dialog with a customer picker field over a support thread view.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp3qvrenvqxfkxzd4j-sm-95281617.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E099Q",
+   "position": 88,
+   "caption": "Change customer dialog with an open dropdown showing an empty customer search field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppw26hhr1073vs1sm6-sm-f6aea584.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E099R",
+   "position": 89,
+   "caption": "Customer search dropdown in a dialog showing a matching result for a typed name.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp4ej4v8ha8rgwdzrr-sm-3377eca3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E099S",
+   "position": 90,
+   "caption": "Change customer dialog with a selected customer and a confirm button over a thread.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppxy7xmg3zxgdxtnt4-sm-73ef2aa9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E099T",
+   "position": 91,
+   "caption": "Support thread with activity log, customer details panel and a toast confirming the customer update.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pper7gyqz72qdscj14-sm-9dff0072.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSES"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E099V",
+   "position": 92,
+   "caption": "Empty search page with a hint card for finding threads, customers and companies beside a sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppd4dvsp3qm3vvx7bm-sm-bd6a06f7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E099W",
+   "position": 93,
+   "caption": "Search results grouped into threads and customers for a typed name, with a sidebar inbox.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp7eqwe1kj8kzx991q-sm-fb047b36.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E099X",
+   "position": 94,
+   "caption": "Empty new task dialog with title, description, assignee, company and thread options over a threads inbox.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppjqv7r76ap2c2vzaz-sm-e3cd076f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E099Y",
+   "position": 95,
+   "caption": "Task dialog filled with an order tracking title and a description about a frustrated client.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp3tkx44k07yrvepxy-sm-05b41d46.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E099Z",
+   "position": 96,
+   "caption": "Task dialog with an assignee dropdown showing a search field and the current user to select.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pptxwvn5jr7xpv12b4-sm-4ffdbda6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E09A0",
+   "position": 97,
+   "caption": "Task dialog with title and description filled in, now showing the task assigned to the user.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppqgw19jkm678g5gk1-sm-ab59a6cd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E09A1",
+   "position": 98,
+   "caption": "Task dialog with a thread search dropdown listing support threads to link with checkboxes.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pph3djb4ykc75qpf2k-sm-15840cd9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E09A2",
+   "position": 99,
+   "caption": "Completed task dialog with assignee and a linked tracking order thread, ready to create.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppmxb102c9846cpj27-sm-1ba611d5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8F5MQ7MMEHC058D2E09A3",
+   "position": 100,
+   "caption": "Support threads inbox with an empty personal queue and a toast confirming the task was created.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp951v96rxdt6t0rta-sm-edd87baa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM1Y",
+   "position": 101,
+   "caption": "Side drawer with form fields to create a new customer support thread.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp0rvz921dax0nmhfq-sm-0082eb6c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJN",
+    "01M6B04309G4BRAMZKSNX27AGW"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM1Z",
+   "position": 102,
+   "caption": "Drawer form displaying an open customer search input field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pptp15599zf94mmmp9-sm-83afe7f7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM20",
+   "position": 103,
+   "caption": "Customer search dropdown showing a matching user result.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppbm28bvdqxbtdcgek-sm-400466ee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJN",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM21",
+   "position": 104,
+   "caption": "Thread creation drawer with a selected customer and empty title field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppag3m09msyf6c2k63-sm-66ac5110.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM22",
+   "position": 105,
+   "caption": "Filled thread creation drawer with title entered and active submit button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp7fj3zdsstnhqs474-sm-8544c500.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJN",
+    "01M6B04309G4BRAMZKSNX27AGN"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM23",
+   "position": 106,
+   "caption": "Support inbox showing a list of customer threads with statuses.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp2k8eg61w20jvwmg5-sm-5c1bd47e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M6B04309G4BRAMZKSNX27AGW"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM24",
+   "position": 107,
+   "caption": "Multi-panel detail workspace for a newly created customer support thread.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppscz72hrykrpystf0-sm-44adac29.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM25",
+   "position": 108,
+   "caption": "Task list with My tasks, All tasks and Done tabs beside a side panel showing the selected task's details.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp2r2dckqqw4epzj3c-sm-173f3f4e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSJN",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM26",
+   "position": 109,
+   "caption": "Support thread with an activity log, AI summary, next-step task and a details sidebar of status and links.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppjj6h10h6netst1bz-sm-a26942b0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM27",
+   "position": 110,
+   "caption": "Done tab of the task list showing a completed task, with its details panel showing Done status.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pph3v1wrxfd4ztq2nc-sm-5ca685a5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM28",
+   "position": 111,
+   "caption": "Task list with an open more-options menu on a task row offering a Delete task action.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pptgnvrme3r7zcbad2-sm-0e7e3300.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM29",
+   "position": 112,
+   "caption": "Confirmation dialog asking whether to delete a task, with Cancel and a red Delete task button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp2ckmhdc167wy9kgj-sm-253aa888.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM2A",
+   "position": 113,
+   "caption": "Task list with one remaining task and a dark toast confirming the task was deleted.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppepk14w6xq9nwhd04-sm-12bc3872.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF1"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM2B",
+   "position": 114,
+   "caption": "List of saved views with a search field, favorite stars, owner avatars and a Create view button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp3e2v363brmgjjmb6-sm-97bccf4f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM2C",
+   "position": 115,
+   "caption": "New unsaved view of support threads with filter and display options plus Cancel and Save view buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp2wx6dbh6aqb2gf1v-sm-111c55eb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM2D",
+   "position": 116,
+   "caption": "Support thread list with a named custom view being set up, ready to save with Save view.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppr7n552w2agk57rg3-sm-3f3f33af.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM2E",
+   "position": 117,
+   "caption": "Views page listing a saved custom view with its owner, a search field and a Create view button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppwtcasar88g8129cn-sm-7e354f96.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM2F",
+   "position": 118,
+   "caption": "Views list with a Favorites section added to the sidebar after starring a saved view.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp4h3vvnjmbexhsp6a-sm-4df64d48.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFD",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM2G",
+   "position": 119,
+   "caption": "Companies table with ARR and account owner columns, filter tabs, search and a Create company button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppgm706z665pdw3d68-sm-8127c5c1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJJ",
+    "01M6B04309G4BRAMZKSNX27AGW"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM2H",
+   "position": 120,
+   "caption": "Create company side panel with empty company name and domain fields over the companies list.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp8xdaxp96a3exf3n4-sm-503d8074.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM2J",
+   "position": 121,
+   "caption": "Create company side panel with the company name and domain fields filled in, ready to submit.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppns5erpe9c4vbdy8z-sm-ba314cf8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM2K",
+   "position": 122,
+   "caption": "New company page with tabs for threads and tasks, an empty threads message and a details side panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pph5348d2vcqs12pp8-sm-55c50aa6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEW"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM2M",
+   "position": 123,
+   "caption": "Company details view displaying active support threads, customer info, and metadata sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppmkbcer2a6ej8z6m8-sm-b34ef3d1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM2N",
+   "position": 124,
+   "caption": "People tab in company details listing associated customer contacts and accounts.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp58nmy64nxt41vpfm-sm-06eaee47.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM2P",
+   "position": 125,
+   "caption": "Company details pane displaying updated contract value, account owner, and VIP tier.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp6gkr7864s1s3yj61-sm-6c5e6c6d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM2Q",
+   "position": 126,
+   "caption": "Slack channel search dialog overlaying company details view.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp50nkd14h8g79ynmj-sm-ff62f0ff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM2R",
+   "position": 127,
+   "caption": "Company support view showing updated details and ticket list.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppdgv0ymf53hppnvd5-sm-402b581f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM2S",
+   "position": 128,
+   "caption": "Empty state for workflows with an option to create a new automation.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppykypb42g3k86azpk-sm-4daf1d5a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM2T",
+   "position": 129,
+   "caption": "Workflows table listing automated support processes with status and trigger info.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp778acbzghryckaze-sm-571c14f7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M6B04309G4BRAMZKSNX27AGW"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM2V",
+   "position": 130,
+   "caption": "Empty workflow canvas with a Start block and a side panel listing logic and action blocks to add.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppqretj9qj8s6wace9-sm-a478de6e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM2W",
+   "position": 131,
+   "caption": "Named workflow canvas with a manual Start trigger and a block library panel on the right.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp70t8kpwa38gy30mj-sm-a715c9d3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM2X",
+   "position": 132,
+   "caption": "Workflow canvas with Start, If/else, Apply labels and Send message blocks placed but not yet connected.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppp6jcfr77y94f5xhe-sm-65088616.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM2Y",
+   "position": 133,
+   "caption": "Workflow canvas with blocks being linked by curved connector lines between Start, If/else and actions.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppy7ec3qdrxhwk061a-sm-55ff5f59.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGW",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM2Z",
+   "position": 134,
+   "caption": "Arranged workflow with an If/else branch leading to Apply labels and Send message blocks on a dotted canvas.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppcnp180bxae67yw31-sm-af7663cc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM30",
+   "position": 135,
+   "caption": "Completed workflow on the canvas with a dark 'Workflow created' toast at the top right.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppe1b1ajva09eczpf7-sm-11111a52.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM31",
+   "position": 136,
+   "caption": "Workflow canvas with an if/else block and a side panel to configure a label condition.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppk6xr3qvvhp3hefy2-sm-c9628b9c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM32",
+   "position": 137,
+   "caption": "Workflow canvas with an if/else block set to a support email condition in the configuration panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp5wmjwa8ne175e28n-sm-0f4a8077.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM33",
+   "position": 138,
+   "caption": "If/else workflow block with a support email condition and an entered email value in the side panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp2tmyd2wm21e206hk-sm-b6256874.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM34",
+   "position": 139,
+   "caption": "Workflow canvas with a side panel listing logic and action blocks to add, with a search field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppaepk30wsm00qya4k-sm-31a34b89.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM35",
+   "position": 140,
+   "caption": "New apply labels block on a workflow canvas with an empty add labels configuration panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppy65ajmbdw775wnr4-sm-93a55f59.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM36",
+   "position": 141,
+   "caption": "Apply labels workflow block with a Project label added in the action configuration panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp7rerhff7tgq0vzjk-sm-5332f589.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM37",
+   "position": 142,
+   "caption": "Workflow with if/else and apply labels blocks beside a searchable list of blocks to add.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppqnvcrnpymz14w45p-sm-1ef95692.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM38",
+   "position": 143,
+   "caption": "Workflows table with an open context menu showing options to copy ID, publish, or delete.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppstvf9182stm7r4q8-sm-a239f1c5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM39",
+   "position": 144,
+   "caption": "Workflows list displaying a toast confirmation banner reading Workflow deleted.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp4bzdtr5dqbyjb81k-sm-abc25013.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM3A",
+   "position": 145,
+   "caption": "Plain AI overview dashboard showing thread participation metrics and knowledge sources.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppgafz3amnwhas47rx-sm-b7051e57.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM3B",
+   "position": 146,
+   "caption": "Introduction card for the Ari AI agent with preview chat bubbles and a Get started button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppwjpza1ydgbyzmrnp-sm-295b3465.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM3C",
+   "position": 147,
+   "caption": "Sidekick AI configuration page with custom instructions text field and beta information banner.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pppaet7kgvdvh2kacs-sm-f99829dc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM3D",
+   "position": 148,
+   "caption": "Knowledge sources settings with inputs for help centers, sitemaps, and individual URLs.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppr09y72ywf03t0f2f-sm-0820357f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM3E",
+   "position": 149,
+   "caption": "Tone of voice settings displaying cards for empathy, language, formality, personality, and warmth.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppc8xbf070azyqka57-sm-235b1a67.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM3F",
+   "position": 150,
+   "caption": "Ask Cursor integration settings with an upgrade plan prompt card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp1fwvq9c2dkpjfspg-sm-1ec2521c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM3G",
+   "position": 151,
+   "caption": "AI agent overview with thread participation donut chart, handoff breakdown and knowledge source list.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp6q59as62vqat8b0z-sm-0e9c1159.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM3H",
+   "position": 152,
+   "caption": "AI agent activity page with handoff stats, status filter tabs and a list of customer support threads.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppjk9ye7dpqvh2g1eq-sm-b8bd4fc7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM3J",
+   "position": 153,
+   "caption": "AI overview dashboard with an overflow menu open showing a Disable Plain AI option.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pppcrzvc24kk433674-sm-f87d6c86.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM3K",
+   "position": 154,
+   "caption": "Confirmation dialog warning that disabling AI turns off all AI features, with Cancel and red Disable buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pph8738qxgsraqqhv2-sm-4457252b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM3M",
+   "position": 155,
+   "caption": "Enable AI prompt with a button and feature previews of an AI agent and assistant with sample chats.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppjgnw6e491cwjg1m6-sm-10709f4a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM3N",
+   "position": 156,
+   "caption": "AI agent page showing active status with knowledge sources, assignment workflows and tone rules.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppzvj3t7c4hsmp8gxn-sm-7cdcfe2e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM3P",
+   "position": 157,
+   "caption": "AI agent creation form with public name field, avatar upload and live preview of the agent's message card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppexb85y60pjmqfk9x-sm-fa1701f3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM3Q",
+   "position": 158,
+   "caption": "AI agent creation form with a custom name typed in and the preview card updated to match.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp6ny0tdwhhprqgqnx-sm-2ff3e5a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM3R",
+   "position": 159,
+   "caption": "AI agent setup form with a custom avatar uploaded, a delete option and an updated preview card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppphw4s5w7q78t258a-sm-547e32b7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM3S",
+   "position": 160,
+   "caption": "AI agent status card showing limited knowledge with setup steps for sources, workflows and tone rules.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp1wdzpqf8phfj0hsm-sm-0ac55912.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF1",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM3T",
+   "position": 161,
+   "caption": "AI agent on standby status with three knowledge sources added and workflows and tone still to set up.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppqfn770t68b9x51q7-sm-f8a25e6d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM3V",
+   "position": 162,
+   "caption": "Active AI agent status card with green outline, knowledge sources and one assignment workflow added.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp29j7ahst25m9bqfe-sm-e86111d8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM3W",
+   "position": 163,
+   "caption": "Knowledge sources settings with help center option, sitemap and URL inputs, and empty placeholders.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppbpx18yg9ygn28qzp-sm-cf713f64.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM3X",
+   "position": 164,
+   "caption": "Knowledge sources page with a linked help center listed above empty sitemap and URL sections.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pprgcwan4wtgy2vce5-sm-f791bf58.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM3Y",
+   "position": 165,
+   "caption": "Sitemap URL typed into the input field on a knowledge sources page, ready to add.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppf2qm9947wzfwsbwt-sm-da6ba3aa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM3Z",
+   "position": 166,
+   "caption": "Label dropdown with search and checkboxes opened beside the sitemap input on a knowledge sources page.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp9rfp1jd37xwmxaxq-sm-069aa9c7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM40",
+   "position": 167,
+   "caption": "Sitemap input with Sitemap and Project label chips applied below it before adding.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppmdtdj6f79f3bmxpe-sm-be5923e0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM41",
+   "position": 168,
+   "caption": "Newly added sitemap shown with an indexed check mark, labels and a more menu in knowledge sources.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pppabef1nzammrt80v-sm-68658f65.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM42",
+   "position": 169,
+   "caption": "Knowledge sources with an indexed sitemap and an individual URL listed with added timestamps.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pphwzc7z76amckh6k5-sm-b08d7808.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM43",
+   "position": 170,
+   "caption": "Help center creation form with name, description, subdomain fields, visibility radio options and an AI toggle.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pptqx9jcgmvrmqcsex-sm-6cda777b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM44",
+   "position": 171,
+   "caption": "Help center creation form with a custom subdomain entered and visibility set to everyone.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp8s4jn28tdsfrstg9-sm-161e535d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM45",
+   "position": 172,
+   "caption": "Help center creation form with visibility switched to team-only access and an AI usage toggle on.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppcx0k0tva9sfh528w-sm-113f2ab7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM46",
+   "position": 173,
+   "caption": "AI agent preferences page with appearance preview, public name, avatar upload and an empty assignment workflows list.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp46bvps7qgjy91b8g-sm-684545ba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM47",
+   "position": 174,
+   "caption": "Workflow builder canvas with connected if/else nodes and a side panel listing logic and action blocks to add.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp5yzd4qws6mgffds9-sm-21eb2e24.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM48",
+   "position": 175,
+   "caption": "Workflow canvas with a new assign-to-user node and a configure action panel showing an assignee selector.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppvazxgax3nqk1n3fk-sm-b9e8a23d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM49",
+   "position": 176,
+   "caption": "Workflow action panel with an open assignee dropdown listing people and AI agents with a search field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppsdqj6pf46qxb7741-sm-02ca8912.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM4A",
+   "position": 177,
+   "caption": "Workflow canvas with the assign-to-user node now set to the AI agent in the configure action panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppwvzr0m7ned4qqt67-sm-32170e84.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM4B",
+   "position": 178,
+   "caption": "Workflow canvas with the AI agent assignment node connected after apply labels and the add block panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppatp05jt8styf4f1e-sm-d473cae5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM4C",
+   "position": 179,
+   "caption": "AI agent preferences showing an active status and a new assignment workflow with a toggle switch.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppnxjty8rp67wj4g43-sm-32827e9e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM4D",
+   "position": 180,
+   "caption": "Tone of voice settings with empty Empathy, Language, Formality, Personality and Warmth rule cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppnww6kgcathrvdkcr-sm-8d8fa4f1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM4E",
+   "position": 181,
+   "caption": "Generate rules popover asking to describe the team's tone in an empty text area.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppcr65qf5wq5bb85d6-sm-8447fdb3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM4F",
+   "position": 182,
+   "caption": "Tone description popover filled with a brand voice paragraph and an active Generate rules button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pphefe714nv4w1pykb-sm-9b05a43c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM4G",
+   "position": 183,
+   "caption": "Review of AI-suggested tone rules in cards with Discard all and Apply suggestions actions.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp6znv4gdm6f27pg9f-sm-e638a55b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEG"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM4H",
+   "position": 184,
+   "caption": "Saved tone of voice rules in five editable cards with a Tone rules saved toast at the top.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp4bdywzzpqzgjwwcn-sm-d2258094.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM4J",
+   "position": 185,
+   "caption": "Sidekick AI agent page with a beta banner and a custom instructions text area with a Save button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppb5kprytxsf3rc2h1-sm-9e4c06e5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM4K",
+   "position": 186,
+   "caption": "Sidekick custom instructions page with a toast confirming the instructions were saved.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppaxjsbrwpv83phhah-sm-a9a35252.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM4M",
+   "position": 187,
+   "caption": "AI automation settings with toggles for auto-labeling, urgency detection, thread titles and catch-ups.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppfzwn51x2tsrn1kva-sm-6db81850.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM4N",
+   "position": 188,
+   "caption": "AI automation settings with auto-labeling and urgency detection toggles now switched on.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pptxqxwvxswc6yq730-sm-732995cd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM4P",
+   "position": 189,
+   "caption": "Support reporting dashboard with queue size, response time charts and daily thread volume bar charts.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppmgbf2p2wbhrywz43-sm-1a3e0466.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM4Q",
+   "position": 190,
+   "caption": "Top issues page with an empty card saying no tracked issues and a Learn more button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pphwvznzx1sdtasq28-sm-227d68ce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM4R",
+   "position": 191,
+   "caption": "Beta Themes page explaining AI-detected thread clusters with an empty card saying no themes found.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppfspd5rtda63ycc8a-sm-b6c507a2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM4S",
+   "position": 192,
+   "caption": "Support reporting dashboard with queue size, response time and thread volume charts beside a reports sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppe9hsf7337ayharfh-sm-07659f94.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM4T",
+   "position": 193,
+   "caption": "Support reporting dashboard with a tooltip showing the median first response time on a chart point.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppc2ccay8wz8zvhe8c-sm-9f9c4f2a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM4V",
+   "position": 194,
+   "caption": "Support volume charts with daily thread bar charts and a heatmap of new threads by time and day.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppa9dh3rzyyjv9as02-sm-6ab08ac5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM4W",
+   "position": 195,
+   "caption": "First response time report with a median chart, SLA compliance and breakdowns by company, tier and label.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pppw6wezs88ga7a70f-sm-c1c45919.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM4X",
+   "position": 196,
+   "caption": "Companies report with a volume bar and a table of response and resolution times per company.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pppzzwhyq5nxh0xfnx-sm-522b177b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM4Y",
+   "position": 197,
+   "caption": "Priorities report with a colored stacked bar and a table of volume and response times by priority.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp789g2gf7y1ez87qm-sm-3761f8e7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM4Z",
+   "position": 198,
+   "caption": "Support reporting dashboard with a timeframe dropdown listing preset ranges like past week and month.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppr709rx3cp5k7pv0p-sm-8e00b376.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM50",
+   "position": 199,
+   "caption": "Reporting dashboard with a custom timeframe selected and an empty date range field beside it.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppmz2yeddfhq4x4swv-sm-a423ccc2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6B8MDEWNCXGW4QKEHF6SM51",
+   "position": 200,
+   "caption": "Reporting dashboard with a calendar popover open under a custom date range field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppm96zh5c1k2mcec5g-sm-1db545e4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTJ5",
+   "position": 201,
+   "caption": "Calendar with June 1 to 5 highlighted as a range while dashboard charts update with no data states.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppph2b1852q1ddc77h-sm-57c6e299.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTJ6",
+   "position": 202,
+   "caption": "Reporting dashboard with a granularity dropdown offering hourly, daily, weekly and yearly options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppbdgs30bf7yjt15hy-sm-e0250923.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTJ7",
+   "position": 203,
+   "caption": "Support reporting dashboard showing hourly line and bar charts for a custom June date range.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppd4ey95vc35z982ck-sm-b9af4363.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTJ8",
+   "position": 204,
+   "caption": "Help center general settings form with internal name, external name, description and custom code fields.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppxe7mzqjf23psq7ry-sm-dbb6c14a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTJ9",
+   "position": 205,
+   "caption": "Help center access settings with visibility radio options, a warning notice and an AI access toggle.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppznwpjz39checks4x-sm-826305dc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTJA",
+   "position": 206,
+   "caption": "Help center appearance settings with a highlight color field and logo and favicon uploads for light and dark themes.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppsys6zdarsc1j7eyw-sm-e1881592.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTJB",
+   "position": 207,
+   "caption": "Customer inbox settings with a disabled toggle, warning notice and thread visibility checkboxes.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp07m5tcbctpss31gd-sm-cf194000.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTJC",
+   "position": 208,
+   "caption": "Help center domain settings with a subdomain URL field and a custom domain name field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppdbvfjfbzwnp5snx3-sm-3bf37086.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTJD",
+   "position": 209,
+   "caption": "Help center appearance settings with color configuration and image upload dropzones.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp5ztmeywmafrchtsk-sm-9155a7cf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTJE",
+   "position": 210,
+   "caption": "Appearance settings with uploaded logos displayed for light and dark themes.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppw5tq4vygy68jpsmy-sm-b76a5f51.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTJF",
+   "position": 211,
+   "caption": "Appearance settings showing disabled toggles for article copy and AI handoff actions.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp99q8j11xagsksf1s-sm-48f90292.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTJG",
+   "position": 212,
+   "caption": "Appearance settings showing enabled toggles for article copy actions and AI tools.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppr7z3kfaqtwvsxg5z-sm-645423b7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTJH",
+   "position": 213,
+   "caption": "Customer inbox settings with customer and company access lists, recipients toggle and an empty custom form section.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppr1z53ctp0gzz4qsb-sm-e31bd2df.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTJJ",
+   "position": 214,
+   "caption": "Empty form field creation form with name, field type select, placeholder and a required toggle.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppyqh6ysxw8qsa33a8-sm-724df6b9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTJK",
+   "position": 215,
+   "caption": "Form field creation filled with a Priority Level name, Dropdown type and a placeholder question.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp4d6bnad5dmeqzafc-sm-cd95dea4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTJM",
+   "position": 216,
+   "caption": "Completed form field setup with the required toggle switched on before saving.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppx6qxr1x68dmna854-sm-a77d9a2e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTJN",
+   "position": 217,
+   "caption": "Dropdown options editor with two draggable default option labels, add action buttons and a delete section.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pph34wkxwtt8q1n76r-sm-4cb8f94d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTJP",
+   "position": 218,
+   "caption": "Dropdown options editor with the first option renamed to Low and a second default option below.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppqm9jz6088s1zabm7-sm-957e7765.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTJQ",
+   "position": 219,
+   "caption": "Option editor where the Low option has an action setting the thread priority to Low.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pper8k981kzteaae12-sm-47e90be0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTJR",
+   "position": 220,
+   "caption": "Dropdown options Low and Urgent with actions setting priority and assigning urgent threads to an AI agent.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppj7p278nhczxdd64a-sm-71539705.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTJS",
+   "position": 221,
+   "caption": "Help center customer inbox settings with visibility overrides, recipients toggle and a custom form field list.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp2px707wgdva5g3pp-sm-bb290652.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTJT",
+   "position": 222,
+   "caption": "Help center configuration page with a small menu open offering New article and New group options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppxd1x5zp0j8z0v4bw-sm-6d865aa0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTJV",
+   "position": 223,
+   "caption": "Blank new article editor with title placeholder, draft status dropdown and save changes button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp55zeytqt4ajpdh2y-sm-1d492333.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTJW",
+   "position": 224,
+   "caption": "Article editor with a typed title and empty body prompting to start writing or use slash commands.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp0xagy9g7gr19942q-sm-944eeb8d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTJX",
+   "position": 225,
+   "caption": "Article editor filled with headed sections of help text about orders, delivery and revisions.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp59nwe9sqs3m2ted9-sm-7c6dbef1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTJY",
+   "position": 226,
+   "caption": "Article editor with a status dropdown open showing Published and Draft options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp737mrses1gts2jrt-sm-8f647dd5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTJZ",
+   "position": 227,
+   "caption": "Article editor set to Published status with a Save and publish button in the header.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppt6rp8zr8s5fre08s-sm-85d1c2bd.webp",
+   "large": null,
+   "terms": [
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTK0",
+   "position": 228,
+   "caption": "Published help article about orders, delivery and revisions with saved changes and a disabled save button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppnmps3j3mbbq4v30m-sm-2c5fff3f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M6B04309G4BRAMZKSNX27AGT"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTK1",
+   "position": 229,
+   "caption": "Create a new group dialog with an empty group name field over help center configuration settings.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppgtz4nsc1cnr7fy99-sm-4f033cef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTK2",
+   "position": 230,
+   "caption": "Create a new group dialog with a group name typed in, ready to save over help center settings.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppjz6spprc8cxzbqca-sm-43bbe010.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTK3",
+   "position": 231,
+   "caption": "Help center configuration with site name fields, description, custom code and a new article group in the sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppsnh5q5pwa3yrhzjs-sm-64df9a11.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTK4",
+   "position": 232,
+   "caption": "Help center configuration with an expanded article group listing draft articles in the sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp6hg94yerj69n9pwt-sm-8a49d7bd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTK5",
+   "position": 233,
+   "caption": "Help center article editor with an article being dragged into a group in the sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppr3b3a0fppmk3kj6t-sm-753920fe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSHV"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTK6",
+   "position": 234,
+   "caption": "Help center article editor with the moved article now nested inside a group in the sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp7vb19q79pxnxhx0k-sm-b65eb720.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEX",
+    "01M4YAQY86RV15AGB8FWMYRSHV"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTK7",
+   "position": 235,
+   "caption": "Workspace switcher dropdown listing two workspaces and a create workspace option over the support inbox.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppnajyqjbfm2pnqdxr-sm-01e87bec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTK8",
+   "position": 236,
+   "caption": "Support inbox in a new workspace with an inbox zero message and a trial upgrade prompt in the sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pphq1h8z89hny7es3g-sm-60a4ca70.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTK9",
+   "position": 237,
+   "caption": "Notifications panel slid out from the sidebar with an empty \"No notifications\" message over a thread list.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp0vcq4zn795v00q68-sm-2538206a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTKA",
+   "position": 238,
+   "caption": "Get help menu opened from the sidebar with contact, keyboard shortcuts, docs and help center links.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp3at7ha0x72j0jcy7-sm-e44e4926.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTKB",
+   "position": 239,
+   "caption": "Help side panel on the Feedback tab with an empty text box asking how to improve the product.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp829t4qgj1bmt9zyn-sm-62ae2141.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSED"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTKC",
+   "position": 240,
+   "caption": "Help side panel Feedback tab with a typed message listing suggestions for the Slack integration setup.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppwn1sxpgawf22p7q7-sm-6cab39ee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTKD",
+   "position": 241,
+   "caption": "Support thread inbox with a dark toast confirming the feedback was sent with a thank-you message.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppzenesydjw99dc6y0-sm-f22e5293.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTKE",
+   "position": 242,
+   "caption": "Support inbox with a help chat widget popup offering to start a conversation or view past conversations.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp2gzhxszkqhmtz4gr-sm-20715e1c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTKF",
+   "position": 243,
+   "caption": "Empty support chat widget with a message composer, formatting tools and a send button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp56yzgw8qmbkk1jsd-sm-3a658685.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSES"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTKG",
+   "position": 244,
+   "caption": "Support chat widget with a typed question and an attached image file ready to send.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppp74z4eb7jaf6n6gq-sm-41569536.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSES"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTKH",
+   "position": 245,
+   "caption": "Support chat widget showing the sent question with an attached image in a new ticket thread.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppbey1gyq4kdt1dawb-sm-0f45cfc2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSES"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTKJ",
+   "position": 246,
+   "caption": "Support chat widget with the user's question, attachments and an AI agent's reply.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp0gn8sttg2qnsqs8w-sm-ee277e7a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTKK",
+   "position": 247,
+   "caption": "Expanded support chat panel with the user's question, attachments and an AI agent's reply.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp440gq6ddvd38e0nk-sm-181cfc99.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTKM",
+   "position": 248,
+   "caption": "Keyboard shortcuts side panel listing global and thread actions next to the support inbox.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppsvmmx85vfp16x9pp-sm-c0eedac5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSJN",
+    "01M6B04309G4BRAMZKSNX27AGN"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTKN",
+   "position": 249,
+   "caption": "Support inbox with a user account menu open, offering offline and away status, preferences and logout.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppzjb5a53y8xbbcvjn-sm-f1078bf2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTKP",
+   "position": 250,
+   "caption": "Support threads inbox with a top banner saying the user is offline and a Go online button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp9xahndqqg847cczn-sm-6526ee3b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTKQ",
+   "position": 251,
+   "caption": "Preferences settings with toggles for keyboard shortcuts, workflow, timestamps and speech to text.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp0xjpxa1ndyzj6esm-sm-69f684e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTKR",
+   "position": 252,
+   "caption": "Profile settings with a profile picture upload button and full name and public name fields.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppg92tw6afa0fge7jp-sm-4e646aef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTKS",
+   "position": 253,
+   "caption": "Working hours schedule with an away mode toggle, weekday chips, timezone picker and daily time ranges.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppb1bt58rz4db1e89h-sm-7bf86b79.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSHY",
+    "01M4YAQY86RV15AGB8FWMYRSJF"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTKT",
+   "position": 254,
+   "caption": "Appearance settings with system, light and dark theme previews and sound effect options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp11yxnf510acx3p7m-sm-ed0c5a65.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTKV",
+   "position": 255,
+   "caption": "Email signature settings with a multiline text area and a Save button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp4rfvgjyswxv6ep0e-sm-803f29ae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTKW",
+   "position": 256,
+   "caption": "Email notification settings with toggles for new threads, replies, mentions and assignment changes.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp81epe8b1a9ykhby9-sm-d787e5e5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTKX",
+   "position": 257,
+   "caption": "Profile settings with a photo, upload and delete buttons, and full name and public name fields.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pphaz061fbh54xc51r-sm-c1240320.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTKY",
+   "position": 258,
+   "caption": "Profile settings with the full name blurred and the public name changed to Smith A.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppxqp1zvag4cyycmrf-sm-644cb7b4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTKZ",
+   "position": 259,
+   "caption": "Working hours settings with an away mode toggle, weekday chips, timezone menu and 9 to 5 time fields.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppbszaprzxsdvpd7x5-sm-4ad9b2bc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTM0",
+   "position": 260,
+   "caption": "Working hours schedule with Wednesday to Friday hours changed to 07.00 to 12.00.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp5fp4yftwmc7e0wgs-sm-f7e6faa8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTM1",
+   "position": 261,
+   "caption": "Working hours schedule with Wednesday set to 07.00–12.00 and Thursday and Friday kept at 09.00–17.00.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp72506x7dx1nx7knm-sm-09d5f929.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTM2",
+   "position": 262,
+   "caption": "Appearance and sounds settings with System, Light and Dark theme cards and sound effect toggles.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pppeqjmq1czpdfs4c9-sm-a6ccc8d1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTM3",
+   "position": 263,
+   "caption": "Support thread inbox in dark mode, with priority and status columns and a sidebar of status filters.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppcfzpqmtnbhxhg5hd-sm-faa51e58.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTM4",
+   "position": 264,
+   "caption": "Support thread with an email reply and an internal note, between a thread list and a details panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppsacw51da48qn7tz0-sm-a3bee212.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTM5",
+   "position": 265,
+   "caption": "Workflow builder canvas with connected if/else and action nodes and a searchable block library panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp3fwfq488pma9hq8z-sm-87878d0e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJD",
+    "01M6B04309G4BRAMZKSNX27AGZ"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTM6",
+   "position": 266,
+   "caption": "AI agent overview with a thread participation donut chart, handoff breakdown and knowledge sources.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppd9ryap3vgrwvp6km-sm-162dc727.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTM7",
+   "position": 267,
+   "caption": "Support reporting with queue size line chart, response time stats and daily thread volume bar charts.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp19r1twm71vtdjxys-sm-96304229.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFQ",
+    "01M4YAQY86RV15AGB8FWMYRSFR",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTM8",
+   "position": 268,
+   "caption": "Email signature settings with a text box holding a signature and a Save button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppy360xhdrzz49e37z-sm-20e28bb0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTM9",
+   "position": 269,
+   "caption": "Email signature settings with a green Done check beside the Save button after saving.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppjzw65j5mva1etv77-sm-4f872621.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTMA",
+   "position": 270,
+   "caption": "Login card with an email field, SSO button and a Google sign-in option tagged as last used.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppsb1krk9r4tgbvfk5-sm-7adc9ae8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTMB",
+   "position": 271,
+   "caption": "Settings overview with a sidebar menu, a settings search field and a grid of workspace and workflow cards.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp2kvabb0v9tb5hxgr-sm-2f0d5927.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTMC",
+   "position": 272,
+   "caption": "General workspace settings form with logo upload, workspace ID, public and internal names and domain names.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp7wez4vg4jn4a2p9n-sm-171688e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTMD",
+   "position": 273,
+   "caption": "Team members list with role counts, active and invited tabs, a member search field and an invite button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pprqq9mbesdaag3w0f-sm-79505bc9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTME",
+   "position": 274,
+   "caption": "Roles list describing owner, admin, support and viewer permissions with an upgrade prompt for custom roles.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pps3qex4nzd9gycgq3-sm-70debe5c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTMF",
+   "position": 275,
+   "caption": "Workspace notification settings listing Slack channels and an empty Discord section with a setup button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppazh9ev81js2yjg3z-sm-f1f401b3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTMG",
+   "position": 276,
+   "caption": "Billing page showing the current plan, billing portal, change and cancel buttons and subscription line items.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppyzz9mhhcs4gbhwwd-sm-b59e6b66.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTMH",
+   "position": 277,
+   "caption": "Support channel integrations with large Slack and email cards and a grid of other channels to set up.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppkwdjjp12hfv8y31s-sm-510d6536.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTMJ",
+   "position": 278,
+   "caption": "Workflow settings for sticky assignment, automatic assignment, away mode and status, each with a dropdown.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppnentka067sqb0c8t-sm-edc269a9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTMK",
+   "position": 279,
+   "caption": "Labels settings page with active and all labels toggle, a draggable label list and add buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppgjc7ejc6vm8a2vxn-sm-01ef6e9b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTMM",
+   "position": 280,
+   "caption": "Snippets settings with a search field, a new snippet button and a list of reusable message templates.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pprdpf456m91ccre55-sm-bd7c46ce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTMN",
+   "position": 281,
+   "caption": "Tiers settings listing Free and VIP customer tiers with entity counts and a new tier button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppzee7631en34ge1zw-sm-65bc2786.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTMP",
+   "position": 282,
+   "caption": "Empty auto-responses settings page with an icon, short message and a new auto-response button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppfjjvrqyqwccb3cdz-sm-44ef82e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTMQ",
+   "position": 283,
+   "caption": "Empty customer groups page with an icon, explanation text and a new group button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppjvzbfdfxav62g76f-sm-896802b9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE9"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTMR",
+   "position": 284,
+   "caption": "Customer cards settings with a reorderable card list, documentation link and a customer ID preview panel.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp58zf20btnstasqcz-sm-389051a8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTMS",
+   "position": 285,
+   "caption": "Workspace general settings with logo upload, workspace ID, public and internal names, and domain list.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppn1hz2kn2nzq65t76-sm-cb09b9a8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTMT",
+   "position": 286,
+   "caption": "Workspace general settings with a new domain added and an unsaved changes note beside Save.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppvap3y3a93a2rmnej-sm-ff2c2255.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTMV",
+   "position": 287,
+   "caption": "Workspace general settings with a green Workspace updated confirmation next to the Save button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp8463gb56qvn625qg-sm-543fc619.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTMW",
+   "position": 288,
+   "caption": "Invite members form with an email field, role choices from owner to viewer, and a disabled Send invite button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppa1fwfykmktr7tfkw-sm-cac63e10.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTMX",
+   "position": 289,
+   "caption": "Invite members form with an email entered and role options not yet selected.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp6cds26q27s2r4y86-sm-bf999d89.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTMY",
+   "position": 290,
+   "caption": "Invite form with the viewer role selected, a free viewer seat note, and an enabled Send invite button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp52k90r3rsja4y9mq-sm-6149b81b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTMZ",
+   "position": 291,
+   "caption": "Members list on the Invited tab showing two pending invites with more menus and pagination.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp3patfykknpag3f56-sm-bdff2f9b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSEW"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTN0",
+   "position": 292,
+   "caption": "Billing settings with a cancel plan confirmation dialog warning about losing paid features.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp9bgc2bvjrc8f7vcp-sm-dbe612e3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF9"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTN1",
+   "position": 293,
+   "caption": "Billing page with subscription phases and a toast confirming the plan has been cancelled.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppgz3bfpctqx0kwybh-sm-fb1ec40f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEH"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTN2",
+   "position": 294,
+   "caption": "Create new label form with a name field, AI toggle and an AI description text area.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp1z774qq1wkqwr0k0-sm-fa8e585b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTN3",
+   "position": 295,
+   "caption": "Create label form with an icon picker popover showing a grid of label icons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppjf9sak63jtyfr0hs-sm-876bd422.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTN4",
+   "position": 296,
+   "caption": "Create new label form with a truck icon selected and the label name field still empty.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppdmes3qnb6wg42hgs-sm-f8b26440.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTN5",
+   "position": 297,
+   "caption": "Create new label form with the name Shipping entered and the create button enabled.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pppt5tswy25xywfxkt-sm-9ee20ae4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTN6",
+   "position": 298,
+   "caption": "Create label form filled with the Shipping name and an AI description explaining when to apply it.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppy8gy21p5jbf4v62s-sm-86995aa3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTN7",
+   "position": 299,
+   "caption": "Edit label page with name, copyable label ID, AI settings toggle and an archive label section.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppg8tw9j59br3hesqt-sm-031af986.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8SMBT3HAPB7RGHC35VTN8",
+   "position": 300,
+   "caption": "Empty add snippet form with name field, group dropdown and content box beside a settings sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppwgeqxcc69r3g8gev-sm-f2393347.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNG7",
+   "position": 301,
+   "caption": "Add snippet form with the name Shipping Update entered and an empty content box.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppey9mts1p86tzdxm7-sm-2c530bf6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNG8",
+   "position": 302,
+   "caption": "Add snippet form filled with a shipping update message using dynamic variables like customer name.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp5qr5cas85zjn4d96-sm-2e7ee005.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNG9",
+   "position": 303,
+   "caption": "Snippets list with three saved reply templates, a search field and a new snippet button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp1h2zapy4jp53sja2-sm-ad34a170.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNGA",
+   "position": 304,
+   "caption": "Snippets list with an open menu offering edit snippet and delete snippet options.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp47f83q7p33wyerp3-sm-1741e0a8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNGB",
+   "position": 305,
+   "caption": "Delete snippet dialog warning the template can't be used again, with red delete and cancel buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp97hz23eym33d4xdm-sm-594ec069.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNGC",
+   "position": 306,
+   "caption": "Snippets list now showing two remaining templates after one was deleted.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppgj916d6hse42mdvp-sm-b508d548.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNGD",
+   "position": 307,
+   "caption": "Empty create tier form with name, external ID, default priority, company search and an SLA upgrade box.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp48p0y3p8v8mdknq0-sm-010212ad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNGE",
+   "position": 308,
+   "caption": "Create tier form with a color picker popover open next to the tier name field.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp0sw9qd1ea5z344tj-sm-a7bb60f6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M6B04309G4BRAMZKSNX27AGK",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNGF",
+   "position": 309,
+   "caption": "Create tier form after picking a new orange color for the tier icon, with empty fields.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppd3g480ks64ptgkrp-sm-2f2facf6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNGG",
+   "position": 310,
+   "caption": "Create tier form filled with the name Premium Customer and its external ID, with the create button active.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppaeq4mhr6er7yg8hy-sm-4593da51.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNGH",
+   "position": 311,
+   "caption": "Create tier form with the default priority changed to Urgent, shown with a red badge.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppa3j4j6xkf1evjz0h-sm-e36cfe9b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNGJ",
+   "position": 312,
+   "caption": "Create tier form with a company added to the tier under a Companies list, ready to create.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppmdghzj4eqwbv6bfx-sm-2db514a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNGK",
+   "position": 313,
+   "caption": "Tiers settings list showing Free, Premium Customer and VIP tiers with entity counts and a New tier button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppy928gtwspwxdjaq5-sm-1c854b85.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNGM",
+   "position": 314,
+   "caption": "Auto-response edit form with an enabled toggle, name and message fields, channel checkboxes and empty conditions.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppe5zb4j4v21fydk8m-sm-9387c976.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNGN",
+   "position": 315,
+   "caption": "Auto-response edit form with the name field being changed, default message and all reply channels checked.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppr6bbxzbmwb2p4srm-sm-484c2536.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNGP",
+   "position": 316,
+   "caption": "Auto-response message editor filled with a templated reply using customer name and ticket ID variables.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppetfe880kk8tf4vqt-sm-51b421bc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNGQ",
+   "position": 317,
+   "caption": "Auto-response form with conditions added for a Free tier and Low priority, plus channel checkboxes.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp0jrmrv61tg7vg3yw-sm-cfae4872.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNGR",
+   "position": 318,
+   "caption": "Completed auto-response form with tier and priority conditions and a Done confirmation beside Save.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppzycxcj0cy01p4b90-sm-5712c765.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHX"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNGS",
+   "position": 319,
+   "caption": "Create customer group form with name field, icon button, API key field and disabled create button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp42fskmpm33phadya-sm-e9a547b4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNGT",
+   "position": 320,
+   "caption": "Color picker popover with preset color swatches and hex value open over a create customer group form.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppaeahcg88rta4nfq6-sm-0a74d958.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNGV",
+   "position": 321,
+   "caption": "Create customer group form showing a red icon after picking a color, with empty name and key fields.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppe7yfre3qbrmahzzp-sm-62b7438f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNGW",
+   "position": 322,
+   "caption": "Create customer group form with name and key filled in and an active create group button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp7ybstjg2nhfpqwwk-sm-cc693603.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNGX",
+   "position": 323,
+   "caption": "Edit customer group form with name, key, copyable group ID, save changes and delete group buttons.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppbdesaq9c6vptcv86-sm-4036843c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNGY",
+   "position": 324,
+   "caption": "Customer groups settings list with one newly created group row and a new group button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppxr79twp6dwy3xn6t-sm-9dd288b2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNGZ",
+   "position": 325,
+   "caption": "Empty customer card form with title, key, cache time and URL fields plus an add header button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppdmh1tb437jwpeq88-sm-5c81aafc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNH0",
+   "position": 326,
+   "caption": "Customer card form filled with a Delivery Status title, key and an endpoint URL.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppb9cfnhdtmfcwfns6-sm-137c8c8f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNH1",
+   "position": 327,
+   "caption": "Customer card form with an added request header block for name and value, and a delete option.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppn98y1mgne436dtan-sm-e4feae91.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNH2",
+   "position": 328,
+   "caption": "Customer card form with an Authorization bearer header filled in and a Create card button.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/pp2j1gqwck4jb9m0k8-sm-b6de3c59.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNH3",
+   "position": 329,
+   "caption": "Draggable customer cards list beside a preview panel showing an error loading the new card.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppd9me0sx8edxat5c6-sm-1b5224ee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSHW"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNH4",
+   "position": 330,
+   "caption": "Login card with an email field, SSO button and Google sign-in marked as last used.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppdsvw206w4g5zz32z-sm-9a46aa97.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNH5",
+   "position": 331,
+   "caption": "Organization picker listing two workspaces to choose from before continuing.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppw0k0nb463xfpvf3j-sm-1484dd32.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6B8V8JKA5ZH4K1CDXD5FNH6",
+   "position": 332,
+   "caption": "Support inbox listing customer threads with priorities, labels and a status sidebar.",
+   "width": 480,
+   "height": 295,
+   "small": "media/apps/01M6AZ5AENQ659MMC3QGBYZ7S7/ppahkw4w1bc6bmgya6-sm-0ef1143c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  }
+ ]
+}

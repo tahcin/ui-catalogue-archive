@@ -1,0 +1,1600 @@
+{
+ "slug": "grok-bot-98w4",
+ "name": "Grok Bot",
+ "platform": "mobile",
+ "pixlpin_url": "https://pixlpin.com/apps/grok-bot-98w4",
+ "screen_count": 117,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR5N",
+   "position": 1,
+   "caption": "Welcome screen with colorful abstract character blobs and a sign-in button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppkg8bsz0av8cryre0-sm-8a4b377d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE1"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR5P",
+   "position": 2,
+   "caption": "Web authentication loading page with a progress spinner.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppb3j7tdqdkpx9gc64-sm-e02b88cc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR5Q",
+   "position": 3,
+   "caption": "Sign-in screen featuring social authentication buttons and an email address text field.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pphbm51gpghdwt9qnb-sm-8b7f118e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR5R",
+   "position": 4,
+   "caption": "Sign-up form with input fields for first name, last name, and email address.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppacp7s7fqfjsmk734-sm-585c11b3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR5S",
+   "position": 5,
+   "caption": "Completed account registration form showing filled name and email fields.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppehenner11hxnv50w-sm-7c6fc9c3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR5T",
+   "position": 6,
+   "caption": "Password creation screen with option to continue with email code.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp2c1hqqqb9q15xcxn-sm-9a75fb1f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR5V",
+   "position": 7,
+   "caption": "Password creation screen with masked password entered and a continue button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppvxankwnw6fhkqg0w-sm-487b752a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSJ5"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR5W",
+   "position": 8,
+   "caption": "Six-digit verification code entry screen with a countdown resend link.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pprpy83vf8qg05kw2s-sm-4403bf06.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR5X",
+   "position": 9,
+   "caption": "Phone number entry form within an in-app browser view.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppbstzh0g76nrwaz6w-sm-837d495a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR5Y",
+   "position": 10,
+   "caption": "Filled phone number entry form with a verification code button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppf7afheh1c69dghbv-sm-4dd729eb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR5Z",
+   "position": 11,
+   "caption": "Data sharing consent screen with a toggle switch and continue button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppzsh68m4k84wdq30a-sm-b19d1180.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR60",
+   "position": 12,
+   "caption": "Account authorization prompt showing selected user profile.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp5105ppsq75x5q89q-sm-c70b8aed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR61",
+   "position": 13,
+   "caption": "Success message indicating sign-in completion in browser.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppasx7774azz9q5rz1-sm-5f595610.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR62",
+   "position": 14,
+   "caption": "Subscription requirement screen with a Get Ultra button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp5p00jhb2jaz16gte-sm-2d477bde.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR63",
+   "position": 15,
+   "caption": "Modal sheet presenting a monthly Ultra plan subscription with feature checklist and pricing.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppc18n7xx2hhmc651x-sm-f4cd78c7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR64",
+   "position": 16,
+   "caption": "Subscription sheet with an active loading indicator inside the purchase button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppsssk425vaj519rqa-sm-029bdebd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR65",
+   "position": 17,
+   "caption": "Centered loading spinner with status text for bot setup.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pperwb1rys4fea9a4z-sm-1b356017.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR66",
+   "position": 18,
+   "caption": "Onboarding walkthrough slide introducing the bot with a prompt input example and page dots.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppq24zb1ykfanzp0za-sm-e6ab3954.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR67",
+   "position": 19,
+   "caption": "Introductory onboarding screen with a mascot graphic, page dots, and a continue button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppazdwzv7c8zssje6h-sm-f415c71b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR68",
+   "position": 20,
+   "caption": "Onboarding intro explaining bot capabilities with an illustration of stacked desktop windows.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp76kz3eqfvt58a6wz-sm-2605d9bb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR69",
+   "position": 21,
+   "caption": "App selection grid asking which everyday tools are used, with a Skip button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pprzq0x6z34jb0x0s3-sm-25cb07ae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCS",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR6A",
+   "position": 22,
+   "caption": "App selection grid with Google highlighted and an active Continue button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp11crc791ak14zth0-sm-ed1422e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCS",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR6B",
+   "position": 23,
+   "caption": "Notification permission prompt with a badged app icon illustration and action buttons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pph2qwa0d3zhm4n8q2-sm-6860b036.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR6C",
+   "position": 24,
+   "caption": "Carousel step presenting the Chief of Staff preconfigured bot option.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp0xr0cp8hper8mx2z-sm-39434a7d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR6D",
+   "position": 25,
+   "caption": "Carousel step showcasing the Signal Monitor preconfigured bot option.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppgn6qqy74vv1ee20r-sm-79f9b4e4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR6E",
+   "position": 26,
+   "caption": "Custom bot naming step with an active text field and an on-screen keyboard.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppyywjnj7h87zvgx3j-sm-0a8974a8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR6F",
+   "position": 27,
+   "caption": "Bot creation confirmation previewing the named bot with a Create button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pprn5bxx72c190tav6-sm-904186b5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR6G",
+   "position": 28,
+   "caption": "Bot creation setup screen featuring an avatar graphic, name, and create button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppkajrmfapzf49g8ks-sm-f7e5a410.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR6H",
+   "position": 29,
+   "caption": "Initial chat view with an AI assistant prompting for primary work focus.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppps2mnmybjcnbn51f-sm-93167bd3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR6J",
+   "position": 30,
+   "caption": "Empty inbox view displaying a single incoming conversation thread from a bot.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppm3tsmptyxemhg18g-sm-0d4f650c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR6K",
+   "position": 31,
+   "caption": "Home list showing multiple active AI bot conversations with previews and timestamps.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppm992n4sjdvyxc50g-sm-3460f44b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSDE",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR6M",
+   "position": 32,
+   "caption": "AI conversation detailing meal prep instructions with attached file and choice buttons.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppqnra3hfsmbj6m9ap-sm-214fe345.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR6N",
+   "position": 33,
+   "caption": "AI chat screen prompting for Google Calendar account authorization via an inline card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pptz0v55s2esxdy4yx-sm-fd9a0262.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSEF",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR6P",
+   "position": 34,
+   "caption": "AI chat interface showing a design screenshot critique and advice from an agent.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp66ctgr5z76x6tcrw-sm-ea23ffad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR6Q",
+   "position": 35,
+   "caption": "Conversation with an AI bot showing a prompt input and keyboard.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppdwj732he0sfmy3yn-sm-af68247b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR6R",
+   "position": 36,
+   "caption": "Chat thread showing sent message and loading status icon with keyboard open.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pppc18dzf863753vqw-sm-f0eea0ce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR6S",
+   "position": 37,
+   "caption": "Chat thread showing a message bubble and a three-dot typing indicator.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppg2tt89ne6mfrvxrc-sm-69d9aff3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR6T",
+   "position": 38,
+   "caption": "Chat thread with an open mention popup showing a list of AI agents.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp0mds075snprra6zc-sm-38cbbe80.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR6V",
+   "position": 39,
+   "caption": "Chat interface with a selected agent mention tag in the input field.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp205rsdz0jap3ea9p-sm-fbadfe25.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR6W",
+   "position": 40,
+   "caption": "Chat interface with a mention tag and typed command in the message bar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pptm1n8z1fzh844xw5-sm-41f73605.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR6X",
+   "position": 41,
+   "caption": "Chat conversation showing agent collaboration response and routine details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppsg8hr2yqexq9xy2e-sm-87a9050a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR6Y",
+   "position": 42,
+   "caption": "AI chat screen showing an attachment menu with options to attach an image, take a photo, or choose a file.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp2zn88fmkb3q06n2k-sm-2224507f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJK"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR6Z",
+   "position": 43,
+   "caption": "Chat interface with an attached cupcake photo previewed above the text entry field.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp7g4zxc9mtakg39sh-sm-e8938526.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR70",
+   "position": 44,
+   "caption": "Chat input displaying typed question text alongside an attached image thumbnail.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp6731q82qhjt7m25p-sm-eae2e8da.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR71",
+   "position": 45,
+   "caption": "Conversation thread displaying a sent cupcake photo and recipe request message.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pphfzhgp83xv7z78wc-sm-d9ba4c37.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR72",
+   "position": 46,
+   "caption": "Chat screen showing an active audio voice recording with an elapsed timer indicator.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pphv32pnqv80p4vjwj-sm-f83dab71.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ4",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR73",
+   "position": 47,
+   "caption": "Message context bottom sheet showing quick emoji reactions and message action choices.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp6a48q4h07b4qpqbw-sm-1ec8a70f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR74",
+   "position": 48,
+   "caption": "Full-height emoji picker bottom sheet with a search bar and smileys grid.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp440yfsj28ewc74zh-sm-b6469735.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR75",
+   "position": 49,
+   "caption": "Chat conversation showing a message bubble with an applied banana emoji reaction badge.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppzwesvk1hrare35nm-sm-9924b561.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCS",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR76",
+   "position": 50,
+   "caption": "Chat view displaying a message about meal prep instructions above an input bar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppxa1at9w3tba5yk7p-sm-f3a338ec.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR77",
+   "position": 51,
+   "caption": "Chat view with a drafted message in the input text field and an active send button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pprgpnvjep6sz9k8td-sm-885d0d67.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR78",
+   "position": 52,
+   "caption": "Chat conversation displaying a sent user message and an incoming response indicator.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp9k6c0pw1vntd597w-sm-02dbb290.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR79",
+   "position": 53,
+   "caption": "Chat thread showing replied messages and a downloadable markdown attachment.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppzpdedqcscxexe253-sm-b004c659.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR7A",
+   "position": 54,
+   "caption": "Thread detail view showing replies to a specific message and an input to reply in thread.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppne5z2xzf1k9bs3bn-sm-2241ec54.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR7B",
+   "position": 55,
+   "caption": "Chat view showing message history, a thread reply counter, and an attached file.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp2rz4kvbztcwf0dx2-sm-586f39fa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR7C",
+   "position": 56,
+   "caption": "Chat view displaying a blue 'NEW' line divider indicating unread messages.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp0vj5vq4qywwxd7sx-sm-2be08161.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR7D",
+   "position": 57,
+   "caption": "Markdown document preview showing a meal prep schedule table in an overlay sheet.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppqbhhk4cyz476846z-sm-b58c372d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSHK",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR7E",
+   "position": 58,
+   "caption": "Scrolled markdown document view showing ingredients checklist and food safety notes.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppgsyhzzc26px2tc1e-sm-7bfabcb2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHK",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR7F",
+   "position": 59,
+   "caption": "AI chat conversation with interactive confirmation cards and multiple choice prompt options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppscch3ftjx005fnqr-sm-06d4659b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR7G",
+   "position": 60,
+   "caption": "Chat conversation with Google Calendar connector error card and a retry button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp9d0ttdzwnssnd9pn-sm-6080f7d4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEA",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR7H",
+   "position": 61,
+   "caption": "Integration details sheet showing Google Calendar connector with a verifying progress button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp9f1emz031c64hm97-sm-c69aee5c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR7J",
+   "position": 62,
+   "caption": "Integration confirmation sheet displaying Google Calendar added successfully.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppyxwxq691gfx25ath-sm-2afb08da.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR7K",
+   "position": 63,
+   "caption": "Full screen image preview with a download button and close action.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppvg8y2xa11avgpzad-sm-39788350.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR7M",
+   "position": 64,
+   "caption": "Full screen image viewer showing a confirmation toast indicating the image was saved.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppjaq0q9qnnhgmxaxb-sm-6c9c4d03.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR7N",
+   "position": 65,
+   "caption": "AI agent profile customization screen with shape and color pickers for the avatar mark.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppy3rf54xw5mjv0gct-sm-4ec852ae.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR7P",
+   "position": 66,
+   "caption": "AI agent settings showing routine list and a notification toggle switch.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp7kdwgyhxv57jr55c-sm-d86bc07d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR7Q",
+   "position": 67,
+   "caption": "Agent profile with a popover menu offering options to select an image from gallery or generate one.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppftb0dydk3xtra9mv-sm-9ef974ce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR7R",
+   "position": 68,
+   "caption": "AI agent profile screen displaying an uploaded photo avatar and configured weekly routine.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppnssqmkavt2pege9x-sm-c948c591.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR7S",
+   "position": 69,
+   "caption": "AI agent profile screen with a selected green geometric mark and custom title.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppfwxmprjbf6hhr7rc-sm-5e724958.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR7T",
+   "position": 70,
+   "caption": "Inbox list of active AI agent chats with timestamps and preview messages.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp6ayxk6mv9wdajrxz-sm-63fdcb40.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR7V",
+   "position": 71,
+   "caption": "Empty instructions form with a text input area for defining agent behavior.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppmrawhyr278an6rt6-sm-a843dc3e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR7W",
+   "position": 72,
+   "caption": "Instructions screen with entered prompt text for meal prep and grocery list.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp87k5qmgdn1ct3y5m-sm-7c101fcd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR7X",
+   "position": 73,
+   "caption": "Instructions screen showing the saved prompt text for weekly meal prep.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppsy5hapxtqac1rjvk-sm-1800e217.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR7Y",
+   "position": 74,
+   "caption": "Chat conversation with an AI agent showing the keyboard open while typing.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppm5hsggyec4azxpjj-sm-81fc5b2f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR7Z",
+   "position": 75,
+   "caption": "Chat input showing a completed prompt requesting a weekly meal prep routine.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppsgrk6t3wp5w3z7gc-sm-d210d333.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR80",
+   "position": 76,
+   "caption": "Chat message thread confirming that a weekly meal prep routine was created.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp2cn1h821wvxh6gwc-sm-daae16c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR81",
+   "position": 77,
+   "caption": "AI agent profile with avatar customization options and scheduled routines.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppcthysgpk687hx677-sm-814d5643.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR82",
+   "position": 78,
+   "caption": "Agent settings page showing an open context menu with Copy ID and Delete agent options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppa5fsgvbbrfpzs784-sm-beb7fb15.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR83",
+   "position": 79,
+   "caption": "Confirmation alert dialog prompting to permanently delete an agent and its conversation.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppv476sa3cswc6edpd-sm-fc1d22c6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR84",
+   "position": 80,
+   "caption": "Dark loading screen with a spinner indicator and connecting status message.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppbq6reks8e3dfh4mq-sm-de8a03c7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR85",
+   "position": 81,
+   "caption": "Remote desktop view displaying a desktop background and taskbar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppf9apecqhbvhr2yk0-sm-b7b00787.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR86",
+   "position": 82,
+   "caption": "Remote desktop session displaying a web browser open to Google Search.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp5ekacakqjh5ftszj-sm-4e51edb0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSG5",
+    "01M4YAQY86RV15AGB8FWMYRSJ5"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR87",
+   "position": 83,
+   "caption": "Remote desktop interface with an active on-screen keyboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pphvj5axf55q8093s4-sm-4bf29ba6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR88",
+   "position": 84,
+   "caption": "Dropdown menu in a remote desktop session with Trackpad mode and Paste options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppqhk5c1s9fwx9va9b-sm-459ea5e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR89",
+   "position": 85,
+   "caption": "Context menu showing enabled Trackpad mode, Paste, and Recenter pointer options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pph3gm69bda0sst0qd-sm-e101b78b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR8A",
+   "position": 86,
+   "caption": "Empty search view with an open software keyboard and search input field.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pphs55357fpwzef3cd-sm-2b228170.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR8B",
+   "position": 87,
+   "caption": "Search results list matching query with group chats, agents, and messages.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppnd36kwv2k4zyzpqn-sm-d8c80aaa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR8C",
+   "position": 88,
+   "caption": "Search screen with a filter dropdown menu showing message and agent categories.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppahbeqz09xmdn5q59-sm-2a69423b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR8D",
+   "position": 89,
+   "caption": "Filtered search results displaying a single agent matching the query.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp5qjhgw25yp7pdbvn-sm-c6c0d09c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR8E",
+   "position": 90,
+   "caption": "Chat list with an open menu displaying options to add a new bot or group chat.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp7qyrs4qm94c4j62s-sm-84aeb894.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR8F",
+   "position": 91,
+   "caption": "Bot profile card preview with an illustration, description, and start chat button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppze8an5cs3q8abt57-sm-fbb606f3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR8G",
+   "position": 92,
+   "caption": "Chat conversation with an AI assistant bot with a greeting message and text input.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppjv274he2jt3pzz30-sm-9293476b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR8H",
+   "position": 93,
+   "caption": "Modal sheet for starting a group chat with a search bar and a list of AI bots.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppdv5tsjvrz1eqpp49-sm-c3827869.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR8J",
+   "position": 94,
+   "caption": "Modal sheet with selected bot chips in the recipient field and remaining bots listed below.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppcfv1b44ga2p2cxy6-sm-1a7c9ad1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR8K",
+   "position": 95,
+   "caption": "Empty group chat view with a message input bar at the bottom and bot names in the header.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp6gyef5ym0exw86nq-sm-25f62b69.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR8M",
+   "position": 96,
+   "caption": "Group chat details showing member bots, instructions, and routines section.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppqq2gje6wembr44sm-sm-97695f0a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEW"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR8N",
+   "position": 97,
+   "caption": "Settings modal displaying account profile, plugins, agent toggles, and appearance options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pppw56zd7z8eynzn74-sm-6d40394e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR8P",
+   "position": 98,
+   "caption": "Lower section of settings showing appearance, legal links, and app version logo.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pps4gefrazpfp88n1n-sm-ce8deafd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSH2"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR8Q",
+   "position": 99,
+   "caption": "Account details screen with user info, weekly usage stats, sign out, and delete options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp7pcdfxct8dv1k3hm-sm-8e67d85e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4"
+   ]
+  },
+  {
+   "id": "01M7Z8FBF9V7JDCPHXRY9QCR8R",
+   "position": 100,
+   "caption": "Sign out confirmation dialog overlaid on top of the account screen.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppaqvgqgbbz0vmmf6n-sm-4dc8a937.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M7Z8JPYJQTH1N7B1T4GG1FZN",
+   "position": 101,
+   "caption": "Plugins directory with a search bar and a list of available AI agent integrations to add.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppwkm9296hq7kswvnq-sm-f0692d7c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M7Z8JPYJQTH1N7B1T4GG1FZP",
+   "position": 102,
+   "caption": "List of installed integrations displaying connected tools like Google Calendar and Gmail.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppj7p71pee26fe302q-sm-ac885f95.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M7Z8JPYJQTH1N7B1T4GG1FZQ",
+   "position": 103,
+   "caption": "Settings menu showing agent configuration options, time zone rules, and notification toggle.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pppeerd2t4hnf1y7cn-sm-bc236f9b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M7Z8JPYJQTH1N7B1T4GG1FZR",
+   "position": 104,
+   "caption": "Appearance settings with mode and accent color options in light theme.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp9e5teahtfxj3crqw-sm-cc0be33d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M7Z8JPYJQTH1N7B1T4GG1FZS",
+   "position": 105,
+   "caption": "Appearance settings with night mode and blue accent selected in dark theme.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppe8r12r2etj9xt9m3-sm-3438c964.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M7Z8JPYJQTH1N7B1T4GG1FZT",
+   "position": 106,
+   "caption": "Settings menu with profile details, agent controls, and toggle switches in dark theme.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pph2fcxeq1pny0vzm2-sm-58e3e2fe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M7Z8JPYJQTH1N7B1T4GG1FZV",
+   "position": 107,
+   "caption": "Chat list showing conversations and active AI agents in dark theme.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppa5pa1zma6s1ev9jw-sm-9657c55c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF0",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M7Z8JPYJQTH1N7B1T4GG1FZW",
+   "position": 108,
+   "caption": "Bot introduction modal highlighting Chief of Staff with a chat button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp4c1exnex9tf1bzhz-sm-e48f90bb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSJD",
+    "01M4YKVVYY90TWSRWF1MZYC5YE"
+   ]
+  },
+  {
+   "id": "01M7Z8JPYJQTH1N7B1T4GG1FZX",
+   "position": 109,
+   "caption": "AI chatbot conversation screen with message bubbles and input field.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp9cf3zbb789e09q2b-sm-dea01417.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M7Z8JPYJQTH1N7B1T4GG1FZY",
+   "position": 110,
+   "caption": "Web login page with social sign-in options and an email address text field.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp9w5dwrxkdfm9p16v-sm-ba568ab0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSJ5"
+   ]
+  },
+  {
+   "id": "01M7Z8JPYJQTH1N7B1T4GG1FZZ",
+   "position": 111,
+   "caption": "Web login page with an email address entered in the input field.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppehkx01vg1g4qbv2t-sm-0551d04b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSJ5"
+   ]
+  },
+  {
+   "id": "01M7Z8JPYJQTH1N7B1T4GG1G00",
+   "position": 112,
+   "caption": "Password entry step on a web authentication page with an option for an email code.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp8jj8t78vhfasm4r8-sm-7765fa5d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSJ5"
+   ]
+  },
+  {
+   "id": "01M7Z8JPYJQTH1N7B1T4GG1G01",
+   "position": 113,
+   "caption": "Cloudflare verification check with a checkbox to verify the user is human.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppwevdffxc8td713y4-sm-20743f86.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSJ5"
+   ]
+  },
+  {
+   "id": "01M7Z8JPYJQTH1N7B1T4GG1G02",
+   "position": 114,
+   "caption": "Human verification success screen showing a checkmark on a web authentication page.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppbn1b208eqetn9ct6-sm-1795fff4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSJ5"
+   ]
+  },
+  {
+   "id": "01M7Z8JPYJQTH1N7B1T4GG1G03",
+   "position": 115,
+   "caption": "Account authorization page prompting to sign in to the app with the selected account.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/pp6gcxje6y10qdjy3a-sm-eb4a3d7b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSJ5"
+   ]
+  },
+  {
+   "id": "01M7Z8JPYJQTH1N7B1T4GG1G04",
+   "position": 116,
+   "caption": "Success confirmation message indicating authentication is complete and to return to the app.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppqd91vgn94jt00rr5-sm-a0e6e2c8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSJ5"
+   ]
+  },
+  {
+   "id": "01M7Z8JPYJQTH1N7B1T4GG1G05",
+   "position": 117,
+   "caption": "App home feed listing active conversations and AI agents with timestamps and search controls.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M7Z7D1WZ2F83HTHYPFSPC9RW/ppyvkf791htajxptar-sm-d2c1f826.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  }
+ ]
+}

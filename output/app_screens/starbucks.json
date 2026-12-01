@@ -1,0 +1,3330 @@
+{
+ "slug": "starbucks",
+ "name": "Starbucks",
+ "platform": "mobile",
+ "pixlpin_url": "https://pixlpin.com/apps/starbucks",
+ "screen_count": 241,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WAW",
+   "position": 1,
+   "caption": "App splash screen displaying brand logo centered over a colorful iced beverage.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp30ftak5zk6a5yqv7-sm-22272aff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSDY"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WAX",
+   "position": 2,
+   "caption": "Welcome modal highlighting rewards benefits with actions to join now or sign in.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppvya2ehtmpqvagx15-sm-9f8c9ea8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WAY",
+   "position": 3,
+   "caption": "Sign up form asking for personal info, gift card details, security, and terms acceptance.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppv7j2zhtdrpfkmeyf-sm-11a480ed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WAZ",
+   "position": 4,
+   "caption": "Sign up form with completed name and email fields.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppcnd7rmcqa38nzkbt-sm-3b4f4709.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WB0",
+   "position": 5,
+   "caption": "Sign up screen with expanded section to input gift card number and security code.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp1dz9bat39kn9erv7-sm-1bf42f9d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WB1",
+   "position": 6,
+   "caption": "Bottom of sign up form with opt-in checkboxes and disabled continue button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp163n19wbp28w2pfb-sm-c05330d0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSH5"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WB2",
+   "position": 7,
+   "caption": "Terms of use section in registration with all checkboxes selected and active continue button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppcdjy59jbnvzkyfba-sm-c6640e9d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSH5"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WB3",
+   "position": 8,
+   "caption": "Pre-permission explanation screen for personalized ads and activity tracking.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp1ct2gcjh1wc3b5sk-sm-96c471af.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WB4",
+   "position": 9,
+   "caption": "Rewards program welcome screen with a dark green background and a status button.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppxmej4b85jj1ya49j-sm-4fee02f1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WB5",
+   "position": 10,
+   "caption": "Rewards tier onboarding screen explaining Green status with illustrated tier badges.",
+   "width": 480,
+   "height": 1034,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppt0nx7v1zxfnffxkt-sm-cc3cc12b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WB6",
+   "position": 11,
+   "caption": "Level progression tutorial screen showing progress toward Gold status with an illustration.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pppt8jxetgckt9smfq-sm-aa1eeaa8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WB7",
+   "position": 12,
+   "caption": "App home feed with star balance banner, promotional drinks card, and bottom navigation bar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppa2a39cbnfynnvd39-sm-3e3a2a78.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WB8",
+   "position": 13,
+   "caption": "Home screen showing rewards star balance, bonus challenge promotion, and scan in store button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp1y8ethkcrskc4xjg-sm-0e5bf83d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDF",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WB9",
+   "position": 14,
+   "caption": "Home screen feed showing payment and ordering shortcuts above featured drink cards.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppwzt57sp07xwjbgz9-sm-33dd0ff7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WBA",
+   "position": 15,
+   "caption": "Home screen feed with an eGift card promo card and featured refresher beverages.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp9a1802hb5nz5qjg9-sm-1e6d1ac9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSF2"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WBB",
+   "position": 16,
+   "caption": "Home screen section displaying a rewards welcome banner and horizontal quick reorder shortcuts.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp6v039wmzj0v0faj4-sm-049e85e0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WBC",
+   "position": 17,
+   "caption": "Home screen showing favorites to reorder with a floating checkout button overlay.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppcyw7j67apt5h7f1n-sm-e87f78d3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCS",
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSDE",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSH6"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WBD",
+   "position": 18,
+   "caption": "Inbox messages tab showing an empty state with an illustration of a mailbox.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppefp55a268qk08tv3-sm-4e1f7e62.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M4YAQY86RV15AGB8FWMYRSF0"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WBE",
+   "position": 19,
+   "caption": "Inbox screen displaying an unread rewards welcome notification message card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppz3tcjsnx5rywrxvy-sm-0d3351ee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSEV",
+    "01M4YAQY86RV15AGB8FWMYRSF0"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WBF",
+   "position": 20,
+   "caption": "Empty inbox screen displaying a confirmation toast to undo message removal.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppdqs95zexwstc1bv4-sm-84ed34c7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSF0"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WBG",
+   "position": 21,
+   "caption": "Store locator map with nearby locations, operating hours, and ordering availability listed below.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp4we6ekvv8wfa80y2-sm-43174612.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WBH",
+   "position": 22,
+   "caption": "Store locator map with scrolled list displaying closed store locations and distances.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp8wxes5c53fgevtfn-sm-a9f65568.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WBJ",
+   "position": 23,
+   "caption": "Store locator Previous tab showing an empty state message for store order history.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppb3zks4xdwzzjd8rt-sm-7b7a0417.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WBK",
+   "position": 24,
+   "caption": "Location search overlay with an empty text input field and a dismiss button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp4ebw3svt5fevk39z-sm-8994efc8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WBM",
+   "position": 25,
+   "caption": "Location search screen displaying an input field and a list of recent searches.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pppxmbwj6gq11z3qb4-sm-cd798d9b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WBN",
+   "position": 26,
+   "caption": "Location search screen with text entered in the search field and an active keyboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp7ahpbh77ebrpnavy-sm-42c70121.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WBP",
+   "position": 27,
+   "caption": "Map search results showing store location pins and a list of matching stores below.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp02tf1fpdfbh17475-sm-b8a16414.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WBQ",
+   "position": 28,
+   "caption": "Store filter options grouped by hours, pickup, and amenities with a result count button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppcvgp5j277ksqnz1f-sm-70963585.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WBR",
+   "position": 29,
+   "caption": "Store filters list with amenities and pickup option pills and a count button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp75jc07ss94jd8msg-sm-f51d59bf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WBS",
+   "position": 30,
+   "caption": "Store filters modal showing selected amenity chips, a clear all button, and updated results.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppamekfwvh5vvg4vj8-sm-d21430a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WBT",
+   "position": 31,
+   "caption": "Store locator map with applied filter count and a list of nearby stores below.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppn86xcvg6r10wdayv-sm-b89b0289.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WBV",
+   "position": 32,
+   "caption": "Store locator showing map pins and nearby locations with one saved to favorites.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppz96g05pe8ngvdvb3-sm-71acf03b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFD",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WBW",
+   "position": 33,
+   "caption": "Store detail page showing location, action buttons, hours, and available amenities.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp8srhc510x8mjcjq3-sm-24854245.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WBX",
+   "position": 34,
+   "caption": "Store detail page with expanded weekly opening hours and an order button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppgb7kbtkktxyv2pbt-sm-d3686568.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WBY",
+   "position": 35,
+   "caption": "Empty order history page with a cup illustration and an action button to start an order.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp0mppa1y80r7641xz-sm-feaa97b0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WBZ",
+   "position": 36,
+   "caption": "Activity history showing recent orders, reloads, and an inline card offering to leave a tip.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppkqs7a0ba1kqzvfwh-sm-d46a0adb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WC0",
+   "position": 37,
+   "caption": "Order and reload transaction list categorized by month and date.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppavnw9tp7heshcnjm-sm-5ae5f95d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WC1",
+   "position": 38,
+   "caption": "Past orders history displaying pickup locations and reward star redemptions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp50qpqd2aedmw7h4h-sm-7b379eaf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WC2",
+   "position": 39,
+   "caption": "Payment options screen offering cards to add funds or link a payment card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp59a386mhet92qkkr-sm-1c381350.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WC3",
+   "position": 40,
+   "caption": "Payment card view displaying card balance, barcode, and management action buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppwhcx5qzdgvxk963z-sm-aa7bee34.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WC4",
+   "position": 41,
+   "caption": "Payment card carousel showing a linked Visa card with a QR code for in-store payment.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppjj468g76y8k011m7-sm-d7011304.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WC5",
+   "position": 42,
+   "caption": "Digital payment card with barcode and a toast notification confirming in-store default set.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppqf3hta5aqk38nxcp-sm-595ec8bf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WC6",
+   "position": 43,
+   "caption": "Digital card screen displaying a barcode, card balance, and options to manage or add funds.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pppgw69mp9kef43dg0-sm-737501e1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WC7",
+   "position": 44,
+   "caption": "Card settings page displaying card balance, auto reload status, and add funds button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppxjsv355e31v22ebb-sm-db53ab36.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WC8",
+   "position": 45,
+   "caption": "Card settings page with a toggle switch enabled for setting card as in-store default.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppba5pa7qx8rg4gct0-sm-4a358ecd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WC9",
+   "position": 46,
+   "caption": "Bottom sheet to configure auto-reload amount, minimum balance threshold, and payment method.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppcc0erc43kz9d5bz1-sm-f54af7aa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WCA",
+   "position": 47,
+   "caption": "Dropdown menu overlay displaying selectable reload amounts and star bonus values.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppatfr4kbf39zx5hsr-sm-e2c24e0b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFN",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WCB",
+   "position": 48,
+   "caption": "Bottom sheet displaying configured auto-reload settings with an amount of ten dollars.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppth4szj8xvm185z22-sm-9b78784f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WCC",
+   "position": 49,
+   "caption": "Auto reload settings sheet with an open dropdown menu for payment method selection.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp9rqwxfzhfxzw1nre-sm-a312c244.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WCD",
+   "position": 50,
+   "caption": "Add payment form for credit or debit card details with alternative payment options below.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp9nn06t5sxvdx9zp8-sm-7a79a27a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WCE",
+   "position": 51,
+   "caption": "Form fields for entering cardholder name and phone number with an open keyboard.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppb2kfznqd8eh1wjn9-sm-7ae319c8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WCF",
+   "position": 52,
+   "caption": "Form for billing address details with number pad displayed.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp2rwyp3xbeygeafmc-sm-04c21285.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WCG",
+   "position": 53,
+   "caption": "Lower section of payment form showing address fields, PayPal, and Venmo options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppwxmy82fv64dsvkaz-sm-4531eb01.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WCH",
+   "position": 54,
+   "caption": "Auto reload settings modal showing reload amount, threshold, and saved Visa card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppb8ntfmy58eec1qgq-sm-a953ef96.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WCJ",
+   "position": 55,
+   "caption": "Card management screen showing balance, in-store default toggle, and auto reload status.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp471y6z6cvjn77m13-sm-5b6b93a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WCK",
+   "position": 56,
+   "caption": "Starbucks card preview with barcode and balance, ready to add to Apple Wallet.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pprh0keky7c9106s5a-sm-bfcf8b04.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WCM",
+   "position": 57,
+   "caption": "Card management screen showing balance, reload settings, and Apple Wallet confirmation toast.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppm90kdg8pktw82mhc-sm-891fd66f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WCN",
+   "position": 58,
+   "caption": "Saved Visa card details with default payment switch and address update options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppxj99htwzsa554zv9-sm-098cb811.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WCP",
+   "position": 59,
+   "caption": "Bottom sheet to add funds to a Starbucks card with amount and payment method options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppze8s92da62qx7trt-sm-8947ce31.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WCQ",
+   "position": 60,
+   "caption": "Bottom sheet to add funds with auto reload toggle switched on and threshold displayed.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppn511fmh249tm2mra-sm-fd902cc3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSFN"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WCR",
+   "position": 61,
+   "caption": "Error dialog stating the request could not be completed, overlaying the reload sheet.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppgs530gqg7eg2t6zm-sm-6284df1d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEA"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WCS",
+   "position": 62,
+   "caption": "Store locator map with nearby locations list and pickup delivery toggle.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp1fbkk4p9syzz5kf0-sm-c6d47cff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WCT",
+   "position": 63,
+   "caption": "Selected store on map view with store details and an order here button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppx4qzt5w29g6ntg0q-sm-3a4b15cb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCS",
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WCV",
+   "position": 64,
+   "caption": "Delivery introduction screen with an illustration of cups and a get started button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppr7wp2tf1fh1s66db-sm-dc3b9e9a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WCW",
+   "position": 65,
+   "caption": "Store order menu displaying trending drinks and beverage category links.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppnsm8psc3zk67230t-sm-d6aeb7f3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WCX",
+   "position": 66,
+   "caption": "Drink categories list showing cold coffee, matcha, tea, and blended beverages.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp231cc431hkq10d80-sm-10d46ac5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WCY",
+   "position": 67,
+   "caption": "Food menu categories list featuring breakfast, bakery, treats, and lunch.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp1eh4myvw17syhtct-sm-41115a02.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WCZ",
+   "position": 68,
+   "caption": "Featured menu section showcasing seasonal summer drinks and energy beverages.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pprtvg0402q9md0hvv-sm-ab8501ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WD0",
+   "position": 69,
+   "caption": "Empty favorites tab with an illustrated mixtape graphic and instructions to save items.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppgxffpvpmpynqgvjk-sm-9caa93d1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WD1",
+   "position": 70,
+   "caption": "Favorites tab showing a saved Chai Latte item with calorie count and add button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppp2y0m7dy4sfvz5bb-sm-53211653.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WD2",
+   "position": 71,
+   "caption": "Empty cart screen with pickup store details, time estimate, and an illustration inviting items to be added.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp8xzjmtq0cvgssv6k-sm-3e82beba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSH6"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WD3",
+   "position": 72,
+   "caption": "Order review cart showing an added beverage, pickup method, item recommendations, and checkout button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp4ez01ne795j4z55p-sm-e3fcc057.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSDX",
+    "01M4YAQY86RV15AGB8FWMYRSH6",
+    "01M4YAQY86RV15AGB8FWMYRSH8",
+    "01M4YAQY86RV15AGB8FWMYRSJM"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WD4",
+   "position": 73,
+   "caption": "Cart review screen displaying a customized drink, available rewards chips, and suggested add-ons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppwkh1j992sds7am9h-sm-a2e42b7d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSH6"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WD5",
+   "position": 74,
+   "caption": "Grid of trending beverage items with photos and titles above pickup store selection bar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp6xz70r4a7pjykzwj-sm-bff23041.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WD6",
+   "position": 75,
+   "caption": "Trending drinks catalog view displaying iced coffee and blended beverage items.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppw5gb5tqp0wq0vz94-sm-7b1e881a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WD7",
+   "position": 76,
+   "caption": "Product customization view with cup size selectors, calories count, and add to order button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppqf6n8sjr4v1k6yby-sm-c36e019c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WD8",
+   "position": 77,
+   "caption": "Drink customization section with steppers and dropdowns for toppings, milk, and syrup pumps.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppxndkbbvj3mbd1ks9-sm-c9576a64.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WD9",
+   "position": 78,
+   "caption": "Lower section of product detail showing ingredient counts, description, nutrition info, and order button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppmbc76z1nxp17av87-sm-d19f6ebb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WDA",
+   "position": 79,
+   "caption": "Drink customization view with ingredient steppers, calorie information, and an Add to order button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppy4an2aq32vn0d23r-sm-7385442f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WDB",
+   "position": 80,
+   "caption": "Beverage details screen displaying recipe adjustments and a floating Add to order button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp6ca109zpttte66jd-sm-e448027e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WDC",
+   "position": 81,
+   "caption": "Order review cart showing selected items, reward redemption options, and upsell suggestions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppxerf2azb93h6b359-sm-44307e40.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSH6"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WDD",
+   "position": 82,
+   "caption": "Bottom sheet overlay presenting payment balance and tipping options before placing an order.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppdhdkhr16x13yd6ez-sm-416022e0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WDE",
+   "position": 83,
+   "caption": "Order confirmation screen with pickup estimation, store map pin, and an experience survey.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppr8h09h8e3ysg2emz-sm-002d03b3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSH7"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WDF",
+   "position": 84,
+   "caption": "Order receipt details showing feedback rating buttons and in-store pickup instructions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp1qwekak7ypvajkkc-sm-fdecd9d0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCV",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSH7"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WDG",
+   "position": 85,
+   "caption": "Review order view with an open dropdown menu listing selectable pickup time slots.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppjx57e9b8q8cm6s38-sm-abbac1ea.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSH6",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WDH",
+   "position": 86,
+   "caption": "Review order summary displaying the updated pickup time slot and a checkout button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppxed7rt6v0mytf7x4-sm-d3a76168.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSH6"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WDJ",
+   "position": 87,
+   "caption": "Product customization view showing size options and recipe adjustments for a Chai Latte.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp62qea9mc6mbk427s-sm-f3f8d947.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WDK",
+   "position": 88,
+   "caption": "Beverage customization screen with Venti selected and an update item floating action button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pptne3nd5nzwjqs43r-sm-074d1dbb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WDM",
+   "position": 89,
+   "caption": "Beverage configuration screen with a confirmation toast indicating the item was updated.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppjk3w4js4ynt3cc3q-sm-95ad6e6d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WDN",
+   "position": 90,
+   "caption": "Cart review screen with pickup store details, item summary, reward star options, and checkout.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppz6dyz0njfa4sv01h-sm-28d535d3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSH6"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WDP",
+   "position": 91,
+   "caption": "Order bag with two identical drinks and an undo notification toast for the duplicated item.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppqbtsdhjphdgygy9m-sm-da2bd411.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSH6"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WDQ",
+   "position": 92,
+   "caption": "Order review screen showing two items in cart with individual edit, favorite, and remove actions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppv978rrg6z8pqterk-sm-edf53266.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSH6"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WDR",
+   "position": 93,
+   "caption": "Rewards menu bottom sheet detailing star point tiers and eligible items to redeem.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppkwg9jc0b9bytwkxv-sm-825172c7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WDS",
+   "position": 94,
+   "caption": "Rewards bottom sheet scrolled down showing higher star redemption tiers for food and merchandise.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppmz47a3xd087tc54k-sm-e9df93de.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WDT",
+   "position": 95,
+   "caption": "Order review with pickup store details, item list, applied star reward, and checkout button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppqrprt6vhwxxfgmrt-sm-1b986558.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSH6"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WDV",
+   "position": 96,
+   "caption": "Order summary showing reward management options, food recommendations, and zero dollar total.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppmn03780x9f7vevrq-sm-b28e23bb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSH6"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WDW",
+   "position": 97,
+   "caption": "Payment bottom sheet with an open dropdown menu to select a tip amount.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppq5r1889ggcv70j7j-sm-e7c5dc63.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WDX",
+   "position": 98,
+   "caption": "Payment bottom sheet displaying selected tip and updated order total before placing order.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp4qbb99pxjbbe4m70-sm-4080bd75.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WDY",
+   "position": 99,
+   "caption": "Mobile order receipt showing order number, tip status banner, item details, and subtotal breakdown.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pprxjy4xjpn586t2hv-sm-3528b922.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M67JJYB9WD8P6GM7T3BF9WDZ",
+   "position": 100,
+   "caption": "Order receipt view displaying items, payment card info, store address, and a call store button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppyt30sgjrja0q5mk3-sm-1d255e48.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T8ZS",
+   "position": 101,
+   "caption": "Order feedback question with multi-select option chips on what went well during ordering.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppzc4k881kxnr26rt1-sm-f6a47d9b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T8ZT",
+   "position": 102,
+   "caption": "Feedback question with the order pickup option chip selected.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppha22eh5s7szxt59c-sm-1b01910b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSHF"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T8ZV",
+   "position": 103,
+   "caption": "Text input form for submitting additional optional feedback on an order.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppthesesb445xf0jb8-sm-9058d95c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T8ZW",
+   "position": 104,
+   "caption": "Feedback text field filled with a short review comment before submission.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp28gdnbm8md1eazwj-sm-836caa15.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T8ZX",
+   "position": 105,
+   "caption": "Feedback confirmation card thanking the user and offering order support options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppqmpx8habb61j45h3-sm-08ec6a9d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEC"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T8ZY",
+   "position": 106,
+   "caption": "Bottom sheet menu selecting topping amount options for cinnamon powder.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp2px5x4e9994ad3fv-sm-cdf5541b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T8ZZ",
+   "position": 107,
+   "caption": "Customized drink recipe screen with updated topping choices and add to order button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppz3qhk6fs7ecex6pe-sm-78b85153.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T900",
+   "position": 108,
+   "caption": "Drink customization options with topping selections and an Add to Order button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppbtcxb5c65k9p50x0-sm-4dfdf5cc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T901",
+   "position": 109,
+   "caption": "Bottom sheet modal listing available topping options to add to a beverage.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp95p53m7zb3jwnb55-sm-c27ca409.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T902",
+   "position": 110,
+   "caption": "Drink customization list showing an added topping and options for more add-ins.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppwtw3spmak1p9gj83-sm-f793f714.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T903",
+   "position": 111,
+   "caption": "Customization screen scrolled to add-ins and espresso shot options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppeky0ewgdv30s331s-sm-c237c2f5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T904",
+   "position": 112,
+   "caption": "Drink customization view showing a scoop quantity stepper for pearls.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppwkbkp8e5s4aj2997-sm-84077cd6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T905",
+   "position": 113,
+   "caption": "Blended and cup options with a Done Customizing button and personal cup checkbox.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppbbrdyrgdw7n80jsn-sm-dee0c287.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T906",
+   "position": 114,
+   "caption": "Drink customization view with Personal Cup checked and actions to finish.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppp1vmk31f3yevx5ne-sm-f1f5424c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T907",
+   "position": 115,
+   "caption": "Detailed summary list of all customized beverage ingredients with steppers.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp435czqx6ecyagzvc-sm-037b2d7c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T908",
+   "position": 116,
+   "caption": "Nutritional facts breakdown for a blended beverage with calorie and macro percentages.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppwtvwvkj8pj1e3183-sm-d088d378.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T909",
+   "position": 117,
+   "caption": "Ingredient and allergen information list for a selected drink.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppbfskw81kt5yh0ssw-sm-b1250ef6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T90A",
+   "position": 118,
+   "caption": "Drink detail page showing cup size selector, calories, and a highlighted favorite heart icon.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp9azjy178aew21xc1-sm-d19db7a5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF5",
+    "01M4YAQY86RV15AGB8FWMYRSFD"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T90B",
+   "position": 119,
+   "caption": "Empty search bar with a close button and store pickup footer bar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppz9q9n1ekndwtxswa-sm-d5d3b303.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T90C",
+   "position": 120,
+   "caption": "Search results list displaying drink options with thumbnails for an entered query.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppg4wpcn4dzts7rqfr-sm-fa981d3b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDM",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T90D",
+   "position": 121,
+   "caption": "Drink customization view featuring cup size options, calorie count, and add to order button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppybbmzt7st6w0bjsa-sm-e398601f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T90E",
+   "position": 122,
+   "caption": "Delivery address entry prompt with pickup or delivery toggle and saved address option.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp2t2sm1wh314w430s-sm-0fc33e4a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T90F",
+   "position": 123,
+   "caption": "Delivery address field populated with an address and pickup or delivery toggle.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp6bb4hvxdztm4wst9-sm-e21f9426.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T90G",
+   "position": 124,
+   "caption": "Drop-off options form with apartment number field, instructions box, and save button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp72m9h5jan07vwesx-sm-47a7655b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T90H",
+   "position": 125,
+   "caption": "Drop-off options selection with map preview showing delivery location.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppwpt6epakdarhqnvn-sm-f3f328a4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSFZ",
+    "01M4YAQY86RV15AGB8FWMYRSG0"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T90J",
+   "position": 126,
+   "caption": "Delivery order storefront showing address, estimated arrival time, fee, and menu categories.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppycwryagqv4yx2dgf-sm-461ecf7c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T90K",
+   "position": 127,
+   "caption": "Drink and beverage menu categories list for delivery ordering.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp5h3mv44dp10s3vj7-sm-d36deb3c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T90M",
+   "position": 128,
+   "caption": "Expanded tea menu category displaying beverage cards with prices and add buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppthcf7rc125yk6ev6-sm-53721c87.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T90N",
+   "position": 129,
+   "caption": "Food categories list and footer with terms, privacy policy, and DoorDash attribution.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppf9tp5zsnxmzhk72p-sm-a8d79228.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T90P",
+   "position": 130,
+   "caption": "Bakery menu items displayed in a grid with photos, prices, add buttons, and a view cart bar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppnxm3r5gsywj7de69-sm-108310b6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T90Q",
+   "position": 131,
+   "caption": "Delivery cart view showing ordered items with quantity steppers, estimated time, and subtotal.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppbr0t8yz0jsk77ae1-sm-4b3a8122.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSH6",
+    "01M4YAQY86RV15AGB8FWMYRSJE"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T90R",
+   "position": 132,
+   "caption": "Cart items accompanied by an 'In case you missed it' recommendations section with food and drink cards.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp4b722hhphbsxav8v-sm-6b83043d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSH6"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T90S",
+   "position": 133,
+   "caption": "Delivery checkout setup with address map preview, delivery instructions, and timing radio buttons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppjwh3ynwen4cswc2g-sm-57d69341.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T90T",
+   "position": 134,
+   "caption": "Contact info form during checkout with fields for phone number, email, and recipient name.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppfmqjwh9rsf8p892h-sm-a4eb58ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T90V",
+   "position": 135,
+   "caption": "Checkout screen displaying payment options such as credit card, Apple Pay, PayPal, and Venmo.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppsv66vd1b16n4jqc7-sm-2168d716.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T90W",
+   "position": 136,
+   "caption": "Checkout review showing selected Apple Pay method, save info option, promo code field, and pay button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppdek97205mdvxs1qd-sm-6b2ab5fc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T90X",
+   "position": 137,
+   "caption": "Order summary detailing line items, delivery fee, service fees, driver tip, and an Apple Pay button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppx0wgve8dtzyqk220-sm-b426716c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEH",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T90Y",
+   "position": 138,
+   "caption": "Delivery checkout summary with line items, tip options, fee breakdown, and Apple Pay button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppz9q1v8fktp3eh0bj-sm-bc7d1134.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T90Z",
+   "position": 139,
+   "caption": "Delivery checkout screen showing updated driver tip selection and revised total before payment.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppbrpgm0zezdqp6pnj-sm-9a68c4a3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T910",
+   "position": 140,
+   "caption": "Order confirmation screen showing delivery time window, delivery address, items, and track button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppnv3qtv4rx7cm4zka-sm-166a46d1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSH7"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T911",
+   "position": 141,
+   "caption": "Scrolled order confirmation receipt displaying fee breakdown, tax, tip amount, and tracking button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp03rrq4d15ymgh6g1-sm-d6de826a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSH7",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T912",
+   "position": 142,
+   "caption": "Phone number entry form with country code selector to access saved delivery information.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppr780c6hw48rbnsej-sm-466773a7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T913",
+   "position": 143,
+   "caption": "Phone number entry screen with a filled number and an active Continue button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppjaxw3dyxpg5tt897-sm-d7a6c25d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T914",
+   "position": 144,
+   "caption": "Delivery address prompt showing a notice that no addresses are linked to the entered number.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppdcpdz0rqsfn0pqd3-sm-56667877.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFZ"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T915",
+   "position": 145,
+   "caption": "Product detail page for a chai latte with drink photo and size selection options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp0tterrehnwnxqyaz-sm-863cc62c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T916",
+   "position": 146,
+   "caption": "Chai latte product detail screen with full description text expanded.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp3p2bvheff4f2r25q-sm-5f451cd6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T917",
+   "position": 147,
+   "caption": "Drink size selection list with radio buttons for short, tall, grande, and venti.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppgkqx5pa8fbg2swyh-sm-aa66ac02.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T918",
+   "position": 148,
+   "caption": "Drink customization view showing selected size and milk options with an add to cart button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppnr53ehe31ad4vk9k-sm-9a959a8d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T919",
+   "position": 149,
+   "caption": "Milk options customization list with radio buttons and quantity stepper.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppp95d756qsgfjctfk-sm-1dc7449b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T91A",
+   "position": 150,
+   "caption": "Optional cup size selection with checkboxes and bottom add to cart bar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pphjbm9emhe1enp8s8-sm-62d39b2c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSF5"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T91B",
+   "position": 151,
+   "caption": "Delivery menu screen showing delivery address info, menu categories, and a floating view cart bar.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppyf4w8332bm16fde4-sm-e3418664.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T91C",
+   "position": 152,
+   "caption": "Delivery date and time slot selection modal overlay with radio button options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp9yedc3yvvpqk5622-sm-75f29a23.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T91D",
+   "position": 153,
+   "caption": "Delivery scheduling overlay showing options for tomorrow and subsequent dates.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pps07x2tmk1c7jsrje-sm-fe1b7d59.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T91E",
+   "position": 154,
+   "caption": "Calendar date picker opening within a delivery scheduling modal sheet.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pphf2wa1bnk0mb80ny-sm-24ead24b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T91F",
+   "position": 155,
+   "caption": "Monthly calendar view with a selected date and available delivery time slots below.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppecxa7tsdwwh9h2hh-sm-12f04602.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T91G",
+   "position": 156,
+   "caption": "List of delivery time intervals with unselected radio buttons in a bottom sheet.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp09ym4kfrp9h3a08m-sm-74691137.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T91H",
+   "position": 157,
+   "caption": "Selected evening delivery time slot with an enabled Save confirmation button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pppqc3w01ry41x6p7t-sm-04eaa1f1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T91J",
+   "position": 158,
+   "caption": "Order cart displaying scheduled delivery details, itemized beverages, and checkout CTA.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppfwzzarx3sq0qn74n-sm-dd0a4e2c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSH6"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T91K",
+   "position": 159,
+   "caption": "Delivery order tracking screen with a live map, progress bar, and estimated arrival time.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp4vbvtgvtk8xh0aj6-sm-fff9cc9f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSG0",
+    "01M4YAQY86RV15AGB8FWMYRSH8",
+    "01M4YAQY86RV15AGB8FWMYRSJG"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T91M",
+   "position": 160,
+   "caption": "Delivery tracking view with an expanded order summary showing items and status.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppkgzy33sk4vtx6dek-sm-18c3be0e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCM",
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T91N",
+   "position": 161,
+   "caption": "Order tracker showing courier waiting at store with call and chat contact options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppkkf1h5b4142x04ms-sm-3ccf1107.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T91P",
+   "position": 162,
+   "caption": "Delivery tracking view showing driver in transit and a photo card of the picked up order.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp62k2mw9tmnk891ag-sm-c72e68bd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSH7",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T91Q",
+   "position": 163,
+   "caption": "Completed delivery screen displaying timestamp, download receipt option, and driver details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppdfxrvhs9anfp0h66-sm-bbfe1362.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T91R",
+   "position": 164,
+   "caption": "Itemized order summary showing beverages, fees, tip, total cost, and delivery address.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppbm400bwhp80c5z6k-sm-2a7b659f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T91S",
+   "position": 165,
+   "caption": "Full-screen photo confirmation of the prepared beverage bag on the counter.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppdqyyvhqd8k5661s0-sm-cd18cd6b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T91T",
+   "position": 166,
+   "caption": "Gift card storefront featuring graduation designs and prompts to add cards or start group gifting.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppwg62k2db9vr72rh0-sm-9de9568e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T91V",
+   "position": 167,
+   "caption": "Featured gift cards section showcasing a checkered thank you design.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppq33bxe6b815whw53-sm-07e1081e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T91W",
+   "position": 168,
+   "caption": "Gift cards catalog categorized by occasions including Father's Day, graduation, and birthday.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp6cs0va0k9tep1dgv-sm-2df1499b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD9",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSEP",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T91X",
+   "position": 169,
+   "caption": "Information and support section detailing eGift cards with action buttons for history and FAQs.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp3qqm68rgygpc2as0-sm-e7e9156c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSH2"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T91Y",
+   "position": 170,
+   "caption": "Form to enter a card number and security code with buttons to scan or add card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppmf2d8snn3g4k9mfa-sm-fec69bb1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T91Z",
+   "position": 171,
+   "caption": "Card entry form with obscured card details entered and active add button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pppqzbpqq83vf1psm7-sm-975220f6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T920",
+   "position": 172,
+   "caption": "Gift cards storefront displaying a bottom banner confirming a five dollar card was added.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppwzt2ym9gj5zr9vem-sm-5907dc73.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEP"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T921",
+   "position": 173,
+   "caption": "Camera viewfinder screen with green guides to scan the barcode on a physical card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppxg01a61as4wg9cf8-sm-9af7f14b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFW"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T922",
+   "position": 174,
+   "caption": "eGift creation screen with card artwork, recipient name input, gift amount, and delivery method tabs.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppjm04n51ndym4dh0h-sm-b0188b67.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T923",
+   "position": 175,
+   "caption": "eGift customization form filled with recipient name and ten dollar amount.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppky1f2sgdah56ggwm-sm-f4f24ffe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T924",
+   "position": 176,
+   "caption": "Delivery method selection for eGift via messaging app with sender name and message fields.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppf2vjps3fg3trcjq3-sm-dabb5b7a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T925",
+   "position": 177,
+   "caption": "Email delivery option selected for eGift with recipient email field and contacts button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppwp53gp40q0nt1w7j-sm-0a516ada.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T926",
+   "position": 178,
+   "caption": "Sender details and personal note entry with terms and conditions link before checkout.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppkzwyam7zsh3b3zwd-sm-e9d1cbfd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T927",
+   "position": 179,
+   "caption": "Payment bottom sheet with Apple Pay selected and total amount displayed.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppf6rn53pv9b01x5f4-sm-70acb928.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEJ",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T928",
+   "position": 180,
+   "caption": "Payment bottom sheet with a loading spinner on the submit button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp3sg8js09b70984cz-sm-e6c3d236.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDJ",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSEJ"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T929",
+   "position": 181,
+   "caption": "Order confirmation screen showing eGift processing status and recipient details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppsen3tpqysz8vmz9r-sm-08c44b42.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFS",
+    "01M4YAQY86RV15AGB8FWMYRSH7"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T92A",
+   "position": 182,
+   "caption": "eGift order summary card with recipient, amount, note, order number, and redemption FAQs.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppyfg94txv6c2x7ffp-sm-230784f8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSH7",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T92B",
+   "position": 183,
+   "caption": "Gift history tab displaying recent eGift card order activity.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp6x4dq93pe4qrh6nc-sm-b315eedd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSH9"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T92C",
+   "position": 184,
+   "caption": "Order details for an eGift showing a processing status alert and recipient information.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp2mejv1rg1v4xx6b7-sm-f9977e34.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T92D",
+   "position": 185,
+   "caption": "eGift order information with payment details, redemption guide, and frequently asked questions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppe81vsx0gvrysan3n-sm-b5d0fb2a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T92E",
+   "position": 186,
+   "caption": "Support section of an eGift order with contact options via call or email.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppwf9ayyxan0wfk2k1-sm-e35ce0d0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSH8"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T92F",
+   "position": 187,
+   "caption": "Rewards dashboard with redeemable star balance and personalized offers.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp4wxamyz5xnp3b2v4-sm-a15d174d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSER",
+    "01M4YAQY86RV15AGB8FWMYRSFR"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T92G",
+   "position": 188,
+   "caption": "Rewards tier status showing Green membership level, progress toward Gold, and tier details.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppj9xsbrgwg5hwn01x-sm-e2322da5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSFS"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T92H",
+   "position": 189,
+   "caption": "Rewards dashboard with a welcome card, segmented control tabs, and reward tiers.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppeqz8ctrmt927ycwa-sm-e798d873.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T92J",
+   "position": 190,
+   "caption": "Rewards menu showing various star tiers and redemption options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pphk67xq07jt9kwm3h-sm-a3cdf375.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T92K",
+   "position": 191,
+   "caption": "Merchandise reward tier with an order button and cards for earning bonus stars.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppxvaqchez4t14av9t-sm-11668c41.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T92M",
+   "position": 192,
+   "caption": "Carousel section highlighting bonus star promotions and card reload perks.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pptmdgnk8m0qytn7g7-sm-9e9ad8b2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T92N",
+   "position": 193,
+   "caption": "Partner offer carousel card for linking Marriott Bonvoy and Starbucks accounts.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppgvnfcebtay0c04c3-sm-37e5a7db.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD6",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T92P",
+   "position": 194,
+   "caption": "Rewards screen showing expiring stars status and membership tenure badge.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppw718bxqp7xbatjsk-sm-9d45e00a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YAQY86RV15AGB8FWMYRSHA"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T92Q",
+   "position": 195,
+   "caption": "Rewards benefit details page with an iced drink hero image and an explore button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppnqpvwbdxe4mvwafd-sm-41caa2a0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEN",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T92R",
+   "position": 196,
+   "caption": "Terms and conditions list explaining reward redemption and policy restrictions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppxe8kq8rcz1nt3mfy-sm-2912b651.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSH5"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T92S",
+   "position": 197,
+   "caption": "Rewards status and benefits tab showing perks like Free Mod Mondays and birthday rewards.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppvfp2xzrcmc4bnezp-sm-d364e00b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T92T",
+   "position": 198,
+   "caption": "Rewards perks page detailing birthday treats and a button to compare status levels.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppr89781hwtmeng0qh-sm-f8d0dddd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T92V",
+   "position": 199,
+   "caption": "List of benefits enjoyed by all loyalty program members with bonus star opportunities.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppa74a4r8m0rcch1ng-sm-d8cb06ee.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M67JQD3VQNAMDESPT7B5T92W",
+   "position": 200,
+   "caption": "Gold status perk highlight featuring extended redemption time for birthday drinks.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pps43gpf5jz83azpkp-sm-1e619ae9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDV",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSEN"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV0743",
+   "position": 201,
+   "caption": "Account menu showing profile options, payment methods, and transaction history.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp7kbdmgqn5gtpq1dn-sm-7e5006a6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV0744",
+   "position": 202,
+   "caption": "Account settings with toggles for biometric login and notification preferences.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp8ase6xzfs9r6qe3g-sm-534c1af8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV0745",
+   "position": 203,
+   "caption": "Lower section of account settings with privacy choices and a sign out button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppey49jgp593t9k0bg-sm-04bbc823.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV0746",
+   "position": 204,
+   "caption": "Personal information form with fields for name, birthday, and address.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp3rwz50c18rp5h3x3-sm-32cf2815.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV0747",
+   "position": 205,
+   "caption": "Personal info form showing user name, birthday option, and address fields.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppnfmngty1yzygk6qv-sm-9ad2a6e2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV0748",
+   "position": 206,
+   "caption": "Date picker wheel for selecting birthday with a save button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp9815ykay4qgcf5he-sm-258215f6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV0749",
+   "position": 207,
+   "caption": "Address entry step in personal info form with numeric keypad open.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppvfzfjpb228swfrcf-sm-93e4f5d3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV074A",
+   "position": 208,
+   "caption": "Account menu listing profile details, payments, history, and app settings.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppxvnzfby0mmynxwpx-sm-0f823bb3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV074B",
+   "position": 209,
+   "caption": "Payment options screen showing card balance and a button to add a gift card.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppb1ytaa496c9eswmq-sm-00228601.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEK",
+    "01M4YAQY86RV15AGB8FWMYRSER"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV074C",
+   "position": 210,
+   "caption": "Manage payment methods screen displaying Apple Pay and an add payment button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppk5shw7sk94tddnea-sm-ed39e6c4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSEK"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV074D",
+   "position": 211,
+   "caption": "Privacy and data settings with toggles for personal information sharing and app tracking.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp1hz9f0xqm1grraj3-sm-0e582d6f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSH3"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV074E",
+   "position": 212,
+   "caption": "Location information toggle and account deletion request option in privacy settings.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pphc6hxgfqrkwqyan8-sm-d8a19b64.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV074F",
+   "position": 213,
+   "caption": "Location information toggle turned off alongside an account deletion option.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppyk0mdhzkw7pxpkn9-sm-ccdd08c5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV074G",
+   "position": 214,
+   "caption": "App icon selection list showing standard, hot drink, cold drink, and rewards icons.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppekj9z401ab9d9s8s-sm-0cdd984e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV074H",
+   "position": 215,
+   "caption": "App icon options list including rewards, stars, reserve, and sustainability designs.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppvj5r8c3ffvq3a68j-sm-79da2cd8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV074J",
+   "position": 216,
+   "caption": "Scrolled list of alternative app icon options to choose from.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp1n8whr3v1h8jhns0-sm-0b9c864a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV074K",
+   "position": 217,
+   "caption": "Phone number entry form with delivery method options above a numeric keypad.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppwy8yqgtb37vfs0xh-sm-b6a85982.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV074M",
+   "position": 218,
+   "caption": "Phone number input with an entered area code and a green send code button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppcw3ya5c1fqj72g6c-sm-c4774a79.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV074N",
+   "position": 219,
+   "caption": "Verification code input prompt with resend link and verify button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppv953t1xj6d458044-sm-4b0777ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV074P",
+   "position": 220,
+   "caption": "Six-digit verification code entered into an input line above a keypad.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppjmph9bxkxcjk4skd-sm-c9174226.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV074Q",
+   "position": 221,
+   "caption": "Two-factor authentication management page with a success confirmation toast at the bottom.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppwdptxzdg6pjx5t96-sm-5e3664d5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV074R",
+   "position": 222,
+   "caption": "Two-factor authentication settings with an enrolled phone number and unenroll option.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pprwt3krpz0160hay7-sm-3d6cd090.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV074S",
+   "position": 223,
+   "caption": "Account security settings with an alert dialog asking to confirm turning off Face ID.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppvdqam0h7q1wh1nnm-sm-931907ed.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV074T",
+   "position": 224,
+   "caption": "Account settings list showing disabled Face ID toggle and notification preferences.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp9zntk4mf9vj3yghd-sm-661b546b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV074V",
+   "position": 225,
+   "caption": "Tracking FAQs list explaining app and website activity permissions.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppesjh81efdr3j6vv4-sm-35f26dcc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSH3"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV074W",
+   "position": 226,
+   "caption": "Continuation of tracking FAQs with help and policy links at the bottom.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp9d6kz6jb1hd3vemb-sm-e07e7281.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSH3"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV074X",
+   "position": 227,
+   "caption": "Account deletion request screen with an illustration and warning text.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp1h7a5vmtfjmgg4e4-sm-7da65105.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV074Y",
+   "position": 228,
+   "caption": "Sign out confirmation dialog displayed over the account settings screen.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppw68tfb2tkmh57wky-sm-615858dc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV074Z",
+   "position": 229,
+   "caption": "Account screen in logged-out state showing sign in and join now options.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppp3hqdayjptx43b64-sm-fc978b5f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV0750",
+   "position": 230,
+   "caption": "Rewards intro sheet with an illustration and options to join or sign in.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppycxn8a5j7wvfn4ns-sm-14b63b1f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE1",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV0751",
+   "position": 231,
+   "caption": "Sign in form with username and password text fields.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppey6qtmvdq78acdqz-sm-3f401987.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV0752",
+   "position": 232,
+   "caption": "Sign in form with entered username and password field.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppe3j0919cpxpta00d-sm-61eaf6f7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV0753",
+   "position": 233,
+   "caption": "Password reset request page with an email input field and submit button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppttf4n2za6j45seh7-sm-b7010119.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV0754",
+   "position": 234,
+   "caption": "Password reset form with filled email address and submit button.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppxdhp1t8en5ybhvje-sm-80222711.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV0755",
+   "position": 235,
+   "caption": "Password reset confirmation showing a key illustration and email sent message.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppmq3xee37kkjg16hy-sm-ab560b29.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSH1"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV0756",
+   "position": 236,
+   "caption": "Lock screen Live Activity banner showing order received status for pickup.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp80rqvghmdvh04wpy-sm-04c4a346.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSH8",
+    "01M4YAQY86RV15AGB8FWMYRSJ9"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV0757",
+   "position": 237,
+   "caption": "Lock screen Live Activity banner tracking in-progress order status.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppqyt8xr4qyb35t8xr-sm-f13cdd7b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSH8",
+    "01M4YAQY86RV15AGB8FWMYRSJ9"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV0758",
+   "position": 238,
+   "caption": "Lock screen Live Activity banner indicating the pickup order is ready.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pp6p6kgs95amxs7fwk-sm-4414a259.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSH8",
+    "01M4YAQY86RV15AGB8FWMYRSJ9"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV0759",
+   "position": 239,
+   "caption": "Compact Dynamic Island pill showing brand logo and a navigation icon.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/pppcd7mja61hkw3pm9-sm-37c47637.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ8",
+    "01M4YAQY86RV15AGB8FWMYRSJ9"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV075A",
+   "position": 240,
+   "caption": "Expanded Dynamic Island card confirming order receipt with store pickup location.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppjevcb5pr2wvbqa4p-sm-d7e93b60.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSJ8",
+    "01M4YAQY86RV15AGB8FWMYRSJ9"
+   ]
+  },
+  {
+   "id": "01M67JS9PPRR1B4Z7D28RV075B",
+   "position": 241,
+   "caption": "Expanded Dynamic Island card displaying in-progress preparation status for in-store pickup.",
+   "width": 480,
+   "height": 1035,
+   "small": "media/apps/01M677NC159WY3H2AF3BNKV355/ppqecyqq6yk3t2cnnv-sm-b83d91de.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDB",
+    "01M4YAQY86RV15AGB8FWMYRSJ8",
+    "01M4YAQY86RV15AGB8FWMYRSJ9"
+   ]
+  }
+ ]
+}

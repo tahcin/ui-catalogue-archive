@@ -1,0 +1,3565 @@
+{
+ "slug": "sana-web",
+ "name": "Sana",
+ "platform": "web",
+ "pixlpin_url": "https://pixlpin.com/apps/sana-web",
+ "screen_count": 260,
+ "fetched": "2026-12-01",
+ "screens": [
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT5S",
+   "position": 1,
+   "caption": "Marketing landing page with a serif headline and two product cards showing device mockups.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppcaf86gmh5ap1q21b-sm-bb697a69.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT5T",
+   "position": 2,
+   "caption": "Sign-in or sign-up form with a Google button, a work email field and a dark product mockup.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppgfxd7ky6g2abjdx8-sm-8dc65d64.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT5V",
+   "position": 3,
+   "caption": "Email sign-up form with a notice recommending a work email and a Continue anyway button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp5b1xt4f3z56yp9ds-sm-3899fedc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSDT",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT5W",
+   "position": 4,
+   "caption": "Sign-up form with a filled email field and an active Continue button beside a laptop mockup.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp9h8dd4cw7qjpybnc-sm-dba7dcfb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT5X",
+   "position": 5,
+   "caption": "Empty six-digit verification code input with Resend code, Back and a disabled Continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppzk6akdyw99wk2q7b-sm-b6e2181a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT5Y",
+   "position": 6,
+   "caption": "Six-digit verification code filled in with an enabled Continue button and a Back option.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp8z80j344y549aag4-sm-7a5b4b18.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT5Z",
+   "position": 7,
+   "caption": "Workspace choice page offering to create a new workspace or log out to try another email.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppe94agbzbnrxtn7e8-sm-d9bbc82e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSE7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT60",
+   "position": 8,
+   "caption": "Workspace setup page with a Creating status and spinner next to the new workspace option.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp77j1dc4eae2t2vbq-sm-fe0bbe8c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW",
+    "01M4YAQY86RV15AGB8FWMYRSEE"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT61",
+   "position": 9,
+   "caption": "Upgrade modal comparing Team and Enterprise plans with an annual billing toggle and feature checklists.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppvfzqh4v6mxxby1m2-sm-98cbb63c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEM",
+    "01M4YAQY86RV15AGB8FWMYRSEQ"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT62",
+   "position": 10,
+   "caption": "Analytics consent dialog asking to log questions anonymously, with Don't share and Share analytics buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppc099mjxec3zmhfax-sm-fd65496d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT63",
+   "position": 11,
+   "caption": "AI assistant home with a prompt field, create and sources options, and suggested prompts for connected apps.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp7h230tjv8rakqd92-sm-0b265fd9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSEG",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT64",
+   "position": 12,
+   "caption": "Prompt field filled with a request to draft a follow-up email and action items, above suggested prompts.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppxt5ha8g7mmbvyafd-sm-a10c9485.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT65",
+   "position": 13,
+   "caption": "AI chat reply drafting a follow-up email with source citation chips under the user's prompt.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppt1t5gv1eycekje4a-sm-50ddf5b9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSES",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT66",
+   "position": 14,
+   "caption": "AI chat reply with an action items table of tasks, owners and deadlines, plus feedback and copy icons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp4rhy47hchj1eawyw-sm-dd2f7da4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT67",
+   "position": 15,
+   "caption": "AI chat answer with an action items table and a sources side panel listing a meeting minutes PDF.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp6wf6ev0vc1ddmse0-sm-801f5cb3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJJ",
+    "01M4YAQY86RV15AGB8FWMYRSJN",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT68",
+   "position": 16,
+   "caption": "Split view with an AI chat reply on the left and a meeting minutes PDF preview on the right.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp95dp5ehbk0q1027j-sm-a4191acb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT69",
+   "position": 17,
+   "caption": "Zoomed-in meeting minutes PDF beside an AI chat drafting a follow-up email from the user's prompt.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppk8s6fw2cp04zjs3s-sm-d8a15529.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCX",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT6A",
+   "position": 18,
+   "caption": "PDF preview beside an AI chat, with a toast confirming the meeting minutes file was downloaded.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppprpkp05dybk981ks-sm-b3b50e4f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT6B",
+   "position": 19,
+   "caption": "AI chat answer with an action items table and a Copied tooltip under the response's action icons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pph2fgdfwf8xerd0gm-sm-6810f5dc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT6C",
+   "position": 20,
+   "caption": "Feedback dialog over an AI chat with an empty comment box, issue checkboxes and a Submit button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppk7c8qn6rq1nqr924-sm-6fea8e6e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT6D",
+   "position": 21,
+   "caption": "Feedback dialog with a typed comment asking for a more concise response, above unchecked issue options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp7a7e15c212m8gdqh-sm-9b83bc97.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT6E",
+   "position": 22,
+   "caption": "Feedback dialog with a comment entered and the option marking the response as incorrect checked.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp7h2cxsqp4krqjqzx-sm-416b97f1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT6F",
+   "position": 23,
+   "caption": "AI chat answer with an action items table, source tags and copy, feedback and read-aloud icons below.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp14e63n5ps6ms9gnr-sm-6078ec34.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT6G",
+   "position": 24,
+   "caption": "AI chat answer with an action items table while the answer is read aloud, showing a pause icon.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppfvkfgszpd02trqxg-sm-0a9b80cb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ3",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT6H",
+   "position": 25,
+   "caption": "Split view with the AI chat on the left and a follow-up email draft open as an editable document on the right.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp1aavmy1bb99qe1wv-sm-e86204b9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHK",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGX"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT6J",
+   "position": 26,
+   "caption": "Email draft document with a source citation popover quoting highlighted text from a meeting minutes file.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pppj96ed8pndjyvdyt-sm-c9582d23.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSHK",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT6K",
+   "position": 27,
+   "caption": "Split view with a chat on the left and an email draft document with all text selected and an AI edit toolbar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp0dhbm5k1sedh21cz-sm-2639d970.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT6M",
+   "position": 28,
+   "caption": "Email draft with selected text and an inline AI prompt asking to shorten the email, next to a chat panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp88raff3rhn6zmqtg-sm-02bc94f6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT6N",
+   "position": 29,
+   "caption": "AI-shortened email draft highlighted in green with OK and Undo options to accept or revert the change.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppdb2x3ahvy40zdz9t-sm-5d07bae0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT6P",
+   "position": 30,
+   "caption": "Concise email draft document with a bullet recap and action items table beside the chat panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp2m5ygqpsm0qmqqcg-sm-42ad142d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSHK"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT6Q",
+   "position": 31,
+   "caption": "Split view with AI chat on the left and an email draft document with a selected subject line and floating format toolbar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppp8k5f4sn7wr1nsfj-sm-c40f6c38.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT6R",
+   "position": 32,
+   "caption": "Email draft document with the subject line selected and set to bold using the floating format toolbar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppw699myw1346bkz6z-sm-64642466.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT6S",
+   "position": 33,
+   "caption": "Text style dropdown listing Title, Heading, Subheading and Body over a selected line in a document.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp6q0rfwj6ykrzwmsv-sm-bb464a11.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT6T",
+   "position": 34,
+   "caption": "Document with the selected subject line enlarged to a heading style and the format toolbar above it.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp14j94s9xe84h94w4-sm-4e2183c0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDG",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT6V",
+   "position": 35,
+   "caption": "More formatting menu with underline, strikethrough, quote, link, lists and checklist over a document.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppf1ewnzzt8vwx3n4p-sm-aa61f9a2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT6W",
+   "position": 36,
+   "caption": "Email draft document with the subject line formatted as a grey block quote heading beside the AI chat.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppbzgyq01pn3s66pft-sm-d1f92266.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSHK",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT6X",
+   "position": 37,
+   "caption": "Fullscreen document view of an AI-written follow-up email draft with source citation chips and a table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp5rsfeddncb5w2gct-sm-48eac742.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSHK"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT6Y",
+   "position": 38,
+   "caption": "Scrolled fullscreen document showing an action items table with owners, deadlines and cited notes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp5fgkmtqmz728fg07-sm-81cccd58.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHK",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT6Z",
+   "position": 39,
+   "caption": "Split view with an AI chat on the left and an email draft document with an editable title on the right.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppyc68a6xs36jefyb0-sm-36a9b22a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT70",
+   "position": 40,
+   "caption": "Document editor showing a renamed title above a follow-up email draft next to an AI chat panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppnm63qwjjff3cf8p4-sm-201ef303.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSHK"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT71",
+   "position": 41,
+   "caption": "Version history panel with the current version selected and tracked changes highlighted in the document.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppqynvrp5vcpc51gtc-sm-c63a0a30.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT72",
+   "position": 42,
+   "caption": "Earlier document version selected in version history with highlighted text and a restore button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pps3kdwpfdjfyx0pzj-sm-62304866.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT73",
+   "position": 43,
+   "caption": "Earlier document version preview with change highlighting turned off and a restore version button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppaway0nyvbv7gvx4j-sm-508c91aa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD0",
+    "01M4YAQY86RV15AGB8FWMYRSDH",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT74",
+   "position": 44,
+   "caption": "Restored email draft document shown beside the AI chat conversation with an action items table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pptxg24c7jcpfp3z15-sm-c8c15a5d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT75",
+   "position": 45,
+   "caption": "Document editor with a copied to clipboard toast beside an AI chat panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pppb3sm8q9z6b5z130-sm-3c4b45bc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT76",
+   "position": 46,
+   "caption": "Split view of an AI chat and a document editor with a folders dropdown open listing folders and a create option.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppw87mvnjjwkxa9qyv-sm-34c42f8a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSHV",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT77",
+   "position": 47,
+   "caption": "Document editor with a folder dropdown showing a checked folder and a toast confirming the asset was added.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp0f77xrmrn1sfqwky-sm-ae0259ad.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHV",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT78",
+   "position": 48,
+   "caption": "Share dialog for a document with an add user field, people with access list and a copy link button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppnbmpnfafzgewnex4-sm-45d1f3f1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT79",
+   "position": 49,
+   "caption": "Share dialog over a document with a toast at the bottom confirming the link was copied to clipboard.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp4an1ej4e1p4nq2yw-sm-edabc4d8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT7A",
+   "position": 50,
+   "caption": "AI chat with meeting action items table and a workflow search popover above the prompt bar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppkj9x9hsnvagrsezq-sm-ce547cbd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT7B",
+   "position": 51,
+   "caption": "Workflow search popover filtered by \"prepare\" listing matching meeting preparation workflows.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp9h68ztmwsh49gq5a-sm-71bb47d6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGH",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT7C",
+   "position": 52,
+   "caption": "Dialog to fill in a prospect meeting workflow prompt with presentation and company name placeholders.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppeppmceza02sekjtb-sm-086cf052.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT7D",
+   "position": 53,
+   "caption": "Workflow instructions dialog on step 2 of 2 with an empty company name field, Back and Run buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppb3z3hmkbb5vf07cf-sm-0d465ce9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT7E",
+   "position": 54,
+   "caption": "Workflow instructions dialog with the company name filled in inline, ready to run.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp5n8nszqaw2rfeb35-sm-b4fab3be.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT7F",
+   "position": 55,
+   "caption": "AI chat reply to a prospect meeting workflow, listing key questions with cited meeting sources.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp1qrbxzjn130sjqy0-sm-c8a9b073.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT7G",
+   "position": 56,
+   "caption": "End of an AI chat answer with presentation tips, source link and copy, rate and share actions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppw894mjbcn4akbkzy-sm-d7122a39.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT7H",
+   "position": 57,
+   "caption": "AI chat reply with a Create menu open above the composer offering Doc, Image and Slides options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppb93wrpgspgzh10en-sm-fbab56fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT7J",
+   "position": 58,
+   "caption": "AI chat reply with an empty prompt field and a Doc mode chip selected below it.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppae65ze8sdcj8sh9y-sm-f5e1c568.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT7K",
+   "position": 59,
+   "caption": "AI chat composer filled with a prompt asking to turn advice into a pre-meeting briefing document.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppp8phm1ejm2a2w3s5-sm-00f5fb8d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT7M",
+   "position": 60,
+   "caption": "Split view with AI chat on the left and a briefing document being generated in a side panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppf2dn8wb90bgxz9v5-sm-b323b36e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHK",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT7N",
+   "position": 61,
+   "caption": "Completed AI-generated briefing document in a side panel next to chat, with share and export actions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp564a0j53pd0zegyy-sm-ee27a9b3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHK",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT7P",
+   "position": 62,
+   "caption": "AI assistant reply with a presentation briefing plan, sidebar navigation and a prompt box with a Doc chip.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppqys7ac99p1vzkj8r-sm-ffb0893b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT7Q",
+   "position": 63,
+   "caption": "Prompt box filled with a request to create a cover image, with the Image mode chip selected below.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppjfy5jzgpvcqv6ke9-sm-d8958b32.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT7R",
+   "position": 64,
+   "caption": "New chat with the image request sent and the assistant showing a Reasoning status while it works.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp3jggzhmyhm0w6arb-sm-cb34f5b4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT7S",
+   "position": 65,
+   "caption": "AI reply with a generated slide cover illustration of devices and charts plus a suggested slide title.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppbntg0rke6b9md2we-sm-084b0d0a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDS",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT7T",
+   "position": 66,
+   "caption": "AI chat with a sources popover listing file search, folders, uploads, connected apps and a web search toggle.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp6smf0xc2swng91ra-sm-8413592e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT7V",
+   "position": 67,
+   "caption": "AI chat sources popover with Meetings and Webpages checked and a selected-sources chip below the input.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppr5zwmhfnfepwnk3r-sm-1551a188.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT7W",
+   "position": 68,
+   "caption": "AI chat reply with a suggested slide cover illustration and a sources chip set under the empty message input.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp6hrj7msbzg5c3ygs-sm-9f16208a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT7X",
+   "position": 69,
+   "caption": "AI chat with a typed question about meeting notes in the input and Meetings and Webpages sources attached.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppbhe74z0spb6ghx5f-sm-5284236d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT7Y",
+   "position": 70,
+   "caption": "AI chat answer listing two meeting note sources, formal minutes and a kickoff transcript, with summaries.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp0n002c507cvkt498-sm-42515276.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT7Z",
+   "position": 71,
+   "caption": "AI assistant home with an open agent dropdown menu, a prompt field and suggested task prompts below.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppvthyw1h10rx19v8z-sm-14c3c7e2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT80",
+   "position": 72,
+   "caption": "Empty sales agent chat with agent intro in the centre and an overview panel of knowledge files and workflows.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppmhvx6krqcpnpdjs3-sm-8a11f233.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT81",
+   "position": 73,
+   "caption": "Sales agent chat with a typed prompt asking for an overview, qualifying questions and next steps.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pppqcm1wp1j056dzys-sm-cb7d1fff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT83",
+   "position": 74,
+   "caption": "Invite to workspace dialog with an empty email field, a role selector and an optional group field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp426b4wv0gzfac94n-sm-7239ad61.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT84",
+   "position": 75,
+   "caption": "Invite dialog with an email address entered and the Send button now active.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp17b8hj6wn7t04f0q-sm-a3691b15.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT85",
+   "position": 76,
+   "caption": "Invite dialog with a role dropdown open listing Owner, Editor and Viewer with permission descriptions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppmyzqmbpr245am04k-sm-86718b04.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT86",
+   "position": 77,
+   "caption": "Invite dialog with an email entered and the role changed to Editor, ready to send.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppsmpp1mjqqeh6mv56-sm-3daf729b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT87",
+   "position": 78,
+   "caption": "Invite dialog with an email, Viewer role and a user group chip added to the group field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppb03z16gh2rgb14ka-sm-0c173ef7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT88",
+   "position": 79,
+   "caption": "AI assistant home with a prompt field, app integration suggestions and a sidebar of chats and folders.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp4psdm8n61mry5j5c-sm-c0e45718.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT89",
+   "position": 80,
+   "caption": "Workflows library with featured workflow cards, a search field, category filters and template list.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppa521n7r37dqbhyvs-sm-f25e9eb5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD3",
+    "01M4YAQY86RV15AGB8FWMYRSD4",
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT8A",
+   "position": 81,
+   "caption": "Workflow templates grouped into Customer success and Customer Support sections in a two-column list.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppy01v4p6gj1redfva-sm-cce50a4a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT8B",
+   "position": 82,
+   "caption": "Meeting prep workflow detail with a large purple icon, Turn on toggle and a step-by-step process list.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pprcxzjxm2a5sxb9a2-sm-fce5fb90.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT8C",
+   "position": 83,
+   "caption": "Scrolled workflow process showing a meeting trigger followed by five numbered automation steps.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppv5kbnnjtp1mkqhk2-sm-465ae4fe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT8D",
+   "position": 84,
+   "caption": "Activation dialog for a meeting workflow with a trigger and Google or Outlook Calendar integrations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppba8jxzpv6wb5a3dz-sm-8d6fda6d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD8",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT8E",
+   "position": 85,
+   "caption": "Activated meeting workflow with a green Ready toggle, process steps and an empty upcoming runs panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppnveezb82f2cw9yed-sm-e961f059.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT8F",
+   "position": 86,
+   "caption": "Customer analytics workflow detail with Run now, Like and Edit info buttons and a one-step process.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppc1mrkgzfyn7s0ba7-sm-92758c0a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT8G",
+   "position": 87,
+   "caption": "Customer analytics workflow detail with the Like button filled with a red heart and a count of one.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp6j2pf7xbmw744fzj-sm-43dedbbc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFD",
+    "01M4YAQY86RV15AGB8FWMYRSFG"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT8H",
+   "position": 88,
+   "caption": "Edit workflow dialog with icon, name field with character count, empty description and category dropdown.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppdwy796cpdfc3xbkj-sm-c6af71cd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT8J",
+   "position": 89,
+   "caption": "Icon picker popover with icon search, icon grid and background color swatches over an edit dialog.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppj373w6g3yfeevz2a-sm-6a053cfa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCQ",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT8K",
+   "position": 90,
+   "caption": "Edit workflow dialog showing a new blue briefcase icon with name, description and category fields.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppec8jmt0nh7n93547-sm-c8203724.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT8M",
+   "position": 91,
+   "caption": "Edit workflow dialog with an updated name, filled description and Marketing category selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppknxvdkqv6yn7xbwq-sm-f4a1e77c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT8N",
+   "position": 92,
+   "caption": "Workflow detail page with icon, title, description, run button, category, usage count and process steps.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppbsszksszc323j1wz-sm-69fa2fbe.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT8P",
+   "position": 93,
+   "caption": "Workflow editor dialog with an unset trigger card, one numbered step and an add-step plus button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppa14d2j1vsafgpnqj-sm-492045aa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT8Q",
+   "position": 94,
+   "caption": "Workflow editor with a trigger dropdown listing manual, schedule, meeting and email options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppngkh0yrn3sav7edn-sm-d7384718.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT8R",
+   "position": 95,
+   "caption": "Workflow editor dialog with Run manually set as the trigger above a single step.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppk2xpe3bc8ajnk612-sm-5a266857.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT8S",
+   "position": 96,
+   "caption": "Workflow editor with a new empty step card asking what you want to do, with Sources and Input options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp425s6qb0a06jkmjv-sm-16d90f1b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT8T",
+   "position": 97,
+   "caption": "Workflow editor with a new step filled in with a prompt to analyze customer logs and tickets.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppvrqdf778cpbvv8th-sm-bbb8300c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT8V",
+   "position": 98,
+   "caption": "Workflow editor showing a titled second step about friction points with a source chip and Input option.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp0c95fjn66vgfg4t5-sm-db8e04ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6EBR84DN2N9CZQJDCWPNT8W",
+   "position": 99,
+   "caption": "Workflow step with an Input menu open offering Text or File or meeting options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppp2k8hpm8pse1mmts-sm-1714d104.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1MK",
+   "position": 100,
+   "caption": "Workflow step with a text variable chip and a popover to name the input variable.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppk5w95grvs8pdqb7j-sm-f2bfd50a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFM",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1MM",
+   "position": 101,
+   "caption": "Workflow editor dialog with a trigger, two step cards and a tooltip explaining an input variable field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp6a0xf731tv9h6pa3-sm-1d9c8e33.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSDP",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1MN",
+   "position": 102,
+   "caption": "Workflow editor dialog with a trigger selector, two numbered prompt steps and an add step button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppbhsy4sfhgmjp0ag1-sm-38e096e7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1MP",
+   "position": 103,
+   "caption": "Workflow detail page with process steps, run now button and an open more-options menu with delete.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppm3563ry3b7d5yhtc-sm-debbcd3f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1MQ",
+   "position": 104,
+   "caption": "Workflow editor dialog with a drag handle shown on the second step before reordering.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppwb5y04xd1s1bggs0-sm-0165c112.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSHW"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1MR",
+   "position": 105,
+   "caption": "Workflow editor dialog with the second step card being dragged over the first step.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppv0av5abh3prydrhm-sm-9af121c8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSHW"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1MS",
+   "position": 106,
+   "caption": "Workflow editor dialog showing two steps swapped into a new order after dragging.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp07f2aqzwy6tqb42e-sm-e8670cd3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSHW"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1MT",
+   "position": 107,
+   "caption": "Workflows list with a search query returning no results and a clear all filters link.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pptpe8gy7hwted0nck-sm-2dc14df1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1MV",
+   "position": 108,
+   "caption": "Workflows search results showing one matching workflow with highlighted query text and category.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppye57h4aasr02477f-sm-c51f8522.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1MW",
+   "position": 109,
+   "caption": "Workflow template library grouped by category with an open category dropdown menu.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pppsrqhr5ht9p49qq9-sm-f988bd32.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1MX",
+   "position": 110,
+   "caption": "Workflow list filtered to HR with the category dropdown showing HR checked.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppxshy9tn4yrtd9pgz-sm-f5a0e395.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGK"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1MY",
+   "position": 111,
+   "caption": "HR workflow templates in two columns filtered by HR category and HR agent.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppybc29w1qqs3kz0bd-sm-05b4ecbd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSFE"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1MZ",
+   "position": 112,
+   "caption": "Empty search page with a document search field and filters for sources, folders, agents and date.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppp3nxh3a8and5jq77-sm-95ce0467.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1N0",
+   "position": 113,
+   "caption": "Search with a typed query returning a no results found message under the filter chips.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp1g7x75a6tz6phdg6-sm-68e9a26e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1N1",
+   "position": 114,
+   "caption": "Search results listing matching docs, PDFs and meeting notes with modified dates.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppbj0qgvn57270qv8q-sm-fd822f65.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1N2",
+   "position": 115,
+   "caption": "Search results list with filter chips and an open Sources dropdown offering Files, Meetings and Webpages.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp1nqmjegdcyjen2bh-sm-cc47f7fb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1N3",
+   "position": 116,
+   "caption": "Search results narrowed to two PDF files, with a Files filter applied and a Reset filters button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppm24h4eb0s0hjev3x-sm-60b38dc8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1N4",
+   "position": 117,
+   "caption": "Search results with a Date filter popover showing a two-month calendar for February and March.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp7tt1jxeg9ed6cxqf-sm-aac23d87.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1N5",
+   "position": 118,
+   "caption": "Date range Feb 1 to Feb 18 selected in a calendar popover while search results load as skeletons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppaqa67nrrtbhj4wpr-sm-5b29a247.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFV"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1N6",
+   "position": 119,
+   "caption": "Search results filtered by file type and a February date range, showing two PDF documents.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp1gx116k6q8menc4s-sm-8f47849d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD7",
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1N7",
+   "position": 120,
+   "caption": "Meetings panel intro with a video call preview card and buttons to connect Google or Outlook Calendar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp8zht0zh4eck2t89k-sm-9d1f96fb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1N8",
+   "position": 121,
+   "caption": "Meetings side panel listing the next meeting with a record toggle and today's past meeting.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp3njpdvnhk7p4vsys-sm-cf134813.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1N9",
+   "position": 122,
+   "caption": "Meetings panel with an open dropdown to switch between all meetings and upcoming meetings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppxdw2yfbajz14tzgt-sm-19385a1e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFE",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1NA",
+   "position": 123,
+   "caption": "Upcoming meetings list grouped by week, each with a date badge and a record toggle switched on.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp8gss25wenn0n3kpe-sm-f73a4188.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSHY",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1NB",
+   "position": 124,
+   "caption": "Google sign-in consent page asking to share email address with the app, with Cancel and Continue.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp5cc9z13ta6ck8cwp-sm-7518e021.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1NC",
+   "position": 125,
+   "caption": "Google access request with a checkbox granting permission to view events on all calendars.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pppg87p5zynv9q3b3b-sm-73cf8b45.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEF"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1ND",
+   "position": 126,
+   "caption": "Meetings panel after calendar connection showing the next meeting with its record toggle off.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pprvdzgjk67yrj9cn7-sm-629a24ff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCZ",
+    "01M4YAQY86RV15AGB8FWMYRSFV"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1NE",
+   "position": 127,
+   "caption": "Meeting recording page with a video thumbnail, short-summary notice, workflow suggestions and a prompt bar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppdj6w3jn9fsaaxcgz-sm-4e42471a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1NF",
+   "position": 128,
+   "caption": "Modal with a paused meeting video beside a timestamped, searchable transcript.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pptabxe8dex7tpyv13-sm-8825a148.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJB",
+    "01M4YKVVYY90TWSRWF1MZYC5YC"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1NG",
+   "position": 129,
+   "caption": "Meeting video playing with playback controls and the current line highlighted in the transcript.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppc7bc30v63j1pc8x5-sm-7bf42cbc.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSJB",
+    "01M4YKVVYY90TWSRWF1MZYC5YC"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1NH",
+   "position": 130,
+   "caption": "Add meeting dialog with empty meeting link, name, date and time fields for a notetaker.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppzsd32tqk1awkzgx5-sm-ec8cf49f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1NJ",
+   "position": 131,
+   "caption": "Add meeting dialog filled with a Google Meet link and meeting name, with the add button enabled.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp93kspsy5519m6n31-sm-4c3ae155.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1NK",
+   "position": 132,
+   "caption": "Add meeting dialog with a month calendar dropdown open for picking the join date.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp10q6zxwyp9a151kh-sm-bbb1a752.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCR",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSFX"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1NM",
+   "position": 133,
+   "caption": "Completed add meeting dialog with the new join date set to Feb 20 and the add notetaker button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppv3cm9w8bs3fem056-sm-4e1d53fd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSHY"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1NN",
+   "position": 134,
+   "caption": "Meetings list panel with a toast confirming a notetaker was added to the meeting.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp9qb073ycqcp850qz-sm-615fe5d7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1NP",
+   "position": 135,
+   "caption": "Add meeting dialog with upload recording tab, empty file drop zone, title field and start date and time.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pps88g42x7ysd5j516-sm-9a938c97.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1NQ",
+   "position": 136,
+   "caption": "Add meeting dialog showing a selected m4a audio file, empty title field and start time picker.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppvx51p2fvj54fbvsm-sm-7bc2b463.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1NR",
+   "position": 137,
+   "caption": "Add meeting dialog with an attached audio file, filled title and an enabled submit button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppj0ajje3w9ckycv3d-sm-48f3441e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1NS",
+   "position": 138,
+   "caption": "Add meeting dialog showing a recording upload in progress at 88 percent with a thin progress bar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppka5devwkeewemht0-sm-3e71a33e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1NT",
+   "position": 139,
+   "caption": "Meetings list panel with a toast confirming the recording uploaded successfully.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppq5zkyhzswn8gf3e6-sm-532b9ed3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1NV",
+   "position": 140,
+   "caption": "Google Calendar dialog with radio options for which meetings the notetaker joins and a disconnect button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp1h40ae996bvpj1s3-sm-79c30872.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1NW",
+   "position": 141,
+   "caption": "Google Calendar dialog with 'Join all accepted meetings' selected among notetaker join options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppskdw1af59atagn8k-sm-70afc125.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1NX",
+   "position": 142,
+   "caption": "Meetings list with the record toggle switched on for the next Weekly Retro meeting.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppe72g7n6asfzz2f7w-sm-6539dbf0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFV",
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1NY",
+   "position": 143,
+   "caption": "AI assistant home with a prompt field, suggested tasks and a sidebar menu expanded to show File uploads.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp62qp8q4txkg5jxqs-sm-8418e6ce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGN"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1NZ",
+   "position": 144,
+   "caption": "Recent uploads panel with an empty state message saying no recent files and an Upload file button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppgna2090415yhxyck-sm-ed63a406.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1P0",
+   "position": 145,
+   "caption": "Recent uploads panel listing uploaded files grouped by day with thumbnails and timestamps.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppmnxz4by2c25hy6sd-sm-e5d6ca68.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1P1",
+   "position": 146,
+   "caption": "Dialog confirming the first file upload, explaining files are private and how to share them.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppdaxvvdnh8fz6x7yk-sm-a74422dd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1P2",
+   "position": 147,
+   "caption": "Recent uploads panel showing the newly uploaded meeting minutes file with its upload time.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pppdzmb270x8s5s8v0-sm-244f97a0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1P3",
+   "position": 148,
+   "caption": "Recent uploads panel with a file's context menu offering download, share, rename, add to folder and delete.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppgy2mzs6ngz50qjze-sm-3d022a9b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M6B04309G4BRAMZKSNX27AH5"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1P4",
+   "position": 149,
+   "caption": "Rename file dialog with a name field holding the current file name, plus Cancel and Rename buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppyk3etxba5temac5g-sm-839a782a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1P5",
+   "position": 150,
+   "caption": "Rename file dialog with the new name \"Draft no. 1\" typed into the name field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppwxcprbtwkhbqc7d7-sm-5e4a796c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1P6",
+   "position": 151,
+   "caption": "Recent uploads panel listing files grouped by day, with the renamed file shown at the top.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppx3ybh12pmmf08jz4-sm-dd5956d0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1P7",
+   "position": 152,
+   "caption": "File context menu with an Add to folder submenu showing a folder search, folder list and Create new option.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp9r01xatq7gbf16w0-sm-ccde1099.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSHV",
+    "01M6B04309G4BRAMZKSNX27AH5"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1P8",
+   "position": 153,
+   "caption": "Add to folder submenu with Demo folder checked and a toast confirming the file was added.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pptkmzw7x2b8wk3st2-sm-ad9133d3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSHV",
+    "01M4YAQY86RV15AGB8FWMYRSHX",
+    "01M6B04309G4BRAMZKSNX27AH5"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1P9",
+   "position": 154,
+   "caption": "Confirm deletion dialog warning that deletions are permanent, with Cancel and a red Confirm button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppf0rxgkc3g1a1m1bx-sm-2aa42c2d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1PA",
+   "position": 155,
+   "caption": "Recent uploads panel showing one remaining file after the other upload was deleted.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppnm7v4bskyzahs5zd-sm-68a33f7c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSG2"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1PB",
+   "position": 156,
+   "caption": "Docs side panel with an empty state saying nothing is shared, plus a Create doc button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppmj0dzx1vxbhwn6w5-sm-8d528585.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1PC",
+   "position": 157,
+   "caption": "Docs side panel listing recent documents grouped by day, with a Create doc button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp1sb6xxpc1p87qre1-sm-ce021caa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSFX",
+    "01M4YAQY86RV15AGB8FWMYRSG2",
+    "01M4YAQY86RV15AGB8FWMYRSJN"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1PD",
+   "position": 158,
+   "caption": "AI-generated meeting insight document beside a chat panel with recording preview and workflow suggestions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppp01j1xp0dv4ze35g-sm-9e4aa5f2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHK",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1PE",
+   "position": 159,
+   "caption": "Browse agents page listing custom AI agents in two columns with a Create button and search.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppckap4sf4q3aqpbvd-sm-7b6cd311.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDQ",
+    "01M4YAQY86RV15AGB8FWMYRSDR",
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1PF",
+   "position": 160,
+   "caption": "Empty new agent form with name, description, instructions and model choice next to a chat preview panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppv9czpc3798zvxvhx-sm-f3f8c42b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1PG",
+   "position": 161,
+   "caption": "Agent persona form filled with a description and detailed instructions, with a saved indicator.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp5yte2bt6y889nj8t-sm-423ff09a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1PH",
+   "position": 162,
+   "caption": "Agent knowledge step with a source search field, empty knowledge area and toggles for workspace and web access.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppw4zz4w5jzshr8hej-sm-6ae7adda.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1PJ",
+   "position": 163,
+   "caption": "Agent knowledge step with the workspace content toggle on, showing that the agent can access everything.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp8v00dsr3t5zde2gc-sm-b3f83e21.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFM"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1PK",
+   "position": 164,
+   "caption": "Agent workflows step with a search field for existing workflows and an empty add workflows area.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pptap07at4bysfaj8b-sm-be2c966d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE9",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1PM",
+   "position": 165,
+   "caption": "Agent workflows step listing three added workflows such as market and competitor analysis.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppy271ywhwq5nhfh77-sm-a03a5c80.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1PN",
+   "position": 166,
+   "caption": "Agent visibility step for sharing with teammates, listing people with access and their roles.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pphckgerbrrq9vbkt8-sm-baf5ad05.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSET",
+    "01M4YAQY86RV15AGB8FWMYRSHZ"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1PP",
+   "position": 167,
+   "caption": "Browse agents page with a two-column list of custom agents, their descriptions and a create button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppj7xr7n43y83srads-sm-db5d234a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1PQ",
+   "position": 168,
+   "caption": "Agent editor persona step with name, description, instructions and model fields beside a chat preview.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp52a2jr2aa4zw4wkh-sm-08a8cc38.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1PR",
+   "position": 169,
+   "caption": "Agent editor with an open popover for picking an avatar color and an icon from a searchable grid.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppab8pcy60xjaecfaj-sm-298b8a3d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M6B04309G4BRAMZKSNX27AGQ"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1PS",
+   "position": 170,
+   "caption": "Agent persona form showing the newly chosen blue icon next to the name field, with a saved status.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppkxdfwwxhnp2b0hh1-sm-bd384f54.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1PT",
+   "position": 171,
+   "caption": "Filled agent instructions above a grid of AI model cards with GPT-5.2 selected.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppdmk8mkdnbw2f79an-sm-80443231.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSD2",
+    "01M4YAQY86RV15AGB8FWMYRSFC",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1PV",
+   "position": 172,
+   "caption": "Agent workflows step with a search field and a dropdown of matching workflow suggestions.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp2t60n5x58npsrvbr-sm-4cb459ac.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSJP",
+    "01M6B04309G4BRAMZKSNX27AGH"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1PW",
+   "position": 173,
+   "caption": "Agent workflows step listing one added workflow with a permissions info note below.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppvzkp9ny55xcwetw8-sm-3b0fdec8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1PX",
+   "position": 174,
+   "caption": "Integrations page with a table of connected data sources and cards of available integrations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppmtd9vm0m38s9bsws-sm-697899d2.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1PY",
+   "position": 175,
+   "caption": "Grid of available integration cards such as Google Drive, Notion, Gmail and Dropbox.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp7xbkpcrzb6wbdjqh-sm-f241d490.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M6B04309G4BRAMZKSNX27AGM"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1PZ",
+   "position": 176,
+   "caption": "Website integration detail with a page assets table, status filters and a connection info side panel.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppbjzervf2411avv0d-sm-243524b7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF4",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1Q0",
+   "position": 177,
+   "caption": "Website integration dialog on its first step, with a connect shared button and privacy notes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp6btr70fx16f5dg1k-sm-0e147377.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSEB"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1Q1",
+   "position": 178,
+   "caption": "Website integration dialog step asking to paste a URL into an empty field before continuing.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppmdcqj9jngwpqfd9k-sm-06d5911c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1Q2",
+   "position": 179,
+   "caption": "Website integration dialog with a URL entered in the paste field and a continue button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppm1vvd172ky73y780-sm-866bff8a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1Q3",
+   "position": 180,
+   "caption": "Final integration step dialog with optional title, description and a folder sharing dropdown.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppysfy1tyrsmf3j0kt-sm-fe8ef68a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1Q4",
+   "position": 181,
+   "caption": "Final integration dialog with a title filled in, empty description and a folder sharing dropdown.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppcmv4fgc2qc8f1rdp-sm-75dcbd7d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1Q5",
+   "position": 182,
+   "caption": "Connected integrations table with status, assets and access columns above cards of available integrations.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppjz0cz2esb9b1jrym-sm-fa0b33e7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1Q6",
+   "position": 183,
+   "caption": "Folders page with a single demo folder card, a search field and a list row with a Remove button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppak5he297dhz36z2j-sm-872c712f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1Q7",
+   "position": 184,
+   "caption": "Folders page now showing a newly added folder card and list row beside the demo folder.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp5f6f5fkdbydtzj19-sm-03b32335.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSJH"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1Q8",
+   "position": 185,
+   "caption": "New folder dialog with an empty name field, a drag-and-drop upload area and Cancel and Create buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppm86xmecfk9vk47a1-sm-8fc831a3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAX04RW04A8TMKRKYJ2JRW"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1Q9",
+   "position": 186,
+   "caption": "New folder dialog with a typed folder name, an upload area and an enabled Create button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppgvh8fbv97v16dre6-sm-859a4dcd.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1QA",
+   "position": 187,
+   "caption": "New folder dialog with a name entered and an added document listed in the content area.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp3evts9fr9yk14871-sm-23bc2826.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1QB",
+   "position": 188,
+   "caption": "Expanded new folder dialog with an empty description box and invite-only or all-members visibility options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp45pc4va2fj5w1fcn-sm-f4300ed4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1QC",
+   "position": 189,
+   "caption": "New folder dialog with a filled description, a selected invite-only visibility option and a Create button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp1w8wz2pj0abjc3j0-sm-aa3012fa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1QD",
+   "position": 190,
+   "caption": "New folder page with an AI ask bar, Content and Chats tabs, and a file list showing one upload in progress.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp0t13b24n31vsgy6q-sm-2f423738.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1QE",
+   "position": 191,
+   "caption": "Folders page with folder cards on top and a searchable list of all folders with Remove buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppm72fc5y5mat7ka90-sm-57c187d8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSDD",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1QF",
+   "position": 192,
+   "caption": "Add content modal with a file search field, filter chips for sources, folders, agents and date.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp5yxdf1c5nyc4g6ph-sm-c7f6cff8.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1QG",
+   "position": 193,
+   "caption": "Add content modal listing document search results with file icons and last modified dates.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp1zfwmqeeawmmna0g-sm-c4a32703.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFJ",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1QH",
+   "position": 194,
+   "caption": "Document search results in a modal with an Add to folder button on the hovered row.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp5cfx4fs7wxqdy0jt-sm-bd653aa9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK",
+    "01M4YAQY86RV15AGB8FWMYRSHV"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1QJ",
+   "position": 195,
+   "caption": "Document search results modal with one file marked as Added to the folder.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp0f6fge59sb9sp7cq-sm-20e2c123.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFK"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1QK",
+   "position": 196,
+   "caption": "New folder dialog with a name field, an attached document, browse and upload options, and Create button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppqngpszzmev6ethgb-sm-bba72dfb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSF7"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1QM",
+   "position": 197,
+   "caption": "Folder page with an AI prompt bar, content and chats tabs, and a list of saved documents.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp7ee1r7zgpaq366kq-sm-bd8a8cc3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1QN",
+   "position": 198,
+   "caption": "Folder page with a toast confirming the folder was removed from the sidebar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp35wb8fg9dwt81011-sm-401c10e9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M6EC69THT68BG137Y926Q1QP",
+   "position": 199,
+   "caption": "Folders overview with folder cards, a search field and a list with Remove and Add sidebar buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp4c2jgwna1sh389tp-sm-b9459a2a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMQZE",
+   "position": 200,
+   "caption": "Folders page with folder cards, a search field and a list of folders with Remove buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp0b604fsr5hp43pqf-sm-190109d9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMQZF",
+   "position": 201,
+   "caption": "Folders page with a folder card's options menu open showing share, settings and delete folder.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppw7x9qh0hhmarq82e-sm-70a6311a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMQZG",
+   "position": 202,
+   "caption": "Confirm deletion dialog warning that a deleted folder's assets return to their owners.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppgrreq45w7vx1v00v-sm-c3387e24.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMQZH",
+   "position": 203,
+   "caption": "Folders page after deletion, now listing two folders with Remove buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp7xnvp22tf8x4mn1a-sm-5d29cc37.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMQZJ",
+   "position": 204,
+   "caption": "AI chat home with a prompt field and suggestions, and a settings menu open from the sidebar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppq7qsv9rqv2vvap80-sm-5700ca6c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE7",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMQZK",
+   "position": 205,
+   "caption": "Keyboard shortcuts panel listing key combos for new chat, search, folders and sidebar toggle.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp7bz3dheaxqpxs2sy-sm-6cf44cd5.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEB",
+    "01M4YAQY86RV15AGB8FWMYRSED",
+    "01M4YAQY86RV15AGB8FWMYRSJN",
+    "01M6B04309G4BRAMZKSNX27AGN"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMQZM",
+   "position": 206,
+   "caption": "AI assistant home with the settings menu open and an interface theme submenu offering system, dark and light.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppr2qbdmvs5gdp99hb-sm-c9f1cea0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJD",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMQZN",
+   "position": 207,
+   "caption": "Dark-themed AI assistant home with a prompt field, suggested prompts and an upgrade usage card in the sidebar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pphvcg62krxa1s3dm5-sm-8c3a1eb3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMQZP",
+   "position": 208,
+   "caption": "Dark-mode AI chat with a user request and a drafted follow-up email response citing meeting notes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp2z0wq06q142r5k2e-sm-78813123.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMQZQ",
+   "position": 209,
+   "caption": "Split view of an AI chat beside a generated document with an email draft and action items table.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp09jwvqp9bc37bjd3-sm-b93ecb4b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSHK",
+    "01M4YAQY86RV15AGB8FWMYRSJ7",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMQZR",
+   "position": 210,
+   "caption": "Dark-mode search page with a search field, filter dropdowns and a list of recent document searches.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp72xf22tm153wnyc8-sm-2619a0a7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCW",
+    "01M4YAQY86RV15AGB8FWMYRSFJ"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMQZS",
+   "position": 211,
+   "caption": "Dark-mode workflows library with featured workflow cards, a search field and categorized workflow list.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppt1cr3qzkk8bcp6ay-sm-2253451a.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD5",
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMQZT",
+   "position": 212,
+   "caption": "Dark-mode agent directory listing custom AI agents with colorful icons, descriptions and a create button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppm1s1jwgm71pp4xtx-sm-45b0ddaa.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSEY",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMQZV",
+   "position": 213,
+   "caption": "Dark-mode folders page with folder cards, a search field and a list of folders with remove buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppn8zj10ztrfcjc5h0-sm-fb6e07d3.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSFT",
+    "01M4YAQY86RV15AGB8FWMYRSJD"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMQZW",
+   "position": 214,
+   "caption": "Sign-in page with Google button and work email field beside a laptop product mockup.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp2wx8117fqp35xhzv-sm-80e6f0ce.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMQZX",
+   "position": 215,
+   "caption": "Workspace general settings with logo, name field, agent search and reorderable start screen agents.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppbyg0ptfaxfehsezc-sm-24dee979.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMQZY",
+   "position": 216,
+   "caption": "Workspace members table listing a single owner with role, status and activity columns.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppcssgy032bcga62pf-sm-e3b238e0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMQZZ",
+   "position": 217,
+   "caption": "Integration settings table listing connected tools with type and availability columns.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppcsmkr894xffqz1xm-sm-d2ce66f4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR00",
+   "position": 218,
+   "caption": "Meeting notetaker settings with image upload, name field, custom vocabulary and recording checkbox.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppctwz2hew3bexbqsx-sm-cf8ecfe1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR01",
+   "position": 219,
+   "caption": "Workspace settings form with a dropdown menu offering upload or remove image for the workspace logo.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp3j61n0ek2f009pme-sm-fa691dba.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR02",
+   "position": 220,
+   "caption": "General workspace settings with a new logo uploaded, name field, start screen agents and active save button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppgvvwf7k82wekmbsx-sm-c4feede9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR03",
+   "position": 221,
+   "caption": "Workspace settings form with an edited workspace name and logo ready to save.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppt0p4zksm2aqtqnc2-sm-d7aeb75e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR04",
+   "position": 222,
+   "caption": "Workspace settings with a toast confirming the workspace has been updated.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp4y1egngbpembdhva-sm-62ddbac1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR05",
+   "position": 223,
+   "caption": "Updated workspace settings with the new logo shown in the sidebar and a disabled save button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppskjz1yytc3e9r0hp-sm-57f888b1.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR06",
+   "position": 224,
+   "caption": "Workspace language model table with checkboxes to enable AI models and an email domain security option.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppkvksky1d0zjeemey-sm-95452e06.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR07",
+   "position": 225,
+   "caption": "Confirm dialog warning that disabling a language model reverts agents to the default model.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppx8j5maa5qd4kkc9c-sm-383066e7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR08",
+   "position": 226,
+   "caption": "Language models table with the GPT-5-nano checkbox now unchecked in workspace settings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppy1bb5kp6ete520n4-sm-8429a311.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR09",
+   "position": 227,
+   "caption": "Workspace settings with AI model checkboxes, an email domain security option and a red Delete workspace button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppmkbhkdre7ya3qg07-sm-531bd65e.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR0A",
+   "position": 228,
+   "caption": "Dialog asking to type the workspace name to confirm permanent deletion, with Cancel and Delete buttons.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppjq65e5x6r2602v6s-sm-da7dfa0d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR0B",
+   "position": 229,
+   "caption": "Delete workspace confirmation dialog with the workspace name typed into the field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp4kj98kke8nkjw0v9-sm-a75c010d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSFA"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR0C",
+   "position": 230,
+   "caption": "Welcome page offering to create a new workspace or log out, beside a laptop product image.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppmqxvrevwtky3jq8h-sm-d3540626.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDW"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR0D",
+   "position": 231,
+   "caption": "Integration availability dialog for Box with an everyone-can-use checkbox ticked and a Save button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppcat47q572z6g7qnx-sm-cfad82ff.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR0E",
+   "position": 232,
+   "caption": "Box integration dialog with the everyone checkbox cleared and an add user or group field shown.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pps87xm208kaythk01-sm-57503b2f.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR0F",
+   "position": 233,
+   "caption": "Integration settings table listing apps with type and availability, Box now marked unavailable.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp9q07gn1mwcxrqwby-sm-44c928d0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSJJ"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR0G",
+   "position": 234,
+   "caption": "Workspace meeting settings with a loading custom notetaker image, name field and custom vocabulary input.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppnqz43e3qt15vttz7-sm-defed92b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDA",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEE",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR0H",
+   "position": 235,
+   "caption": "Meeting settings tab showing an uploaded notetaker logo image above the notetaker name field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp5r1h62cv90hpbanz-sm-6501aefb.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFP"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR0J",
+   "position": 236,
+   "caption": "Meeting settings with a custom notetaker image and the notetaker name changed in the text field.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppe2g9fga8pnpt1ymm-sm-a22664b9.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR0K",
+   "position": 237,
+   "caption": "Meeting preferences with recording checkbox, summary sharing dropdown and checkbox options for joining meetings.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp5x5prm16jj06bfj0-sm-9650c0f4.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR0M",
+   "position": 238,
+   "caption": "Meeting preferences with the Send to all summary option unchecked among checkbox sharing options.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppar0d9n1nyb2sx3ft-sm-47340f5b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR0N",
+   "position": 239,
+   "caption": "Checkbox list of which meetings the notetaker joins and radio options for default participant role.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp9y8wc138bkjmx5h7-sm-dc35176b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCP",
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR0P",
+   "position": 240,
+   "caption": "Meeting participant ownership radio list with Viewer selected below meeting join checkboxes.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp0jgrjfsj4by2m06t-sm-d76b17ef.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCT",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR0Q",
+   "position": 241,
+   "caption": "Meeting settings with a toast confirming meeting preferences have been updated after saving.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppqnpfv6mxy0qnh4hy-sm-81e8a6a7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSE6"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR0R",
+   "position": 242,
+   "caption": "Profile settings dialog with name, industry and role fields, a timezone dropdown and an analytics toggle.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppbnf762j2xmp1814z-sm-f6d02dab.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR0S",
+   "position": 243,
+   "caption": "Profile dialog with an avatar menu open showing options to upload or remove the profile image.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppc7jxab5c4pjgwbwb-sm-e19784af.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M4YAQY86RV15AGB8FWMYRSJP"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR0T",
+   "position": 244,
+   "caption": "Profile settings dialog showing a newly uploaded photo avatar above empty industry and role fields.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp5npn6tkys742832r-sm-682649bf.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR0V",
+   "position": 245,
+   "caption": "Filled profile dialog with industry, role, New York timezone and a bio about the user's experience.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppdjnsgfgxsmzqmjkq-sm-4df02756.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE4",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSFC"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR0W",
+   "position": 246,
+   "caption": "AI assistant home with a prompt box, suggested tasks and a timezone mismatch popup offering an update.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp6wdx079784c7qgyt-sm-eb0b5f0d.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSE8",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR0X",
+   "position": 247,
+   "caption": "AI assistant home with a prompt input, create and sources options and a list of suggested tasks.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppmpwjawrqcvhyxhr4-sm-d4acb79b.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR0Y",
+   "position": 248,
+   "caption": "Profile settings modal with timezone, analytics toggle, bio field and export, leave and delete account sections.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppax4kj54psn0gns13-sm-f7339903.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR0Z",
+   "position": 249,
+   "caption": "Settings modal showing a pending data export in progress with a confirmation toast in the corner.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppw0ya1xmwxtx7reah-sm-35a7a8f7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR10",
+   "position": 250,
+   "caption": "Settings modal with a pending account data export marked as in progress below the profile bio.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppgcem7xwd75yn3yf7-sm-32066008.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR11",
+   "position": 251,
+   "caption": "Settings modal showing account data ready to download with request and expiry dates.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pppzvj2027kgacg5d4-sm-4e48abe0.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSCN",
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSFP",
+    "01M6B04309G4BRAMZKSNX27AGS"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR12",
+   "position": 252,
+   "caption": "Account deletion confirmation dialog asking to type \"delete\" with a disabled confirm button.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp6ma5qw20s9w8wgyz-sm-c8d42bb7.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR13",
+   "position": 253,
+   "caption": "Account deletion dialog with \"delete\" typed in the field and the confirm button enabled.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppg15kn3wnzc24pjqh-sm-b071c9b6.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE2",
+    "01M4YAQY86RV15AGB8FWMYRSE8"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR14",
+   "position": 254,
+   "caption": "Notification settings dialog with email, Slack and push checkboxes for meeting summaries, all checked.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp1m81gby96k8m1efg-sm-4e363a0c.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR15",
+   "position": 255,
+   "caption": "Notification settings dialog with the Slack checkbox cleared for meeting summary notifications.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppank9k5vtka27f61a-sm-a21f8654.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDK",
+    "01M4YAQY86RV15AGB8FWMYRSE5",
+    "01M4YAQY86RV15AGB8FWMYRSEV"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR16",
+   "position": 256,
+   "caption": "AI assistant home with a prompt field and suggested tasks, and a toast confirming notification settings saved.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/pp59w7h4297xvemvw1-sm-badc3726.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSDN",
+    "01M4YAQY86RV15AGB8FWMYRSE6",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR17",
+   "position": 257,
+   "caption": "Sign-in page with Google button and work email field beside a laptop product mockup.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppzr974fgjapnc527f-sm-99e96276.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSDZ",
+    "01M4YAQY86RV15AGB8FWMYRSE3",
+    "01M4YKVVYY90TWSRWF1MZYC5YF"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR18",
+   "position": 258,
+   "caption": "Empty six-digit code entry with Back and disabled Continue buttons beside a laptop mockup.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppf73zy8b1zhq21g0a-sm-1fcb8364.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR19",
+   "position": 259,
+   "caption": "Six-digit verification code filled in with an active Continue button beside a laptop mockup.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppryspmgqd9shw8239-sm-d23a5a63.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSD1",
+    "01M4YAQY86RV15AGB8FWMYRSE0",
+    "01M4YAQY86RV15AGB8FWMYRSE3"
+   ]
+  },
+  {
+   "id": "01M6ECE55XPQJS8REA4B0AMR1A",
+   "position": 260,
+   "caption": "AI assistant home with a prompt field, suggested tasks for connected apps and a sidebar.",
+   "width": 480,
+   "height": 294,
+   "small": "media/apps/01M6E4P1JA4WX81ASTQHE1DB9E/ppagxk0ex46vdgpcda-sm-b1dd2550.webp",
+   "large": null,
+   "terms": [
+    "01M4YAQY86RV15AGB8FWMYRSF2",
+    "01M4YAQY86RV15AGB8FWMYRSJ7"
+   ]
+  }
+ ]
+}
