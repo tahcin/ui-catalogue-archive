@@ -1,0 +1,42 @@
+{
+ "id": "01M4R4F9DD06NZA169CYG25C56",
+ "slug": "ghostty",
+ "title": "Ghostty",
+ "description": "A minimal dark-mode landing page and documentation site for the Ghostty terminal emulator, showcasing an animated ASCII art hero graphic.",
+ "section": "Sites",
+ "category": "Developer Tools and Docs",
+ "type": "video",
+ "creator": {
+  "name": "Ghostty",
+  "url": "https://ghostty.org/"
+ },
+ "source_url": "https://ghostty.org/",
+ "pixlpin_url": "https://pixlpin.com/d/ghostty",
+ "tags": [
+  "Ascii",
+  "Black",
+  "Buttons",
+  "Cards",
+  "Dark mode",
+  "Developer tools",
+  "Docs page",
+  "Gray",
+  "Hero",
+  "Homepage",
+  "Landing page",
+  "Minimal",
+  "Monospace",
+  "Navigation",
+  "Page transition",
+  "Sidebar",
+  "Web"
+ ],
+ "published": "2026-10-12",
+ "media": {
+  "file": "media/designs/01M4R4F9DD06NZA169CYG25C56/mp4-97b0c533.mp4",
+  "poster": "media/designs/01M4R4F9DD06NZA169CYG25C56/postermd-a36c89d0.webp",
+  "width": 3456,
+  "height": 2160,
+  "duration_s": 16.0
+ }
+}

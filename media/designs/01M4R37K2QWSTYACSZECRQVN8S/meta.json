@@ -1,0 +1,42 @@
+{
+ "id": "01M4R37K2QWSTYACSZECRQVN8S",
+ "slug": "first-of-kind",
+ "title": "First of Kind",
+ "description": "An interactive command-line interface landing page for season two of the First of Kind podcast, featuring animated boot sequences and email signup.",
+ "section": "Sites",
+ "category": "Media and Editorial",
+ "type": "video",
+ "creator": {
+  "name": "First of Kind",
+  "url": "https://firstofkind.com/"
+ },
+ "source_url": "https://firstofkind.com/",
+ "pixlpin_url": "https://pixlpin.com/d/first-of-kind",
+ "tags": [
+  "Black",
+  "Blue",
+  "Centered",
+  "Dark mode",
+  "Input fields",
+  "Kinetic type",
+  "Landing page",
+  "Media",
+  "Micro interaction",
+  "Minimal",
+  "Monospace",
+  "Newsletter form",
+  "Podcast",
+  "Progress",
+  "Social links",
+  "Waitlist",
+  "Web"
+ ],
+ "published": "2026-10-12",
+ "media": {
+  "file": "media/designs/01M4R37K2QWSTYACSZECRQVN8S/mp4-38d46805.mp4",
+  "poster": "media/designs/01M4R37K2QWSTYACSZECRQVN8S/postermd-e00bdc13.webp",
+  "width": 2560,
+  "height": 1440,
+  "duration_s": 20.0
+ }
+}
